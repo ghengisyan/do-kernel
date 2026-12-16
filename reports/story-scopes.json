@@ -1,0 +1,311 @@
+{
+  "version": 1,
+  "scopes": [
+    {
+      "version": 1,
+      "case_id": "ant",
+      "title": "The 80% and the 98%: Ant's Promise and the State That Closed the Contradiction",
+      "scope": "macro",
+      "domains": [
+        "platform finance",
+        "IPO regulation",
+        "state capitalism",
+        "disclosure"
+      ],
+      "kernels": [
+        "holon",
+        "promise",
+        "contradiction",
+        "deyi",
+        "suite"
+      ],
+      "thesis": "The state is the buyer of last resort for the platform-finance contradiction, not the insurer or the loss bearer. The Ant IPO was suspended after a public promise had already been sold; the record separates returned principal from unredeemed listing gain.",
+      "new_axis": "Regulatory closure is a distinct buyer mode: the state ends a promise by taking the decision, without becoming the residual bearer for every downstream loss.",
+      "philosophy_refs": [
+        {
+          "path": "Ontology Module/AAW/32. De Yi Loop.md",
+          "why": "The state's authority is tested by performance after the suspension, not by the declared promise of a rules-based market."
+        },
+        {
+          "path": "Ontology Module/AAW/14. Holarchy Ethics.md",
+          "why": "The platform, the state, and the retail investor are nested holons; the case asks which level absorbs the contradiction."
+        },
+        {
+          "path": "Ontology Module/Evolutionary Cybernetics/EC Money.md",
+          "why": "The IPO is a coordination claim about future value; the case separates the promise unit from the money actually returned."
+        },
+        {
+          "path": "fsteps clarified.md",
+          "why": "The 2019 speech, the 2020 suspension and the 2023 fine form an f4→f5→f6 cycle in which the state's closure is checked against its own rules."
+        }
+      ],
+      "kernel_proposals": [
+        {
+          "kind": "update",
+          "target": "contradiction",
+          "proposal": "Add 'closure buyer' as a distinct buyer mode: an actor that terminates a promise by decision, without necessarily becoming the residual bearer.",
+          "evidence": "Ant: the state suspends the listing; retail principal and listing gain are different units."
+        },
+        {
+          "kind": "update",
+          "target": "promise",
+          "proposal": "Require the promise ledger to separate principal returned from listing gain / expected upside; do not let a returned principal redeem the full promise.",
+          "evidence": "Ant: 80% of the offer was retail; the 98% figure is not a redemption of the listing promise."
+        },
+        {
+          "kind": "add",
+          "target": "deyi",
+          "proposal": "Add an 'earned authority' test for regulatory closure: does the state's action follow a public rule, and does it leave a reviewable record?",
+          "evidence": "Ant: the suspension is a performance of authority; the record must show the rule and the residual."
+        },
+        {
+          "kind": "test",
+          "target": "suite",
+          "proposal": "Test whether a closure buyer can be represented in the contradiction kernel without being mislabelled as the loss absorber.",
+          "evidence": "Ant: the state closes the IPO; it is not the buyer of every investor's loss."
+        }
+      ],
+      "falsifiers": [
+        "A record showing the state as the residual bearer for retail losses would change the buyer classification.",
+        "A record showing the suspended listing continued through another exchange without state closure would weaken the closure-buyer reading.",
+        "A supported accounting of returned principal versus listing gain would change the promise shortfall."
+      ],
+      "status": "alpha",
+      "links": {
+        "report": "reports/jack-ma-ant-ipo.md",
+        "case": "reports/cases/ant"
+      }
+    },
+    {
+      "version": 1,
+      "case_id": "japan-fiscal-gamble",
+      "title": "Guns, Butter, and the Bill: Japan's Tax Cut and the Missing Buyer",
+      "scope": "macro",
+      "domains": [
+        "fiscal policy",
+        "monetary policy",
+        "foreign-exchange reserves",
+        "security"
+      ],
+      "kernels": [
+        "holon",
+        "promise",
+        "contradiction",
+        "deyi",
+        "suite"
+      ],
+      "thesis": "The Cabinet buys the current relief; the BOJ is not the buyer; the record names no buyer or funding rule for the post-2029 residual of the permanent benefit, the security build-up and the debt service after the temporary tax cut and finite FX reserve transfer end.",
+      "new_axis": "Temporal deferral: a visible relief buyer can coexist with no residual buyer when the promise's benefit is permanent and its funding source is temporary. The unit is not only the yen; it is the year.",
+      "philosophy_refs": [
+        {
+          "path": "Ontology Module/Evolutionary Cybernetics/EC Money.md",
+          "why": "Money is a coordination claim; the FX surplus is a funding source, not automatically a buyer of last resort."
+        },
+        {
+          "path": "Ontology Module/AAW/32. De Yi Loop.md",
+          "why": "The state's authority is tested across the relief cycle by fiscal performance and the debt path, not by the announcement alone."
+        },
+        {
+          "path": "Ontology Module/AAW/14. Holarchy Ethics.md",
+          "why": "Future taxpayers are a lower holon with no current voice; the macro-organism test is how they enter the ledger."
+        },
+        {
+          "path": "fsteps clarified.md",
+          "why": "The tax cut, reserve transfer, rate decision and budget form a multi-step coordination cycle; f5 checks the result, f6 revises the framing."
+        },
+        {
+          "path": "macro pBit.md",
+          "why": "The case is a macro coordination object: fiscal, monetary and security claims share one balance sheet."
+        }
+      ],
+      "kernel_proposals": [
+        {
+          "kind": "add",
+          "target": "contradiction",
+          "proposal": "Add a 'temporal unit mismatch' subtype: a permanent benefit funded by a temporary source; the residual is a future-period claim, not only a current-period shortfall.",
+          "evidence": "Japan: tax cut ends March 2029; income-linked benefit ~¥2T+/yr designed permanent; FX transfer 2–3 years; security path to FY2031."
+        },
+        {
+          "kind": "update",
+          "target": "promise",
+          "proposal": "Require the promise ledger to record the residual horizon beyond the current budget/term and to name a buyer or record none.",
+          "evidence": "Japan: no funding rule for the post-2029 residual; debt service ¥31.28T."
+        },
+        {
+          "kind": "add",
+          "target": "deyi",
+          "proposal": "Add a 'future constituent' test: does the institution's performance hold when the people who bear the residual cannot vote in the current cycle?",
+          "evidence": "Future taxpayers and the yen; the macro-organism standard."
+        },
+        {
+          "kind": "update",
+          "target": "suite",
+          "proposal": "Add a residual-horizon field to the promise kernel so a current-period redeeming promise can be distinguished from a permanent liability.",
+          "evidence": "Japan: current relief vs post-2029 residual."
+        }
+      ],
+      "falsifiers": [
+        "A credible permanent funding rule for the post-2029 benefit and security path would close the missing-buyer finding.",
+        "Evidence that the FX reserve transfer is legally and fiscally a permanent endowment rather than a temporary funding source would change the temporal mismatch.",
+        "A fiscal path showing the residual is fully funded without new debt or benefit cuts would weaken the claim."
+      ],
+      "status": "alpha",
+      "links": {
+        "report": "reports/japan-fiscal-gamble.md",
+        "case": "reports/cases/japan-fiscal-gamble"
+      }
+    },
+    {
+      "version": 1,
+      "case_id": "jensen",
+      "title": "The Missing Buyer of Last Resort: AI's Tail Risk and the State That Only Makes Rules",
+      "scope": "macro",
+      "domains": [
+        "AI buildout",
+        "export controls",
+        "tail risk",
+        "industrial policy"
+      ],
+      "kernels": [
+        "holon",
+        "promise",
+        "contradiction",
+        "deyi",
+        "suite"
+      ],
+      "thesis": "The AI buildout is a new organ with an incomplete feedback loop. The state makes rules and export controls but is not the buyer of last resort for the tail-risk contradiction; no funded underwriter is named for the residual.",
+      "new_axis": "A coordination function can be created before its constituent representation and feedback loop exist; rule-making is not underwriting.",
+      "philosophy_refs": [
+        {
+          "path": "Ontology Module/Evolutionary Cybernetics/Evolutionary Cybernetics Terms.md",
+          "why": "f5 contradiction detection and f6 axis generation are the vocabulary for reading a buildout whose feedback loop is incomplete."
+        },
+        {
+          "path": "Ontology Module/AAW/32. De Yi Loop.md",
+          "why": "The state's authority is tested by whether it converts rules into performance, not by the existence of a rule."
+        },
+        {
+          "path": "Ontology Module/AAW/14. Holarchy Ethics.md",
+          "why": "The buildout is a new level; the case asks whether it can be nested without a buyer for its tail risk."
+        },
+        {
+          "path": "macro pBit.md",
+          "why": "The case is a macro coordination claim about compute, capital and state direction, not a single firm's balance sheet."
+        }
+      ],
+      "kernel_proposals": [
+        {
+          "kind": "update",
+          "target": "holon",
+          "proposal": "Add an 'incomplete organ' property: a holon may have a coordination function before it has a complete feedback loop or a represented constituency.",
+          "evidence": "Jensen/AI buildout: a new organ with an incomplete feedback loop."
+        },
+        {
+          "kind": "add",
+          "target": "promise",
+          "proposal": "Add a 'missing issuer' case: when a tail risk is named but no actor issues a redeemable promise, record no issuer rather than forcing a buyer.",
+          "evidence": "AI tail risk: a named risk without a named underwriter."
+        },
+        {
+          "kind": "add",
+          "target": "deyi",
+          "proposal": "Add a 'rule-maker is not buyer' test: does the state's authority carry a funded mechanism or only a rule?",
+          "evidence": "Export controls and safety rules without a tail-risk fund."
+        },
+        {
+          "kind": "test",
+          "target": "suite",
+          "proposal": "Test whether the contradiction kernel can distinguish an absent buyer from an unknown buyer.",
+          "evidence": "Jensen: the record names no buyer; that is not proof that none could exist."
+        }
+      ],
+      "falsifiers": [
+        "A named state or industry fund with loss-bearing terms would change the missing-buyer finding.",
+        "Evidence that the buildout's feedback loop is already complete would weaken the incomplete-organ reading.",
+        "A record of a functional buyer whose role is not captured in the sources would reopen the buyer map."
+      ],
+      "status": "alpha",
+      "links": {
+        "report": "reports/jensen-huang-ai-chip-controls.md",
+        "case": "reports/cases/jensen"
+      }
+    },
+    {
+      "version": 1,
+      "case_id": "liang-safety-contract",
+      "title": "Who Buys the Ride Home? Jacky Liang, Stop Asian Hate, and the Safety Contract",
+      "scope": "micro",
+      "domains": [
+        "public safety",
+        "criminal justice",
+        "recognition",
+        "community",
+        "transit"
+      ],
+      "kernels": [
+        "holon",
+        "promise",
+        "contradiction",
+        "deyi",
+        "suite"
+      ],
+      "thesis": "The city/state buys patrols and the Guard; the DA/court buys a trial; the Stop Asian Hate reaction buys recognition; the family carries the residual. The record names no buyer or funding rule for the integration of safety, recognition, justice and the family's loss.",
+      "new_axis": "Recognition is a real coordination function but not a buyer. When a movement can name the harm and a state can buy a patrol surge, the residual can still have no owner; the missing buyer is an integration function, not a person.",
+      "philosophy_refs": [
+        {
+          "path": "Ontology Module/AAW/14. Holarchy Ethics.md",
+          "why": "The family and community are lower holons; the movement, court and state are higher coordination levels. The case asks which level absorbs the residual."
+        },
+        {
+          "path": "Ontology Module/AAW/32. De Yi Loop.md",
+          "why": "The state and court are legitimate buyers whose authority is tested by performance, due process and the record, not by declarations."
+        },
+        {
+          "path": "What Counts as One.md",
+          "why": "The units differ: a patrol shift, a charge, a 42-second silence, a life. The case turns on what counts as one unit of safety or justice."
+        },
+        {
+          "path": "fsteps clarified.md",
+          "why": "The safety promise, the deployment, the legal process and the movement's recognition are separate f-cycles; f5 checks the result and f6 asks for a new axis."
+        }
+      ],
+      "kernel_proposals": [
+        {
+          "kind": "add",
+          "target": "contradiction",
+          "proposal": "Add a 'recognition vs. protection' subtype: a recognition holon can name the harm and produce public grief while being unable to buy the safety or the legal remedy.",
+          "evidence": "Liang: 100+ events / 42 seconds; no patrol or prosecution bought by the movement."
+        },
+        {
+          "kind": "add",
+          "target": "holon",
+          "proposal": "Add a distinct 'recognition holon' role: its coordination function is naming, mourning and demanding, not buying; do not classify it as a failed buyer.",
+          "evidence": "Stop Asian Hate / Justice for Jacky Liang reaction."
+        },
+        {
+          "kind": "update",
+          "target": "deyi",
+          "proposal": "Add a 'due-process constraint' test: a legitimate legal buyer may be unable to satisfy the family's demand for the harshest penalty; performance is Unknown, not Failure.",
+          "evidence": "Liang: adult court, not-guilty plea; juvenile initial 18-month maximum; no hate-crime charge as of 16 December."
+        },
+        {
+          "kind": "test",
+          "target": "suite",
+          "proposal": "Add a micro-scale fixture: unit = one life/one ride; buyer map splits across safety, court and movement; residual = family.",
+          "evidence": "Liang: the first micro case in the public dossier; the same framework at the scale of one life."
+        }
+      ],
+      "falsifiers": [
+        "A hate-crime charge or a public DA explanation of the evidence would change the legal-recognition reading.",
+        "A permanent, funded safety standard with an outcome metric would close the safety residual.",
+        "A named actor accountable for the integration of protection, recognition and the family's loss would close the missing-buyer finding.",
+        "Independent evidence that the patrol surge reduces felony assaults or that riders feel safer would change the safety performance reading."
+      ],
+      "status": "alpha",
+      "links": {
+        "report": "reports/jacky-liang-ride-home.md",
+        "case": "reports/cases/liang-safety-contract"
+      }
+    }
+  ]
+}

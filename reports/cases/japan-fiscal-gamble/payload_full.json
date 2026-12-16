@@ -1,0 +1,702 @@
+{
+  "topic": "Japan's weak-yen fiscal gamble: the food tax cut, the FX-reserve transfer, the BOJ's rate decision, and the missing buyer (16 December 2026)",
+  "claims": [
+    {
+      "id": "C1",
+      "actor": "Prime Minister Sanae Takaichi, policy speech to the 222nd Diet (5 Oct 2026)",
+      "text": "If Japan alone comes to a standstill while other countries pursue large-scale industrial policy, companies, employment, and investment would flow overseas, and Japan might revert to stagnation.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 65,
+      "units": ["Japan", "companies", "employment", "investment", "industrial policy", "stagnation"],
+      "sourceId": "D1",
+      "quote": "if Japan alone comes to a standstill, companies, employment, and investment would all flow overseas, while domestically Japan might revert back to that era of stagnation."
+    },
+    {
+      "id": "C2",
+      "actor": "Prime Minister Sanae Takaichi, policy speech to the 222nd Diet (5 Oct 2026)",
+      "text": "Without growth, wage increases will come to an end; without growth, rising tax revenues will cease; without growth, enhancements to social security will stop.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 100,
+      "units": ["wage increases", "tax revenues", "social security", "economic growth"],
+      "sourceId": "D1",
+      "quote": "Without growth, wage increases will come to an end."
+    },
+    {
+      "id": "C3",
+      "actor": "Prime Minister Sanae Takaichi, policy speech to the 222nd Diet (5 Oct 2026)",
+      "text": "The government will secure the necessary funds for the food tax cut and cash benefits without relying on the issuance of deficit-financing bonds.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 90,
+      "units": ["food tax cut", "cash benefits", "deficit-financing bonds", "funding", "FY2027"],
+      "sourceId": "D1",
+      "quote": "we will secure the necessary funds without relying on the issuance of deficit-financing bonds"
+    },
+    {
+      "id": "C4",
+      "actor": "Prime Minister Sanae Takaichi, policy speech to the 222nd Diet (5 Oct 2026)",
+      "text": "There is no need for concern about securing financial resources for the tax cut.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 100,
+      "units": ["financial resources", "food tax cut", "FY2027", "market confidence"],
+      "sourceId": "D1",
+      "quote": "so there is no need for concern about securing financial resources."
+    },
+    {
+      "id": "C5",
+      "actor": "Prime Minister Sanae Takaichi, policy speech to the 222nd Diet (5 Oct 2026)",
+      "text": "The government will position the steady reduction of the national and local debt-to-GDP ratio as a core priority, manage the primary balance over multiple fiscal years, and control annual JGB issuance while monitoring the economy, prices, tax revenue, interest rates, debt service, and markets.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 80,
+      "units": ["debt-to-GDP ratio", "primary balance", "annual JGB issuance", "multiple fiscal years", "interest rates", "debt service"],
+      "sourceId": "D1",
+      "quote": "we have positioned the steady reduction of the national and local debt-to-GDP ratio as a core priority and will manage Japan's primary balance over the multiple fiscal years"
+    },
+    {
+      "id": "C6",
+      "actor": "Prime Minister Sanae Takaichi, policy speech to the 222nd Diet (5 Oct 2026)",
+      "text": "If the economy or markets deviate from expectations, the government will analyze the impact and take necessary responses flexibly.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 75,
+      "units": ["economy", "markets", "policy response", "FY2026"],
+      "sourceId": "D1",
+      "quote": "If the economy or the markets indicate movements different from expectations, we will competently analyze the impact and take necessary responses in a flexible way."
+    },
+    {
+      "id": "C7",
+      "actor": "Prime Minister Sanae Takaichi, posts on X (19 Oct 2026), as reported by Yonhap Infomax",
+      "text": "The no-special-deficit-bond commitment applies to funding the food tax cut; the government does not reject government bond issuance overall.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 95,
+      "units": ["special deficit bonds", "food tax cut", "overall budget", "government bond issuance"],
+      "sourceId": "D2",
+      "quote": "I was merely clarifying that we do not reject bond issuance itself from the perspective of overall budget compilation."
+    },
+    {
+      "id": "C8",
+      "actor": "Ministry of Finance, FY2026 budget speech (20 Feb 2026); Prime Minister's Office (26 Dec 2025)",
+      "text": "The FY2026 general-account budget is ¥122.31 trillion, with ¥29.58 trillion in new JGB issuance, a 24.2% bond-dependency ratio, ¥31.28 trillion in government bond expenditures, and a general-account primary balance that returns to surplus for the first time in 28 years.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 95,
+      "units": ["FY2026", "¥122.31 trillion", "¥29.58 trillion", "24.2%", "¥31.28 trillion", "general-account primary balance"],
+      "sourceId": "T3",
+      "quote": "Government bond issuance will be approximately 29.58 trillion yen, remaining below 30 trillion yen for the second straight year"
+    },
+    {
+      "id": "C9",
+      "actor": "International Monetary Fund, 2026 Article IV Consultation (3 Apr 2026)",
+      "text": "Japan's general government gross debt is about 200% of GDP and is projected to decline gradually to 193.1% by 2031; the general government primary balance is projected at -1.5% of GDP in 2026, -1.9% in 2027, and -2.3% in 2029.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 85,
+      "units": ["general government gross debt", "about 200% of GDP", "2026", "193.1%", "2031", "primary balance", "2029"],
+      "sourceId": "T12"
+    },
+    {
+      "id": "C10",
+      "actor": "Diet of Japan, Consumption Tax and Working Individuals' Burden Relief Support Benefit Law (14 Dec 2026), as reported by Xinhua and Asahi",
+      "text": "The law reduces the consumption tax on food and nonalcoholic beverages from 8% to 1% for two years starting in April 2027.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 95,
+      "units": ["consumption tax", "food and nonalcoholic beverages", "8% to 1%", "two years", "April 2027"],
+      "sourceId": "T2",
+      "quote": "reduce the consumption tax on food and nonalcoholic beverages from 8 percent to 1 percent for two years starting next April"
+    },
+    {
+      "id": "C11",
+      "actor": "Asahi Shimbun, reporting the enacted tax cut (14 Dec 2026)",
+      "text": "The tax cut is expected to reduce annual tax revenue by ¥4.3 trillion, about ¥36,000 per person on a simple calculation, and the cut plus support payments are estimated to cost about ¥10 trillion over two years.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 85,
+      "units": ["annual tax revenue", "¥4.3 trillion", "¥36,000 per person", "¥10 trillion", "two years"],
+      "sourceId": "T4",
+      "quote": "expected to reduce annual tax revenue by 4.3 trillion yen ($26.6 billion), equivalent to about 36,000 yen per person based on a simple calculation"
+    },
+    {
+      "id": "C12",
+      "actor": "Diet of Japan, as reported by Xinhua and Kyodo News (7–14 Dec 2026)",
+      "text": "The law introduces income-based cash benefits for about 34 million workers, roughly 60% of the working population, earning between ¥560,000 and ¥4.8 million a year; from FY2029, eligible workers could receive up to ¥100,000 a year, plus ¥40,000 per child.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 85,
+      "units": ["34 million workers", "60% of working population", "¥560,000–¥4.8 million", "¥100,000 per worker", "¥40,000 per child", "FY2029"],
+      "sourceId": "T15",
+      "quote": "eligible workers could each receive up to 100,000 yen a year under the income-based cash benefit scheme, plus an additional 40,000 yen per child."
+    },
+    {
+      "id": "C13",
+      "actor": "Japan Research Institute, tax and benefit analysis (8 Dec 2026); Yomiuri Shimbun (15 Dec 2026)",
+      "text": "The income-linked cash benefit becomes a permanent policy from FY2029, with annual funding expected to reach the high ¥2 trillion range; the FX surplus transfer is only for two to three years and is not a permanent funding source.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 80,
+      "units": ["permanent benefit", "FY2029", "high ¥2 trillion range", "annual funding", "FX surplus transfer", "two to three years"],
+      "sourceId": "T13",
+      "quote": "年２兆円台後半が見込まれる本格給付には恒久財源が必要である",
+      "quoteTranslation": "The full-scale benefit, expected to cost in the high ¥2 trillion range annually, requires a permanent funding source."
+    },
+    {
+      "id": "C14",
+      "actor": "Asahi Shimbun, reporting the enacted tax cut (14 Dec 2026)",
+      "text": "As of 14 December, the government had not specified how it would secure the estimated ¥5 trillion a year needed for the tax cut and support payments, saying only that it would review spending and revenue without issuing deficit-financing bonds; analysts questioned whether the cut would be fully passed through to prices.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 85,
+      "units": ["¥5 trillion a year", "tax cut", "support payments", "deficit-financing bonds", "pass-through"],
+      "sourceId": "T4",
+      "quote": "It has yet to specify how it will secure the estimated 5 trillion yen needed annually for the tax cut and support payments, saying only that it will review spending and revenue without issuing deficit-financing bonds."
+    },
+    {
+      "id": "C15",
+      "actor": "Prime Minister Sanae Takaichi, 7 Dec 2026, as reported by Bloomberg and The Edge Malaysia (8 Dec 2026)",
+      "text": "The government plans to transfer the entire annual surplus of the Foreign Exchange Fund to the general account over the next two to three years to help fund defense spending and the temporary food tax cut.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 85,
+      "units": ["entire annual surplus", "Foreign Exchange Fund", "general account", "two to three years", "defense spending", "food tax cut"],
+      "sourceId": "T1",
+      "quote": "Japan will transfer the entire annual surplus from its Foreign Exchange Fund to the government's general account in the coming years."
+    },
+    {
+      "id": "C16",
+      "actor": "The Edge Malaysia / Bloomberg, citing the Finance Ministry (8 Dec 2026)",
+      "text": "The Foreign Exchange Fund held about ¥198 trillion in assets as of March 2026 and generated about ¥5.1 trillion in surplus income for the fiscal year, largely from foreign asset holdings and intervention profits; current rules require at least 30% of the surplus to be kept in the fund, and the government previously tapped about ¥3.1 trillion in FY2023 for defense.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 85,
+      "units": ["¥198 trillion", "March 2026", "¥5.1 trillion", "30%", "¥3.1 trillion", "FY2023"],
+      "sourceId": "T1",
+      "quote": "The account held about ¥198 trillion (US$1.2 trillion) in assets as of March 2026, according to the Finance Ministry, with around ¥5.1 trillion in surplus income for the fiscal year, largely from foreign asset holdings and intervention profits."
+    },
+    {
+      "id": "C17",
+      "actor": "The Edge Malaysia / Bloomberg (8 Dec 2026)",
+      "text": "The yen's prolonged weakness has helped bolster the Foreign Exchange Fund's earnings in yen terms, with the currency depreciating from around 120 per dollar in spring 2022 to around 160.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 80,
+      "units": ["yen/dollar", "120", "160", "spring 2022", "Foreign Exchange Fund earnings"],
+      "sourceId": "T1",
+      "quote": "The yen's prolonged weakness has helped bolster Foreign Exchange Fund earnings in yen terms, with the currency depreciating from around 120 per dollar in the spring of 2022 to around 160."
+    },
+    {
+      "id": "C18",
+      "actor": "Bloomberg / The Business Times (3 Dec 2026)",
+      "text": "The yen traded near 160–161 per dollar in early December; Japan and the United States intervened jointly in late July when the yen touched 163.99; foreign-currency reserves fell to $985.2 billion at the end of October from $1.09 trillion at the end of July; JPMorgan sees little likelihood of intervention in the low 160s, citing diminished capacity.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 85,
+      "units": ["yen/dollar", "160–161", "163.99", "$985.2 billion", "$1.09 trillion", "intervention", "JPMorgan"],
+      "sourceId": "T6",
+      "quote": "Japan held US$985.2 billion in foreign-currency reserves at the end of October, down from US$1.09 trillion at the end of July, according to the Ministry of Finance."
+    },
+    {
+      "id": "C19",
+      "actor": "Reuters, reporting the BOJ and the Finance Ministry (3 Dec 2026)",
+      "text": "The BOJ is all but certain to raise its policy rate from 1.25% to 1.5% at its 17–18 December meeting; the yen's slide below 160 triggered a warning of 'decisive action' from Finance Minister Katayama, and the government wants to prevent excessive yen falls.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 85,
+      "units": ["policy rate", "1.25%", "1.5%", "17–18 December", "160", "intervention warning"],
+      "sourceId": "T5",
+      "quote": "The BOJ is all but certain to raise interest rates at its next two-day policy meeting that concludes on December 18"
+    },
+    {
+      "id": "C20",
+      "actor": "Reuters, reporting the BOJ (3 Dec 2026)",
+      "text": "Japan's economy contracted in the third quarter of 2026 due to soft consumption; the BOJ sees underlying inflation at its 2% target and expects it to climb toward 3% in the coming months.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 80,
+      "units": ["Q3 2026 GDP", "consumption", "underlying inflation", "2% target", "3%"],
+      "sourceId": "T5",
+      "quote": "the economy contracted in the third quarter due to soft consumption"
+    },
+    {
+      "id": "C21",
+      "actor": "CCTV+ / Ministry of Internal Affairs and Communications (27 Nov 2026)",
+      "text": "Tokyo core CPI rose 2.9% year on year in November, a 16-month high, driven by energy costs, a weak yen, and pass-through; it was above the BOJ's 2% target for the third straight month.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 90,
+      "units": ["Tokyo core CPI", "November 2026", "2.9%", "16 months", "2% target"],
+      "sourceId": "T7",
+      "quote": "Tokyo's core consumer prices rose 2.9 percent in November from a year earlier, the fastest pace in 16 months"
+    },
+    {
+      "id": "C22",
+      "actor": "Xinhua, citing the Ministry of Health, Labour and Welfare and the Ministry of Internal Affairs and Communications (8 Dec 2026)",
+      "text": "Real wages rose 0.9% year on year in October, the 10th consecutive monthly gain; nominal wages rose 3.6% to ¥310,699; household spending fell 1.4% in real terms, the 11th consecutive monthly decline.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 90,
+      "units": ["real wages", "October 2026", "0.9%", "10 months", "nominal wages", "3.6%", "¥310,699", "household spending", "-1.4%", "11 months"],
+      "sourceId": "T8",
+      "quote": "Japan's inflation-adjusted real wages rose 0.9 percent year on year in October, marking the 10th consecutive month of growth"
+    },
+    {
+      "id": "C23",
+      "actor": "Ministry of Finance auction result (8 Dec 2026); Sedaily / Bloomberg (8 Dec 2026)",
+      "text": "The 30-year JGB auction on 8 December drew a bid-to-cover of 4.43 and cleared at around 3.9%; after the FX-reserve announcement the 40-year yield fell to 4.07% and the 30-year to 3.903%; the 10-year yield fell below 2.55% on 11 December and was around 2.58% on 14 December.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 85,
+      "units": ["30-year JGB", "4.43 bid-to-cover", "40-year", "10-year", "3.9%", "4.07%", "3.903%", "2.55%", "2.58%", "8–14 December"],
+      "sourceId": "T10",
+      "quote": "The 40-year yield fell 10 basis points (1 bp = 0.01 percentage point) to 4.07%, while the 30-year yield declined 8 bps to 3.9030%"
+    },
+    {
+      "id": "C24",
+      "actor": "Prime Minister Sanae Takaichi, as reported by Kyodo News / Bernama (12 Dec 2026)",
+      "text": "The government plans core defense spending of about ¥66.3 trillion over the five years starting April 2027 and defense-plus-related spending of about ¥90 trillion, with annual spending expected to reach about 3% of GDP in FY2031; funding measures are to be considered by the end of 2027, without ruling out tax increases.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 80,
+      "units": ["¥66.3 trillion", "¥90 trillion", "five years", "FY2031", "3% of GDP", "end-2027"],
+      "sourceId": "T11",
+      "quote": "Defence and related expenditures will total some 90 trillion yen over the five years, with annual spending expected to reach about 3 per cent of Japan's gross domestic product in fiscal 2031"
+    },
+    {
+      "id": "C25",
+      "actor": "International Monetary Fund, 2026 Article IV Consultation (3 Apr 2026)",
+      "text": "The IMF recommended that any temporary suspension of the consumption tax on food and beverage items be targeted to vulnerable households and firms, temporary, and budget neutral, and called for a credible plan to keep debt-to-GDP on a firmly downward path.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 85,
+      "units": ["food and beverage consumption tax", "vulnerable households and firms", "temporary", "budget neutral", "debt-to-GDP"],
+      "sourceId": "T12",
+      "quote": "Any temporary suspension of the consumption tax on food and beverage items should be targeted to vulnerable households and firms, temporary, and budget neutral."
+    },
+    {
+      "id": "C26",
+      "actor": "Bank of Japan, Review (2026); Ministry of Finance (2026)",
+      "text": "The BOJ has been reducing its JGB purchases and its balance sheet: its JGB holdings fell by ¥49 trillion as of the end of March 2026 compared with June 2024, and it is not expanding its holdings as a flow backstop.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 80,
+      "units": ["JGB holdings", "¥49 trillion", "March 2026", "June 2024", "monthly purchases", "balance sheet"],
+      "sourceId": "T18",
+      "quote": "holdings decreased by 49 trillion yen as of the end of March 2026 compared to the end of June 2024"
+    },
+    {
+      "id": "C27",
+      "actor": "International Monetary Fund, 2026 Article IV Consultation (3 Apr 2026)",
+      "text": "Japan's current-account surplus is projected at 4.4% of GDP in 2026, and the IMF describes the economy as resilient with output growing above potential.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 85,
+      "units": ["current-account surplus", "4.4% of GDP", "2026", "output", "potential"],
+      "sourceId": "T12"
+    },
+    {
+      "id": "C28",
+      "actor": "Bloomberg, reporting the Ministry of Finance auction (8 Dec 2026)",
+      "text": "The 30-year JGB auction on 8 December drew a bid-to-cover of 4.43, above the 12-month average of 3.62.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 85,
+      "units": ["30-year JGB auction", "4.43 bid-to-cover", "3.62 average", "8 December"],
+      "sourceId": "T16"
+    },
+    {
+      "id": "C29",
+      "actor": "Yomiuri Shimbun (10 Dec 2026), citing government sources",
+      "text": "FY2026 security-related spending is about ¥10.6 trillion, comprising about ¥8.8 trillion in defense spending and about ¥1.8 trillion in other expenditures.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 75,
+      "units": ["FY2026", "¥10.6 trillion", "¥8.8 trillion", "¥1.8 trillion", "defense spending", "other expenditures"],
+      "sourceId": "T20"
+    },
+    {
+      "id": "C30",
+      "actor": "Ministry of Finance, Highlights of the FY2026 Draft Budget (26 Dec 2025)",
+      "text": "The FY2026 budget's new JGB issuance of ¥29.584 trillion includes ¥6.716 trillion in construction bonds and ¥22.868 trillion in special deficit-financing bonds; the central-government fiscal balance remains a deficit of about ¥11.7 trillion even as the general-account primary balance turns positive.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 95,
+      "units": ["¥29.584 trillion", "¥6.716 trillion", "¥22.868 trillion", "special deficit-financing bonds", "central-government fiscal balance", "¥11.7 trillion", "general-account primary balance"],
+      "sourceId": "D4"
+    },
+    {
+      "id": "C31",
+      "actor": "Kyodo News, reporting the enactment (14 Dec 2026)",
+      "text": "The government says funding for the tax cut and benefits will be detailed in the FY2027 budget by the end of 2026, and Finance Minister Katayama says bond issuance will be kept within levels that maintain market confidence.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 80,
+      "units": ["FY2027 budget", "end-2026", "funding", "bond issuance", "market confidence"],
+      "sourceId": "T22"
+    },
+    {
+      "id": "C32",
+      "actor": "Ministry of Finance, balance of payments preliminary release (8 Dec 2026)",
+      "text": "In October 2026, Japan's current-account surplus fell to ¥1.9034 trillion and the trade balance turned to a deficit of ¥542.1 billion; imports rose 22.8% and the value of crude oil imports rose 60.5% year on year.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 85,
+      "units": ["October 2026", "current-account surplus ¥1.9034 trillion", "trade deficit ¥542.1 billion", "imports +22.8%", "crude oil imports +60.5%"],
+      "sourceId": "T21"
+    },
+    {
+      "id": "C33",
+      "actor": "Xinhua Finance (15 Dec 2026)",
+      "text": "The yen touched the 162 range against the dollar on 15 December, its weakest level in about four months.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 85,
+      "units": ["yen/dollar", "162", "15 December", "four months"],
+      "sourceId": "T23"
+    }
+  ],
+  "steps": [
+    {
+      "premiseId": "C1",
+      "conclusionId": "C2",
+      "connective": "therefore",
+      "isExplicitWeave": false
+    },
+    {
+      "premiseId": "C3",
+      "conclusionId": "C4",
+      "connective": "therefore",
+      "isExplicitWeave": false
+    }
+  ],
+  "positions": [
+    {
+      "positionName": "Households / food consumers / workers",
+      "declaredPromise": "Relief from rising prices through a two-year cut in the food consumption tax, income-based cash benefits, energy subsidies, and real wage growth.",
+      "actual1PMechanism": "Tokyo core CPI rose 2.9% in November; real wages rose 0.9% in October but household spending fell 1.4% for an 11th consecutive month; the food tax cut does not start until April 2027; pass-through is uncertain; the weak yen raises import costs and also swells the FX fund's yen earnings.",
+      "upsideCapturer": "Export-oriented firms and asset holders from the weak yen; defense contractors from the security build-up; current officeholders from the relief.",
+      "lossAbsorber": "Households, especially lower-income food buyers and those whose real spending is falling.",
+      "hasFundedUnderwriter": false,
+      "sourceId": "T8",
+      "quote": "household spending fell 1.4 percent in real terms from a year earlier in October, declining for the 11th consecutive month"
+    },
+    {
+      "positionName": "Future taxpayers / younger generations",
+      "declaredPromise": "Fiscal sustainability: steady reduction of the debt-to-GDP ratio, controlled JGB issuance, no special deficit bonds for the tax cut, and growth that raises tax revenue.",
+      "actual1PMechanism": "Gross government debt is projected at about 200% of GDP; FY2026 debt service is ¥31.28 trillion; new JGB issuance is ¥29.58 trillion; the tax cut costs about ¥10 trillion over two years; the cash benefit becomes permanent from FY2029 at a high ¥2 trillion annual cost; the reported security path rises to 3% of GDP by 2031; the FX surplus transfer lasts only two to three years.",
+      "upsideCapturer": "Current beneficiaries, current officeholders, exporters and asset holders, and defense contractors.",
+      "lossAbsorber": "Future taxpayers, who inherit the debt service, the permanent benefit, and the security path after the temporary tax cut and reserve transfer end.",
+      "hasFundedUnderwriter": false,
+      "sourceId": "T3",
+      "quote": "approximately 31.28 trillion yen in government bond expenditures"
+    },
+    {
+      "positionName": "Small and medium-sized enterprises / domestic borrowers",
+      "declaredPromise": "A strong domestic economy, support for wage increases, and financing conditions that allow smaller firms to invest and hire.",
+      "actual1PMechanism": "The BOJ is expected to raise its policy rate to 1.5% on 17–18 December; the economy contracted in Q3 on soft consumption; the BOJ's own doves warned that higher borrowing costs would hurt a fragile economy; a weak yen raises import costs. The packet does not measure SME credit conditions.",
+      "upsideCapturer": "Large exporters and asset holders; defense contractors.",
+      "lossAbsorber": "Domestic borrowers and small firms, if higher rates and import costs persist; the magnitude is not measured in the packet.",
+      "hasFundedUnderwriter": false,
+      "sourceId": "T5",
+      "quote": "higher borrowing costs would hurt a fragile economy, which contracted in the third quarter due to soft consumption"
+    }
+  ],
+  "coordination": {
+    "asOf": "2026-12-16",
+    "holons": [
+      {
+        "id": "H0",
+        "name": "Households, food consumers, and workers",
+        "kind": "household",
+        "coordinationFunction": "Reproduce labour, demand, and the tax base; absorb import-price, tax, and interest-rate changes; carry the timing risk between relief promised and relief delivered.",
+        "constituents": [],
+        "basis": "The lower holon whose consumption and wage income constitute the domestic economy; not homogeneous, since food is a larger income share for lower-income households and the cash benefit is income-tested.",
+        "evidenceRefs": ["T2", "T4", "T7", "T8"]
+      },
+      {
+        "id": "H1",
+        "name": "Future taxpayers and younger generations",
+        "kind": "household",
+        "coordinationFunction": "Will service the debt, fund the permanent benefit, and inherit the security path; cannot consent, exit, or sanction now.",
+        "constituents": [],
+        "basis": "A temporal lower holon, not a current voting constituent; included to track the residual that the current budget defers. The record contains no direct voice for this holon.",
+        "evidenceRefs": ["T3", "T12", "T15", "T16"]
+      },
+      {
+        "id": "H2",
+        "name": "Export-oriented firms and asset holders",
+        "kind": "firm",
+        "coordinationFunction": "Earn foreign exchange and tax revenue, employ labour, and capture the translation gain from a weaker yen.",
+        "constituents": [],
+        "basis": "An analytical boundary for the export and asset-holding segment; the packet shows the weak yen and equity gains but does not provide firm-level exposure data.",
+        "evidenceRefs": ["T1", "T6"]
+      },
+      {
+        "id": "H3",
+        "name": "Cabinet and Ministry of Finance (the fiscal state)",
+        "kind": "state",
+        "coordinationFunction": "Collect taxes, issue debt, set the budget and tax code, transfer income, provide defense and social insurance, and close or defer the contradictions that lower holons cannot resolve.",
+        "constituents": ["H0", "H2", "H5"],
+        "basis": "The fiscal-state perspective: the Cabinet and Finance Ministry set taxes, spending, and JGB issuance. H1 is a temporal lower holon not currently represented; it is the residual bearer rather than a current constituent.",
+        "evidenceRefs": ["D1", "D2", "T1", "T3", "T4"]
+      },
+      {
+        "id": "H4",
+        "name": "Bank of Japan (the monetary holon)",
+        "kind": "central bank",
+        "coordinationFunction": "Set the policy rate, manage JGB purchases and price stability, and act as the monetary authority; independent of the Cabinet and not a fiscal-financing arm.",
+        "constituents": [],
+        "basis": "The monetary holon, separated from the fiscal state because the BOJ's mandate, independence, and instruments are distinct; it is tested on the same terms as the state.",
+        "evidenceRefs": ["T5", "T7", "T18"]
+      },
+      {
+        "id": "H5",
+        "name": "Small and medium-sized enterprises and domestic borrowers",
+        "kind": "firm",
+        "coordinationFunction": "Provide domestic employment, supply-chain capacity, and local tax revenue; exposed to higher borrowing costs and import prices.",
+        "constituents": [],
+        "basis": "A domestic-borrower segment separated from exporters because the packet shows divergent exposure to the weak yen and to higher rates, but contains no SME-level credit data.",
+        "evidenceRefs": ["T5", "T8"]
+      }
+    ],
+    "contradictions": [
+      {
+        "id": "X0",
+        "description": "Household relief and a rising security build-up are both legitimate claims on the fiscal base; fiscal sustainability and yen stability are a third. The government claims all three can be achieved by a temporary food tax cut, cash benefits, and a transfer of the FX surplus while the BOJ tightens. The same finite surplus, the same tax base, and the same debt-service line cannot carry all three indefinitely; the record defers the conflict rather than closing it.",
+        "claimIds": ["C2", "C3", "C4", "C5", "C8", "C9", "C11", "C13", "C24", "C25", "C30", "C31", "C32"],
+        "levelHolonId": "H3",
+        "buyerOfLastResortHolonId": "H3",
+        "resolution": "Deferred",
+        "resolutionBasis": "The Diet enacted a two-year food tax cut (T4) and an income-linked benefit that becomes permanent from FY2029 (T13, T15); the Prime Minister announced a transfer of the entire annual FX surplus for two to three years (T1); the FY2026 budget kept new JGB issuance at ¥29.58 trillion and returned the general-account primary balance to surplus (T3). The plan does not allocate the surplus between defense and the tax cut, does not fund the permanent benefit after FY2029, and defers the security funding measures to end-2027 (T11); funding details are promised with the FY2027 budget (T22). The IMF projects general-government primary deficits widening through 2029 (T12). The Cabinet bought the current round; the post-sunset residual is carried by future taxpayers (H1).",
+        "buyerPerformance": "Partial",
+        "selfAuditMechanism": "The food tax cut has a statutory two-year sunset (T4); the government says it will verify cost-effectiveness and respond flexibly to economic and market deviations (D1). No sunset or dedicated audit is stated for the FX-surplus transfer, the permanent benefit, or the security build-up; the security funding measures are deferred to end-2027 (T11).",
+        "evidenceRefs": ["D1", "T1", "T3", "T4", "T11", "T12", "T15", "T22"]
+      },
+      {
+        "id": "X1",
+        "description": "The relief and the windfall are short; the obligations are long. The food tax cut ends in March 2029; the income-linked benefit becomes a permanent program from FY2029 at a high ¥2 trillion annual cost; the reported security path runs to FY2031; the FX surplus transfer lasts two to three years; debt service is already ¥31.28 trillion and the BOJ is tightening into the gap. The record names no holon or funding rule to close the post-2029 residual, and the BOJ is a separate monetary holon rather than the buyer of the fiscal gap.",
+        "claimIds": ["C8", "C9", "C11", "C13", "C15", "C19", "C24", "C26", "C27"],
+        "levelHolonId": "H3",
+        "buyerOfLastResortHolonId": "",
+        "resolution": "Unresolved",
+        "resolutionBasis": "The tax cut sunsets in March 2029 (T4); the income-linked benefit is designed to become permanent from FY2029 at a high ¥2 trillion annual cost (T13, T15); the FX surplus transfer lasts two to three years (T1); the security path runs to FY2031 with funding measures deferred to end-2027 (T11); debt service is ¥31.28 trillion (T3). The record names no holon or funding rule for the post-2029 gap. The BOJ is tightening and shrinking its JGB holdings; it is a separate monetary holon, not the buyer of this gap (T5, T18). The government's flexible-response clause (D1) is not a funding rule.",
+        "buyerPerformance": "Unknown",
+        "selfAuditMechanism": "",
+        "evidenceRefs": ["D1", "T1", "T3", "T4", "T5", "T11", "T13", "T15", "T18"]
+      }
+    ],
+    "promises": [
+      {
+        "id": "P0",
+        "issuerHolonId": "H3",
+        "beneficiaryHolonId": "H0",
+        "promise": "Protect the lives and livelihoods of the people from rising prices and deliver relief swiftly through cash benefits, energy subsidies, and a two-year food tax cut.",
+        "unit": "household food and energy bills; cash benefits; real wages; food consumption tax rate",
+        "horizon": "FY2025–FY2029",
+        "redemptionCondition": "Real household spending stabilizes or rises; core inflation falls; the food tax cut is implemented and passed through; relief reaches low- and middle-income households.",
+        "basis": "declared",
+        "status": "Partial",
+        "shortfall": "Tokyo core CPI was 2.9% in November; household spending fell 1.4% for an 11th consecutive month; the food tax cut does not start until April 2027; pass-through is uncertain; real wages rose 0.9% in October, slower than earlier in the year.",
+        "outcomeBasis": "The income-linked cash benefit and the food tax cut are legislated but not yet delivered: the benefit begins in FY2027 and the tax cut in April 2027. Real wages have risen for 10 consecutive months. The relief is real but has not yet reversed the fall in household spending.",
+        "residualBearerHolonId": "H0",
+        "buyerOfLastResortHolonId": "H3",
+        "evidenceRefs": ["T2", "T4", "T7", "T8", "T15"]
+      },
+      {
+        "id": "P1",
+        "issuerHolonId": "H3",
+        "beneficiaryHolonId": "H0",
+        "promise": "Cut the consumption tax on food and nonalcoholic beverages from 8% to 1% for two years from April 2027, provide income-based cash benefits, and fund the package without issuing special deficit-financing bonds.",
+        "unit": "food and nonalcoholic beverages; two years; about 34 million workers; ¥4.3 trillion annual tax loss; about ¥10 trillion over two years",
+        "horizon": "April 2027–March 2029 (tax cut); income-linked benefit from FY2029",
+        "redemptionCondition": "The rate cut is implemented; benefits are paid; the cut is passed through to prices; no special deficit bonds are issued for the shortfall; the funding source is specified.",
+        "basis": "regulatory",
+        "status": "Issued",
+        "shortfall": "",
+        "outcomeBasis": "The law passed the Upper House on 14 December 2026 and the tax cut starts in April 2027; the government has not specified how it will secure the estimated ¥5 trillion a year needed for the tax cut and support payments; the Prime Minister clarified that she does not reject bond issuance overall; pass-through is contested.",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": ["D2", "T2", "T4", "T15"]
+      },
+      {
+        "id": "P2",
+        "issuerHolonId": "H3",
+        "beneficiaryHolonId": "H0",
+        "promise": "Transfer the entire annual surplus of the Foreign Exchange Fund to the general account over two to three years to help fund defense spending and the temporary food tax cut.",
+        "unit": "annual FX-fund surplus (about ¥5.1 trillion); ¥198 trillion in assets; 30% retention rule; two to three years",
+        "horizon": "FY2027–FY2029",
+        "redemptionCondition": "The transfer is enacted; the 30% retention rule is relaxed; the allocation between defense and the tax cut is specified; intervention capacity is not depleted.",
+        "basis": "declared",
+        "status": "Issued",
+        "shortfall": "",
+        "outcomeBasis": "The Prime Minister announced the plan on 7 December 2026; it requires relaxing the 30% retention rule. The account held about ¥198 trillion in assets and generated about ¥5.1 trillion in surplus income; the yen's weakness helped bolster yen-denominated earnings; reserves fell to $985.2 billion at end-October and JPMorgan sees diminished intervention capacity. No allocation or implementing legislation is in the record.",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": ["T1", "T6"]
+      },
+      {
+        "id": "P3",
+        "issuerHolonId": "H3",
+        "beneficiaryHolonId": "H1",
+        "promise": "Steadily reduce the national and local debt-to-GDP ratio, manage the primary balance over multiple fiscal years, control annual JGB issuance, and maintain market confidence.",
+        "unit": "general government gross debt (about 200% of GDP); new JGB issuance (¥29.58 trillion); debt service (¥31.28 trillion); primary balance; FY2026–FY2031",
+        "horizon": "FY2026–FY2031",
+        "redemptionCondition": "The debt-to-GDP ratio follows a firmly downward path; new issuance is controlled; the primary balance improves; market confidence holds.",
+        "basis": "declared",
+        "status": "Partial",
+        "shortfall": "Gross debt is projected at 202.9% of GDP in 2026; the IMF projects general-government primary deficits of 1.5% of GDP in 2026, 1.9% in 2027, and 2.3% in 2029; debt service is ¥31.28 trillion; the tax cut costs about ¥10 trillion over two years; the permanent benefit and the security path add future claims. The IMF projects the debt ratio to decline only gradually, to 193.1% by 2031.",
+        "outcomeBasis": "The FY2026 budget holds new JGB issuance to ¥29.58 trillion, lowers bond dependency to 24.2%, and returns the general-account primary balance to surplus; those are real delivered commitments. The broader general-government trajectory remains in primary deficit, and the tax cut, permanent benefit, and security path are not yet funded.",
+        "residualBearerHolonId": "H1",
+        "buyerOfLastResortHolonId": "H3",
+        "evidenceRefs": ["T3", "D4", "T12", "T15"]
+      },
+      {
+        "id": "P4",
+        "issuerHolonId": "H3",
+        "beneficiaryHolonId": "H1",
+        "promise": "Keep new JGB issuance below ¥30 trillion for a second consecutive year and lower the bond-dependency ratio.",
+        "unit": "new JGB issuance (¥29.58 trillion); bond dependency (24.2%); FY2026",
+        "horizon": "FY2026",
+        "redemptionCondition": "New JGB issuance remains below ¥30 trillion; the bond-dependency ratio falls.",
+        "basis": "regulatory",
+        "status": "Redeemed",
+        "shortfall": "",
+        "outcomeBasis": "The FY2026 budget was enacted with new JGB issuance of ¥29.58 trillion and a bond-dependency ratio of 24.2%, down from 24.9%; the general-account primary balance returns to surplus for the first time in 28 years. This is a delivered commitment and should be credited.",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": ["T3", "D3", "D4"]
+      },
+      {
+        "id": "P5",
+        "issuerHolonId": "H4",
+        "beneficiaryHolonId": "H0",
+        "promise": "Raise the policy rate to 1.5% at the 17–18 December 2026 meeting, continuing the tightening path to contain inflation.",
+        "unit": "policy rate (1.25% to 1.5%); 17–18 December 2026",
+        "horizon": "December 2026",
+        "redemptionCondition": "The BOJ raises the policy rate to 1.5% at the 17–18 December meeting.",
+        "basis": "marketExpectation",
+        "status": "Issued",
+        "shortfall": "",
+        "outcomeBasis": "The BOJ has all but pre-committed to a December hike and the market expects it; the meeting has not been held as of 16 December. The record shows the BOJ sees underlying inflation at target and expects it to rise toward 3%.",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": ["T5", "T7"]
+      },
+      {
+        "id": "P6",
+        "issuerHolonId": "H3",
+        "beneficiaryHolonId": "H0",
+        "promise": "Strengthen defense and security capabilities, including core defense spending of about ¥66.3 trillion and defense-plus-related spending of about ¥90 trillion over the five years from FY2027, reaching about 3% of GDP in FY2031.",
+        "unit": "core defense (¥66.3 trillion); defense-plus-related (¥90 trillion); FY2027–FY2031; 3% of GDP in FY2031; FY2026 security-related spending about ¥10.6 trillion",
+        "horizon": "FY2027–FY2031",
+        "redemptionCondition": "The three security documents are revised; the spending path is budgeted; stable funding measures are secured; annual spending reaches about 3% of GDP in FY2031.",
+        "basis": "declared",
+        "status": "Issued",
+        "shortfall": "",
+        "outcomeBasis": "The Prime Minister announced the plan on 11 December 2026; it is to be reflected in the three security documents due by year-end 2026. Funding measures are to be considered by the end of 2027, without ruling out tax increases; the plan is not yet enacted and the funding source is not specified.",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": ["T11", "T20"]
+      },
+      {
+        "id": "P7",
+        "issuerHolonId": "H3",
+        "beneficiaryHolonId": "H0",
+        "promise": "From FY2029, introduce a permanent income-linked benefit: up to ¥100,000 per eligible worker a year plus ¥40,000 per child, with annual funding expected to reach the high ¥2 trillion range.",
+        "unit": "about 34 million workers; up to ¥100,000 per worker; ¥40,000 per child; high ¥2 trillion range a year; FY2029 onward",
+        "horizon": "FY2029 onward",
+        "redemptionCondition": "The permanent benefit is fully implemented in FY2029 and a permanent funding source is secured.",
+        "basis": "declared",
+        "status": "Issued",
+        "shortfall": "",
+        "outcomeBasis": "The design was announced in December 2026 and is to be fully implemented in FY2029; the annual cost is expected to reach the high ¥2 trillion range and the permanent funding source is not specified. The FX surplus transfer lasts only two to three years and is not a permanent source.",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": ["T13", "T14", "T15"]
+      }
+    ],
+    "deyi": [
+      {
+        "holonId": "H3",
+        "tests": [
+          {
+            "kind": "FunctionalSubstitution",
+            "outcome": "Unknown",
+            "basis": "No removal counterfactual is in the packet: there is no comparison case, shutdown, or explicit substitute for the Cabinet and Finance Ministry's tax, transfer, debt-issuance, and defense functions. The record shows the functions but not what lower holons would lose if they were removed. Do not infer failure from the absence of a counterfactual.",
+            "counterfactual": "",
+            "indicators": ["tax collection", "cash transfers", "JGB issuance", "defense spending", "social insurance"],
+            "evidenceRefs": ["D1", "T3"]
+          },
+          {
+            "kind": "UpwardAccountability",
+            "outcome": "Partial",
+            "basis": "The state depends on households and firms for tax revenue, on the bond market for financing, and on the BOJ for monetary conditions; the FY2026 budget's debt service and JGB yields show real market discipline. But the cost of the tax cut and the permanent benefit can be shifted to future taxpayers and to households through the price level and the currency; the future taxpayer cannot vote or sanction; no liability or recall is tied to the tax-cut promise. Market discipline is partial and is itself mediated by the BOJ's legacy holdings.",
+            "counterfactual": "",
+            "indicators": ["debt service ¥31.28 trillion", "30-year JGB yield about 3.9%", "40-year yield 4.07%", "general-account primary balance", "household spending -1.4%"],
+            "evidenceRefs": ["T3", "T8", "T9", "T10", "T12"]
+          },
+          {
+            "kind": "Nesting",
+            "outcome": "Partial",
+            "basis": "Cash benefits and the food tax cut support household consumption, and real wages have risen for 10 consecutive months. But household spending fell for an 11th consecutive month, the relief is temporary, and the state's growth strategy concentrates investment decisions in 17 strategic sectors; the record does not show whether the package enables durable lower-level capacity or substitutes for it.",
+            "counterfactual": "",
+            "indicators": ["real wages +0.9%", "household spending -1.4%", "cash benefits for about 34 million workers", "two-year sunset"],
+            "evidenceRefs": ["D1", "T2", "T8", "T15"]
+          },
+          {
+            "kind": "Subsidiarity",
+            "outcome": "Partial",
+            "basis": "The food tax cut has a statutory two-year sunset, a genuine calibration device, and the government says it will review cost-effectiveness and respond flexibly to economic and market deviations. But no sunset or review trigger is stated for the FX-surplus transfer, the permanent benefit from FY2029, or the reported security path; the security funding measures are Deferred to end-2027.",
+            "counterfactual": "",
+            "indicators": ["two-year tax-cut sunset", "two-to-three-year FX transfer", "FY2029 permanent benefit", "FY2031 security path", "flexible-response clause"],
+            "evidenceRefs": ["D1", "T1", "T4", "T11", "T16"]
+          }
+        ],
+        "failureModes": ["AccountabilityDecoupling"],
+        "notes": "The state gets real credit for the FY2026 budget: new JGB issuance of ¥29.58 trillion is below ¥30 trillion for a second year, bond dependency is 24.2%, and the general-account primary balance returns to surplus for the first time in 28 years. The debt ratio is about 200% of GDP, but the IMF projects it to decline gradually to 193.1% by 2031; do not claim an exploding debt ratio. The binding gap is intergenerational and temporal: the current relief has a buyer, but the post-sunset residual is carried by future taxpayers, and the record states no permanent funding rule for the benefit or the security path. Accountability decoupling is partial and temporal, not total. Functional substitution is Unknown; do not assert FunctionalDrift, NestingInversion, or Calcification."
+      },
+      {
+        "holonId": "H4",
+        "tests": [
+          {
+            "kind": "FunctionalSubstitution",
+            "outcome": "Unknown",
+            "basis": "No removal counterfactual is in the packet for the BOJ's monetary function. The record shows the policy rate, inflation, the yen, and the JGB market, but not what lower holons would lose if the central bank were removed or replaced. Do not infer failure.",
+            "counterfactual": "",
+            "indicators": ["policy rate", "inflation", "yen/dollar", "JGB market functioning"],
+            "evidenceRefs": ["T5", "T7", "T18"]
+          },
+          {
+            "kind": "UpwardAccountability",
+            "outcome": "Partial",
+            "basis": "The BOJ is independent, mandate-bound to price stability, and accountable through its mandate and public communication, not through elections. It depends on markets and the government and its decisions affect debt service and household borrowing costs; the record shows no direct liability or compensation mechanism for those affected. Its independence is a legitimate design feature, not a failure.",
+            "counterfactual": "",
+            "indicators": ["policy rate 1.25% to 1.5%", "Tokyo core CPI 2.9%", "yen near 160", "debt service ¥31.28 trillion"],
+            "evidenceRefs": ["T3", "T5", "T7", "T10"]
+          },
+          {
+            "kind": "Nesting",
+            "outcome": "Partial",
+            "basis": "Higher rates may defend real incomes by supporting the yen and lowering import costs, and higher rates help savers; they also raise borrowing costs for domestic borrowers and may slow a fragile economy that contracted in Q3. The record shows real wages positive but household spending falling; the net effect on lower-level capacity is not settled.",
+            "counterfactual": "",
+            "indicators": ["real wages +0.9%", "household spending -1.4%", "Q3 GDP contraction", "yen near 160"],
+            "evidenceRefs": ["T5", "T6", "T8"]
+          },
+          {
+            "kind": "Subsidiarity",
+            "outcome": "Unknown",
+            "basis": "The packet does not show whether the BOJ calibrates its path to the capacity of lower holons or yields as their capacity grows; it follows inflation, the yen, and its mandate. No conclusion is warranted.",
+            "counterfactual": "",
+            "indicators": ["rate path", "inflation", "yen", "JGB purchases"],
+            "evidenceRefs": ["T5", "T7", "T18"]
+          }
+        ],
+        "failureModes": [],
+        "notes": "The BOJ is a separate legitimate holon, not the buyer of last resort for the fiscal contradiction. It is reducing its JGB holdings (down ¥49 trillion at end-March 2026 from June 2024) and is not acting as a flow backstop; its legacy stock is large, but the packet does not support treating it as a fiscal financier. No failure mode is asserted. The missing buyer is a joint fiscal-monetary mechanism, not the BOJ."
+      }
+    ]
+  }
+}

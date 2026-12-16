@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "case_id": "ant",
+  "title": "The 80% and the 98%: Ant's Promise and the State That Closed the Contradiction",
+  "scope": "macro",
+  "domains": ["platform finance", "IPO regulation", "state capitalism", "disclosure"],
+  "kernels": ["holon", "promise", "contradiction", "deyi", "suite"],
+  "thesis": "The state is the buyer of last resort for the platform-finance contradiction, not the insurer or the loss bearer. The Ant IPO was suspended after a public promise had already been sold; the record separates returned principal from unredeemed listing gain.",
+  "new_axis": "Regulatory closure is a distinct buyer mode: the state ends a promise by taking the decision, without becoming the residual bearer for every downstream loss.",
+  "philosophy_refs": [
+    {
+      "path": "Ontology Module/AAW/32. De Yi Loop.md",
+      "why": "The state's authority is tested by performance after the suspension, not by the declared promise of a rules-based market."
+    },
+    {
+      "path": "Ontology Module/AAW/14. Holarchy Ethics.md",
+      "why": "The platform, the state, and the retail investor are nested holons; the case asks which level absorbs the contradiction."
+    },
+    {
+      "path": "Ontology Module/Evolutionary Cybernetics/EC Money.md",
+      "why": "The IPO is a coordination claim about future value; the case separates the promise unit from the money actually returned."
+    },
+    {
+      "path": "fsteps clarified.md",
+      "why": "The 2019 speech, the 2020 suspension and the 2023 fine form an f4→f5→f6 cycle in which the state's closure is checked against its own rules."
+    }
+  ],
+  "kernel_proposals": [
+    {
+      "kind": "update",
+      "target": "contradiction",
+      "proposal": "Add 'closure buyer' as a distinct buyer mode: an actor that terminates a promise by decision, without necessarily becoming the residual bearer.",
+      "evidence": "Ant: the state suspends the listing; retail principal and listing gain are different units."
+    },
+    {
+      "kind": "update",
+      "target": "promise",
+      "proposal": "Require the promise ledger to separate principal returned from listing gain / expected upside; do not let a returned principal redeem the full promise.",
+      "evidence": "Ant: 80% of the offer was retail; the 98% figure is not a redemption of the listing promise."
+    },
+    {
+      "kind": "add",
+      "target": "deyi",
+      "proposal": "Add an 'earned authority' test for regulatory closure: does the state's action follow a public rule, and does it leave a reviewable record?",
+      "evidence": "Ant: the suspension is a performance of authority; the record must show the rule and the residual."
+    },
+    {
+      "kind": "test",
+      "target": "suite",
+      "proposal": "Test whether a closure buyer can be represented in the contradiction kernel without being mislabelled as the loss absorber.",
+      "evidence": "Ant: the state closes the IPO; it is not the buyer of every investor's loss."
+    }
+  ],
+  "falsifiers": [
+    "A record showing the state as the residual bearer for retail losses would change the buyer classification.",
+    "A record showing the suspended listing continued through another exchange without state closure would weaken the closure-buyer reading.",
+    "A supported accounting of returned principal versus listing gain would change the promise shortfall."
+  ],
+  "status": "alpha",
+  "links": {
+    "report": "reports/jack-ma-ant-ipo.md",
+    "case": "reports/cases/ant"
+  }
+}

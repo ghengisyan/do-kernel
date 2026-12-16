@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "user_agent": "Mozilla/5.0 (compatible; DOKernelEC/0.1; +https://github.com/ghengisyan/do-kernel)",
+  "timeout_seconds": 15,
+  "max_items_per_feed": 8,
+  "keywords": [
+    "tariff",
+    "tax",
+    "subsidy",
+    "bailout",
+    "monopoly",
+    "oligopoly",
+    "procurement",
+    "contract",
+    "promise",
+    "debt",
+    "pension",
+    "utility",
+    "rate",
+    "housing",
+    "transit",
+    "safety",
+    "inflation",
+    "tariff",
+    "export control",
+    "artificial intelligence",
+    "chip",
+    "crypto",
+    "bank",
+    "insurance",
+    "hospital",
+    "school",
+    "labor",
+    "strike",
+    "court",
+    "settlement",
+    "fine",
+    "audit",
+    "data",
+    "privacy"
+  ],
+  "feeds": [
+    {
+      "name": "BBC Business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "kind": "rss"
+    },
+    {
+      "name": "The Guardian Business",
+      "url": "https://www.theguardian.com/business/rss",
+      "kind": "rss"
+    },
+    {
+      "name": "ProPublica",
+      "url": "https://www.propublica.org/feeds/propublica/main",
+      "kind": "rss"
+    },
+    {
+      "name": "SEC Press Releases",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "kind": "rss"
+    },
+    {
+      "name": "Federal Reserve Press Releases",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "kind": "rss"
+    },
+    {
+      "name": "GOV.UK News and Communications",
+      "url": "https://www.gov.uk/search/news-and-communications.atom",
+      "kind": "atom"
+    }
+  ]
+}

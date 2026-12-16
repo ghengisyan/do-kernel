@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "case_id": "japan-fiscal-gamble",
+  "title": "Guns, Butter, and the Bill: Japan's Tax Cut and the Missing Buyer",
+  "scope": "macro",
+  "domains": ["fiscal policy", "monetary policy", "foreign-exchange reserves", "security"],
+  "kernels": ["holon", "promise", "contradiction", "deyi", "suite"],
+  "thesis": "The Cabinet buys the current relief; the BOJ is not the buyer; the record names no buyer or funding rule for the post-2029 residual of the permanent benefit, the security build-up and the debt service after the temporary tax cut and finite FX reserve transfer end.",
+  "new_axis": "Temporal deferral: a visible relief buyer can coexist with no residual buyer when the promise's benefit is permanent and its funding source is temporary. The unit is not only the yen; it is the year.",
+  "philosophy_refs": [
+    {
+      "path": "Ontology Module/Evolutionary Cybernetics/EC Money.md",
+      "why": "Money is a coordination claim; the FX surplus is a funding source, not automatically a buyer of last resort."
+    },
+    {
+      "path": "Ontology Module/AAW/32. De Yi Loop.md",
+      "why": "The state's authority is tested across the relief cycle by fiscal performance and the debt path, not by the announcement alone."
+    },
+    {
+      "path": "Ontology Module/AAW/14. Holarchy Ethics.md",
+      "why": "Future taxpayers are a lower holon with no current voice; the macro-organism test is how they enter the ledger."
+    },
+    {
+      "path": "fsteps clarified.md",
+      "why": "The tax cut, reserve transfer, rate decision and budget form a multi-step coordination cycle; f5 checks the result, f6 revises the framing."
+    },
+    {
+      "path": "macro pBit.md",
+      "why": "The case is a macro coordination object: fiscal, monetary and security claims share one balance sheet."
+    }
+  ],
+  "kernel_proposals": [
+    {
+      "kind": "add",
+      "target": "contradiction",
+      "proposal": "Add a 'temporal unit mismatch' subtype: a permanent benefit funded by a temporary source; the residual is a future-period claim, not only a current-period shortfall.",
+      "evidence": "Japan: tax cut ends March 2029; income-linked benefit ~¥2T+/yr designed permanent; FX transfer 2–3 years; security path to FY2031."
+    },
+    {
+      "kind": "update",
+      "target": "promise",
+      "proposal": "Require the promise ledger to record the residual horizon beyond the current budget/term and to name a buyer or record none.",
+      "evidence": "Japan: no funding rule for the post-2029 residual; debt service ¥31.28T."
+    },
+    {
+      "kind": "add",
+      "target": "deyi",
+      "proposal": "Add a 'future constituent' test: does the institution's performance hold when the people who bear the residual cannot vote in the current cycle?",
+      "evidence": "Future taxpayers and the yen; the macro-organism standard."
+    },
+    {
+      "kind": "update",
+      "target": "suite",
+      "proposal": "Add a residual-horizon field to the promise kernel so a current-period redeeming promise can be distinguished from a permanent liability.",
+      "evidence": "Japan: current relief vs post-2029 residual."
+    }
+  ],
+  "falsifiers": [
+    "A credible permanent funding rule for the post-2029 benefit and security path would close the missing-buyer finding.",
+    "Evidence that the FX reserve transfer is legally and fiscally a permanent endowment rather than a temporary funding source would change the temporal mismatch.",
+    "A fiscal path showing the residual is fully funded without new debt or benefit cuts would weaken the claim."
+  ],
+  "status": "alpha",
+  "links": {
+    "report": "reports/japan-fiscal-gamble.md",
+    "case": "reports/cases/japan-fiscal-gamble"
+  }
+}

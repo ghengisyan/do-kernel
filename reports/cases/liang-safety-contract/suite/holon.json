@@ -1,0 +1,66 @@
+{
+  "kernel": "holon",
+  "name": "Holon / level kernel",
+  "version": "0.1",
+  "status": "pilot",
+  "question": "Are the asserted holons well-formed, bounded, and functionally described?",
+  "inputFields": [
+    "topic",
+    "asOf",
+    "holons"
+  ],
+  "dependsOn": [],
+  "normativePremises": [
+    "A holon boundary is a frame for locating coordination functions, not a natural hierarchy."
+  ],
+  "knownGaps": [
+    {
+      "id": "HOLON-01",
+      "type": "conceptual",
+      "gap": "Boundary choice: the holon map is an asserted perspective, not a discovered hierarchy.",
+      "whatWouldFill": "Comparative boundary maps from different standpoints, with evidence that the chosen levels track actual coordination functions.",
+      "blocks": [
+        "holon-boundary validity",
+        "nesting comparison"
+      ]
+    },
+    {
+      "id": "HOLON-02",
+      "type": "empirical",
+      "gap": "Participation and persistence of lower holons are not measured in this kernel.",
+      "whatWouldFill": "Baseline and longitudinal indicators of lower-rung capacity, autonomy, solvency, and exit.",
+      "blocks": [
+        "enablement-vs-extraction finding",
+        "nesting comparison"
+      ]
+    },
+    {
+      "id": "HOLON-03",
+      "type": "empirical",
+      "gap": "Constituent, resource, authority, and risk flows between levels are asserted rather than measured.",
+      "whatWouldFill": "Flow data, legal authority maps, budget or liability traces, and independent accounts from lower-rung actors.",
+      "blocks": [
+        "functional attribution",
+        "upward-accountability trace"
+      ]
+    },
+    {
+      "id": "HOLON-04",
+      "type": "normative",
+      "gap": "There is no test for whether a functional boundary is coercive or illegitimate.",
+      "whatWouldFill": "An independent rights, voice, or non-domination theory that can constrain the holon map.",
+      "blocks": [
+        "legitimacy of the level map",
+        "cross-theory comparison"
+      ]
+    }
+  ],
+  "topic": "Who buys the ride home? Jacky Liang, Stop Asian Hate, and the safety contract (16 December 2026)",
+  "asOf": "2026-12-16",
+  "structuralStatus": "clean",
+  "findings": [],
+  "counts": {
+    "holons": 4,
+    "constituentEdges": 2
+  }
+}

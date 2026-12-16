@@ -3,6 +3,12 @@
 **Author:** Yan Yan  
 **License:** MIT
 
+> **Status: ALPHA (0.1.0, research prototype).** The kernel checks structure, not truth; it
+> assigns no legitimacy score and no De score. Interfaces, schemas and the distribution
+> pipeline may change without notice. See [STATUS.md](STATUS.md) for what alpha means and the
+> informal beta exit criteria. The `ec/` automation pipeline is an even earlier
+> agent-in-the-loop alpha.
+
 An implementation of the Discourse Ontology (DO) "1P contract" pipeline described in
 the notes in this folder, built to run on real documents and to improve from user
 feedback.
@@ -11,6 +17,9 @@ The repository is also an Agent Skill. Any agent that supports `SKILL.md` can lo
 [SKILL.md](SKILL.md) and call the kernel; see [Use as an Agent Skill](#use-as-an-agent-skill).
 The companion theory repository is
 [Laozi Inspired Philosophy](https://github.com/ghengisyan/laozi-inspired-philosophy).
+The theory repository also hosts the generated
+[Story Scopes](https://github.com/ghengisyan/laozi-inspired-philosophy/blob/main/Story%20Scopes.md)
+index: the scale, philosophy references and kernel proposals for each public case dossier.
 
 It has six pipeline stages and a pilot **kernel suite**:
 
@@ -91,8 +100,10 @@ they are an aggregate convenience, not the future home of new ethical questions.
 The suite does not produce a composite verdict, legitimacy score, or De score. It produces
 per-kernel results, per-kernel briefs, and a **gap register**: 22 static manifest gaps plus
 case-specific Unknown De-Yi tests. Built-in case pilots are under
-`reports/cases/ant/suite/` and `reports/cases/jensen/suite/`; both current public reports
-remain the two-kernel baseline while the multi-brief synthesis is developed.
+`reports/cases/ant/suite/`, `reports/cases/jensen/suite/`,
+`reports/cases/japan-fiscal-gamble/suite/`, and
+`reports/cases/liang-safety-contract/suite/`; all three current public reports remain the
+two-kernel baseline while the multi-brief synthesis is developed.
 
 ```powershell
 python -m do_kernel suite --list
@@ -103,7 +114,7 @@ python -m do_kernel suite --payload reports\cases\jensen\payload_full.json --ker
 
 ## Worked examples
 
-The two current reports render approved briefs built from verified payloads and their
+The three current reports render approved briefs built from verified payloads and their
 case dossiers:
 
 - [The 80% and the 98%: Ant's Promise and the State That Closed the Contradiction](<reports/jack-ma-ant-ipo.md>) —
@@ -116,11 +127,25 @@ case dossiers:
   named buyer for the tail-risk contradiction, separates buyer, loss absorber, residual
   bearer and funded underwriter, and reads the buildout as a new organ whose feedback loop
   is incomplete.
+- [Guns, Butter, and the Bill: Japan's Tax Cut and the Missing Buyer](<reports/japan-fiscal-gamble.md>) —
+  Japan's December 2026 food tax cut, FX-reserve transfer, BOJ rate decision and reported
+  rearmament. The Cabinet buys the current relief; the BOJ is not the buyer; the record
+  names no buyer or funding rule for the post-2029 residual.
+
+A separate **scale test** applies the same framework at the scale of one life:
+[Who Buys the Ride Home? Jacky Liang, Stop Asian Hate, and the Safety Contract](<reports/jacky-liang-ride-home.md>) —
+the city/state buys patrols and the Guard, the DA/court buys a trial, the Stop Asian Hate
+reaction buys recognition, and the family carries the residual; the record names no buyer for
+the whole. The dossier is [reports/cases/liang-safety-contract/](reports/cases/liang-safety-contract/)
+and the comparison with Japan is in its
+[scale note](reports/cases/liang-safety-contract/scale-note.md). This is a field test, not a
+replacement for the three current reports.
 
 Each report is built from `reports/cases/<slug>/payload_full.json`, `sources.json` and an
 approved `brief.md`; the case directories hold the verification output, coordination audit,
 notes, and limits. The Jensen dossier is a structured reconstruction rather than a canonical
-source audit and the report says so. Reviewers apply
+source audit and the report says so; the Japan dossier is source-grounded and records its
+own limits. Reviewers apply
 [references/REPORT_RUBRIC.md](references/REPORT_RUBRIC.md); `check-report` is necessary but
 not sufficient. See [reports/README.md](reports/README.md) for provenance, commands, and
 the archived v0 reports under [reports/archive/v0/](reports/archive/v0/), which fail the new
@@ -154,6 +179,31 @@ declared + trace documents
         └──► outputs/<run_id>/{payload,report,meta,sources}.json + ledger.md + user_report.md
              reports/cases/<slug>/{payload_full,verify_result,coord_result,sources,brief}.json/md
 ```
+
+## EC story scopes and distribution (alpha)
+
+Each public case can carry a `story-scope.json` beside its payload. The scope records the
+scale the case tests, the kernels it exercises, the new axis it opens, the philosophy texts
+it draws on, and the kernel additions/updates/tests it proposes. The index is generated into
+the companion theory repository:
+
+```powershell
+python -m do_kernel story-scope --cases-dir reports\cases `
+  --philosophy-repo "..\Laozi Inspired Philosophy" `
+  --out reports\story-scopes.json `
+  --markdown "..\Laozi Inspired Philosophy\Story Scopes.md"
+```
+
+The generated [Story Scopes](https://github.com/ghengisyan/laozi-inspired-philosophy/blob/main/Story%20Scopes.md)
+index is the bridge from cases back to the philosophy corpus: it makes the kernel proposals
+of each case reviewable on their own and lets later cases build on earlier ones.
+
+The `ec/` directory is the **alpha, agent-in-the-loop** research-to-publication pipeline:
+low-broadcast distribution (native X/Threads receipts, weekly Substack essay, no engagement
+automation), a queue and watchlist, a CUA publishing adapter, and a GitHub sync mechanism.
+See [ec/README.md](ec/README.md). Distribution mechanics are tested; research, criticism and
+the final publish decision remain human-supervised until the alpha gates are met. The
+repository status is **alpha**; see [STATUS.md](STATUS.md).
 
 ## Requirements
 
@@ -559,11 +609,14 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File "kernel\tests\verify.ps1
 ```
 do-kernel/
 ├── SKILL.md              Agent Skill entry point
+├── STATUS.md             alpha status, what the kernel does not prove, beta exit criteria
 ├── do_kernel/            Python package (CLI, pipeline, storage, learning, web)
 ├── kernel/               self-contained Lean 4 verifier + samples + contract gate
 │   └── suite/            pilot multi-kernel suite: manifest, schemas, four Lean kernels, samples
+├── ec/                   alpha research-to-publication pipeline: watch, queue, CUA publisher, GitHub sync, skills
 ├── examples/             synthetic quick-start example and the worked Ant run snapshot
 ├── reports/              public reports; reports/cases/<slug>/ holds briefs, dossiers, and suite outputs; reports/archive/v0/ holds the superseded first reports
+├── reports/story-scopes.json  aggregated story scopes for the philosophy corpus
 ├── references/           extraction, coordination, kernel suite, report, philosophy, register, rubric
 ├── tests/                standard-library unittest suite and fixtures
 ├── LICENSE               MIT
@@ -619,8 +672,9 @@ MIT © 2026 Yan Yan. See [LICENSE](LICENSE).
   runnable kernels and writes per-kernel results, briefs, and a gap register, but it does
   not yet include the planned evidence/provenance, rights/voice/legitimacy, or
   design/social-choice kernels. It computes no composite verdict or legitimacy score, and
-  the current public reports remain the two-kernel baseline; see
-  [references/KERNEL_SUITE.md](references/KERNEL_SUITE.md).
+  all three current public reports remain the two-kernel baseline; the Liang scale-test
+  dossier also has a four-kernel pilot under `reports/cases/liang-safety-contract/suite/`;
+  see [references/KERNEL_SUITE.md](references/KERNEL_SUITE.md).
 - The Jensen case has no canonical source-audit run; its dossier is a structured
   reconstruction with recorded provenance and limits. New reports must derive from a
   verified payload and an approved report brief with recorded provenance.

@@ -1,0 +1,323 @@
+{
+  "schemaVersion": "0.1",
+  "topic": "Who buys the ride home? Jacky Liang, Stop Asian Hate, and the safety contract (16 December 2026)",
+  "asOf": "2026-12-16",
+  "case": "reports\\cases\\liang-safety-contract\\payload_full.json",
+  "manifest": {
+    "suite": "do-kernel-suite",
+    "updated": "2026-12-16",
+    "status": "pilot"
+  },
+  "composition": {
+    "compositeVerdict": false,
+    "policy": "Report kernels and gaps individually; never average them into a single legitimacy, De, or organism-health score."
+  },
+  "kernels": [
+    {
+      "kernel": "holon",
+      "name": "Holon / level kernel",
+      "version": "0.1",
+      "status": "pilot",
+      "question": "Are the asserted holons well-formed, bounded, and functionally described?",
+      "inputFields": [
+        "topic",
+        "asOf",
+        "holons"
+      ],
+      "dependsOn": [],
+      "normativePremises": [
+        "A holon boundary is a frame for locating coordination functions, not a natural hierarchy."
+      ],
+      "knownGaps": [
+        {
+          "id": "HOLON-01",
+          "type": "conceptual",
+          "gap": "Boundary choice: the holon map is an asserted perspective, not a discovered hierarchy.",
+          "whatWouldFill": "Comparative boundary maps from different standpoints, with evidence that the chosen levels track actual coordination functions.",
+          "blocks": [
+            "holon-boundary validity",
+            "nesting comparison"
+          ]
+        },
+        {
+          "id": "HOLON-02",
+          "type": "empirical",
+          "gap": "Participation and persistence of lower holons are not measured in this kernel.",
+          "whatWouldFill": "Baseline and longitudinal indicators of lower-rung capacity, autonomy, solvency, and exit.",
+          "blocks": [
+            "enablement-vs-extraction finding",
+            "nesting comparison"
+          ]
+        },
+        {
+          "id": "HOLON-03",
+          "type": "empirical",
+          "gap": "Constituent, resource, authority, and risk flows between levels are asserted rather than measured.",
+          "whatWouldFill": "Flow data, legal authority maps, budget or liability traces, and independent accounts from lower-rung actors.",
+          "blocks": [
+            "functional attribution",
+            "upward-accountability trace"
+          ]
+        },
+        {
+          "id": "HOLON-04",
+          "type": "normative",
+          "gap": "There is no test for whether a functional boundary is coercive or illegitimate.",
+          "whatWouldFill": "An independent rights, voice, or non-domination theory that can constrain the holon map.",
+          "blocks": [
+            "legitimacy of the level map",
+            "cross-theory comparison"
+          ]
+        }
+      ],
+      "topic": "Who buys the ride home? Jacky Liang, Stop Asian Hate, and the safety contract (16 December 2026)",
+      "asOf": "2026-12-16",
+      "structuralStatus": "clean",
+      "findings": [],
+      "counts": {
+        "holons": 4,
+        "constituentEdges": 2
+      }
+    },
+    {
+      "kernel": "promise",
+      "name": "Promise / redemption ledger kernel",
+      "version": "0.1",
+      "status": "pilot",
+      "question": "Is the promise and redemption ledger structurally complete and evidence-disciplined?",
+      "inputFields": [
+        "topic",
+        "asOf",
+        "holonIds",
+        "promises"
+      ],
+      "dependsOn": [
+        "holon"
+      ],
+      "normativePremises": [
+        "Forward claims on coordination are promises; they must be judged against evidence of delivery, shortfall, or unresolved status."
+      ],
+      "knownGaps": [
+        {
+          "id": "PROMISE-01",
+          "type": "empirical",
+          "gap": "The record usually lacks evidence of delivered coordination and beneficiary outcomes.",
+          "whatWouldFill": "Independent delivery evidence, beneficiary-level outcomes, and outcome data beyond declarations and valuations.",
+          "blocks": [
+            "redemption determination",
+            "coordination-surplus finding"
+          ]
+        },
+        {
+          "id": "PROMISE-02",
+          "type": "conceptual",
+          "gap": "The boundary between a promise, a forecast, and a market expectation is contestable.",
+          "whatWouldFill": "A defensible rule for classifying contractual, regulatory, declared, and market-expectation bases, applied independently.",
+          "blocks": [
+            "promise-status comparison",
+            "default attribution"
+          ]
+        },
+        {
+          "id": "PROMISE-03",
+          "type": "empirical",
+          "gap": "Shortfall attribution lacks a counterfactual baseline and time-value adjustment.",
+          "whatWouldFill": "A baseline for what would have been delivered absent the failure, plus discounting and use-of-funds data.",
+          "blocks": [
+            "shortfall quantification",
+            "residual-bearer assignment"
+          ]
+        },
+        {
+          "id": "PROMISE-04",
+          "type": "normative",
+          "gap": "Who defines the redemption condition and what counts as sufficient delivery is not settled.",
+          "whatWouldFill": "A stated entitlement and voice procedure: who sets the condition, who adjudicates, and who may contest a finding.",
+          "blocks": [
+            "legitimate redemption standard",
+            "cross-theory comparison"
+          ]
+        }
+      ],
+      "topic": "Who buys the ride home? Jacky Liang, Stop Asian Hate, and the safety contract (16 December 2026)",
+      "asOf": "2026-12-16",
+      "structuralStatus": "clean",
+      "findings": [],
+      "counts": {
+        "promises": 4,
+        "redeemed": 1,
+        "partial": 2,
+        "defaulted": 0,
+        "issued": 1,
+        "unknown": 0,
+        "unassignedDefaultLosses": 0
+      }
+    },
+    {
+      "kernel": "contradiction",
+      "name": "Contradiction / buyer-of-last-resort kernel",
+      "version": "0.1",
+      "status": "pilot",
+      "question": "Are contradictions grounded in claims and levels, and is the buyer of last resort named and performance-supported?",
+      "inputFields": [
+        "topic",
+        "asOf",
+        "claimIds",
+        "holonIds",
+        "contradictions"
+      ],
+      "dependsOn": [
+        "holon"
+      ],
+      "normativePremises": [
+        "A contradiction needs a buyer of last resort, and the buyer's authority is tested by what it actually did and by how its own errors are corrected."
+      ],
+      "knownGaps": [
+        {
+          "id": "BOLR-01",
+          "type": "empirical",
+          "gap": "Closure and self-audit evidence is usually missing; the kernel can structure a claim but cannot verify the buyer's performance.",
+          "whatWouldFill": "Decision records, implementation data, an independent audit, and the buyer's own error-correction record.",
+          "blocks": [
+            "buyer-performance verdict",
+            "self-audit finding"
+          ]
+        },
+        {
+          "id": "BOLR-02",
+          "type": "conceptual",
+          "gap": "Whether the stated contradiction is genuine, and whether both claims are legitimate, is an interpretive judgment.",
+          "whatWouldFill": "Independent reconstruction of the competing claims and an explicit test of their legitimacy and mutual incompatibility.",
+          "blocks": [
+            "contradiction validity",
+            "level attribution"
+          ]
+        },
+        {
+          "id": "BOLR-03",
+          "type": "normative",
+          "gap": "Effective closure is not the same as justified closure; a buyer can close a contradiction coercively.",
+          "whatWouldFill": "A normative theory of justified resolution: rights constraints, voice, and limits on what may be imposed.",
+          "blocks": [
+            "legitimacy of closure",
+            "rights comparison"
+          ]
+        },
+        {
+          "id": "BOLR-04",
+          "type": "institutional",
+          "gap": "Decision records, contestability, and appeal rights are absent from the case record.",
+          "whatWouldFill": "Public decisions, reasons, notice-and-comment or appeal evidence, and a record of who could challenge the closure.",
+          "blocks": [
+            "symmetry testing",
+            "institutional legitimacy"
+          ]
+        }
+      ],
+      "topic": "Who buys the ride home? Jacky Liang, Stop Asian Hate, and the safety contract (16 December 2026)",
+      "asOf": "2026-12-16",
+      "structuralStatus": "findings",
+      "findings": [
+        {
+          "kind": "UnassignedBuyerOfLastResort",
+          "subject": "X2",
+          "detail": "resolution is Unresolved but buyerOfLastResortHolonId is blank"
+        }
+      ],
+      "counts": {
+        "contradictions": 3,
+        "resolved": 0,
+        "unresolved": 1,
+        "deferred": 2,
+        "unknown": 0,
+        "unassignedBuyers": 1
+      }
+    },
+    {
+      "kernel": "deyi",
+      "name": "De-Yi / accountability kernel",
+      "version": "0.1",
+      "status": "pilot",
+      "question": "Do De-Yi assessments contain the required tests, evidence, counterfactuals, and consistent failure modes?",
+      "inputFields": [
+        "topic",
+        "asOf",
+        "holonIds",
+        "deyi"
+      ],
+      "dependsOn": [
+        "holon",
+        "promise",
+        "contradiction"
+      ],
+      "normativePremises": [
+        "Authority is earned by functional reciprocity, not consent or title."
+      ],
+      "knownGaps": [
+        {
+          "id": "DEYI-01",
+          "type": "empirical",
+          "gap": "A removal counterfactual or causal identification is usually unavailable.",
+          "whatWouldFill": "A shutdown, comparison case, natural experiment, or other baseline that isolates the function's contribution to lower-rung harm.",
+          "blocks": [
+            "functional-substitution verdict",
+            "causal attribution"
+          ]
+        },
+        {
+          "id": "DEYI-02",
+          "type": "empirical",
+          "gap": "Longitudinal lower-holon indicators are missing or not comparable.",
+          "whatWouldFill": "Consistent time-series measures of lower-rung capacity, autonomy, solvency, and exit before and after the intervention.",
+          "blocks": [
+            "nesting verdict",
+            "enablement-vs-extraction finding"
+          ]
+        },
+        {
+          "id": "DEYI-03",
+          "type": "conceptual",
+          "gap": "Indicator selection and comparison cases are theory-laden; different metrics can produce different test outcomes.",
+          "whatWouldFill": "Pre-registered indicator sets, transparent metric justification, and multiple comparison cases.",
+          "blocks": [
+            "cross-case comparison",
+            "verdict robustness"
+          ]
+        },
+        {
+          "id": "DEYI-04",
+          "type": "normative",
+          "gap": "Subsidiarity and legitimate authority involve more than functional performance.",
+          "whatWouldFill": "A normative account of when a centre must yield, who decides, and what rights constrain the arrangement.",
+          "blocks": [
+            "subsidiarity verdict",
+            "legitimacy of authority"
+          ]
+        },
+        {
+          "id": "DEYI-05",
+          "type": "institutional",
+          "gap": "Independent evaluation and self-audit mechanisms are rarely evidenced.",
+          "whatWouldFill": "Independent review, sunset or revision triggers, and a record of corrections made after error.",
+          "blocks": [
+            "self-audit finding",
+            "buyer-of-last-resort accountability"
+          ]
+        }
+      ],
+      "topic": "Who buys the ride home? Jacky Liang, Stop Asian Hate, and the safety contract (16 December 2026)",
+      "asOf": "2026-12-16",
+      "structuralStatus": "clean",
+      "findings": [],
+      "counts": {
+        "assessments": 3,
+        "tests": 12,
+        "pass": 0,
+        "partial": 7,
+        "fail": 0,
+        "unknown": 5,
+        "failureModes": 1
+      }
+    }
+  ]
+}

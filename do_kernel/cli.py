@@ -48,6 +48,12 @@ from .suite import (
     select_kernel_ids,
     write_suite_outputs,
 )
+from .story_scope import (
+    StoryScopeError,
+    load_story_scope,
+    validate_story_scope,
+    write_story_scope_bundle,
+)
 from .util import read_json, write_json
 
 
@@ -600,6 +606,41 @@ def cmd_check_report(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_story_scope(args: argparse.Namespace) -> int:
+    """Validate a story-scope file, or aggregate case story scopes into an index."""
+    if args.file:
+        try:
+            scope = load_story_scope(args.file)
+        except StoryScopeError as exc:
+            print(f"Story scope check failed: {exc}", file=sys.stderr)
+            return 1
+        print(
+            f"Story scope OK: {scope.get('case_id')} "
+            f"({scope.get('scope')}; kernels={','.join(scope.get('kernels', []))})."
+        )
+        return 0
+
+    cases_dir = Path(args.cases_dir)
+    result = write_story_scope_bundle(
+        cases_dir,
+        out_json=args.out,
+        out_markdown=args.markdown,
+        philosophy_repo=args.philosophy_repo,
+        kernel_repo_url=args.kernel_repo_url,
+    )
+    if result["issues"]:
+        print("Story scope issues:", file=sys.stderr)
+        for issue in result["issues"]:
+            print(f"- {issue}", file=sys.stderr)
+        return 1 if args.check else 0
+    if not args.quiet:
+        print(
+            f"Story scopes OK: {result['count']} case(s) — "
+            f"{', '.join(str(c) for c in result['cases']) or 'none'}."
+        )
+    return 0
+
+
 def cmd_feedback_add(args: argparse.Namespace) -> int:
     settings = load_settings(args)
     conn = _connect(settings)
@@ -935,6 +976,28 @@ def build_parser() -> argparse.ArgumentParser:
     )
     p.add_argument("--file", required=True, help="Markdown report to check")
     p.set_defaults(func=cmd_check_report)
+
+    p = sub.add_parser(
+        "story-scope",
+        help="validate a story-scope file, or aggregate case story scopes into an index",
+    )
+    p.add_argument("--file", help="validate one story-scope.json file")
+    p.add_argument(
+        "--cases-dir",
+        default="reports/cases",
+        help="directory containing case folders with story-scope.json (default: reports/cases)",
+    )
+    p.add_argument("--out", help="write the aggregated JSON bundle to this path")
+    p.add_argument("--markdown", help="write the philosophy-repo-facing index to this path")
+    p.add_argument("--philosophy-repo", help="philosophy repo root; checks referenced paths exist")
+    p.add_argument(
+        "--kernel-repo-url",
+        default="https://github.com/ghengisyan/do-kernel",
+        help="base URL used for companion links in the Markdown index",
+    )
+    p.add_argument("--check", action="store_true", help="exit non-zero if any scope has issues")
+    p.add_argument("--quiet", action="store_true", help="print nothing on success")
+    p.set_defaults(func=cmd_story_scope)
 
     p = sub.add_parser("feedback", help="record or list human feedback")
     fsub = p.add_subparsers(dest="feedback_command", required=True)

@@ -1,0 +1,19 @@
+{
+  "topic": "Japan's weak-yen fiscal gamble: the food tax cut, the FX-reserve transfer, the BOJ's rate decision, and the missing buyer (16 December 2026)",
+  "asOf": "2026-12-16",
+  "routedMode": "f6_Now",
+  "violations": [
+    {
+      "kind": "UnassignedBuyerOfLastResort",
+      "subject": "X1",
+      "detail": "resolution is Unresolved but buyerOfLastResortHolonId is blank"
+    }
+  ],
+  "holonCount": 6,
+  "contradictionCount": 2,
+  "promiseCount": 8,
+  "deyiCount": 2,
+  "unassignedBuyerCount": 1,
+  "unassignedDefaultCount": 0,
+  "unknownDeYiTestCount": 3
+}

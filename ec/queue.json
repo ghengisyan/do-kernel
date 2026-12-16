@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "notes": "Low-broadcast queue. 'archive' items are existing public reports; they are never auto-published. Add new items with status 'draft', then set 'ready' after human approval. The pipeline will only publish items where approval is 'auto' or where --approve <id> is given.",
+  "items": [
+    {
+      "id": "founding-ant",
+      "kind": "archive",
+      "status": "archive",
+      "title": "The 80% and the 98%: Ant's Promise and the State That Closed the Contradiction",
+      "platforms": [],
+      "approval": "human",
+      "source_case": "reports/cases/ant",
+      "report": "reports/jack-ma-ant-ipo.md",
+      "link": "",
+      "created_at": "2026-12-16"
+    },
+    {
+      "id": "founding-jensen",
+      "kind": "archive",
+      "status": "archive",
+      "title": "The Missing Buyer of Last Resort: AI's Tail Risk and the State That Only Makes Rules",
+      "platforms": [],
+      "approval": "human",
+      "source_case": "reports/cases/jensen",
+      "report": "reports/jensen-huang-ai-chip-controls.md",
+      "link": "",
+      "created_at": "2026-12-16"
+    },
+    {
+      "id": "founding-japan",
+      "kind": "archive",
+      "status": "archive",
+      "title": "Guns, Butter, and the Bill: Japan's Tax Cut and the Missing Buyer",
+      "platforms": [],
+      "approval": "human",
+      "source_case": "reports/cases/japan-fiscal-gamble",
+      "report": "reports/japan-fiscal-gamble.md",
+      "link": "",
+      "created_at": "2026-12-16"
+    },
+    {
+      "id": "founding-liang",
+      "kind": "archive",
+      "status": "archive",
+      "title": "Who Buys the Ride Home? Jacky Liang, Stop Asian Hate, and the Safety Contract",
+      "platforms": [],
+      "approval": "human",
+      "source_case": "reports/cases/liang-safety-contract",
+      "report": "reports/jacky-liang-ride-home.md",
+      "link": "",
+      "created_at": "2026-12-16"
+    }
+  ]
+}

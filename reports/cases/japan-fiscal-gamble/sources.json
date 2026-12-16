@@ -1,0 +1,282 @@
+[
+  {
+    "source_id": "D1",
+    "role": "declared",
+    "title": "Policy Speech by Prime Minister TAKAICHI Sanae to the 222nd Session of the Diet",
+    "publisher": "Prime Minister's Office of Japan",
+    "date": "2026-10-05",
+    "url": "https://japan.kantei.go.jp/105/speech/202610/05shoshinhyomei.html",
+    "status": "verified",
+    "used_for": "The 'Without growth' trio; pledge to secure tax-cut funds without deficit-financing bonds and 'no need for concern'; debt-to-GDP target; multi-year primary-balance management; annual bond-issuance control; flexible-response clause; G7 inflation claim."
+  },
+  {
+    "source_id": "D2",
+    "role": "declared",
+    "title": "Japan PM Takaichi Rules Out Deficit Bonds for Tax Cut Funding",
+    "publisher": "Yonhap Infomax (English, AI-translated)",
+    "date": "2026-10-20",
+    "url": "https://en.infomaxai.com/news/articleView.html?idxno=144153",
+    "status": "verified",
+    "used_for": "Takaichi's 19 Oct 2026 X clarification: no special deficit bonds for the food tax cut, but 'I was merely clarifying that we do not reject bond issuance itself from the perspective of overall budget compilation.'"
+  },
+  {
+    "source_id": "D3",
+    "role": "declared",
+    "title": "Press Conference by Prime Minister Takaichi regarding the Cabinet Approving the Fiscal Year 2026 Draft Budget",
+    "publisher": "Prime Minister's Office of Japan",
+    "date": "2025-12-26",
+    "url": "https://japan.kantei.go.jp/104/statement/202512/26kaiken.html",
+    "status": "verified",
+    "used_for": "FY2026 general account ¥122.3T; new JGB issuance ¥29.6T, below ¥30T for a second straight year; bond dependency 24.2%; general-account primary balance positive for the first time in 28 years."
+  },
+  {
+    "source_id": "D4",
+    "role": "declared",
+    "title": "Highlights of the FY2026 Draft Budget: Overview of the FY2026 Budget Framework",
+    "publisher": "Ministry of Finance Japan",
+    "date": "2025-12-26",
+    "url": "https://www.mof.go.jp/english/policy/budget/budget/fy2026/01.pdf",
+    "status": "verified (PDF)",
+    "used_for": "Exact FY2026 figures: ¥122,309.2bn budget; ¥29,584.0bn new JGB issuance, of which ¥6,716.0bn construction bonds and ¥22,868.0bn special deficit-financing bonds; national debt service ¥31,275.8bn; general-account primary balance +¥1,342.9bn; central-government fiscal balance deficit ¥11.7T; JGB outstanding/GDP 165.5%."
+  },
+  {
+    "source_id": "T1",
+    "role": "trace",
+    "title": "Japan plans to tap entire FX reserve surplus for spending plans",
+    "publisher": "The Edge Malaysia (Bloomberg)",
+    "date": "2026-12-08",
+    "url": "https://theedgemalaysia.com/node/828873",
+    "status": "verified",
+    "used_for": "Plan announced 7 Dec 2026, reported 8 Dec, to transfer the entire annual Foreign Exchange Fund surplus over two to three years for defense and the food tax cut; requires relaxing the 30% retention rule; ~¥198T assets; ~¥5.1T surplus; ¥3.1T FY2023 precedent; weak yen boosted yen-denominated earnings."
+  },
+  {
+    "source_id": "T2",
+    "role": "trace",
+    "title": "Japan's parliament passes 2-year food tax cut bill",
+    "publisher": "Xinhua",
+    "date": "2026-12-14",
+    "url": "https://english.news.cn/20261214/ae0d46c5e4ae4d7588059026d5fd721e/c.html",
+    "status": "verified",
+    "used_for": "8%→1% on food and nonalcoholic beverages for two years from April 2027; ~¥10T revenue loss over two years; 34M beneficiaries earning ¥560k–¥4.8M; government has yet to specify the funding; pass-through doubts."
+  },
+  {
+    "source_id": "T3",
+    "role": "trace",
+    "title": "Speech on Fiscal Policy by Minister of Finance Katayama at the 221st Session of the National Diet",
+    "publisher": "Ministry of Finance Japan",
+    "date": "2026-02-20",
+    "url": "https://www.mof.go.jp/english/public_relations/statement/fiscal_policy_speech/20260316131408.html",
+    "status": "verified",
+    "used_for": "FY2026 budget: ¥122.31T; ¥29.58T new JGB issuance; 24.2% bond dependency; ¥31.28T government bond expenditures; general-account primary balance positive; special deficit-bond bill to be submitted separately."
+  },
+  {
+    "source_id": "T4",
+    "role": "trace",
+    "title": "Japan passes first-ever consumption tax cut on food",
+    "publisher": "The Asahi Shimbun",
+    "date": "2026-12-14",
+    "url": "https://www.asahi.com/ajw/articles/17131139",
+    "status": "verified",
+    "used_for": "Enactment; ~¥4.3T annual tax-revenue loss, ~¥36,000 per person; ~¥5T a year needed for the cut and support payments; funding not specified as of 14 Dec; pass-through and rate-restoration warnings."
+  },
+  {
+    "source_id": "T5",
+    "role": "trace",
+    "title": "Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar",
+    "publisher": "Reuters via Zawya",
+    "date": "2026-12-03",
+    "url": "https://www.zawya.com/en/insights/china-and-asia-pacific/bank-of-japan-faces-pressure-on-messaging-rate-hike-plans-from-hawkish-fed-and-strong-dollar-2678586",
+    "status": "verified",
+    "used_for": "BOJ all but certain to raise rates at the 17–18 Dec meeting, to 1.5%; yen slide below 160 and Katayama's 'decisive action' warning; Q3 contraction due to soft consumption; BOJ sees underlying inflation at 2% and rising toward 3%; doves warned higher borrowing costs would hurt a fragile economy."
+  },
+  {
+    "source_id": "T6",
+    "role": "trace",
+    "title": "Japan's yen defence faces scrutiny as intervention bar rises",
+    "publisher": "The Business Times (Bloomberg)",
+    "date": "2026-12-03",
+    "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/japans-yen-defence-faces-scrutiny-intervention-bar-rises",
+    "status": "verified",
+    "used_for": "Yen near 160–161; late-July joint US–Japan intervention at 163.99; FX reserves $985.2B end-Oct vs $1.09T end-July; JPMorgan sees diminished intervention capacity; Finance Minister Katayama's 'bold action' warning."
+  },
+  {
+    "source_id": "T7",
+    "role": "trace",
+    "title": "Tokyo core consumer inflation hits 16-month high of 2.9 pct in November",
+    "publisher": "CCTV+",
+    "date": "2026-11-27",
+    "url": "https://www.cctvplus.com/news/20261127/8510360.shtml",
+    "status": "verified",
+    "used_for": "Tokyo core CPI +2.9% y/y in November, 16-month high, from +2.6%; energy, weak yen, and pass-through; above BOJ's 2% target for the third straight month; nationwide CPI due 18 Dec."
+  },
+  {
+    "source_id": "T8",
+    "role": "trace",
+    "title": "Japan's real wages up 0.9 pct in October, household spending down 1.4 pct",
+    "publisher": "Xinhua",
+    "date": "2026-12-08",
+    "url": "https://english.news.cn/asiapacific/20261208/64cfd21655b544678200aa86b7263fb2/c.html",
+    "status": "verified",
+    "used_for": "Real wages +0.9% y/y in October, 10th consecutive gain; nominal wages +3.6% to ¥310,699; household spending -1.4% real, 11th consecutive decline."
+  },
+  {
+    "source_id": "T9",
+    "role": "trace",
+    "title": "Auction Result of 30-Year JGBs on December 8, 2026",
+    "publisher": "Ministry of Finance Japan",
+    "date": "2026-12-08",
+    "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261208.htm",
+    "status": "verified",
+    "used_for": "30-year JGB auction #92: lowest accepted yield 3.944%, average 3.931%; bid-to-cover and demand corroborated by T10/T16."
+  },
+  {
+    "source_id": "T10",
+    "role": "trace",
+    "title": "Japan Bond Prices Rise After Takaichi Taps FX Reserves for Fiscal Spending",
+    "publisher": "Seoul Economic Daily (English, AI-translated)",
+    "date": "2026-12-08",
+    "url": "https://en.sedaily.com/world/2026/12/08/japan-bond-prices-rise-after-takaichi-taps-fx-reserves-for",
+    "status": "verified",
+    "used_for": "8 Dec: 40-year yield fell 10bp to 4.07%, 30-year fell 8bp to 3.9030%; 30-year bid-to-cover 4.43x vs 12-month average 3.62x; market expects a 25bp BOJ hike."
+  },
+  {
+    "source_id": "T11",
+    "role": "trace",
+    "title": "Japan's Next 5-Year Defence Spending To Rise By 50 Pct To US$411 Bln",
+    "publisher": "Bernama-Kyodo",
+    "date": "2026-12-12",
+    "url": "https://www.bernama.com/en/news.php?id=2647136",
+    "status": "verified",
+    "used_for": "Core defense ~¥66.3T over five years; defense-plus-related ~¥90T; ~3% of GDP in FY2031; funding measures to be considered by end-2027, without ruling out tax increases; plan to be reflected in the three security documents by year-end."
+  },
+  {
+    "source_id": "T12",
+    "role": "trace",
+    "title": "IMF Executive Board Concludes 2026 Article IV Consultation with Japan",
+    "publisher": "International Monetary Fund",
+    "date": "2026-04-03",
+    "url": "https://www.imf.org/en/news/articles/2026/04/02/pr-26105-japan-imf-executive-board-concludes-2026-article-iv-consult",
+    "status": "verified",
+    "used_for": "General-government gross debt ~200% of GDP (202.9% in 2026; 193.1% by 2031); primary deficits -1.5% (2026), -1.9% (2027), -2.3% (2029); current-account surplus 4.4% of GDP in 2026; recommendation that any temporary food-tax suspension be targeted, temporary, and budget neutral."
+  },
+  {
+    "source_id": "T13",
+    "role": "trace",
+    "title": "消費減税と支援金、負担軽減の原点を見失うな",
+    "publisher": "Japan Research Institute (JRI)",
+    "date": "2026-12-08",
+    "url": "https://www.jri.co.jp/page.jsp?id=125785",
+    "status": "verified (Japanese)",
+    "used_for": "Full-scale income-linked benefit from FY2029 expected to cost in the high ¥2 trillion range annually and require a permanent funding source; the two-to-three-year FX transfer is not permanent; 2027 tax cut plus advance benefits ~¥4.2T; broad tax cut benefits higher-income households more in absolute yen."
+  },
+  {
+    "source_id": "T14",
+    "role": "trace",
+    "title": "Takaichi Handed Win with Passage of Tax Cut Bill in Japan's Senate, but Financial Challenges Lay Ahead",
+    "publisher": "The Yomiuri Shimbun",
+    "date": "2026-12-15",
+    "url": "https://japannews.yomiuri.co.jp/politics/politics-government/20261215-364188/",
+    "status": "title/snippet verified (HTTP 202; body not parsed)",
+    "used_for": "The tax cut is temporary, while the benefit system is a permanent policy; securing funding for the benefits is the harder challenge; concern that unsecured funding could push interest rates higher."
+  },
+  {
+    "source_id": "T15",
+    "role": "trace",
+    "title": "Japan PM says 2-earner, 2-child family may get up to 280,000 yen annually",
+    "publisher": "Kyodo News",
+    "date": "2026-12-07",
+    "url": "https://english.kyodonews.net/articles/-/93739",
+    "status": "verified (visible excerpt)",
+    "used_for": "Income-linked benefit set for full implementation in FY2029: up to ¥100,000 a year per eligible worker plus ¥40,000 per child; dual-income family with two children could receive up to ¥280,000."
+  },
+  {
+    "source_id": "T16",
+    "role": "trace",
+    "title": "Japan 30-Year Bond Sale Sees Firmer Demand Than 12-Month Average",
+    "publisher": "Bloomberg",
+    "date": "2026-12-08",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-30-year-bond-sale-sees-firmer-demand-than-12-month-average-mxe5josa",
+    "status": "title/snippet verified (paywalled); corroborated by T10",
+    "used_for": "30-year auction drew 4.43 bid-to-cover, above the 12-month average of 3.62."
+  },
+  {
+    "source_id": "T17",
+    "role": "trace",
+    "title": "Japan 10-Year Yield Rises Ahead of BOJ Meeting",
+    "publisher": "TradingEconomics",
+    "date": "2026-12-14",
+    "url": "https://tradingeconomics.com/japan/government-bond-yield/news/609341",
+    "status": "verified",
+    "used_for": "10-year JGB yield around 2.58% on 14 December; recovering from a seven-month low; market expects BOJ hikes."
+  },
+  {
+    "source_id": "T18",
+    "role": "trace",
+    "title": "Impact of the Bank of Japan's Reductions in JGB Purchases on the JGB Markets (BOJ Review 2026-E-10)",
+    "publisher": "Bank of Japan",
+    "date": "2026",
+    "url": "https://www.boj.or.jp/en/research/wps_rev/rev_2026/data/rev26e10.pdf",
+    "status": "excerpt verified (PDF)",
+    "used_for": "BOJ JGB holdings decreased by ¥49T as of end-March 2026 compared with end-June 2024; BOJ is reducing purchases, not expanding its holdings as a flow backstop."
+  },
+  {
+    "source_id": "T19",
+    "role": "trace",
+    "title": "国債IR基礎資料（令和8年8月）— JGB IR Basic Materials (August 2026)",
+    "publisher": "Ministry of Finance Japan",
+    "date": "2026-08",
+    "url": "https://www.mof.go.jp/jgbs/IR/jgb_investor_presentation_2608.pdf",
+    "status": "verified (PDF; Japanese)",
+    "used_for": "National and local public debt/GDP estimated at 187.6% in FY2026; IMF April 2026 gross debt 204.4%; net debt 134.3%; debt stock still rising in yen terms."
+  },
+  {
+    "source_id": "T20",
+    "role": "trace",
+    "title": "Japan to Raise Security Spending to 3% of GDP by Fiscal 2031 to Boost Deterrence Capabilities",
+    "publisher": "The Yomiuri Shimbun",
+    "date": "2026-12-10",
+    "url": "https://japannews.yomiuri.co.jp/politics/defense-security/20261210-363452/",
+    "status": "title/snippet verified (HTTP 202; body not parsed)",
+    "used_for": "FY2026 security-related spending about ¥10.6T, comprising about ¥8.8T defense and about ¥1.8T other; target of about 3% of GDP by FY2031."
+  },
+  {
+    "source_id": "T21",
+    "role": "trace",
+    "title": "令和8年10月中 国際収支状況（速報）の概要",
+    "publisher": "Ministry of Finance Japan",
+    "date": "2026-12-08",
+    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/preliminary/pg202610.htm",
+    "status": "verified (Japanese)",
+    "used_for": "October 2026 current-account surplus ¥1,903.4bn, down ¥771.2bn y/y; trade balance -¥542.1bn; imports +22.8%; crude oil import value +60.5%."
+  },
+  {
+    "source_id": "T22",
+    "role": "trace",
+    "title": "Japan enacts 2-year food tax cut, cash aid amid rising prices",
+    "publisher": "Kyodo News",
+    "date": "2026-12-14",
+    "url": "https://english.kyodonews.net/articles/-/94444",
+    "status": "verified",
+    "used_for": "Funding to be detailed in the FY2027 budget by end-2026; Finance Minister Katayama says there is no need to worry about funding and pledges to keep bond issuance within levels that maintain market confidence; 34M recipients; interim benefits and FY2029 full benefit; pass-through monitoring."
+  },
+  {
+    "source_id": "T23",
+    "role": "trace",
+    "title": "【环球财经】美联储或持续加息 日元汇率再创四个月新低",
+    "publisher": "Xinhua Finance (Chinese)",
+    "date": "2026-12-15",
+    "url": "https://m.cnfin.com/hs-lb//zixun/20261215/4509311_1.html",
+    "status": "verified (Chinese)",
+    "used_for": "USD/JPY touched the 162 range on 15 December 2026, the weakest in about four months since the late-July joint intervention."
+  },
+  {
+    "source_id": "T24",
+    "role": "trace",
+    "title": "World Economic Outlook (October 2026) — General government gross debt (Japan)",
+    "publisher": "IMF DataMapper",
+    "date": "2026-10",
+    "url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/JPN",
+    "status": "excerpt",
+    "used_for": "Japan general government gross debt projected at 199.4% of GDP in 2026 (IMF WEO, October 2026); latest WEO vintage, distinct from the April 2026 Article IV baseline of 202.9%."
+  }
+]

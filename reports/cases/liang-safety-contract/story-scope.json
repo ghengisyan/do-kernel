@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "case_id": "liang-safety-contract",
+  "title": "Who Buys the Ride Home? Jacky Liang, Stop Asian Hate, and the Safety Contract",
+  "scope": "micro",
+  "domains": ["public safety", "criminal justice", "recognition", "community", "transit"],
+  "kernels": ["holon", "promise", "contradiction", "deyi", "suite"],
+  "thesis": "The city/state buys patrols and the Guard; the DA/court buys a trial; the Stop Asian Hate reaction buys recognition; the family carries the residual. The record names no buyer or funding rule for the integration of safety, recognition, justice and the family's loss.",
+  "new_axis": "Recognition is a real coordination function but not a buyer. When a movement can name the harm and a state can buy a patrol surge, the residual can still have no owner; the missing buyer is an integration function, not a person.",
+  "philosophy_refs": [
+    {
+      "path": "Ontology Module/AAW/14. Holarchy Ethics.md",
+      "why": "The family and community are lower holons; the movement, court and state are higher coordination levels. The case asks which level absorbs the residual."
+    },
+    {
+      "path": "Ontology Module/AAW/32. De Yi Loop.md",
+      "why": "The state and court are legitimate buyers whose authority is tested by performance, due process and the record, not by declarations."
+    },
+    {
+      "path": "What Counts as One.md",
+      "why": "The units differ: a patrol shift, a charge, a 42-second silence, a life. The case turns on what counts as one unit of safety or justice."
+    },
+    {
+      "path": "fsteps clarified.md",
+      "why": "The safety promise, the deployment, the legal process and the movement's recognition are separate f-cycles; f5 checks the result and f6 asks for a new axis."
+    }
+  ],
+  "kernel_proposals": [
+    {
+      "kind": "add",
+      "target": "contradiction",
+      "proposal": "Add a 'recognition vs. protection' subtype: a recognition holon can name the harm and produce public grief while being unable to buy the safety or the legal remedy.",
+      "evidence": "Liang: 100+ events / 42 seconds; no patrol or prosecution bought by the movement."
+    },
+    {
+      "kind": "add",
+      "target": "holon",
+      "proposal": "Add a distinct 'recognition holon' role: its coordination function is naming, mourning and demanding, not buying; do not classify it as a failed buyer.",
+      "evidence": "Stop Asian Hate / Justice for Jacky Liang reaction."
+    },
+    {
+      "kind": "update",
+      "target": "deyi",
+      "proposal": "Add a 'due-process constraint' test: a legitimate legal buyer may be unable to satisfy the family's demand for the harshest penalty; performance is Unknown, not Failure.",
+      "evidence": "Liang: adult court, not-guilty plea; juvenile initial 18-month maximum; no hate-crime charge as of 16 December."
+    },
+    {
+      "kind": "test",
+      "target": "suite",
+      "proposal": "Add a micro-scale fixture: unit = one life/one ride; buyer map splits across safety, court and movement; residual = family.",
+      "evidence": "Liang: the first micro case in the public dossier; the same framework at the scale of one life."
+    }
+  ],
+  "falsifiers": [
+    "A hate-crime charge or a public DA explanation of the evidence would change the legal-recognition reading.",
+    "A permanent, funded safety standard with an outcome metric would close the safety residual.",
+    "A named actor accountable for the integration of protection, recognition and the family's loss would close the missing-buyer finding.",
+    "Independent evidence that the patrol surge reduces felony assaults or that riders feel safer would change the safety performance reading."
+  ],
+  "status": "alpha",
+  "links": {
+    "report": "reports/jacky-liang-ride-home.md",
+    "case": "reports/cases/liang-safety-contract"
+  }
+}

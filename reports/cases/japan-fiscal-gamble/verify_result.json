@@ -1,0 +1,69 @@
+{
+  "topic": "Japan's weak-yen fiscal gamble: the food tax cut, the FX-reserve transfer, the BOJ's rate decision, and the missing buyer (16 December 2026)",
+  "routedMode": "f6_Now",
+  "violations": [
+    {
+      "kind": "UnmarkedBoxShift",
+      "stepIndex": 0,
+      "premiseId": "C1",
+      "conclusionId": "C2",
+      "fromBox": "1P",
+      "toBox": "1L",
+      "fromLabel": "1P (Survival Pattern)",
+      "toLabel": "1L (Immanent Law)",
+      "connective": "therefore"
+    },
+    {
+      "kind": "UnmarkedBoxShift",
+      "stepIndex": 1,
+      "premiseId": "C3",
+      "conclusionId": "C4",
+      "fromBox": "1P",
+      "toBox": "1L",
+      "fromLabel": "1P (Survival Pattern)",
+      "toLabel": "1L (Immanent Law)",
+      "connective": "therefore"
+    },
+    {
+      "kind": "UnfundedLiability",
+      "positionName": "Households / food consumers / workers",
+      "upsideCapturer": "Export-oriented firms and asset holders from the weak yen; defense contractors from the security build-up; current officeholders from the relief.",
+      "lossAbsorber": "Households, especially lower-income food buyers and those whose real spending is falling.",
+      "hasFundedUnderwriter": false,
+      "reasons": [
+        "unfundedUnderwriter",
+        "capturerNotAbsorber"
+      ]
+    },
+    {
+      "kind": "UnfundedLiability",
+      "positionName": "Future taxpayers / younger generations",
+      "upsideCapturer": "Current beneficiaries, current officeholders, exporters and asset holders, and defense contractors.",
+      "lossAbsorber": "Future taxpayers, who inherit the debt service, the permanent benefit, and the security path after the temporary tax cut and reserve transfer end.",
+      "hasFundedUnderwriter": false,
+      "reasons": [
+        "unfundedUnderwriter",
+        "capturerNotAbsorber"
+      ]
+    },
+    {
+      "kind": "UnfundedLiability",
+      "positionName": "Small and medium-sized enterprises / domestic borrowers",
+      "upsideCapturer": "Large exporters and asset holders; defense contractors.",
+      "lossAbsorber": "Domestic borrowers and small firms, if higher rates and import costs persist; the magnitude is not measured in the packet.",
+      "hasFundedUnderwriter": false,
+      "reasons": [
+        "unfundedUnderwriter",
+        "capturerNotAbsorber"
+      ]
+    }
+  ],
+  "validClaims": 33,
+  "totalClaims": 33,
+  "unfundedCount": 3,
+  "boxShiftCount": 2,
+  "strippedCount": 0,
+  "lawInflatedCount": 0,
+  "brokenReferenceCount": 0,
+  "riskScore": 13
+}

@@ -2,11 +2,17 @@
 name: do-kernel
 description: Audit a policy, contract, speech, or institutional claim with the DO Kernel. Use when the user wants a source-grounded risk-transfer and coordination audit (holons, De-Yi tests, promise/redemption ledger, buyer of last resort), a five-condition social-contract check, or Lean 4 verification of an AuditPayload and a brief-driven public report.
 license: MIT
+maturity: alpha
 ---
 
 # DO Kernel
 
-**Author:** Yan Yan · **License:** MIT
+**Author:** Yan Yan · **License:** MIT · **Status: ALPHA (research prototype)**
+
+Alpha means the kernel checks structure, not truth, and assigns no legitimacy or De score;
+interfaces and schemas may change. See [STATUS.md](STATUS.md). The companion
+[Story Scopes](https://github.com/ghengisyan/laozi-inspired-philosophy/blob/main/Story%20Scopes.md)
+index maps cases to philosophy references and kernel proposals.
 
 DO Kernel is a deterministic Lean 4 verifier with a Python audit harness. It turns a
 declared document and its execution traces into a structured audit, checks that audit, and
@@ -156,6 +162,16 @@ deterministic checks.
    [references/REPORT_RUBRIC.md](references/REPORT_RUBRIC.md); fix analysis in the brief,
    not by patching prose. Publish with provenance (run, payload, coordination report,
    brief, sources, critic sign-off).
+9. **Write the story scope and regenerate the philosophy index.** Add a
+   `story-scope.json` beside the payload (scale, kernels, new axis, philosophy refs,
+   kernel proposals, falsifiers), then:
+
+   ```powershell
+   python -m do_kernel story-scope --cases-dir reports\cases `
+     --philosophy-repo "..\Laozi Inspired Philosophy" `
+     --out reports\story-scopes.json `
+     --markdown "..\Laozi Inspired Philosophy\Story Scopes.md"
+   ```
 
 You can also run the five-condition contract gate directly:
 
@@ -164,7 +180,7 @@ python -m do_kernel contract --contract contract.json
 ```
 
 **Command status.** `verify`, `coord`, `brief`, `report --brief`, `report --primary`/`--run`,
-and `check-report` are available. The built-in `audit` pipeline still writes its public report
+`check-report`, and `story-scope` are available. The built-in `audit` pipeline still writes its public report
 from the core working paper; use the staged `brief` / `report --brief` path above for a new
 coordination-layer report.
 
@@ -187,9 +203,11 @@ python -m do_kernel suite --payload payload.json --kernel contradiction
   snapshot, and deterministic per-kernel briefs under `briefs/`.
 - The suite produces **no composite verdict, legitimacy score, or De score**. The gap
   register lists static known gaps plus case-specific Unknown De-Yi tests.
-- The current public reports remain the two-kernel baseline; the suite is the pilot
+- All three current public reports remain the two-kernel baseline; the suite is the pilot
   architecture for multiple research passes and a future multi-brief synthesis. Do not
-  describe it as already replacing the final report process.
+  describe it as already replacing the final report process. The Liang scale-test dossier
+  (`reports/cases/liang-safety-contract/`) also has a pilot suite and is not one of the
+  three current reports.
 
 ## Reading the audit
 

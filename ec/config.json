@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "project": "EC Commentary / The Ripe Moment",
+  "status": "alpha",
+  "broadcast": {
+    "level": "low",
+    "levels": {
+      "quiet": {
+        "x": false,
+        "threads": false,
+        "substack": "draft",
+        "link_in_opening": false,
+        "link_in_reply": false,
+        "note": "draft only; no public posts"
+      },
+      "low": {
+        "x": true,
+        "threads": true,
+        "substack": "draft",
+        "link_in_opening": false,
+        "link_in_reply": false,
+        "note": "native receipts on X and Threads; links in bio only; no engagement automation; weekly Substack essay drafted for human publish"
+      },
+      "medium": {
+        "x": true,
+        "threads": true,
+        "substack": "draft",
+        "link_in_opening": false,
+        "link_in_reply": true,
+        "note": "native receipts plus one link reply; weekly Substack draft; no engagement automation"
+      },
+      "high": {
+        "x": true,
+        "threads": true,
+        "substack": "publish",
+        "link_in_opening": false,
+        "link_in_reply": true,
+        "note": "manual amplification only; still no engagement automation"
+      }
+    },
+    "max_native_posts_per_day": 1,
+    "email": "weekly",
+    "engagement_automation": false,
+    "reply_automation": false,
+    "dm_automation": false,
+    "follow_automation": false
+  },
+  "daily_receipt": {
+    "enabled": true,
+    "time": "08:30",
+    "platforms": ["x", "threads"]
+  },
+  "weekly_anchor": {
+    "enabled": true,
+    "day": "Wednesday",
+    "time": "08:00",
+    "platform": "substack",
+    "mode": "draft"
+  },
+  "platforms": {
+    "x": {
+      "handle": "Ghengisyan",
+      "tab_needle": "@Ghengisyan) / X",
+      "mode": "native"
+    },
+    "threads": {
+      "handle": "nyaany",
+      "tab_needle": "Threads",
+      "mode": "native"
+    },
+    "substack": {
+      "publication": "ghengisyan",
+      "tab_needle": "Substack",
+      "mode": "draft"
+    }
+  },
+  "paths": {
+    "cases": "reports/cases",
+    "queue": "ec/queue.json",
+    "watchlist": "ec/watchlist.json",
+    "state": "ec/var",
+    "kernel_repo": ".",
+    "philosophy_repo": "../Laozi Inspired Philosophy"
+  },
+  "security": {
+    "require_human_approval": true,
+    "forbid_live_without_approval": true,
+    "forbid_secrets_in_repo": true,
+    "allow_auto_delete": false
+  }
+}

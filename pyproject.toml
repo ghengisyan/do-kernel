@@ -11,6 +11,11 @@ requires-python = ">=3.10"
 authors = [{ name = "Yan Yan" }]
 license = { text = "MIT" }
 keywords = ["agent-skills", "discourse-ontology", "lean4", "formal-verification", "risk-audit"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
 dependencies = []
 
 [project.optional-dependencies]

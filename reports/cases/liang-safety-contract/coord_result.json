@@ -1,0 +1,19 @@
+{
+  "topic": "Who buys the ride home? Jacky Liang, Stop Asian Hate, and the safety contract (16 December 2026)",
+  "asOf": "2026-12-16",
+  "routedMode": "f6_Now",
+  "violations": [
+    {
+      "kind": "UnassignedBuyerOfLastResort",
+      "subject": "X2",
+      "detail": "resolution is Unresolved but buyerOfLastResortHolonId is blank"
+    }
+  ],
+  "holonCount": 4,
+  "contradictionCount": 3,
+  "promiseCount": 4,
+  "deyiCount": 3,
+  "unassignedBuyerCount": 1,
+  "unassignedDefaultCount": 0,
+  "unknownDeYiTestCount": 5
+}

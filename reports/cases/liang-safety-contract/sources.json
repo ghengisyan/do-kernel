@@ -1,0 +1,262 @@
+[
+  {
+    "source_id": "D1",
+    "role": "declared",
+    "title": "Video, Audio, Photos & Rush Transcript: Governor Hochul Makes a Subway Safety Announcement",
+    "publisher": "Office of Governor Kathy Hochul",
+    "date": "2026-12-08",
+    "url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+    "status": "verified",
+    "used_for": "The state's declared safety standard: 'brutal, callous, cold-hearted murder of Jacky Liang'; 'I'm not going to be satisfied until New Yorkers feel safe every time they get on the subway'; 500 Guard assigned; +35 stations to >200; 300 more guardsmen; $154M NYPD patrols + $77M; 'historic lows' vs recent violence; holiday-season horizon, likely beyond."
+  },
+  {
+    "source_id": "D3",
+    "role": "declared",
+    "title": "Mamdani says Jacky Liang's NYC subway killing was not a hate crime: 'Hasn't been evidence'",
+    "publisher": "New York Post",
+    "date": "2026-12-13",
+    "url": "https://nypost.com/2026/12/13/us-news/mamdani-says-jacky-liangs-nyc-subway-killing-was-not-a-hate-crime/",
+    "status": "title/snippet verified (body truncated)",
+    "used_for": "Mayor Mamdani's 'no evidence' statement; DA Gonzalez's quote that the evidence 'does not reveal that this crime started because of bias'; no hate-crime charge; open to additional evidence."
+  },
+  {
+    "source_id": "D4",
+    "role": "declared",
+    "title": "Nationwide rallies honor Chinese immigrant killed by youths in NYC subway attack",
+    "publisher": "Associated Press",
+    "date": "2026-12-12",
+    "url": "https://apnews.com/article/liang-jiecai-subway-beating-death-nyc-612cd5e5255642b4eec070f0ac06e8a7",
+    "status": "title/snippet verified (HTTP 403 on fetch)",
+    "used_for": "Rally demands: 100+ events, 80+ cities, 42 seconds of silence, signs 'Stop Asian Hate' and 'Justice for Jacky Liang'; the movement's recognition claim."
+  },
+  {
+    "source_id": "D5",
+    "role": "declared",
+    "title": "New York Penal Law § 485.05 — Hate crimes",
+    "publisher": "New York State Senate",
+    "date": "current",
+    "url": "https://www.nysenate.gov/legislation/laws/PEN/485.05",
+    "status": "verified",
+    "used_for": "Hate-crime standard: intentional selection or act 'in whole or in substantial part' because of a belief or perception about race, color, national origin, ancestry, etc."
+  },
+  {
+    "source_id": "T1",
+    "role": "trace",
+    "title": "Case against 17-year-old charged in Jacky Liang's killing will stay in adult court following his not-guilty plea",
+    "publisher": "CNN",
+    "date": "2026-12-14",
+    "url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next",
+    "status": "title/snippet verified (body truncated)",
+    "used_for": "17-year-old's case remains in adult court; not-guilty plea; prosecutor says he played a central role; Liang worked 11-hour days; paralyzed/medically induced coma."
+  },
+  {
+    "source_id": "T2",
+    "role": "trace",
+    "title": "What we know about New York subway killing of chef Jacky Liang",
+    "publisher": "BBC News",
+    "date": "2026-12-06/07",
+    "url": "https://www.bbc.com/news/articles/cj5y175vxe9ko",
+    "status": "title/snippet verified (body truncated)",
+    "used_for": "Attack on 25 November; three young people; 42-year-old Chinese immigrant; attacked on train and platform; died 4 December; DA says insufficient evidence for hate crime."
+  },
+  {
+    "source_id": "T3",
+    "role": "trace",
+    "title": "Man Dies After Brooklyn Subway Attack: What We Know",
+    "publisher": "The New York Times",
+    "date": "2026-12-06",
+    "url": "https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html",
+    "status": "title/snippet verified (paywalled)",
+    "used_for": "NYT 6 Dec: DA's office found no evidence so far to suggest anti-Asian bias; case not being investigated as a hate crime as of Saturday. (The initial 'gang assault' charge against the 15-year-old is from a separate NYT 3 Dec article, not this one.)"
+  },
+  {
+    "source_id": "T4",
+    "role": "trace",
+    "title": "A mother kept in the dark, a family seeking justice after Liang Jiecai's death",
+    "publisher": "CGTN",
+    "date": "2026-12-09",
+    "url": "https://news.cgtn.com/news/2026-12-09/A-mother-kept-in-the-dark-a-family-seeking-justice-for-Liang-Jiecai-1SJLTeCxIqI/p.html",
+    "status": "verified",
+    "used_for": "Family attorney Jennifer Wu; 75-year-old mother not told; 11-year-old son; 18-month juvenile maximum; 'impact of a hate crime'; 'more afraid to take the subway'; Michelle Go 2022; GoFundMe >$9.6M by 9 Dec; family privacy and public video."
+  },
+  {
+    "source_id": "T5",
+    "role": "trace",
+    "title": "Justice for Liang Jiecai matters",
+    "publisher": "China Daily",
+    "date": "2026-12-10",
+    "url": "https://epaper.chinadaily.com.cn/a/202612/10/WS6b19f78ee4b07a432ddcaeeb.html",
+    "status": "verified",
+    "used_for": "Liang worked six days/week, 11+ hours/day; moved to New York in 2022; wife, 11-year-old son, mother in China; three youths aged 12/15/17; 17-year-old adult court, max 25-to-life; 12-year-old max 18 months; 15-year-old lesser charges; 100 officers/day; 10 murders vs 4; transit crime +3.9%; 500 Guard/300 standby; GoFundMe >$8.3M; family attorney quote; 5.6M daily riders, 472 stations."
+  },
+  {
+    "source_id": "T6",
+    "role": "trace",
+    "title": "Rallies mourn Liang, demand justice across nations",
+    "publisher": "China Daily",
+    "date": "2026-12-14",
+    "url": "https://epaper.chinadaily.com.cn/a/202612/14/WS6b1f3bd2e4b07a432ddcb037.html",
+    "status": "verified",
+    "used_for": "Tens of thousands across 80+ US cities and international gatherings; 'National Jacky Liang Day'; 'Justice for Jacky'; 'Stop Asian Hate'; 'Asian Lives Matter'; 'End Anti-Asian Violence'; peaceful, multiracial solidarity (NAACP, Sikh Coalition, Korean/Vietnamese/Latino); UCA/civic groups."
+  },
+  {
+    "source_id": "T7",
+    "role": "trace",
+    "title": "Rallies demand justice for Chinese chef killed in NYC subway attack",
+    "publisher": "UPI",
+    "date": "2026-12-12",
+    "url": "https://www.upi.com/Top_News/US/2026/12/12/jacky-liang-rallies-nyc-subway-attack/6641797108345/",
+    "status": "title/snippet verified",
+    "used_for": "'National Jacky Liang Day' coordinated by United Chinese Americans; 42 seconds of silence; 100+ locations; 42-year-old chef."
+  },
+  {
+    "source_id": "T8",
+    "role": "trace",
+    "title": "Nationwide rallies planned for Liang 'Jacky' Jie Cai, chef who died after Brooklyn subway beating",
+    "publisher": "NBC New York",
+    "date": "2026-12-12",
+    "url": "https://www.nbcnewyork.com/news/national-international/nationwide-rallies-planned-liang-jacky-jie-cai/6584075/",
+    "status": "title/snippet verified",
+    "used_for": "Rallies in more than 70 cities; 42-second moment of silence; United Chinese Americans coordination."
+  },
+  {
+    "source_id": "T9",
+    "role": "trace",
+    "title": "L.A. rally planned for immigrant chef who was fatally attacked on NYC subway",
+    "publisher": "Los Angeles Times",
+    "date": "2026-12-11",
+    "url": "https://www.latimes.com/california/story/2026-12-11/la-rally-planned-for-immigrant-chef-who-was-slain-on-nyc-subway",
+    "status": "title/snippet verified",
+    "used_for": "42-second moment of silence; 'He was simply trying to return home from work.'"
+  },
+  {
+    "source_id": "T10",
+    "role": "trace",
+    "title": "National Jacky Liang Day rallies set for dozens of cities across the US",
+    "publisher": "Fox News",
+    "date": "2026-12-12",
+    "url": "https://www.foxnews.com/live-news/national-jacky-liang-day-new-york-subway-beating-12-12-26",
+    "status": "title/snippet verified",
+    "used_for": "More than 90 rallies; 42-second moment of silence; UCA statements."
+  },
+  {
+    "source_id": "T11",
+    "role": "trace",
+    "title": "NYC transit system murders double in Mamdani's first year — as mayor stays mum on Trump's offer for help",
+    "publisher": "New York Post",
+    "date": "2026-12-07",
+    "url": "https://nypost.com/2026/12/07/us-news/nyc-transit-system-murders-double-in-mamdanis-first-year-as-mayor-stays-mum-on-trumps-offer-for-help/",
+    "status": "title/snippet verified",
+    "used_for": "10 transit murders vs 4 in 2025; overall transit crime up about 4% through November; 31% felony assaults / 49.2% grand larceny; 10 matches 2022/2024 totals; NYPD data. (646 felony assaults is from T12/T21, not this article.)"
+  },
+  {
+    "source_id": "T12",
+    "role": "trace",
+    "title": "Tisch: Increase in NYC subway crime due to mental health issues",
+    "publisher": "Police1",
+    "date": "2026-12-09",
+    "url": "https://www.police1.com/nypd-commissioner-increase-in-subway-crime-due-to-mental-health-issues",
+    "status": "title/snippet verified (body truncated)",
+    "used_for": "646 felony assaults in transit this year vs 548 at same point last year, 18% jump; overall crime +3%; 31% felony assaults / 49.2% grand larceny; just under a third of victims NYPD/MTA; Tisch mental-health comment."
+  },
+  {
+    "source_id": "T14",
+    "role": "trace",
+    "title": "Jacky Liang's death revives Stop Asian Hate pain: 6 years on, has anything changed?",
+    "publisher": "South China Morning Post",
+    "date": "2026-12-11",
+    "url": "https://www.scmp.com/news/us/article/3377492/jacky-liangs-death-revives-stop-asian-hate-pain-6-years-has-anything-changed",
+    "status": "title/snippet verified",
+    "used_for": "Stop Asian Hate emerged 2020–21; six years on; pandemic-era attacks; another violent attack revives the movement. (Does not mention Atlanta 2021 or Michelle Go; CGTN T4 covers Michelle Go.)"
+  },
+  {
+    "source_id": "T15",
+    "role": "trace",
+    "title": "'Ensure justice is served': K-pop stars denounce Jacky Liang's killing",
+    "publisher": "South China Morning Post",
+    "date": "2026-12-12",
+    "url": "https://www.scmp.com/news/asia/east-asia/article/3377562/k-pop-stars-denounce-chef-jacky-liangs-killing-anti-asian-violence",
+    "status": "title/snippet verified",
+    "used_for": "K-pop stars from South Korea, mainland China, Taiwan, Hong Kong and the US denounce the killing and anti-Asian violence."
+  },
+  {
+    "source_id": "T16",
+    "role": "trace",
+    "title": "Brooklyn chef Jacky Liang's funeral set for Dec. 18 after deadly subway beating",
+    "publisher": "The National Desk",
+    "date": "2026-12-11",
+    "url": "https://thenationaldesk.com/news/americas-news-now/brooklyn-chef-jacky-liangs-funeral-set-for-dec-18-after-deadly-subway-beating-new-york-city-relatives-chinese-immigrant-president-trump-visas-mayor-mamdani-gofundme-fundraiser-nypd-national-guard-teens-charged",
+    "status": "title/snippet verified",
+    "used_for": "Funeral 18 December at Wan Shou Funeral Home, Brooklyn; 75-year-old mother in China not told; family spokesperson."
+  },
+  {
+    "source_id": "T17",
+    "role": "trace",
+    "title": "Teens charged with murder in New York subway killing of Chinese chef Jacky Liang",
+    "publisher": "The Star (SCMP syndication)",
+    "date": "2026-12-10",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/teens-charged-with-murder-in-new-york-subway-killing-of-chinese-chef-jacky-liang",
+    "status": "title/snippet verified",
+    "used_for": "DA Gonzalez: 'The evidence that we have now does not reveal that this crime started because of bias'; no hate-crime charge; open to additional evidence. (Contains two conflicts not used in the report: mother's age 72 vs 75; 15-year-old 'gang assault' vs current misdemeanors.)"
+  },
+  {
+    "source_id": "T18",
+    "role": "trace",
+    "title": "17-year-old's charges upgraded to murder in Brooklyn subway beating of Jacky Liang",
+    "publisher": "BNO News",
+    "date": "2026-12-08",
+    "url": "https://bnonews.com/index.php/2026/12/17-year-olds-charges-upgraded-to-murder-in-brooklyn-subway-beating-of-jacky-liang/",
+    "status": "title/snippet verified",
+    "used_for": "DA quote; no hate-crime charge; prosecutors open to additional evidence; 17-year-old indicted."
+  },
+  {
+    "source_id": "T19",
+    "role": "trace",
+    "title": "DA Announcement on NYC Fatal Subway Beating Case",
+    "publisher": "C-SPAN",
+    "date": "2026-12-07/08",
+    "url": "https://www.c-span.org/program/news-conference/da-announcement-on-nyc-fatal-subway-beating-case/688689",
+    "status": "title/snippet verified (HTTP 202 on fetch)",
+    "used_for": "Page confirms DA news conference on the fatal subway beating; title/snippet only (body blocked). Do not use for the 'does not reveal...' quote; use T17/T18 for that."
+  },
+  {
+    "source_id": "T20",
+    "role": "trace",
+    "title": "NYC mayor says there's been 'no evidence' to suggest subway attack on chef was a hate crime",
+    "publisher": "NBC News",
+    "date": "2026-12-13/14",
+    "url": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241",
+    "status": "title/snippet verified (body truncated)",
+    "used_for": "Mayor Mamdani: 'At this time, there hasn't been evidence of specific hate animus in the attack itself, and you can see that reflected in the charges.'"
+  },
+  {
+    "source_id": "T21",
+    "role": "trace",
+    "title": "Subway is focus of New Yorkers' crime fears after killing that shocked a city",
+    "publisher": "The Guardian",
+    "date": "2026-12-12",
+    "url": "https://www.theguardian.com/us-news/2026/dec/12/new-york-subway-crime-liang",
+    "status": "verified",
+    "used_for": "646 felony assaults as of 9 December, the highest annual mark since at least 1997 (citing Gothamist); felony assaults up 17.9% / 98 more than the same period in 2025; two of 10 transit homicides are reclassified 2025 incidents; transit level near a 15-year low while the year is up."
+  },
+  {
+    "source_id": "T22",
+    "role": "trace",
+    "title": "Fundraiser for slain Chinese chef passes $12 million, largest GoFundMe of 2026",
+    "publisher": "CGTN",
+    "date": "2026-12-13",
+    "url": "https://newsus.cgtn.com/news/2026-12-13/Fundraiser-for-slain-Chinese-chef-passes-12-million-1SPFItAf6qQ/p.html",
+    "status": "verified",
+    "used_for": "GoFundMe surpassed $12 million by 12 December; more than 156,000 donations; largest GoFundMe of 2026; launched by Liang's cousin; campaign paused/closed (reported 13 Dec)."
+  },
+  {
+    "source_id": "T23",
+    "role": "trace",
+    "title": "Jacky Liang's killing puts New York subway safety under scrutiny",
+    "publisher": "CGTN",
+    "date": "2026-12-10",
+    "url": "https://news.cgtn.com/news/2026-12-10/Jacky-Liang-s-killing-puts-New-York-subway-safety-under-scrutiny-1SKVSYUia9W/p.html",
+    "status": "verified",
+    "used_for": "Major transit crime +3.9% in first 11 months of 2026; 633 felony assaults by 30 November (31% of major transit offenses); 1,004 grand larcenies (49.2%); repeat offending; 10 transit murders (8 through 29 Nov plus 2 in early December); 513 of 815 with 3+ prior arrests. (The 'two reclassified 2025 incidents' detail is from T21/T12, not this CGTN piece.)"
+  }
+]

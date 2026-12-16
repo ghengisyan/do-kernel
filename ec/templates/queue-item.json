@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-17-example",
+  "kind": "receipt",
+  "status": "draft",
+  "approval": "human",
+  "title": "Example receipt title",
+  "text": "One verified fact, one line, no link in the opening post. Keep X <= 280 characters and Threads <= 500 characters.",
+  "platforms": ["x", "threads"],
+  "link": "",
+  "source_case": "reports/cases/example",
+  "report": "reports/cases/example/report.md",
+  "substack": {
+    "title": "Example essay title",
+    "body_path": "reports/cases/example/report.md",
+    "mode": "draft"
+  },
+  "publish_at": "2026-12-17T08:30:00+08:00",
+  "created_at": "2026-12-16"
+}

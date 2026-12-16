@@ -1,0 +1,47 @@
+{
+  "topic": "Who buys the ride home? Jacky Liang, Stop Asian Hate, and the safety contract (16 December 2026)",
+  "routedMode": "f6_Now",
+  "violations": [
+    {
+      "kind": "UnmarkedBoxShift",
+      "stepIndex": 0,
+      "premiseId": "C9",
+      "conclusionId": "C7",
+      "fromBox": "1P",
+      "toBox": "1L",
+      "fromLabel": "1P (Survival Pattern)",
+      "toLabel": "1L (Immanent Law)",
+      "connective": "therefore"
+    },
+    {
+      "kind": "UnfundedLiability",
+      "positionName": "Liang family and Asian-American subway riders",
+      "upsideCapturer": "The state gains authority from the deployment; the movement gains moral capital and attention; the family receives donations but not the person.",
+      "lossAbsorber": "The Liang family, Asian-American subway riders, and the wider community.",
+      "hasFundedUnderwriter": false,
+      "reasons": [
+        "unfundedUnderwriter",
+        "capturerNotAbsorber"
+      ]
+    },
+    {
+      "kind": "UnfundedLiability",
+      "positionName": "The accused minors / due-process constraint",
+      "upsideCapturer": "The state's prosecutorial authority and the public demand for punishment.",
+      "lossAbsorber": "The accused, who face the coercive weight of the state; the record does not measure proportionality.",
+      "hasFundedUnderwriter": false,
+      "reasons": [
+        "unfundedUnderwriter",
+        "capturerNotAbsorber"
+      ]
+    }
+  ],
+  "validClaims": 20,
+  "totalClaims": 20,
+  "unfundedCount": 2,
+  "boxShiftCount": 1,
+  "strippedCount": 0,
+  "lawInflatedCount": 0,
+  "brokenReferenceCount": 0,
+  "riskScore": 8
+}

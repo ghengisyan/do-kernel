@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "case_id": "jensen",
+  "title": "The Missing Buyer of Last Resort: AI's Tail Risk and the State That Only Makes Rules",
+  "scope": "macro",
+  "domains": ["AI buildout", "export controls", "tail risk", "industrial policy"],
+  "kernels": ["holon", "promise", "contradiction", "deyi", "suite"],
+  "thesis": "The AI buildout is a new organ with an incomplete feedback loop. The state makes rules and export controls but is not the buyer of last resort for the tail-risk contradiction; no funded underwriter is named for the residual.",
+  "new_axis": "A coordination function can be created before its constituent representation and feedback loop exist; rule-making is not underwriting.",
+  "philosophy_refs": [
+    {
+      "path": "Ontology Module/Evolutionary Cybernetics/Evolutionary Cybernetics Terms.md",
+      "why": "f5 contradiction detection and f6 axis generation are the vocabulary for reading a buildout whose feedback loop is incomplete."
+    },
+    {
+      "path": "Ontology Module/AAW/32. De Yi Loop.md",
+      "why": "The state's authority is tested by whether it converts rules into performance, not by the existence of a rule."
+    },
+    {
+      "path": "Ontology Module/AAW/14. Holarchy Ethics.md",
+      "why": "The buildout is a new level; the case asks whether it can be nested without a buyer for its tail risk."
+    },
+    {
+      "path": "macro pBit.md",
+      "why": "The case is a macro coordination claim about compute, capital and state direction, not a single firm's balance sheet."
+    }
+  ],
+  "kernel_proposals": [
+    {
+      "kind": "update",
+      "target": "holon",
+      "proposal": "Add an 'incomplete organ' property: a holon may have a coordination function before it has a complete feedback loop or a represented constituency.",
+      "evidence": "Jensen/AI buildout: a new organ with an incomplete feedback loop."
+    },
+    {
+      "kind": "add",
+      "target": "promise",
+      "proposal": "Add a 'missing issuer' case: when a tail risk is named but no actor issues a redeemable promise, record no issuer rather than forcing a buyer.",
+      "evidence": "AI tail risk: a named risk without a named underwriter."
+    },
+    {
+      "kind": "add",
+      "target": "deyi",
+      "proposal": "Add a 'rule-maker is not buyer' test: does the state's authority carry a funded mechanism or only a rule?",
+      "evidence": "Export controls and safety rules without a tail-risk fund."
+    },
+    {
+      "kind": "test",
+      "target": "suite",
+      "proposal": "Test whether the contradiction kernel can distinguish an absent buyer from an unknown buyer.",
+      "evidence": "Jensen: the record names no buyer; that is not proof that none could exist."
+    }
+  ],
+  "falsifiers": [
+    "A named state or industry fund with loss-bearing terms would change the missing-buyer finding.",
+    "Evidence that the buildout's feedback loop is already complete would weaken the incomplete-organ reading.",
+    "A record of a functional buyer whose role is not captured in the sources would reopen the buyer map."
+  ],
+  "status": "alpha",
+  "links": {
+    "report": "reports/jensen-huang-ai-chip-controls.md",
+    "case": "reports/cases/jensen"
+  }
+}
