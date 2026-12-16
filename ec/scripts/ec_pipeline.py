@@ -189,10 +189,10 @@ def _candidate_by_id(config: dict[str, Any], cid: str) -> Optional[dict[str, Any
     return None
 
 
-def _prompt_for(candidate: dict[str, Any], case_dir: str) -> str:
+def _prompt_for(candidate: dict[str, Any], case_dir: str, *, lens_dir: Optional[str] = None) -> str:
     template_path = ROOT / "ec" / "templates" / "story-prompt.md"
     template = template_path.read_text(encoding="utf-8") if template_path.exists() else "# EC story prompt\n\n{candidate_title}\n{candidate_url}\n"
-    return template.format(
+    prompt = template.format(
         candidate_id=candidate.get("id", ""),
         candidate_title=candidate.get("title", ""),
         candidate_url=candidate.get("url", ""),
@@ -201,6 +201,16 @@ def _prompt_for(candidate: dict[str, Any], case_dir: str) -> str:
         case_dir=case_dir,
         date=dt.date.today().isoformat(),
     )
+    if lens_dir:
+        prompt += (
+            "\n\n## Multi-lens research already collected\n\n"
+            f"The four lenses are in `{lens_dir}`: `lens-deepseek.md` (DeepSeek native search), "
+            "`lens-google-gemini.md` (Google AI Overview), `lens-qq-wechat.md` (QQ/元宝 + WeChat public accounts), "
+            "`lens-grok-x.md` (Grok/X search). Read all four before choosing the angle. "
+            "The strongest EC format is the **lens clash**: what each internet sees, assumes, and cannot see. "
+            "Do not average the lenses; use the disagreement as evidence. Label alleged vs verified vs Unknown.\n"
+        )
+    return prompt
 
 
 def cmd_research(args: argparse.Namespace, config: dict[str, Any]) -> int:
@@ -227,7 +237,18 @@ def cmd_research(args: argparse.Namespace, config: dict[str, Any]) -> int:
     case_dir = repo_path(config, "cases") / "_inbox" / slug
     case_dir.mkdir(parents=True, exist_ok=True)
     write_json(case_dir / "candidate.json", candidate)
-    prompt = _prompt_for(candidate, str(case_dir.relative_to(ROOT)))
+    lens_dir = getattr(args, "lenses_dir", None)
+    if getattr(args, "collect_lenses", False):
+        import ec_lenses
+        lens_result = ec_lenses.collect_all(
+            candidate.get("title", ""), slug,
+            qq_query=getattr(args, "qq_query", None),
+            google_query=getattr(args, "google_query", None),
+            grok_query=getattr(args, "grok_query", None),
+        )
+        lens_dir = lens_result.get("outdir")
+        print(json.dumps({"lenses": lens_result}, ensure_ascii=False, indent=2), file=sys.stderr)
+    prompt = _prompt_for(candidate, str(case_dir.relative_to(ROOT)), lens_dir=lens_dir)
     (case_dir / "research-prompt.md").write_text(prompt, encoding="utf-8")
     result = {"case_dir": str(case_dir), "prompt": str(case_dir / "research-prompt.md"), "candidate": candidate}
     if args.agent == "dsh":
@@ -235,8 +256,8 @@ def cmd_research(args: argparse.Namespace, config: dict[str, Any]) -> int:
         if not dsh:
             print("dsh CLI not found; prompt written but not run.", file=sys.stderr)
             return 1
-        print(f"Running DSH headless for {candidate.get('id')} (this is a real model turn; alpha, untested)...", file=sys.stderr)
-        proc = subprocess.run([dsh, "--profile", "headless", prompt], cwd=str(ROOT))
+        print(f"Running DSH headless for {candidate.get('id')} (this is a real model turn; alpha)...", file=sys.stderr)
+        proc = subprocess.run([dsh, "--profile", "headless", "-"], input=prompt, cwd=str(ROOT))
         result["headless_exit"] = proc.returncode
     print(json.dumps(result, ensure_ascii=False, indent=2))
     return 0
@@ -378,9 +399,17 @@ def cmd_publish(args: argparse.Namespace, config: dict[str, Any]) -> int:
         try:
             for p in platforms:
                 if p == "x":
-                    if not text:
-                        raise ValueError("receipt has no text")
-                    r = cua_publish.publish_x(text, config=config, window=window or {}, live=args.live)
+                    thread = item.get("thread") if isinstance(item.get("thread"), list) else []
+                    if level.get("x_threads") and thread:
+                        posts = [str(x) for x in thread]
+                        link = item.get("link")
+                        if link and level.get("link_in_reply") and not any(link in p for p in posts):
+                            posts.append(f"Full essay: {link}")
+                        r = cua_publish.publish_x_thread(posts, config=config, window=window or {}, live=args.live)
+                    else:
+                        if not text:
+                            raise ValueError("receipt has no text")
+                        r = cua_publish.publish_x(text, config=config, window=window or {}, live=args.live)
                 elif p == "threads":
                     if not text:
                         raise ValueError("receipt has no text")
@@ -412,9 +441,20 @@ def cmd_publish(args: argparse.Namespace, config: dict[str, Any]) -> int:
                 item["status"] = "drafted" if item.get("kind") == "anchor" else "published"
                 item["published_at"] = now_iso()
                 item["published"] = item_result["actions"]
+            elif args.live and item_result["actions"]:
+                any_ok = any(a.get("ok") for a in item_result["actions"])
+                item["status"] = "partial" if any_ok else "failed"
+                item["published_at"] = now_iso()
+                item["published"] = item_result["actions"]
+                item["error"] = item_result.get("error") or "one or more platform actions failed"
         except Exception as exc:
             item_result["ok"] = False
             item_result["error"] = str(exc)
+            if args.live and item_result["actions"]:
+                item["status"] = "partial"
+                item["published_at"] = now_iso()
+                item["published"] = item_result["actions"]
+                item["error"] = str(exc)
         results.append(item_result)
 
     if args.live:
@@ -535,6 +575,73 @@ def cmd_scope_plus(args: argparse.Namespace, config: dict[str, Any]) -> int:
     return cmd_scope(args, config)
 
 
+def cmd_lenses(args: argparse.Namespace, config: dict[str, Any]) -> int:
+    import ec_lenses
+    result = ec_lenses.collect_all(
+        args.topic, args.slug or "",
+        Path(args.outdir).resolve() if args.outdir else None,
+        qq_query=args.qq_query,
+        google_query=args.google_query,
+        grok_query=args.grok_query,
+        deepseek=not args.no_deepseek,
+    )
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+    return 0 if all(r.get("ok") for r in result.get("results", [])) else 1
+
+
+def cmd_attention(args: argparse.Namespace, config: dict[str, Any]) -> int:
+    import ec_attention
+    argv = ["--lens-dir", args.lens_dir, "--topic", args.topic, "--slug", args.slug or "", "--timeout", str(args.timeout)]
+    if args.out:
+        argv += ["--out", args.out]
+    return ec_attention.main(argv)
+
+
+def cmd_auto(args: argparse.Namespace, config: dict[str, Any]) -> int:
+    """One automated editorial pass: four lenses -> attention brief -> queue item.
+
+    This is the "research + attention" half. Kernel payload/report/critic remains the
+    DSH `ec-research` gate; posting remains `publish --live --approve`.
+    """
+    import ec_attention
+    import ec_lenses
+    import ec_queue_from_attention
+
+    slug = args.slug or slugify(args.topic)
+    outdir = Path(args.outdir).resolve() if args.outdir else None
+    lens_result = ec_lenses.collect_all(
+        args.topic, slug, outdir,
+        qq_query=args.qq_query,
+        google_query=args.google_query,
+        grok_query=args.grok_query,
+        deepseek=not args.no_deepseek,
+    )
+    lens_dir = Path(lens_result["outdir"])
+    print(json.dumps({"lenses": lens_result}, ensure_ascii=False, indent=2), file=sys.stderr)
+    att_rc = ec_attention.main([
+        "--lens-dir", str(lens_dir), "--topic", args.topic,
+        "--slug", slug, "--timeout", str(args.timeout),
+    ])
+    if att_rc != 0:
+        print("Attention brief failed; queue item not created.", file=sys.stderr)
+        return att_rc
+    brief = lens_dir / "attention-brief.md"
+    item_id = args.id or f"{slug}-{dt.date.today().isoformat()}-four-internets"
+    q_argv = ["--brief", str(brief), "--slug", slug, "--id", item_id]
+    if args.title:
+        q_argv += ["--title", args.title]
+    if not args.no_queue:
+        q_argv += ["--add"]
+    q_rc = ec_queue_from_attention.main(q_argv)
+    print(json.dumps({
+        "topic": args.topic, "slug": slug, "lens_dir": str(lens_dir),
+        "attention_brief": str(brief), "queue_item": str(lens_dir / "queue-item.json"),
+        "added_to_queue": not args.no_queue, "item_id": item_id,
+        "next": "Review the brief and lines; run `publish --item <id> --live --approve`; run the DSH ec-research loop for the DO Kernel case before calling it an anchor.",
+    }, ensure_ascii=False, indent=2))
+    return q_rc
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="EC Commentary pipeline (alpha)")
     parser.add_argument("--config", default=str(DEFAULT_CONFIG))
@@ -551,8 +658,45 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--url", help="manual URL")
     p.add_argument("--title", help="manual title")
     p.add_argument("--slug", help="override case slug")
-    p.add_argument("--agent", choices=["none", "dsh"], default="none", help="optionally run DSH headless (alpha, untested)")
+    p.add_argument("--lenses-dir", help="path to an existing ec_lenses run to include in the research prompt")
+    p.add_argument("--collect-lenses", action="store_true", help="run the four lens collectors before writing the prompt")
+    p.add_argument("--qq-query", help="Chinese query for the QQ/WeChat lens")
+    p.add_argument("--google-query", help="Google query override")
+    p.add_argument("--grok-query", help="Grok query override")
+    p.add_argument("--agent", choices=["none", "dsh"], default="none", help="optionally run DSH headless (alpha)")
     p.set_defaults(func=cmd_research)
+
+    p = sub.add_parser("lenses", help="collect the four research lenses: DeepSeek, Google/Gemini, QQ/WeChat, Grok/X")
+    p.add_argument("--topic", required=True)
+    p.add_argument("--slug", default="")
+    p.add_argument("--qq-query")
+    p.add_argument("--google-query")
+    p.add_argument("--grok-query")
+    p.add_argument("--outdir")
+    p.add_argument("--no-deepseek", action="store_true")
+    p.set_defaults(func=cmd_lenses)
+
+    p = sub.add_parser("attention", help="turn a four-lens run into a factual attention brief")
+    p.add_argument("--lens-dir", required=True)
+    p.add_argument("--topic", required=True)
+    p.add_argument("--slug", default="")
+    p.add_argument("--out")
+    p.add_argument("--timeout", type=int, default=300)
+    p.set_defaults(func=cmd_attention)
+
+    p = sub.add_parser("auto", help="one automated pass: four lenses -> attention brief -> queue item")
+    p.add_argument("--topic", required=True)
+    p.add_argument("--slug", default="")
+    p.add_argument("--id", help="queue item id (default: <slug>-<date>-four-internets)")
+    p.add_argument("--title", help="queue item title override")
+    p.add_argument("--qq-query")
+    p.add_argument("--google-query")
+    p.add_argument("--grok-query")
+    p.add_argument("--outdir")
+    p.add_argument("--no-deepseek", action="store_true")
+    p.add_argument("--no-queue", action="store_true", help="write the queue item JSON but do not add it")
+    p.add_argument("--timeout", type=int, default=300, help="attention headless timeout (seconds)")
+    p.set_defaults(func=cmd_auto)
 
     p = sub.add_parser("audit", help="run verify/coord/suite/check-report on a case folder")
     p.add_argument("--case", required=True)
@@ -570,8 +714,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--window-id", type=int)
     p.set_defaults(func=cmd_publish)
 
-    p = sub.add_parser("amplify", help="change the low-broadcast level")
-    p.add_argument("--level", required=True, choices=["quiet", "low", "medium", "high"])
+    p = sub.add_parser("amplify", help="change the broadcast level")
+    p.add_argument("--level", required=True, choices=["quiet", "low", "medium", "growth", "high"])
     p.set_defaults(func=cmd_amplify)
 
     p = sub.add_parser("queue", help="list/add/approve queue items")

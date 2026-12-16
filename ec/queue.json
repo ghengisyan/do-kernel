@@ -49,6 +49,70 @@
       "report": "reports/jacky-liang-ride-home.md",
       "link": "",
       "created_at": "2026-12-16"
+    },
+    {
+      "id": "nvidia-lutnick-2026-12-16",
+      "kind": "receipt",
+      "status": "published",
+      "approval": "human",
+      "title": "Four Internets, One Witness, No Public Case List",
+      "platforms": [
+        "x",
+        "threads"
+      ],
+      "text": "The odd thing about the Nvidia hearing is that everyone agrees Commerce is the gate. The fight is whether the gate was closed. CBS’s current and former Commerce officials say Nvidia-smuggling cases died inside the department. Lutnick says his enforcement numbers prove otherwise. The Chinese lens says China didn’t buy the H200s anyway. On Dec. 17 the Senate hears one witness: Lutnick. A gate with one keeper is a hard thing to audit.",
+      "thread": [
+        "On Dec. 17, the Senate Banking Committee hears one witness on U.S. export controls: Commerce Secretary Howard Lutnick. The fight is Nvidia chips, China, and whether enforcement died inside the building. Four internets, one hearing.",
+        "9 a.m., Hart 216. Lutnick is the sole witness. CBS reports current and former Commerce officials allege he and deputies impeded or stalled dozens of BIS probes into Nvidia chip smuggling; “cases died inside Commerce.” He denies it. Reuters reports three charged Dec. 8.",
+        "Warren’s Dec. 14 letter says Commerce still had not provided complete records on licenses issued since Jan. 1, 2025 for advanced AI chip exports to China. She invokes 50 U.S.C. § 4820(h)(2). She says the committee heard from Jensen Huang the week before.",
+        "House Democrats Neal and Wyden opened a probe Nov. 12 into an alleged arrangement: Taiwan-made Nvidia chips enter the U.S., pay a 25% Section 232 tariff, then get China export licenses. They cite reports Commerce suspended a smuggling probe after Nvidia outreach. Unverified.",
+        "The lens clash: Chinese search says Beijing bought no H200s because it is prioritizing domestic chips, and that Huang’s exit and White House infighting are the real story. X says the real story is dozens of stalled smuggling probes and a delayed Megaspeed blacklisting.",
+        "Lutnick’s X defense: 2025 brought roughly 20x more export-control penalties than 2024, 162 indictments (up from 112), 40% more end-use checks, and 50% more enforcement staff. He says Megaspeed went to DOJ. These are his numbers; no independent audit is in the record.",
+        "Unknown: whether “stalled” means dropped, delayed, or referred; which cases are meant; and whether Huang is “former” or current Nvidia CEO. Two official releases disagree. There is no public list of those cases, no sworn testimony yet, and no complete license record.",
+        "One hearing, one witness, dozens of allegedly stalled cases, and a 25% tariff alleged only in a partisan letter. Next receipt: the Dec. 17 transcript, then the records request that should follow. The ledger keeps score."
+      ],
+      "link": "",
+      "source": "D:\\2027Vault\\DO Kernel\\ec\\var\\lenses\\2026-12-16-nvidia-lutnick\\attention-brief.md",
+      "notes": "Pilot FOUR INTERNETS piece posted live. X thread (8 posts) and Threads native post live; Substack draft 229591946 created (manual fill; needs link formatting and human publish). No live Substack URL; do not add link until published.",
+      "unknown": [
+        "**Alleged:** Current and former Commerce officials told [CBS News](https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/) that Lutnick and deputies “impeded or stalled dozens” of BIS probes into Nvidia-chip smuggling and that “cases died inside Commerce.” Missing: a public list of the cases, a BIS docket, or sworn testimony identifying the cases and dispositions. Lutnick denies it.",
+        "**Alleged (partisan):** Neal and Wyden [say](https://democrats-waysandmeans.house.gov/media-center/press-releases/neal-wyden-begin-investigate-trump-administrations-scheme-take-cut) Commerce ran an arrangement in which Taiwan-made Nvidia chips would enter the U.S., incur a 25% Section 232 tariff, and then be licensed for export to China, and that Commerce suspended a smuggling probe after Nvidia outreach. Missing: the license records, suspension memo, or case file. Not independently verified here.",
+        "**Unknown:** Whether Huang resigned or is current Nvidia CEO. House Ways and Means (Nov. 12) calls him “former Nvidia CEO” and says he resigned; [Warren (Dec. 14)](https://www.banking.senate.gov/newsroom/minority/ahead-of-lutnick-testimony-warren-seeks-complete-information-from-commerce-about-licenses-authorizing-the-export-of-advanced-ai-chips-to-china/) calls him “NVIDIA CEO.” Missing: verified company or personal confirmation; WeChat/X claims about his exit and Lutnick’s removal are not a record."
+      ],
+      "anchor": "**Verified document:** Senate Banking Committee hearing notice, “Oversight of U.S. Export Controls” — Dec. 17, 2026, 9:00 a.m., Hart 216; sole witness Commerce Secretary Howard Lutnick. [banking.senate.gov](https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/)",
+      "substack": {
+        "title": "Four Internets, One Witness, No Public Case List",
+        "deck": "Lutnick testifies alone on Dec. 17. CBS’s anonymous sources say Nvidia-smuggling probes died inside Commerce. Chinese and X lenses see different scandals. The missing record is the story.",
+        "mode": "draft",
+        "body_path": "ec/var/lenses/2026-12-16-nvidia-lutnick/essay-draft.md",
+        "draft_id": "229591946",
+        "draft_url": "https://ghengisyan.substack.com/publish/post/229591946",
+        "status": "draft"
+      },
+      "created_at": "2026-12-16T21:28:44+08:00",
+      "published_at": "2026-12-16T21:31:24+08:00",
+      "published": [
+        {
+          "platform": "x",
+          "thread": true,
+          "ok": true,
+          "posts": 8,
+          "note": "posted live; verified on @Ghengisyan profile"
+        },
+        {
+          "platform": "threads",
+          "ok": true,
+          "note": "posted live"
+        },
+        {
+          "platform": "substack",
+          "ok": true,
+          "mode": "draft",
+          "draft_id": "229591946",
+          "draft_url": "https://ghengisyan.substack.com/publish/post/229591946",
+          "note": "draft created/filled manually after adapter title selector failure; Markdown links need manual formatting; not published/emailed"
+        }
+      ]
     }
   ]
 }

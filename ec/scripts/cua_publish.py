@@ -153,6 +153,49 @@ return {{ok: tree.includes({json.dumps(text[:40])}) || /Your post was sent|sent/
 """
 
 
+def _js_x_thread(texts: list[str], tab_needle: str) -> str:
+    return f"""
+const app = await cua.getApp({{pid: WINDOW.pid, windowId: WINDOW.window_id}});
+const tabs = await app.query({{role: "TabItem"}});
+const needle = {json.dumps(tab_needle)};
+let tab = tabs.find(t => (t.label || "").includes(needle)) || tabs.find(t => (t.label || "").includes("X"));
+if (!tab) throw new Error("X tab not found: " + tabs.map(t => t.label).join(" | "));
+await app.click(tab.element_token);
+await cua.sleep(700);
+const postLinks = await app.query({{role: "Hyperlink", name: "Post"}});
+if (!postLinks.length) throw new Error("X Post link not found");
+await app.click(postLinks[0].element_token);
+await cua.sleep(900);
+const texts = {json.dumps(texts)};
+let edits = await app.query({{role: "Edit", name: "Post text"}});
+if (!edits.length) throw new Error("X Post text editor not found");
+await app.setValue(edits[0].element_token, texts[0]);
+await cua.sleep(350);
+for (let i = 1; i < texts.length; i++) {{
+  const addButtons = await app.query({{role: "Button", name: "Add post"}});
+  if (!addButtons.length) throw new Error("X Add post button not found at post " + (i + 1));
+  await app.click(addButtons[0].element_token);
+  await cua.sleep(800);
+  edits = await app.query({{role: "Edit", name: "Post text"}});
+  if (!edits.length) throw new Error("X thread editor not found at post " + (i + 1));
+  await app.setValue(edits[edits.length - 1].element_token, texts[i]);
+  await cua.sleep(350);
+}}
+let buttons = await app.query({{role: "Button", name: "Post all"}});
+if (!buttons.length) {{
+  buttons = await app.query({{role: "Button", name: "Post"}});
+}}
+if (!buttons.length) throw new Error("X Post button not found");
+const button = buttons.find(b => b.enabled !== false) || buttons[0];
+await app.click(button.element_token);
+await cua.sleep(4000);
+const state = await app.getState({{include_screenshot: false, max_elements: 3000, timeout_ms: 5000}});
+const tree = state.tree_markdown || "";
+const posted = /Your posts? (?:was|were) sent/i.test(tree) || (tree.includes(texts[0].slice(0, 35)) && !tree.includes("Post all"));
+return {{ok: posted, posts: texts.length, title: state.window_title || "", tree_tail: tree.slice(-800)}};
+"""
+
+
 def _js_threads_post(text: str, tab_needle: str) -> str:
     return f"""
 const app = await cua.getApp({{pid: WINDOW.pid, windowId: WINDOW.window_id}});
@@ -207,14 +250,23 @@ const articles = await app.query({{role: "MenuItem", name: "Article"}});
 if (!articles.length) throw new Error("Substack Article menu item not found");
 await app.click(articles[0].element_token);
 await cua.sleep(2200);
-const titles = await app.query({{role: "Edit", name: "title"}});
+let titles = await app.query({{role: "Edit", name: "title"}});
+if (!titles.length) titles = await app.query({{role: "Edit", name: "Add a title..."}});
+if (!titles.length) {{
+  const allEdits = await app.query({{role: "Edit"}});
+  titles = allEdits.filter(e => /title/i.test((e.label || "") + " " + (e.name || "")));
+}}
 if (!titles.length) throw new Error("Substack title field not found");
 let titleSet = false;
 for (const t of [...titles].reverse()) {{
   try {{ await app.setValue(t.element_token, {json.dumps(title)}); titleSet = true; break; }} catch (e) {{}}
 }}
 if (!titleSet) throw new Error("could not set Substack title (no writable title field)");
-const bodies = await app.query({{role: "Edit", name: "Start writing..."}});
+let bodies = await app.query({{role: "Edit", name: "Start writing..."}});
+if (!bodies.length) {{
+  const allEdits = await app.query({{role: "Edit"}});
+  bodies = allEdits.filter(e => /start writing|body/i.test((e.label || "") + " " + (e.name || "")));
+}}
 if (!bodies.length) throw new Error("Substack body field not found");
 let bodySet = false;
 for (const b of [...bodies].reverse()) {{
@@ -234,11 +286,25 @@ def _bind_js(js: str, window: dict[str, Any]) -> str:
 
 def publish_x(text: str, *, config: dict[str, Any], window: dict[str, Any], live: bool = False) -> dict[str, Any]:
     if len(text) > 280:
-        raise ValueError(f"X text is {len(text)} chars; keep native receipt <= 280 or use a thread (not implemented).")
+        raise ValueError(f"X text is {len(text)} chars; keep native receipt <= 280 or use publish_x_thread.")
     if not live:
         return {"platform": "x", "ok": True, "dry_run": True, "chars": len(text), "text": text}
     js = _bind_js(_js_x_post(text, config["platforms"]["x"].get("tab_needle", "X")), window)
     return {"platform": "x", "ok": True, "dry_run": False, **cua_script(js)}
+
+
+def publish_x_thread(texts: list[str], *, config: dict[str, Any], window: dict[str, Any], live: bool = False) -> dict[str, Any]:
+    if not texts:
+        raise ValueError("thread has no posts")
+    if len(texts) > 12:
+        raise ValueError("X thread is longer than 12 posts")
+    for i, text in enumerate(texts, start=1):
+        if len(text) > 280:
+            raise ValueError(f"X thread post {i} is {len(text)} chars; keep each <= 280")
+    if not live:
+        return {"platform": "x", "thread": True, "ok": True, "dry_run": True, "posts": len(texts), "chars": [len(t) for t in texts], "texts": texts}
+    js = _bind_js(_js_x_thread(texts, config["platforms"]["x"].get("tab_needle", "X")), window)
+    return {"platform": "x", "thread": True, "ok": True, "dry_run": False, **cua_script(js)}
 
 
 def publish_threads(text: str, *, config: dict[str, Any], window: dict[str, Any], live: bool = False) -> dict[str, Any]:

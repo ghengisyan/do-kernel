@@ -3,7 +3,7 @@
   "project": "EC Commentary / The Ripe Moment",
   "status": "alpha",
   "broadcast": {
-    "level": "low",
+    "level": "growth",
     "levels": {
       "quiet": {
         "x": false,
@@ -29,6 +29,15 @@
         "link_in_reply": true,
         "note": "native receipts plus one link reply; weekly Substack draft; no engagement automation"
       },
+      "growth": {
+        "x": true,
+        "threads": true,
+        "substack": "draft",
+        "link_in_opening": false,
+        "link_in_reply": true,
+        "x_threads": true,
+        "note": "fame mode: native receipts + X threads (link as final post), up to 2 receipts/day, weekly Substack draft, no engagement automation"
+      },
       "high": {
         "x": true,
         "threads": true,
@@ -38,7 +47,7 @@
         "note": "manual amplification only; still no engagement automation"
       }
     },
-    "max_native_posts_per_day": 1,
+    "max_native_posts_per_day": 3,
     "email": "weekly",
     "engagement_automation": false,
     "reply_automation": false,

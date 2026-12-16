@@ -199,11 +199,12 @@ index is the bridge from cases back to the philosophy corpus: it makes the kerne
 of each case reviewable on their own and lets later cases build on earlier ones.
 
 The `ec/` directory is the **alpha, agent-in-the-loop** research-to-publication pipeline:
-low-broadcast distribution (native X/Threads receipts, weekly Substack essay, no engagement
-automation), a queue and watchlist, a CUA publishing adapter, and a GitHub sync mechanism.
-See [ec/README.md](ec/README.md). Distribution mechanics are tested; research, criticism and
-the final publish decision remain human-supervised until the alpha gates are met. The
-repository status is **alpha**; see [STATUS.md](STATUS.md).
+four-lens research (DeepSeek native search, Google AI Overview, QQ/元宝 + WeChat, Grok/X), a
+factual attention brief, a queue/watchlist, a CUA publishing adapter (native X/Threads,
+X threads, Substack draft), growth/low-broadcast dials, and a GitHub sync mechanism. See
+[ec/README.md](ec/README.md) and [ec/GROWTH.md](ec/GROWTH.md). Research, kernel briefs,
+criticism and the final publish decision remain human/DSH-agent supervised until the alpha
+gates are met; the repository status is **alpha**; see [STATUS.md](STATUS.md).
 
 ## Requirements
 

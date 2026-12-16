@@ -1,46 +1,82 @@
 # EC Commentary — research-to-publication pipeline (alpha)
 
-This directory is the **alpha, agent-in-the-loop** distribution layer for EC Commentary. It
-connects the DO Kernel's case dossiers to the flagship publishing surfaces without turning
-the account into an engagement machine. Distribution mechanics are tested; research,
-criticism and the final publish decision remain human-supervised until the gates below are
-met. See [../STATUS.md](../STATUS.md).
+This directory is the **alpha, agent-in-the-loop** research-to-publication layer for EC
+Commentary. It connects four research lenses (DeepSeek native search, Google AI Overview,
+QQ/元宝 + WeChat, Grok/X) and the DO Kernel's case dossiers to the flagship publishing
+surfaces. Distribution mechanics are tested; research, criticism and the final publish
+decision remain human-supervised until the gates below are met. See
+[../STATUS.md](../STATUS.md).
 
 ## What is automated (and what is not)
 
 | Step | Status | Where |
 |---|---|---|
 | Source watch (RSS/Atom → candidate queue) | automated | `ec/scripts/ec_pipeline.py watch` |
+| Four-lens research (DeepSeek, Google/Gemini, QQ/WeChat, Grok/X) | automated and tested | `ec_pipeline.py lenses` / `ec_lenses.py` |
+| Attention brief (hooks, X thread, Threads, Substack title/deck, Unknowns) | automated and tested | `ec_pipeline.py attention` / `ec_attention.py` |
+| One-pass research + attention + queue item | automated | `ec_pipeline.py auto` |
 | Case intake + research prompt | automated | `ec_pipeline.py research` |
-| Source packet, payload, report, critic | **agent-in-the-loop** | `ec/templates/story-prompt.md` + DSH skill `ec-research` |
+| Source packet, payload, report, critic | **agent-in-the-loop** | `ec/templates/story-prompt.md` + DSH skill `ec-research` (can consume the four lenses) |
 | Structural audits | automated | `ec_pipeline.py audit` (verify/coord/suite/check-report) |
 | Story scope + philosophy index | automated | `ec_pipeline.py scope` / `python -m do_kernel story-scope` |
 | Native X / Threads receipt posting | automated and tested | `ec/scripts/cua_publish.py` |
-| Substack article **draft** | automated and tested | `ec/scripts/cua_publish.py` (plain title/body; **formatting/publish not automated**) |
+| X thread posting | automated and tested | `cua_publish.publish_x_thread`; uses **Post all**; up to 12 posts |
+| Substack article **draft** | automated, **alpha** | `cua_publish.py`; title/body setters; **formatting/publish/email manual** |
 | Substack publishing / email | **manual** | publish from the Substack editor after review |
 | GitHub commit/push | automated with `--push` | `ec/scripts/github_sync.py` |
 | Engagement, replies, DMs, follows | **not automated** | deliberately out of scope |
 
-## Low-broadcast policy
+## Broadcast levels
 
-The default is `broadcast.level = "low"`:
+The default is now `broadcast.level = "growth"` — the user's instruction changed from
+low-broadcast to **"don't shy away; the goal is for the avatar to be famous in a few
+months."** Low-broadcast remains available as a dial.
 
-- **Daily receipt:** one native post each on X and Threads. **No link in the opening post.**
-  The link lives in the bio (Substack) or, when amplification is raised, in a reply.
-- **Weekly anchor:** the long essay is placed on Substack as a **draft** for a human to
-  format and publish; the weekly email is the only email.
-- **No engagement automation:** no auto-replies, auto-follows, auto-likes, DMs, quote-post
-  bombing, or hashtag spam. One post per platform per day.
-- **No link tax:** on X/Threads the native receipt carries the idea; the Substack link is in
-  the bio. A link in the opening post suppresses reach on both platforms; the pipeline does
-  not add one unless the level says so.
-- **Amplification is a dial, not a rewrite:** `ec_pipeline.py amplify --level medium|high`
-  changes link placement/thread options. `medium` adds link-in-reply; `high` is reserved
-  for manual amplification. **Substack publish is still manual in all levels.**
+| Level | What it does |
+|---|---|
+| `quiet` | drafts only; no public posts |
+| `low` | native X + Threads receipts; no link in opening; weekly Substack draft; no engagement |
+| `medium` | low + link-in-reply |
+| **`growth` (default)** | native receipts; **X threads** where an item has `thread`; link as the final thread post when `link` is set; up to 2 receipts/day; weekly Substack draft |
+| `high` | manual amplification; Substack mode publish is **not implemented** (kept manual) |
 
-The user's instruction: publish on Substack and only link on X "will draw close to no
-audience"; therefore the low level includes **native receipts on X and Threads**, not just
-links. It stays mechanically low-broadcast by avoiding replies, engagement and volume.
+`growth` is mechanically louder, not an engagement bot: **no auto-replies, auto-follows,
+auto-likes, DMs, quote-post bombing, or hashtag spam.** The public formats are native; the
+link is not in the opening post. This is the compromise that answers the audience problem
+without turning the account into spam.
+
+```powershell
+python ec\scripts\ec_pipeline.py amplify --level growth   # current default
+python ec\scripts\ec_pipeline.py amplify --level low      # dial back down
+```
+
+The growth strategy (formats, cadence, 90-day plan, metrics, red lines) is in
+[GROWTH.md](GROWTH.md).
+
+## Four lens lanes
+
+The point of the four lenses is not consensus; it is to see what each internet assumes,
+what it can see, and where the accounts collide. Keep the Markdown lens files separate and
+use the **lens clash** as the story. The collector implements the lane each source actually
+needs:
+
+| Lens | Source | Lane / method | Output |
+|---|---|---|---|
+| DeepSeek | DeepSeek native `web_search` + `web_fetch` | DSH headless, bounded (≤4 searches, stdin prompt) | `lens-deepseek.md` |
+| Google | Google **AI Overview** (Gemini synthesis) | Firefox **outside** the GFW; dedicated window; screenshot → DSH vision transcription | `lens-google-gemini.md` |
+| QQ | `https://so.qq.com/` (元宝) + **公众号** WeChat public accounts | Edge **inside** the GFW; UIA tree extraction | `lens-qq-wechat.md` |
+| Grok | `https://x.com/i/grok` X search synthesis | Firefox **outside** the GFW; UIA extraction of the answer | `lens-grok-x.md` |
+
+**Lane rule (learned live):** Edge is inside the GFW; Google times out there. Firefox is
+inside the outside lane; Google, X and Grok work there. QQ works in Edge (and as a fallback
+in Firefox). Never use the Edge lane for Google/Gemini. Never treat any lens as a poll or a
+primary source; attribute claims and label Unknown. Google's AI Overview in particular
+states "reportedly" claims as fact.
+
+**Substack and Firefox:** Substack is a Firefox tab. The adapter currently expects the
+Substack tab to be a dashboard or editor; after a draft it is an editor, and the next
+automated draft should start by navigating to the dashboard. The pilot draft was filled
+manually after a selector failure; this is documented in the alpha notes.
 
 ## Quick start
 
@@ -53,39 +89,61 @@ python ec\scripts\ec_pipeline.py status
 # 2. Fetch candidate stories from the watchlist (network; no posting)
 python ec\scripts\ec_pipeline.py watch
 
-# 3. Turn a candidate into an inbox case + research prompt
-python ec\scripts\ec_pipeline.py research --candidate cand-xxxxxxxxxxxx
+# 3. Collect the four lenses for a topic (DeepSeek, Google, QQ/WeChat, Grok/X)
+python ec\scripts\ec_pipeline.py lenses --topic "Nvidia China chip scandal and Lutnick" `
+  --slug nvidia-lutnick --qq-query "英伟达 中国 芯片 卢特尼克" `
+  --google-query "Nvidia China chip scandal Lutnick"
 
-# 4. In a DSH session, run the EC research loop on the prompt (see ec-research skill)
+# 3b. Or one automated editorial pass (lenses -> attention brief -> queue item):
+python ec\scripts\ec_pipeline.py auto --topic "Nvidia China chip scandal and Lutnick" `
+  --slug nvidia-lutnick --qq-query "英伟达 中国 芯片 卢特尼克" `
+  --google-query "Nvidia China chip scandal Lutnick"
+
+# 4. Turn the lens run into a factual attention brief (hooks, X thread, Threads, Substack title)
+python ec\scripts\ec_pipeline.py attention --topic "Nvidia China chip scandal and Lutnick" `
+  --lens-dir ec\var\lenses\2026-12-16-nvidia-lutnick
+
+# 5. Optional: create the queue item from the brief (review before publishing)
+python ec\scripts\ec_queue_from_attention.py `
+  --brief ec\var\lenses\2026-12-16-nvidia-lutnick\attention-brief.md `
+  --slug nvidia-lutnick --id nvidia-lutnick-2026-12-16 --add
+
+# 6. Turn a candidate into an inbox case + research prompt (optionally pre-collect lenses)
+python ec\scripts\ec_pipeline.py research --candidate cand-xxxxxxxxxxxx --collect-lenses
+
+# 7. In a DSH session, run the EC research loop on the prompt (see ec-research skill)
 #    Outputs: reports/cases/<slug>/{research-notes,sources,payload_full,brief,report,critic-review,story-scope}.json/md
 
-# 5. Audit and scope
+# 8. Audit and scope
 python ec\scripts\ec_pipeline.py audit --case reports\cases\<slug>
 python ec\scripts\ec_pipeline.py scope
 
-# 6. Stage a receipt/anchor in ec\queue.json (copy ec\templates\queue-item.json)
+# 9. Stage a receipt/anchor in ec\queue.json (copy ec\templates\queue-item.json)
 #    Set status "draft" while reviewing; "ready" when a human has approved.
 
-# 7. Dry-run publishing (default; no browser changes)
+# 10. Dry-run publishing (default; no browser changes)
 python ec\scripts\ec_pipeline.py publish
 python ec\scripts\ec_pipeline.py publish --item <id> --live --approve
 
-# 8. Push the kernel + philosophy story-scope index
+# 11. Push the kernel + philosophy story-scope index
 python ec\scripts\ec_pipeline.py sync --push
 
-# 9. One cycle for a scheduler
+# 12. One cycle for a scheduler
 python ec\scripts\ec_pipeline.py run --live --approve --sync
 ```
 
 **Prerequisites for `--live`:** `cua-driver` installed and running; Firefox open and logged
-in to X, Threads and Substack; the Substack tab on the dashboard (not the editor); the
-machine unlocked. The adapter discovers the Firefox window, selects the configured tabs,
-uses UIA `set_value` and name-targeted clicks, and verifies state. It never deletes; test
-cleanup is manual.
+in to X, Threads and Substack; Edge open for the QQ/WeChat lane; the Substack tab on the
+dashboard (not the editor); the machine unlocked. The adapter discovers the Firefox window,
+selects the configured tabs, uses UIA `set_value` and name-targeted clicks, and verifies
+state. It never deletes; test cleanup is manual.
 
 **Substack caveat:** the alpha adapter creates an article draft with a plain title and body.
 It does **not** preserve Markdown formatting/inline links, and it does not press Publish or
 send email. Treat the draft as a staging surface; the human editor formats and publishes.
+The first pilot draft (`229591946`) was filled manually after the adapter's title selector
+missed the editor field; the adapter now falls back to `Add a title...` and body matching,
+but the Substack lane remains the least reliable part of the alpha.
 
 ## Queue item
 
@@ -98,7 +156,8 @@ See [`templates/queue-item.json`](templates/queue-item.json). Minimum fields:
   "status": "draft",
   "approval": "human",
   "title": "...",
-  "text": "native X/Threads receipt (<=280 / <=500 chars)",
+  "text": "native X/Threads receipt (<=280 / <=500 chars); used for Threads and as X fallback",
+  "thread": ["optional X thread posts, each <=280 chars; used at growth/high"],
   "platforms": ["x", "threads"],
   "source_case": "reports/cases/<slug>",
   "report": "reports/cases/<slug>/report.md",
@@ -106,7 +165,8 @@ See [`templates/queue-item.json`](templates/queue-item.json). Minimum fields:
 }
 ```
 
-- `kind: receipt` → X/Threads native post; no link in the opening post at `low`.
+- `kind: receipt` → X/Threads native post; no link in the opening post at `low`. At
+  `growth`, an item with `thread` posts the thread (link becomes the final post if `link` is set).
 - `kind: anchor` → Substack article **draft** (set `substack.title`, `substack.body_path`,
   `substack.mode: "draft"`). Add `platforms: []` unless you also want a native teaser.
 - `approval: "human"` requires `--approve` (or `approve` command) for `--live`.
@@ -122,9 +182,33 @@ skill, read the candidate's `research-prompt.md`, and produce the case files des
 (no case if no documented, two-sided contradiction), the DO Kernel audit commands, the
 independent critic gate, and the story-scope/philosophy reference requirement.
 
-`ec_pipeline.py research --agent dsh` can invoke `dsh --profile headless` with the prompt;
-this is **alpha and untested** and consumes a real model turn. The default is to write the
-prompt and let a DSH session run it.
+`ec_pipeline.py research --collect-lenses` runs the four lenses first and includes their
+directory in the prompt. `--agent dsh` invokes `dsh --profile headless` with the prompt via
+stdin; this is alpha and consumes a real model turn. The default is to write the prompt and
+let a DSH session run it.
+
+The **attention brief** is a separate, faster layer: `ec_pipeline.py attention` reads the
+four lens files and writes `attention-brief.md` (Four Internets table, strongest true
+tension, ten hooks/titles, three native X receipts, an 8-post thread, Threads post, Substack
+title/deck, Unknowns, anchor, blow-up vs dishonest, next three receipts). It is generated by
+a bounded DeepSeek headless call; it is seed material, not a publish approval.
+
+## Pilot — 16/17 Dec 2026
+
+The first real `FOUR INTERNETS` piece was produced end-to-end:
+
+- Lenses: `ec/var/lenses/2026-12-16-nvidia-lutnick/`
+- Attention brief: `attention-brief.md`; essay draft: `essay-draft.md`
+- Queue item: `nvidia-lutnick-2026-12-16` (published)
+- X: 8-post thread live on `@Ghengisyan`; Threads: native post live on `@nyaany`
+- Substack: draft `229591946` (`Four Internets, One Witness, No Public Case List`)
+- Not linked publicly: the Substack draft is not published; do not invent a URL.
+
+The run surfaced three real alpha issues, now documented: the X thread verifier initially
+reported false because the UIA tree contained hidden tabs; the Substack title selector
+missed `Add a title...`; and the publish loop did not mark partial success. The first two are
+patched; the third now marks `partial`/`failed` status and saves the queue/log. The pilot
+itself was reconciled manually in `ec/queue.json` after verifying each platform.
 
 ## Distribution skill (DSH skill `ec-publish`)
 
