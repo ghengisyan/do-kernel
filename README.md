@@ -571,6 +571,14 @@ do-kernel/
 └── README.md
 ```
 
+## Contributing
+
+Contributions are welcome through public forked pull requests; see
+[CONTRIBUTING.md](CONTRIBUTING.md) for the workflow, tests, and analysis conventions. The
+companion [Laozi Inspired Philosophy](https://github.com/ghengisyan/laozi-inspired-philosophy)
+corpus is maintained read-only; this repository is the contribution point for code,
+tooling, case audits, and reports.
+
 ## License
 
 MIT © 2026 Yan Yan. See [LICENSE](LICENSE).
