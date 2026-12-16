@@ -1,0 +1,117 @@
+{
+  "topic": "Regional Grid Buildout: Household Cost-Shift Audit (Dec 2026)",
+  "asOf": "2026-12-16",
+  "holonIds": [
+    "H0",
+    "H1",
+    "H2",
+    "H3"
+  ],
+  "deyi": [
+    {
+      "holonId": "H2",
+      "tests": [
+        {
+          "kind": "FunctionalSubstitution",
+          "outcome": "Unknown",
+          "basis": "No removal counterfactual is available in the packet.",
+          "counterfactual": "",
+          "indicators": [
+            "household_bill_usd",
+            "small_builder_entry"
+          ],
+          "evidenceRefs": []
+        },
+        {
+          "kind": "UpwardAccountability",
+          "outcome": "Partial",
+          "basis": "The commission depends on ratepayers but can externalise part of the bill onto them.",
+          "counterfactual": "",
+          "indicators": [
+            "liability_cap",
+            "rate_case_exposure"
+          ],
+          "evidenceRefs": [
+            "T3"
+          ]
+        },
+        {
+          "kind": "Nesting",
+          "outcome": "Partial",
+          "basis": "The buildout creates capacity but raises fixed costs for marginal households.",
+          "counterfactual": "",
+          "indicators": [
+            "small_builder_entry",
+            "household_arrears"
+          ],
+          "evidenceRefs": [
+            "T3",
+            "T4"
+          ]
+        }
+      ],
+      "failureModes": [
+        "AccountabilityDecoupling"
+      ],
+      "notes": "Performance evidence is incomplete; do not turn Unknown into a failure."
+    },
+    {
+      "holonId": "H3",
+      "tests": [
+        {
+          "kind": "FunctionalSubstitution",
+          "outcome": "Pass",
+          "basis": "Removing data-center demand would remove the escrow contributions and the operators' own compute capacity.",
+          "counterfactual": "With no operators, the commission would fund the substation from the general rate base and the compute capacity would not be built.",
+          "indicators": [
+            "escrow_bond_usd",
+            "substation_capacity_mw"
+          ],
+          "evidenceRefs": [
+            "T2"
+          ]
+        },
+        {
+          "kind": "UpwardAccountability",
+          "outcome": "Pass",
+          "basis": "Operators are exposed to the same rate case and bond forfeiture.",
+          "counterfactual": "",
+          "indicators": [
+            "bond_forfeiture",
+            "rate_case_exposure"
+          ],
+          "evidenceRefs": [
+            "T2"
+          ]
+        },
+        {
+          "kind": "Nesting",
+          "outcome": "Pass",
+          "basis": "The operators' function stays inside the state's rate-case boundary.",
+          "counterfactual": "",
+          "indicators": [
+            "state_boundary",
+            "bond_forfeiture"
+          ],
+          "evidenceRefs": [
+            "T2"
+          ]
+        },
+        {
+          "kind": "Subsidiarity",
+          "outcome": "Pass",
+          "basis": "The commission defers to municipal billing boundaries for household relief.",
+          "counterfactual": "",
+          "indicators": [
+            "municipal_billing_boundary"
+          ],
+          "evidenceRefs": [
+            "T1"
+          ]
+        }
+      ],
+      "failureModes": [],
+      "notes": "All tests rest on the docket and the bond filings."
+    }
+  ]
+}

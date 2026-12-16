@@ -1,0 +1,80 @@
+{
+  "kernel": "contradiction",
+  "name": "Contradiction / buyer-of-last-resort kernel",
+  "version": "0.1",
+  "status": "pilot",
+  "question": "Are contradictions grounded in claims and levels, and is the buyer of last resort named and performance-supported?",
+  "inputFields": [
+    "topic",
+    "asOf",
+    "claimIds",
+    "holonIds",
+    "contradictions"
+  ],
+  "dependsOn": [
+    "holon"
+  ],
+  "normativePremises": [
+    "A contradiction needs a buyer of last resort, and the buyer's authority is tested by what it actually did and by how its own errors are corrected."
+  ],
+  "knownGaps": [
+    {
+      "id": "BOLR-01",
+      "type": "empirical",
+      "gap": "Closure and self-audit evidence is usually missing; the kernel can structure a claim but cannot verify the buyer's performance.",
+      "whatWouldFill": "Decision records, implementation data, an independent audit, and the buyer's own error-correction record.",
+      "blocks": [
+        "buyer-performance verdict",
+        "self-audit finding"
+      ]
+    },
+    {
+      "id": "BOLR-02",
+      "type": "conceptual",
+      "gap": "Whether the stated contradiction is genuine, and whether both claims are legitimate, is an interpretive judgment.",
+      "whatWouldFill": "Independent reconstruction of the competing claims and an explicit test of their legitimacy and mutual incompatibility.",
+      "blocks": [
+        "contradiction validity",
+        "level attribution"
+      ]
+    },
+    {
+      "id": "BOLR-03",
+      "type": "normative",
+      "gap": "Effective closure is not the same as justified closure; a buyer can close a contradiction coercively.",
+      "whatWouldFill": "A normative theory of justified resolution: rights constraints, voice, and limits on what may be imposed.",
+      "blocks": [
+        "legitimacy of closure",
+        "rights comparison"
+      ]
+    },
+    {
+      "id": "BOLR-04",
+      "type": "institutional",
+      "gap": "Decision records, contestability, and appeal rights are absent from the case record.",
+      "whatWouldFill": "Public decisions, reasons, notice-and-comment or appeal evidence, and a record of who could challenge the closure.",
+      "blocks": [
+        "symmetry testing",
+        "institutional legitimacy"
+      ]
+    }
+  ],
+  "topic": "Jensen Huang, Dario Amodei, and the AI export-control standoff (structured dossier reconstructed from the working paper and its direct links; not a canonical source audit)",
+  "asOf": "2026-12-16",
+  "structuralStatus": "findings",
+  "findings": [
+    {
+      "kind": "UnassignedBuyerOfLastResort",
+      "subject": "X0",
+      "detail": "resolution is Unresolved but buyerOfLastResortHolonId is blank"
+    }
+  ],
+  "counts": {
+    "contradictions": 3,
+    "resolved": 0,
+    "unresolved": 3,
+    "deferred": 0,
+    "unknown": 0,
+    "unassignedBuyers": 1
+  }
+}

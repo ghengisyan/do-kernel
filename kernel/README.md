@@ -28,6 +28,7 @@ buyers of last resort, promise/redemption ledger, De-Yi tests) with its own dete
 | `tests/edge_cases.json`, `tests/empty.json`, `tests/bad_json.json`, `tests/bad_schema.json` | core boundary, empty-payload and error regressions |
 | `tests/coord_edge_cases.json`, `tests/coord_bad_schema.json` | coordination boundary regressions (Unknown, blank/duplicate fields, evidence rules, failure modes) and an invalid coordination enum |
 | `tests/verify.ps1` | runs the acceptance commands and asserts the contract (80 checks) |
+| `suite/` | pilot multi-kernel suite: `manifest.json`, schemas, self-contained `holon`, `promise`, `contradiction`, and `deyi` kernels, and clean sample slices; see [../references/KERNEL_SUITE.md](../references/KERNEL_SUITE.md) |
 
 ## Running
 
@@ -44,6 +45,7 @@ in this directory pins the version. The Python audit skill wraps this verifier; 
 | `lean --run kernel/ECKernel.lean <payload.json>` | one report object (legacy single-path form) |
 | `lean --run kernel/ECKernel.lean contract <contract.json>` | `{title, valid, rejections}` |
 | `lean --run kernel/ECKernel.lean coord <payload.json>` | coordination report object (`topic`, `asOf`, `routedMode`, `violations`, counts) |
+| `lean --run kernel/suite/<kernel>.lean <slice.json>` | one pilot suite kernel result (`kernel`, `version`, `topic`, `asOf`, `structuralStatus`, `findings`, `counts`); wrappers and gap register are in `do_kernel.suite` |
 
 - Exit code `0` on success; `1` on usage error, unreadable file, JSON parse error or
   schema mismatch, with a message on stderr.
@@ -173,6 +175,12 @@ two unknown ids emits two, premise first). Checked for every step, explicit weav
 a step with a dangling reference is not box-shift checked.
 
 ## Coordination layer (`coord`)
+
+> **Suite note.** This is the aggregate coordination checker retained for compatibility.
+> The pilot kernel suite splits these four questions into independent self-contained
+> kernels under `kernel/suite/`; see
+> [references/KERNEL_SUITE.md](../references/KERNEL_SUITE.md). New kernels and new gap
+> declarations belong in the suite, not in this aggregate command.
 
 The optional `coordination` object adds the holon map, the contradiction/buyer-of-last-resort
 ledger, the coordination promise ledger, and the De-Yi assessments. `coord` parses a full

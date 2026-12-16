@@ -32,6 +32,22 @@ was a 10/10 pass and the Jensen review closed its remaining G5/G10 items on the 
 The Jensen dossier is a structured reconstruction (see its notes), not a canonical
 multi-source audit; the report says so in plain language.
 
+## Kernel-suite pilot
+
+Both case dossiers also have a four-kernel pilot under `cases/<slug>/suite/`:
+
+- [Ant suite](cases/ant/suite/) — all four kernels structurally clean; 30 gaps (22 static
+  manifest gaps + 8 case-specific Unknown De-Yi tests).
+- [Jensen suite](cases/jensen/suite/) — holon, promise and De-Yi structurally clean;
+  contradiction reports `UnassignedBuyerOfLastResort` on X0; 29 gaps (22 static + 7
+  case-specific Unknowns).
+
+Each suite directory contains per-kernel JSON results, a `gap_register.json`, a snapshot of
+the manifest, `suite_result.json` (no composite verdict), and one deterministic brief per
+kernel under `briefs/`. The suite is the multi-kernel research architecture described in
+[references/KERNEL_SUITE.md](../references/KERNEL_SUITE.md). These pilot passes do not yet
+replace the current reports; a multi-brief synthesis and final report are the next step.
+
 ## Provenance
 
 - **Ant:** core payload and coordination layer in [cases/ant/payload_full.json](cases/ant/payload_full.json);
@@ -67,6 +83,8 @@ Each case directory under `reports/cases/<slug>/` contains:
 - `brief.md` — the approved report brief that the public report renders (with title, thesis,
   paragraph plan, and writer guardrails where added by the analyst);
 - `notes.md` — dossier notes, provenance, source coverage, falsifiers, and limits.
+- `suite/` — the optional four-kernel pilot (results, gap register, manifest snapshot, and
+  per-kernel briefs); absent if the suite has not been run for a case.
 
 The `brief` command builds the deterministic base brief from the payload and audit reports.
 The `brief.md` files here are the approved briefs: they carry the base analysis plus

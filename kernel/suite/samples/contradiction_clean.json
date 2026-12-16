@@ -1,0 +1,51 @@
+{
+  "topic": "Regional Grid Buildout: Household Cost-Shift Audit (Dec 2026)",
+  "asOf": "2026-12-16",
+  "claimIds": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+  ],
+  "holonIds": [
+    "H0",
+    "H1",
+    "H2",
+    "H3"
+  ],
+  "contradictions": [
+    {
+      "id": "X0",
+      "description": "The declared containment promise conflicts with the observed parallel buildout and rising household bills.",
+      "claimIds": [
+        "C1",
+        "C2"
+      ],
+      "levelHolonId": "H2",
+      "buyerOfLastResortHolonId": "H2",
+      "resolution": "Resolved",
+      "resolutionBasis": "The commission opened a rate case, capped the household charge, and required operators to post escrow.",
+      "buyerPerformance": "Partial",
+      "selfAuditMechanism": "Independent monitor re-ratifies the rule after 24 months.",
+      "evidenceRefs": [
+        "T1",
+        "T3"
+      ]
+    },
+    {
+      "id": "X1",
+      "description": "The 24-month sunset conflicts with the operators' longer buildout horizon.",
+      "claimIds": [
+        "C3",
+        "C4"
+      ],
+      "levelHolonId": "H2",
+      "buyerOfLastResortHolonId": "H2",
+      "resolution": "Deferred",
+      "resolutionBasis": "The commission deferred the sunset question to the next rate case.",
+      "buyerPerformance": "Unknown",
+      "selfAuditMechanism": "",
+      "evidenceRefs": []
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "topic": "Regional Grid Buildout: Household Cost-Shift Audit (Dec 2026)",
+  "asOf": "2026-12-16",
+  "holonIds": [
+    "H0",
+    "H1",
+    "H2",
+    "H3"
+  ],
+  "promises": [
+    {
+      "id": "P0",
+      "issuerHolonId": "H2",
+      "beneficiaryHolonId": "H0",
+      "promise": "The buildout will deliver cheaper, abundant intelligence.",
+      "unit": "household electricity bill and access to AI services",
+      "horizon": "2025-2027",
+      "redemptionCondition": "Measurable net reduction in household cost or increase in access.",
+      "basis": "declared",
+      "status": "Partial",
+      "shortfall": "Bills rose while access gains are not measured in the packet.",
+      "outcomeBasis": "Rate increases and arrears appear in the trace; the dividend is not measured.",
+      "residualBearerHolonId": "H0",
+      "buyerOfLastResortHolonId": "H2",
+      "evidenceRefs": [
+        "T3",
+        "T4"
+      ]
+    },
+    {
+      "id": "P1",
+      "issuerHolonId": "H2",
+      "beneficiaryHolonId": "H3",
+      "promise": "Operators may connect to the grid once escrow bonds are posted.",
+      "unit": "data-center grid connection",
+      "horizon": "2026-2027",
+      "redemptionCondition": "Connection granted only with a funded escrow bond.",
+      "basis": "regulatory",
+      "status": "Issued",
+      "shortfall": "",
+      "outcomeBasis": "",
+      "residualBearerHolonId": "",
+      "buyerOfLastResortHolonId": "",
+      "evidenceRefs": [
+        "T1"
+      ]
+    },
+    {
+      "id": "P2",
+      "issuerHolonId": "H1",
+      "beneficiaryHolonId": "H0",
+      "promise": "Fixed-cost relief will be credited automatically when bills breach the cap.",
+      "unit": "monthly household bill",
+      "horizon": "2027-2028",
+      "redemptionCondition": "Automatic credit on the first bill above the cap.",
+      "basis": "declared",
+      "status": "Unknown",
+      "shortfall": "",
+      "outcomeBasis": "",
+      "residualBearerHolonId": "",
+      "buyerOfLastResortHolonId": "",
+      "evidenceRefs": []
+    },
+    {
+      "id": "P3",
+      "issuerHolonId": "H2",
+      "beneficiaryHolonId": "H0",
+      "promise": "The independent monitor will publish monthly household bill data.",
+      "unit": "monthly bill release",
+      "horizon": "2026",
+      "redemptionCondition": "Monthly publication in the rate-case docket.",
+      "basis": "regulatory",
+      "status": "Redeemed",
+      "shortfall": "",
+      "outcomeBasis": "Monthly releases appear in the docket from January through November 2026.",
+      "residualBearerHolonId": "",
+      "buyerOfLastResortHolonId": "",
+      "evidenceRefs": [
+        "T3"
+      ]
+    }
+  ]
+}

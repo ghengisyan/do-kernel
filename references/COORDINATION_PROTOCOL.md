@@ -21,6 +21,11 @@ The framework is explained in [PHILOSOPHY_BRIEF.md](PHILOSOPHY_BRIEF.md). The re
 follows is described in [REPORT_PROTOCOL.md](REPORT_PROTOCOL.md) and graded with
 [REPORT_RUBRIC.md](REPORT_RUBRIC.md).
 
+**Suite note.** The four components described here are also the inputs to the pilot
+[kernel suite](KERNEL_SUITE.md): `holon`, `promise`, `contradiction`, and `deyi` kernels
+read slices of the same coordination object. The protocol remains the extraction guide;
+the suite is the modular verification/research architecture and declares its known gaps.
+
 ---
 
 ## When to run this pass

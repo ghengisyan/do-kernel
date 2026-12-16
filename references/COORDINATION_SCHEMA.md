@@ -19,6 +19,13 @@ remain valid, and the core `audit` command continues to run its existing checks.
 A payload with a coordination object can be checked with the `coord` command, and
 the report process uses it to build an internal **report brief** for the writer.
 
+**Evolution note.** This single object is the aggregate form used by `coord` and the
+current report brief. The pilot kernel suite
+([KERNEL_SUITE.md](KERNEL_SUITE.md)) splits its four components into independent
+`holon`, `promise`, `contradiction`, and `deyi` kernels, each with its own manifest entry,
+output, and known gaps. New ethical questions belong in the suite, not appended to this
+object; keep the fields here compatible with the slices the suite consumes.
+
 ## Payload shape
 
 ```json

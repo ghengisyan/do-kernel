@@ -10,7 +10,8 @@ license: MIT
 
 DO Kernel is a deterministic Lean 4 verifier with a Python audit harness. It turns a
 declared document and its execution traces into a structured audit, checks that audit, and
-renders a public report from an approved **report brief**. The audit has two layers:
+renders a public report from an approved **report brief**. The audit has two layers, plus a
+pilot modular kernel suite:
 
 - the **core layer**: discourse claims and the risk-transfer ledger (declared promise,
   actual mechanism, upside capturer, loss absorber, funded-underwriter status);
@@ -18,6 +19,9 @@ renders a public report from an approved **report brief**. The audit has two lay
   the buyer of last resort, the promise/redemption ledger, and the De-Yi tests. See
   [references/COORDINATION_SCHEMA.md](references/COORDINATION_SCHEMA.md) and
   [references/COORDINATION_PROTOCOL.md](references/COORDINATION_PROTOCOL.md).
+- the **kernel suite (pilot)**: four independent kernels — `holon`, `promise`,
+  `contradiction`, and `deyi` — with declared scope, normative premises, known gaps, and
+  per-kernel briefs. See [references/KERNEL_SUITE.md](references/KERNEL_SUITE.md).
 
 The report is written from the brief and checked against
 [references/REPORT_RUBRIC.md](references/REPORT_RUBRIC.md), with
@@ -48,12 +52,14 @@ Use this skill when the user wants to:
 - check whether a proposal has bounded units, a confidence bound, a named bottleneck, a
   funded underwriter, and a sunset trigger;
 - run the Lean kernel on a structured `AuditPayload` or a five-condition `SocialContract`;
+- run the modular four-kernel pilot suite and inspect its gap register and per-kernel
+  briefs;
 - produce a clean, source-linked public report from a verified brief.
 
 ## Requirements
 
 - Python 3.10+ for the CLI (`python -m do_kernel`).
-- Lean 4.37.0 via elan for verification (core and coordination audits); see
+- Lean 4.37.0 via elan for verification (core, coordination, and suite kernels); see
   [README.md](README.md) and [kernel/README.md](kernel/README.md).
 - For the built-in LLM stages only: an OpenAI-compatible endpoint configured in `.env`
   (copy `.env.example`). Verification, contract checking, coordination audits, brief
@@ -162,6 +168,29 @@ and `check-report` are available. The built-in `audit` pipeline still writes its
 from the core working paper; use the staged `brief` / `report --brief` path above for a new
 coordination-layer report.
 
+## Kernel suite (multi-pass pilot)
+
+The staged report path above still uses the aggregate coordination layer. For a modular,
+multi-pass research process, run the pilot **kernel suite**:
+
+```bash
+python -m do_kernel suite --list
+python -m do_kernel suite --payload payload.json --all --out-dir reports/cases/<slug>/suite
+python -m do_kernel suite --payload payload.json --kernel contradiction
+```
+
+- Four independent kernels: `holon`, `promise`, `contradiction` (buyer of last resort),
+  and `deyi`. Each has declared scope, normative premises, and known gaps in
+  [references/KERNEL_SUITE.md](references/KERNEL_SUITE.md) and
+  `kernel/suite/manifest.json`.
+- Outputs: per-kernel JSON results, `suite_result.json`, `gap_register.json`, a manifest
+  snapshot, and deterministic per-kernel briefs under `briefs/`.
+- The suite produces **no composite verdict, legitimacy score, or De score**. The gap
+  register lists static known gaps plus case-specific Unknown De-Yi tests.
+- The current public reports remain the two-kernel baseline; the suite is the pilot
+  architecture for multiple research passes and a future multi-brief synthesis. Do not
+  describe it as already replacing the final report process.
+
 ## Reading the audit
 
 - `routedMode` is `f4_Then` when there are no violations and `f6_Now` otherwise.
@@ -201,8 +230,8 @@ formal kernel.
 - [README.md](README.md) — installation, full CLI, architecture, limits.
 - [kernel/README.md](kernel/README.md) — Lean verifier schema, CLI, checks, contract gate.
 - [references/](references/) — extraction, coordination, report, philosophy, register, and
-  rubric references.
+  rubric references, including [KERNEL_SUITE.md](references/KERNEL_SUITE.md).
 - [examples/](examples/) — small offline payloads and worked artifacts.
 - [reports/](reports/) — current public reports, archived v0 versions, and case dossiers
-  with their briefs.
+  with their briefs and suite pilot outputs.
 - [.env.example](.env.example) — provider configuration template.

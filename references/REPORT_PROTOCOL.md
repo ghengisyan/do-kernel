@@ -206,6 +206,16 @@ the analysis. The critic then applies [REPORT_RUBRIC.md](REPORT_RUBRIC.md). The 
 checks structure, not truth; the rubric checks whether the essay carried the questions and
 the evidence.
 
+## Modular kernel briefs (pilot)
+
+The staged report path in this file consumes one approved report brief. The pilot
+[kernel suite](KERNEL_SUITE.md) instead runs independent `holon`, `promise`,
+`contradiction`, and `deyi` kernels and writes a deterministic brief per kernel plus a
+gap register. Those are **research passes**, not finished public reports. The next
+reporting stage is a conflict-preserving synthesis brief that maps convergence,
+kernel-specific findings, disagreements, and open gaps before the public writer runs.
+The two current reports remain the two-kernel baseline until that stage is built.
+
 ## Provenance and examples
 
 - A published report must derive from a verified run and an approved brief. Record the run

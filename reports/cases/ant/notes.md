@@ -296,3 +296,23 @@ The saved outputs are `verify_result.json` and `coord_result.json`. The source i
 - **Independent critic, round 1:** 8 gates pass, G4 and G10 needed work, with must-fix items M1–M9 (chronology, role separation and "buyer of last resort" naming, state upward accountability, pledge/transition attribution, Ant/Alibaba removal and subsidiarity Unknowns, rules-drafting attribution, "lower of" cap wording, payer precision, link attribution, and the length target). The text and brief were revised.
 - **Independent critic, round 2:** all ten gates (G1–G10) pass; no must-fix items; **publish**. Non-blocking note: 1,888 words is 88 over the 1,800 target but within the brief's 1,900 ceiling.
 - The report's residual risk lies in the packet's gaps, not in the prose: no prospectus, no final rule text, no independent audit of the regulators, and no post-2023 outcomes. Those are carried as Unknown/Issued and falsifiers.
+
+---
+
+## 13. Kernel suite pilot (2026-12-16)
+
+The optional coordination layer was also run as four independent kernels through the new
+kernel suite (`python -m do_kernel suite ...`). Outputs are in `suite/`:
+
+- `holon`: clean; 20 holons, 19 constituent edges.
+- `promise`: clean; 8 promises (5 partial, 1 issued, 2 unknown).
+- `contradiction`: clean; 3 contradictions (2 resolved, 1 deferred).
+- `deyi`: structurally clean; 4 assessments, 16 tests, 8 partial, 8 unknown, 3 failure modes.
+- `gap_register.json`: 30 gaps — 22 static manifest gaps (17 kernel gaps plus 5 suite gaps)
+  and 8 case-specific Unknown De-Yi tests.
+- `briefs/{holon,promise,contradiction,deyi}.md`: one internal brief per kernel; no
+  composite verdict or score is produced.
+
+These are pilot research passes, not a revised public report. The current
+`reports/jack-ma-ant-ipo.md` remains the two-kernel (core + coordination) baseline; a
+multi-brief synthesis for the suite is the next reporting step.

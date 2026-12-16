@@ -41,6 +41,13 @@ from .storage import (
     rollback_learning,
     update_run_user_report,
 )
+from .suite import (
+    SuiteError,
+    load_manifest,
+    run_suite,
+    select_kernel_ids,
+    write_suite_outputs,
+)
 from .util import read_json, write_json
 
 
@@ -246,6 +253,89 @@ def cmd_coord(args: argparse.Namespace) -> int:
     print(json.dumps(report, ensure_ascii=False, indent=2))
     if args.output:
         write_json(Path(args.output), report)
+    return 0
+
+
+def cmd_suite(args: argparse.Namespace) -> int:
+    settings = load_settings(args)
+
+    if args.list_manifest:
+        conflicts = [
+            flag
+            for flag, present in (
+                ("--payload", bool(args.payload)),
+                ("--kernel", bool(args.kernels)),
+                ("--all", bool(args.all)),
+                ("--out-dir", bool(args.out_dir)),
+                ("--no-briefs", bool(args.no_briefs)),
+            )
+            if present
+        ]
+        if conflicts:
+            print(
+                "Error: --list cannot be combined with " + ", ".join(conflicts) + ".",
+                file=sys.stderr,
+            )
+            return 1
+        try:
+            manifest = load_manifest(settings)
+        except SuiteError as exc:
+            print(f"Error: {exc}", file=sys.stderr)
+            return 1
+        print(json.dumps(manifest, ensure_ascii=False, indent=2))
+        return 0
+
+    if args.all and args.kernels:
+        print(
+            "Error: --kernel and --all are mutually exclusive; provide one or neither.",
+            file=sys.stderr,
+        )
+        return 1
+    if not args.payload:
+        print("Error: provide --payload FILE (or use suite --list).", file=sys.stderr)
+        return 1
+
+    try:
+        manifest = load_manifest(settings)
+        selected = select_kernel_ids(manifest, args.kernels if args.kernels else None)
+    except SuiteError as exc:
+        print(f"Error: {exc}", file=sys.stderr)
+        return 1
+
+    try:
+        data = read_json(Path(args.payload))
+    except Exception as exc:
+        print(f"Error: could not read payload {args.payload}: {exc}", file=sys.stderr)
+        return 1
+
+    try:
+        payload = parse_payload(data)
+        if payload.coordination is None:
+            raise PayloadValidationError("payload has no coordination section")
+        suite_result = run_suite(
+            settings,
+            payload,
+            kernel_ids=selected,
+            case_label=args.payload,
+            manifest=manifest,
+        )
+        if args.out_dir:
+            write_suite_outputs(
+                settings,
+                payload,
+                suite_result,
+                manifest,
+                args.out_dir,
+                case_label=args.payload,
+                write_briefs=not args.no_briefs,
+            )
+    except (SuiteError, PayloadValidationError, KernelError, OSError, json.JSONDecodeError) as exc:
+        print(f"Error: {exc}", file=sys.stderr)
+        return 1
+
+    if not args.quiet:
+        output = suite_result["kernels"][0] if len(suite_result["kernels"]) == 1 else suite_result
+        print(json.dumps(output, ensure_ascii=False, indent=2))
     return 0
 
 
@@ -783,6 +873,33 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--out", help="write the report brief Markdown to this path")
     p.add_argument("--quiet", action="store_true", help="do not print the brief")
     p.set_defaults(func=cmd_brief)
+
+    p = sub.add_parser(
+        "suite",
+        help="run the pilot kernel suite (holon, promise, contradiction, deyi) on a coordination payload",
+    )
+    p.add_argument(
+        "--list",
+        dest="list_manifest",
+        action="store_true",
+        help="print the suite manifest JSON and exit",
+    )
+    p.add_argument("--payload", help="full AuditPayload JSON including a coordination section")
+    p.add_argument(
+        "--kernel",
+        dest="kernels",
+        action="append",
+        metavar="ID",
+        help="kernel id to run; repeatable (default: all kernels)",
+    )
+    p.add_argument("--all", action="store_true", help="run every kernel in the manifest")
+    p.add_argument(
+        "--out-dir",
+        help="write kernel results, manifest snapshot, suite result, gap register, and briefs here",
+    )
+    p.add_argument("--no-briefs", action="store_true", help="with --out-dir: skip the per-kernel briefs")
+    p.add_argument("--quiet", action="store_true", help="print nothing on success")
+    p.set_defaults(func=cmd_suite)
 
     p = sub.add_parser("list", help="list stored audits")
     add_common(p)

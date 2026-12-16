@@ -12,7 +12,7 @@ The repository is also an Agent Skill. Any agent that supports `SKILL.md` can lo
 The companion theory repository is
 [Laozi Inspired Philosophy](https://github.com/ghengisyan/laozi-inspired-philosophy).
 
-It has six moving parts:
+It has six pipeline stages and a pilot **kernel suite**:
 
 1. **Ingest** real documents — local text/Markdown/HTML/PDF or URLs, optionally with a
    web-search auto-trace step.
@@ -61,16 +61,45 @@ There are two ways to use it:
 - **Host-orchestrated:** the host agent uses its own model for extraction and writing,
   builds an `AuditPayload`, and calls the deterministic audits with
   ``python -m do_kernel verify`` and (when the optional coordination layer is present)
-  ``python -m do_kernel coord``. The protocols are
+  ``python -m do_kernel coord`` or ``python -m do_kernel suite``. The protocols are
   [references/EXTRACTION_PROTOCOL.md](references/EXTRACTION_PROTOCOL.md),
   [references/COORDINATION_PROTOCOL.md](references/COORDINATION_PROTOCOL.md) (schema:
   [references/COORDINATION_SCHEMA.md](references/COORDINATION_SCHEMA.md)),
+  [references/KERNEL_SUITE.md](references/KERNEL_SUITE.md) (modular kernel suite),
   [references/REPORT_PROTOCOL.md](references/REPORT_PROTOCOL.md),
   [references/PHILOSOPHY_BRIEF.md](references/PHILOSOPHY_BRIEF.md), and the editorial gates
   in [references/REPORT_RUBRIC.md](references/REPORT_RUBRIC.md).
 
 The kernel can be invoked and chained by whatever agent harness is running; it does not
 schedule itself. Both paths use the same Lean verifier.
+
+## Kernel suite (pilot)
+
+A single kernel should not be asked to compute the whole ethical field. The pilot kernel
+suite splits the former coordination layer into four independently runnable kernels —
+`holon`, `promise`, `contradiction`/buyer of last resort, and `deyi` — each with a declared
+question, normative premises, output schema, and **known gaps** that future scholars can
+work on. The legacy `coord` command and `coordination` object remain for compatibility;
+they are an aggregate convenience, not the future home of new ethical questions.
+
+- `kernel/suite/manifest.json` — the kernel registry and gap declarations.
+- `kernel/suite/{holon,promise,contradiction,deyi}.lean` — self-contained Lean kernels.
+- `kernel/suite/schemas/` — manifest, kernel-result, and gap-register JSON Schemas.
+- [references/KERNEL_SUITE.md](references/KERNEL_SUITE.md) — architecture, schemas,
+  composition rules, and how to add or replace a kernel.
+
+The suite does not produce a composite verdict, legitimacy score, or De score. It produces
+per-kernel results, per-kernel briefs, and a **gap register**: 22 static manifest gaps plus
+case-specific Unknown De-Yi tests. Built-in case pilots are under
+`reports/cases/ant/suite/` and `reports/cases/jensen/suite/`; both current public reports
+remain the two-kernel baseline while the multi-brief synthesis is developed.
+
+```powershell
+python -m do_kernel suite --list
+python -m do_kernel suite --payload reports\cases\ant\payload_full.json --all `
+  --out-dir reports\cases\ant\suite
+python -m do_kernel suite --payload reports\cases\jensen\payload_full.json --kernel contradiction
+```
 
 ## Worked examples
 
@@ -213,6 +242,9 @@ python -m do_kernel list
 python -m do_kernel show --run <run_id>
 python -m do_kernel show --run <run_id> --internal
 python -m do_kernel coord --payload payload_full.json --output coord_result.json
+python -m do_kernel suite --list
+python -m do_kernel suite --payload reports\cases\ant\payload_full.json --all --out-dir reports\cases\ant\suite
+python -m do_kernel suite --payload reports\cases\jensen\payload_full.json --kernel contradiction
 python -m do_kernel brief --payload payload_full.json --sources sources.json --out reports\cases\<slug>\brief.md
 python -m do_kernel report --brief reports\cases\<slug>\brief.md --out report.md
 python -m do_kernel report --run <run_id>
@@ -510,7 +542,8 @@ python -m unittest discover -s tests -v
 
 The suite covers schema normalization, HTML/text ingestion, evidence-quote checking, the
 Lean bridge, storage/feedback/lesson versioning and rollback, evaluation metrics, the
-HTTP LLM client (including JSON-mode fallback), coordination parsing and auditing,
+HTTP LLM client (including JSON-mode fallback), coordination parsing and auditing, the
+four-kernel suite (manifest, slicing, gap register, kernel briefs, and real Lean runs),
 public-report validation (including audit-leakage and antithetical-template checks),
 report-brief assembly, the brief-driven writer prompt, and end-to-end pipeline runs with a
 scripted LLM.
@@ -528,9 +561,10 @@ do-kernel/
 ├── SKILL.md              Agent Skill entry point
 ├── do_kernel/            Python package (CLI, pipeline, storage, learning, web)
 ├── kernel/               self-contained Lean 4 verifier + samples + contract gate
+│   └── suite/            pilot multi-kernel suite: manifest, schemas, four Lean kernels, samples
 ├── examples/             synthetic quick-start example and the worked Ant run snapshot
-├── reports/              public reports; reports/cases/<slug>/ holds briefs and dossiers; reports/archive/v0/ holds the superseded first reports
-├── references/           extraction, coordination, report, philosophy, register, rubric
+├── reports/              public reports; reports/cases/<slug>/ holds briefs, dossiers, and suite outputs; reports/archive/v0/ holds the superseded first reports
+├── references/           extraction, coordination, kernel suite, report, philosophy, register, rubric
 ├── tests/                standard-library unittest suite and fixtures
 ├── LICENSE               MIT
 ├── .env.example          provider configuration template
@@ -573,6 +607,12 @@ MIT © 2026 Yan Yan. See [LICENSE](LICENSE).
   (legacy path) rather than from a coordination brief; it does not automatically extract the
   optional coordination layer. Use `verify` → `coord` → `brief` → `report --brief` for a
   new-style report, or the staged host-orchestrated path in [SKILL.md](SKILL.md).
+- The kernel suite is a pilot. It splits the four coordination questions into independently
+  runnable kernels and writes per-kernel results, briefs, and a gap register, but it does
+  not yet include the planned evidence/provenance, rights/voice/legitimacy, or
+  design/social-choice kernels. It computes no composite verdict or legitimacy score, and
+  the current public reports remain the two-kernel baseline; see
+  [references/KERNEL_SUITE.md](references/KERNEL_SUITE.md).
 - The Jensen case has no canonical source-audit run; its dossier is a structured
   reconstruction with recorded provenance and limits. New reports must derive from a
   verified payload and an approved report brief with recorded provenance.

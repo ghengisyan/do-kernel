@@ -1,0 +1,377 @@
+{
+  "schemaVersion": "0.1",
+  "case": "reports\\cases\\jensen\\payload_full.json",
+  "asOf": "2026-12-16",
+  "generatedBy": "do_kernel.suite",
+  "gaps": [
+    {
+      "id": "HOLON-01",
+      "kernel": "holon",
+      "type": "conceptual",
+      "status": "open",
+      "gap": "Boundary choice: the holon map is an asserted perspective, not a discovered hierarchy.",
+      "whatWouldFill": "Comparative boundary maps from different standpoints, with evidence that the chosen levels track actual coordination functions.",
+      "blocks": [
+        "holon-boundary validity",
+        "nesting comparison"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "HOLON-02",
+      "kernel": "holon",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Participation and persistence of lower holons are not measured in this kernel.",
+      "whatWouldFill": "Baseline and longitudinal indicators of lower-rung capacity, autonomy, solvency, and exit.",
+      "blocks": [
+        "enablement-vs-extraction finding",
+        "nesting comparison"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "HOLON-03",
+      "kernel": "holon",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Constituent, resource, authority, and risk flows between levels are asserted rather than measured.",
+      "whatWouldFill": "Flow data, legal authority maps, budget or liability traces, and independent accounts from lower-rung actors.",
+      "blocks": [
+        "functional attribution",
+        "upward-accountability trace"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "HOLON-04",
+      "kernel": "holon",
+      "type": "normative",
+      "status": "open",
+      "gap": "There is no test for whether a functional boundary is coercive or illegitimate.",
+      "whatWouldFill": "An independent rights, voice, or non-domination theory that can constrain the holon map.",
+      "blocks": [
+        "legitimacy of the level map",
+        "cross-theory comparison"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "PROMISE-01",
+      "kernel": "promise",
+      "type": "empirical",
+      "status": "open",
+      "gap": "The record usually lacks evidence of delivered coordination and beneficiary outcomes.",
+      "whatWouldFill": "Independent delivery evidence, beneficiary-level outcomes, and outcome data beyond declarations and valuations.",
+      "blocks": [
+        "redemption determination",
+        "coordination-surplus finding"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "PROMISE-02",
+      "kernel": "promise",
+      "type": "conceptual",
+      "status": "open",
+      "gap": "The boundary between a promise, a forecast, and a market expectation is contestable.",
+      "whatWouldFill": "A defensible rule for classifying contractual, regulatory, declared, and market-expectation bases, applied independently.",
+      "blocks": [
+        "promise-status comparison",
+        "default attribution"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "PROMISE-03",
+      "kernel": "promise",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Shortfall attribution lacks a counterfactual baseline and time-value adjustment.",
+      "whatWouldFill": "A baseline for what would have been delivered absent the failure, plus discounting and use-of-funds data.",
+      "blocks": [
+        "shortfall quantification",
+        "residual-bearer assignment"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "PROMISE-04",
+      "kernel": "promise",
+      "type": "normative",
+      "status": "open",
+      "gap": "Who defines the redemption condition and what counts as sufficient delivery is not settled.",
+      "whatWouldFill": "A stated entitlement and voice procedure: who sets the condition, who adjudicates, and who may contest a finding.",
+      "blocks": [
+        "legitimate redemption standard",
+        "cross-theory comparison"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "BOLR-01",
+      "kernel": "contradiction",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Closure and self-audit evidence is usually missing; the kernel can structure a claim but cannot verify the buyer's performance.",
+      "whatWouldFill": "Decision records, implementation data, an independent audit, and the buyer's own error-correction record.",
+      "blocks": [
+        "buyer-performance verdict",
+        "self-audit finding"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "BOLR-02",
+      "kernel": "contradiction",
+      "type": "conceptual",
+      "status": "open",
+      "gap": "Whether the stated contradiction is genuine, and whether both claims are legitimate, is an interpretive judgment.",
+      "whatWouldFill": "Independent reconstruction of the competing claims and an explicit test of their legitimacy and mutual incompatibility.",
+      "blocks": [
+        "contradiction validity",
+        "level attribution"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "BOLR-03",
+      "kernel": "contradiction",
+      "type": "normative",
+      "status": "open",
+      "gap": "Effective closure is not the same as justified closure; a buyer can close a contradiction coercively.",
+      "whatWouldFill": "A normative theory of justified resolution: rights constraints, voice, and limits on what may be imposed.",
+      "blocks": [
+        "legitimacy of closure",
+        "rights comparison"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "BOLR-04",
+      "kernel": "contradiction",
+      "type": "institutional",
+      "status": "open",
+      "gap": "Decision records, contestability, and appeal rights are absent from the case record.",
+      "whatWouldFill": "Public decisions, reasons, notice-and-comment or appeal evidence, and a record of who could challenge the closure.",
+      "blocks": [
+        "symmetry testing",
+        "institutional legitimacy"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "DEYI-01",
+      "kernel": "deyi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "A removal counterfactual or causal identification is usually unavailable.",
+      "whatWouldFill": "A shutdown, comparison case, natural experiment, or other baseline that isolates the function's contribution to lower-rung harm.",
+      "blocks": [
+        "functional-substitution verdict",
+        "causal attribution"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "DEYI-02",
+      "kernel": "deyi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Longitudinal lower-holon indicators are missing or not comparable.",
+      "whatWouldFill": "Consistent time-series measures of lower-rung capacity, autonomy, solvency, and exit before and after the intervention.",
+      "blocks": [
+        "nesting verdict",
+        "enablement-vs-extraction finding"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "DEYI-03",
+      "kernel": "deyi",
+      "type": "conceptual",
+      "status": "open",
+      "gap": "Indicator selection and comparison cases are theory-laden; different metrics can produce different test outcomes.",
+      "whatWouldFill": "Pre-registered indicator sets, transparent metric justification, and multiple comparison cases.",
+      "blocks": [
+        "cross-case comparison",
+        "verdict robustness"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "DEYI-04",
+      "kernel": "deyi",
+      "type": "normative",
+      "status": "open",
+      "gap": "Subsidiarity and legitimate authority involve more than functional performance.",
+      "whatWouldFill": "A normative account of when a centre must yield, who decides, and what rights constrain the arrangement.",
+      "blocks": [
+        "subsidiarity verdict",
+        "legitimacy of authority"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "DEYI-05",
+      "kernel": "deyi",
+      "type": "institutional",
+      "status": "open",
+      "gap": "Independent evaluation and self-audit mechanisms are rarely evidenced.",
+      "whatWouldFill": "Independent review, sunset or revision triggers, and a record of corrections made after error.",
+      "blocks": [
+        "self-audit finding",
+        "buyer-of-last-resort accountability"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "SUITE-01",
+      "kernel": "suite",
+      "type": "reflexive",
+      "status": "open",
+      "gap": "Who audits the suite? Reviewer capture, gaming of the schemas, and conflicts of interest are outside the kernel checks.",
+      "whatWouldFill": "Independent governance, adversarial red teams, conflict-of-interest disclosure, and a contestable audit trail.",
+      "blocks": [
+        "trust in suite outputs at scale"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "SUITE-02",
+      "kernel": "suite",
+      "type": "normative",
+      "status": "open",
+      "gap": "Composition of incommensurable kernels has no neutral weighting; the suite deliberately produces no composite verdict.",
+      "whatWouldFill": "An explicit public procedure for weighing trade-offs and preserving disagreement in the synthesis.",
+      "blocks": [
+        "single-verdict reading",
+        "cross-kernel ranking"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "SUITE-03",
+      "kernel": "suite",
+      "type": "empirical",
+      "status": "open",
+      "gap": "No evidence/provenance kernel is implemented yet; the suite consumes a case record and does not verify truth, completeness, or quote fidelity.",
+      "whatWouldFill": "An evidence kernel with source completeness, quote checks, selection-bias review, and independent verification.",
+      "blocks": [
+        "truth claims",
+        "source-complete findings"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "SUITE-04",
+      "kernel": "suite",
+      "type": "normative",
+      "status": "open",
+      "gap": "No rights/voice/consent kernel is implemented; functional reciprocity is not the whole of legitimacy.",
+      "whatWouldFill": "An independent normative kernel for standing, voice, exit, contestability, and non-domination, run alongside De-Yi.",
+      "blocks": [
+        "legitimacy across theories",
+        "rights constraints"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "SUITE-05",
+      "kernel": "suite",
+      "type": "normative",
+      "status": "open",
+      "gap": "No design/social-choice kernel is implemented; candidate contracts, incentive compatibility, feasibility, and trade-off weights are not computed.",
+      "whatWouldFill": "A design kernel that generates a menu of candidate contracts and makes feasibility and normative trade-offs explicit.",
+      "blocks": [
+        "candidate social-contract design",
+        "recommendation beyond the record"
+      ],
+      "source": "manifest"
+    },
+    {
+      "id": "CASE-DEYI-H3-FUNCTIONALSUBSTITUTION",
+      "kernel": "deyi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "FunctionalSubstitution outcome for H3 is Unknown in this case. Recorded basis: No removal counterfactual is in the packet. The safety-gate and evaluation function is asserted by Amodei (T1) and by Anthropic's position (T3), and the lab's own Model 7 update shows safeguards were inadequate for an internal system (T1); but the packet does not show what lower holons would lose if that function were removed, nor that the safety benefit is measurable. The memo's claim that safety is a moat is not tested. Missing: a counterfactual.",
+      "whatWouldFill": "A removal counterfactual or comparison baseline that isolates this holon's contribution to the relevant outcomes, with indicator series and evidence references.",
+      "blocks": [
+        "deyi:H3:functionalsubstitution"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-DEYI-H3-SUBSIDIARITY",
+      "kernel": "deyi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Subsidiarity outcome for H3 is Unknown in this case. Recorded basis: The packet does not show whether the labs calibrate release and testing to the capacity of lower holons. Anthropic's testing-first position is stated as global and mandatory for all sufficiently capable models (T3), but the record does not show how it would treat small builders or whether it would yield function as their capacity grows.",
+      "whatWouldFill": "Evidence on whether the function is exercised at the lowest capable level, including the review or revision mechanism, its criteria, and evidence references.",
+      "blocks": [
+        "deyi:H3:subsidiarity"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-DEYI-H4-FUNCTIONALSUBSTITUTION",
+      "kernel": "deyi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "FunctionalSubstitution outcome for H4 is Unknown in this case. Recorded basis: No removal counterfactual is in the packet. Open-weight diffusion and GPU supply plausibly lower entry costs for builders and provide a check on closed-model pricing (T3, T9, T23); removing them would likely raise costs and concentrate access, but the packet has no measured counterfactual. The memo's claim that export bans backfire is a policy forecast, not a removal test. Missing: a counterfactual.",
+      "whatWouldFill": "A removal counterfactual or comparison baseline that isolates this holon's contribution to the relevant outcomes, with indicator series and evidence references.",
+      "blocks": [
+        "deyi:H4:functionalsubstitution"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-DEYI-H4-SUBSIDIARITY",
+      "kernel": "deyi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Subsidiarity outcome for H4 is Unknown in this case. Recorded basis: The coalition asks Washington not to restrict downloadable weights and to expand compute access for startups and researchers (T3); whether its preferred regime protects lower-level autonomy or shifts power to hardware and cloud vendors is not tested. RITS notes the letter asks for openness at the model layer while leaving chip access, data residency, and proprietary software untouched.",
+      "whatWouldFill": "Evidence on whether the function is exercised at the lowest capable level, including the review or revision mechanism, its criteria, and evidence references.",
+      "blocks": [
+        "deyi:H4:subsidiarity"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-DEYI-H6-FUNCTIONALSUBSTITUTION",
+      "kernel": "deyi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "FunctionalSubstitution outcome for H6 is Unknown in this case. Recorded basis: The v0 report's claim that the control regime 'failed its functional-substitution test' is not a removal test: the observed DeepSeek–Huawei stack is evidence of adaptation to controls, not evidence of what would happen if controls were absent. The packet has no counterfactual for Chinese frontier capability, U.S. semiconductor share, or lower-holon welfare without controls. The containment claim (C27) is a declared policy forecast, not a measured removal effect. Missing: a counterfactual.",
+      "whatWouldFill": "A removal counterfactual or comparison baseline that isolates this holon's contribution to the relevant outcomes, with indicator series and evidence references.",
+      "blocks": [
+        "deyi:H6:functionalsubstitution"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-DEYI-H6-SUBSIDIARITY",
+      "kernel": "deyi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Subsidiarity outcome for H6 is Unknown in this case. Recorded basis: The regime's controls and Fleet Intelligence verification reach non-U.S. data centers (T9); the packet does not show whether the regime calibrated to middle-power capacity or consulted them. The working paper's 'vassalage' claim is an interpretation, not a finding.",
+      "whatWouldFill": "Evidence on whether the function is exercised at the lowest capable level, including the review or revision mechanism, its criteria, and evidence references.",
+      "blocks": [
+        "deyi:H6:subsidiarity"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-DEYI-H5-SUBSIDIARITY",
+      "kernel": "deyi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Subsidiarity outcome for H5 is Unknown in this case. Recorded basis: The packet shows the state acting at multiple levels (federal export controls, state rate cases, ratepayer legislation) but does not report whether it calibrated to middle-power or local capacity; the working paper's 'vassalage' is interpretive.",
+      "whatWouldFill": "Evidence on whether the function is exercised at the lowest capable level, including the review or revision mechanism, its criteria, and evidence references.",
+      "blocks": [
+        "deyi:H5:subsidiarity"
+      ],
+      "source": "case"
+    }
+  ]
+}

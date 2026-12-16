@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ghengisyan/do-kernel/kernel/suite/schemas/kernel_result.schema.json",
+  "title": "DO Kernel suite kernel result",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "kernel",
+    "name",
+    "version",
+    "status",
+    "question",
+    "inputFields",
+    "dependsOn",
+    "normativePremises",
+    "knownGaps",
+    "topic",
+    "asOf",
+    "structuralStatus",
+    "findings",
+    "counts"
+  ],
+  "properties": {
+    "kernel": {"type": "string", "minLength": 1},
+    "name": {"type": "string", "minLength": 1},
+    "version": {"type": "string", "minLength": 1},
+    "status": {"type": "string", "enum": ["pilot", "active", "deprecated"]},
+    "question": {"type": "string", "minLength": 1},
+    "inputFields": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1}
+    },
+    "dependsOn": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1}
+    },
+    "normativePremises": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1}
+    },
+    "knownGaps": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/gap"}
+    },
+    "topic": {"type": "string"},
+    "asOf": {"type": "string"},
+    "structuralStatus": {"type": "string", "enum": ["clean", "findings"]},
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kind", "subject", "detail"],
+        "properties": {
+          "kind": {"type": "string", "minLength": 1},
+          "subject": {"type": "string"},
+          "detail": {"type": "string"}
+        }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": {"type": "integer", "minimum": 0}
+    }
+  },
+  "$defs": {
+    "gap": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "gap", "whatWouldFill", "blocks"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "type": {
+          "type": "string",
+          "enum": ["empirical", "conceptual", "normative", "institutional", "reflexive"]
+        },
+        "gap": {"type": "string", "minLength": 1},
+        "whatWouldFill": {"type": "string", "minLength": 1},
+        "blocks": {
+          "type": "array",
+          "items": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  }
+}

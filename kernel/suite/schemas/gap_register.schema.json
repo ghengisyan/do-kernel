@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ghengisyan/do-kernel/kernel/suite/schemas/gap_register.schema.json",
+  "title": "DO Kernel suite gap register",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "case", "asOf", "generatedBy", "gaps"],
+  "properties": {
+    "schemaVersion": {"type": "string", "const": "0.1"},
+    "case": {"type": "string", "minLength": 1},
+    "asOf": {"type": "string"},
+    "generatedBy": {"type": "string", "minLength": 1},
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "kernel",
+          "type",
+          "status",
+          "gap",
+          "whatWouldFill",
+          "blocks",
+          "source"
+        ],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "kernel": {"type": "string", "minLength": 1},
+          "type": {
+            "type": "string",
+            "enum": ["empirical", "conceptual", "normative", "institutional", "reflexive"]
+          },
+          "status": {
+            "type": "string",
+            "enum": ["open", "contested", "partially_filled", "closed"]
+          },
+          "gap": {"type": "string", "minLength": 1},
+          "whatWouldFill": {"type": "string", "minLength": 1},
+          "blocks": {
+            "type": "array",
+            "items": {"type": "string", "minLength": 1}
+          },
+          "source": {"type": "string", "enum": ["manifest", "case"]}
+        }
+      }
+    }
+  }
+}

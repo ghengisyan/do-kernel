@@ -1,0 +1,74 @@
+{
+  "kernel": "promise",
+  "name": "Promise / redemption ledger kernel",
+  "version": "0.1",
+  "status": "pilot",
+  "question": "Is the promise and redemption ledger structurally complete and evidence-disciplined?",
+  "inputFields": [
+    "topic",
+    "asOf",
+    "holonIds",
+    "promises"
+  ],
+  "dependsOn": [
+    "holon"
+  ],
+  "normativePremises": [
+    "Forward claims on coordination are promises; they must be judged against evidence of delivery, shortfall, or unresolved status."
+  ],
+  "knownGaps": [
+    {
+      "id": "PROMISE-01",
+      "type": "empirical",
+      "gap": "The record usually lacks evidence of delivered coordination and beneficiary outcomes.",
+      "whatWouldFill": "Independent delivery evidence, beneficiary-level outcomes, and outcome data beyond declarations and valuations.",
+      "blocks": [
+        "redemption determination",
+        "coordination-surplus finding"
+      ]
+    },
+    {
+      "id": "PROMISE-02",
+      "type": "conceptual",
+      "gap": "The boundary between a promise, a forecast, and a market expectation is contestable.",
+      "whatWouldFill": "A defensible rule for classifying contractual, regulatory, declared, and market-expectation bases, applied independently.",
+      "blocks": [
+        "promise-status comparison",
+        "default attribution"
+      ]
+    },
+    {
+      "id": "PROMISE-03",
+      "type": "empirical",
+      "gap": "Shortfall attribution lacks a counterfactual baseline and time-value adjustment.",
+      "whatWouldFill": "A baseline for what would have been delivered absent the failure, plus discounting and use-of-funds data.",
+      "blocks": [
+        "shortfall quantification",
+        "residual-bearer assignment"
+      ]
+    },
+    {
+      "id": "PROMISE-04",
+      "type": "normative",
+      "gap": "Who defines the redemption condition and what counts as sufficient delivery is not settled.",
+      "whatWouldFill": "A stated entitlement and voice procedure: who sets the condition, who adjudicates, and who may contest a finding.",
+      "blocks": [
+        "legitimate redemption standard",
+        "cross-theory comparison"
+      ]
+    }
+  ],
+  "topic": "Jack Ma's Bund Summit speech, the suspended Ant Group IPO, and China's fintech policy reversal (2020-2023)",
+  "asOf": "2026-12-16",
+  "structuralStatus": "clean",
+  "findings": [],
+  "counts": {
+    "promises": 8,
+    "redeemed": 0,
+    "partial": 5,
+    "defaulted": 0,
+    "issued": 1,
+    "unknown": 2,
+    "unassignedDefaultLosses": 0
+  }
+}

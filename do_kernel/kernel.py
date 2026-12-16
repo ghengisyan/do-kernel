@@ -5,7 +5,7 @@ import os
 import subprocess
 import tempfile
 from pathlib import Path
-from typing import Any
+from typing import Any, Sequence
 
 from .config import Settings
 from .util import extract_json
@@ -36,16 +36,16 @@ def kernel_ready(settings: Settings) -> tuple[bool, str]:
     return True, ""
 
 
-def _run_lean(settings: Settings, args: list[str]) -> str:
-    ok, why = kernel_ready(settings)
-    if not ok:
-        raise KernelError(why)
+def _run_lean_command(
+    settings: Settings, program: Path, args: Sequence[str], *, label: str
+) -> str:
+    """Run ``lean --run <program> <args...>`` with the shared env/timeout conventions."""
     assert settings.lean_bin is not None
-    cmd = [str(settings.lean_bin), "--run", str(settings.kernel_file), *args]
+    cmd = [str(settings.lean_bin), "--run", str(program), *args]
     try:
         proc = subprocess.run(
             cmd,
-            cwd=str(settings.kernel_file.parent),
+            cwd=str(program.parent),
             env=_lean_env(settings),
             capture_output=True,
             text=True,
@@ -54,13 +54,38 @@ def _run_lean(settings: Settings, args: list[str]) -> str:
             timeout=settings.lean_timeout,
         )
     except subprocess.TimeoutExpired as exc:
-        raise KernelError(f"Lean kernel timed out after {settings.lean_timeout}s") from exc
+        raise KernelError(f"{label} timed out after {settings.lean_timeout}s") from exc
     except OSError as exc:
         raise KernelError(f"Could not start Lean: {exc}") from exc
     if proc.returncode != 0:
         message = (proc.stderr or proc.stdout or "").strip()
-        raise KernelError(f"Lean kernel failed (exit {proc.returncode}):\n{message[-6000:]}")
+        raise KernelError(f"{label} failed (exit {proc.returncode}):\n{message[-6000:]}")
     return proc.stdout.strip()
+
+
+def run_lean_program(
+    settings: Settings, program_path: str | Path, args: Sequence[str] = ()
+) -> str:
+    """Run an arbitrary self-contained Lean program with ``lean --run``.
+
+    The program is executed with its own directory as the working directory and the
+    same environment, timeout, and error conventions as the audit kernel.  Returns the
+    stripped stdout on success and raises :class:`KernelError` if the program, the Lean
+    executable, or the run itself fails.
+    """
+    program = Path(program_path).resolve()
+    if not program.is_file():
+        raise KernelError(f"Lean program not found: {program}")
+    if settings.lean_bin is None or not Path(settings.lean_bin).is_file():
+        raise KernelError("Lean executable not found. Set DO_LEAN_BIN or install Lean via elan.")
+    return _run_lean_command(settings, program, [str(arg) for arg in args], label="Lean program")
+
+
+def _run_lean(settings: Settings, args: list[str]) -> str:
+    ok, why = kernel_ready(settings)
+    if not ok:
+        raise KernelError(why)
+    return _run_lean_command(settings, settings.kernel_file, args, label="Lean kernel")
 
 
 def _write_payload(directory: Path, index: int, payload: dict[str, Any]) -> Path:

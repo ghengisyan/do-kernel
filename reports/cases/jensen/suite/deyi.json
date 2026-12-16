@@ -1,0 +1,86 @@
+{
+  "kernel": "deyi",
+  "name": "De-Yi / accountability kernel",
+  "version": "0.1",
+  "status": "pilot",
+  "question": "Do De-Yi assessments contain the required tests, evidence, counterfactuals, and consistent failure modes?",
+  "inputFields": [
+    "topic",
+    "asOf",
+    "holonIds",
+    "deyi"
+  ],
+  "dependsOn": [
+    "holon",
+    "promise",
+    "contradiction"
+  ],
+  "normativePremises": [
+    "Authority is earned by functional reciprocity, not consent or title."
+  ],
+  "knownGaps": [
+    {
+      "id": "DEYI-01",
+      "type": "empirical",
+      "gap": "A removal counterfactual or causal identification is usually unavailable.",
+      "whatWouldFill": "A shutdown, comparison case, natural experiment, or other baseline that isolates the function's contribution to lower-rung harm.",
+      "blocks": [
+        "functional-substitution verdict",
+        "causal attribution"
+      ]
+    },
+    {
+      "id": "DEYI-02",
+      "type": "empirical",
+      "gap": "Longitudinal lower-holon indicators are missing or not comparable.",
+      "whatWouldFill": "Consistent time-series measures of lower-rung capacity, autonomy, solvency, and exit before and after the intervention.",
+      "blocks": [
+        "nesting verdict",
+        "enablement-vs-extraction finding"
+      ]
+    },
+    {
+      "id": "DEYI-03",
+      "type": "conceptual",
+      "gap": "Indicator selection and comparison cases are theory-laden; different metrics can produce different test outcomes.",
+      "whatWouldFill": "Pre-registered indicator sets, transparent metric justification, and multiple comparison cases.",
+      "blocks": [
+        "cross-case comparison",
+        "verdict robustness"
+      ]
+    },
+    {
+      "id": "DEYI-04",
+      "type": "normative",
+      "gap": "Subsidiarity and legitimate authority involve more than functional performance.",
+      "whatWouldFill": "A normative account of when a centre must yield, who decides, and what rights constrain the arrangement.",
+      "blocks": [
+        "subsidiarity verdict",
+        "legitimacy of authority"
+      ]
+    },
+    {
+      "id": "DEYI-05",
+      "type": "institutional",
+      "gap": "Independent evaluation and self-audit mechanisms are rarely evidenced.",
+      "whatWouldFill": "Independent review, sunset or revision triggers, and a record of corrections made after error.",
+      "blocks": [
+        "self-audit finding",
+        "buyer-of-last-resort accountability"
+      ]
+    }
+  ],
+  "topic": "Jensen Huang, Dario Amodei, and the AI export-control standoff (structured dossier reconstructed from the working paper and its direct links; not a canonical source audit)",
+  "asOf": "2026-12-16",
+  "structuralStatus": "clean",
+  "findings": [],
+  "counts": {
+    "assessments": 4,
+    "tests": 16,
+    "pass": 0,
+    "partial": 9,
+    "fail": 0,
+    "unknown": 7,
+    "failureModes": 0
+  }
+}

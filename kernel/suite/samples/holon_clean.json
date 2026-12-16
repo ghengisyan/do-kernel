@@ -1,0 +1,54 @@
+{
+  "topic": "Regional Grid Buildout: Household Cost-Shift Audit (Dec 2026)",
+  "asOf": "2026-12-16",
+  "holons": [
+    {
+      "id": "H0",
+      "name": "Utility-bill households",
+      "kind": "household",
+      "coordinationFunction": "reproduce labour and absorb the grid's fixed costs",
+      "constituents": [],
+      "basis": "billing unit nested in the local grid and state rate case",
+      "evidenceRefs": [
+        "T3"
+      ]
+    },
+    {
+      "id": "H1",
+      "name": "Regional grid operator",
+      "kind": "firm",
+      "coordinationFunction": "dispatch power and collect fixed-cost revenue",
+      "constituents": [
+        "H0"
+      ],
+      "basis": "the operator's service territory is a firm-level coordination unit over household connections",
+      "evidenceRefs": [
+        "T3"
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "State utility commission",
+      "kind": "state",
+      "coordinationFunction": "close rate-case contradictions and enforce the 24-month rule",
+      "constituents": [
+        "H1"
+      ],
+      "basis": "the rate case is the level at which grid-cost conflicts are closed",
+      "evidenceRefs": [
+        "T1"
+      ]
+    },
+    {
+      "id": "H3",
+      "name": "Data-center operators",
+      "kind": "firm",
+      "coordinationFunction": "build compute capacity and post escrow bonds",
+      "constituents": [],
+      "basis": "firms contracting for grid capacity inside the same state",
+      "evidenceRefs": [
+        "T2"
+      ]
+    }
+  ]
+}

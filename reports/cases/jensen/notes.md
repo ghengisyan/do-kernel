@@ -201,3 +201,25 @@
 - **Independent critic, round 1:** G1, G2, G4, G6–G9 passed; G3, G5, G10 and provenance needed work. Must-fix items: Amodei forecast→mandate, middle-power promise and sovereignty reconciliation, named loss absorbers/residuals, honest provenance, evidence/link fixes (including a direct source for the ~$1.5T valuation, T30), and length. The text and source map were revised.
 - **Independent critic, round 2:** all ten editorial gates (G1–G10) pass; no new blockers; **publish**. Non-blocking notes: the final text is within the 1,900 ceiling but about 88 words over the 1,800 target; it carries 17 inline links, one over the brief's 12–16 guidance (the duplicate Wccftech link is optional to remove).
 - The report discloses its limits and its status as a reconstruction from public reporting and excerpts, not from testimony, filings, or rate orders. A multi-declared-source audit remains the next step if the case is to be treated as source-verified.
+
+---
+
+## 12. Kernel suite pilot (2026-12-16)
+
+The optional coordination layer was also run as four independent kernels through the new
+kernel suite (`python -m do_kernel suite ...`). Outputs are in `suite/`:
+
+- `holon`: clean; 10 holons, 5 constituent edges.
+- `promise`: clean; 7 promises (4 partial, 2 issued, 1 unknown).
+- `contradiction`: 1 finding, `UnassignedBuyerOfLastResort` on `X0`; 3 unresolved
+  contradictions.
+- `deyi`: structurally clean; 4 assessments, 16 tests, 9 partial, 7 unknown, 0 failure
+  modes.
+- `gap_register.json`: 29 gaps — 22 static manifest gaps (17 kernel gaps plus 5 suite gaps)
+  and 7 case-specific Unknown De-Yi tests.
+- `briefs/{holon,promise,contradiction,deyi}.md`: one internal brief per kernel; no
+  composite verdict or score is produced.
+
+These are pilot research passes, not a revised public report. The current
+`reports/jensen-huang-ai-chip-controls.md` remains the two-kernel (core + coordination)
+baseline; a multi-brief synthesis for the suite is the next reporting step.
