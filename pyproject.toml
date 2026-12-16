@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "do-kernel"
+version = "0.1.0"
+description = "DO Kernel: Discourse Ontology audits with an LLM extraction front-end and a Lean 4 formal verifier."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Yan Yan" }]
+license = { text = "MIT" }
+keywords = ["agent-skills", "discourse-ontology", "lean4", "formal-verification", "risk-audit"]
+dependencies = []
+
+[project.optional-dependencies]
+full = ["lxml>=4.9", "pypdf>=4"]
+
+[project.scripts]
+do-kernel = "do_kernel.cli:main"
+
+[tool.setuptools]
+packages = ["do_kernel"]
+
+[project.urls]
+Homepage = "https://github.com/ghengisyan/do-kernel"
+Repository = "https://github.com/ghengisyan/do-kernel"

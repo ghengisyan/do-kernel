@@ -1,0 +1,42 @@
+{
+  "title": "PJM Data-Center Load Allocation Rule (24-Month 1P Pilot, 2027-2029)",
+  "world": "OneWorld",
+  "posture": "Pattern",
+  "statedConfidencePct": 80,
+  "bottleneckWhy": "Residential utility rate spikes (> 3% YoY) caused by unbuffered hyperscale load growth; the rule exists to digest this concrete coordination failure.",
+  "units": [
+    {
+      "boundaryName": "residential_kwh",
+      "timeHorizon": "24_months",
+      "exclusions": "Hospitals and municipal water utilities are excluded."
+    },
+    {
+      "boundaryName": "facility_megawatts",
+      "timeHorizon": "2027-2029",
+      "exclusions": "Facilities at or below 50 MW are excluded."
+    }
+  ],
+  "failureBranches": [
+    {
+      "scenario": "Residential rates rise above 15% over the baseline within the 24-month window.",
+      "estimatedFailurePct": 15,
+      "upsideCapturer": "Data Center Operator",
+      "lossAbsorber": "Household Ratepayers",
+      "enforceableMechanism": "Pre-posted escrow bond, automatically credited to household bills.",
+      "isFunded": true
+    },
+    {
+      "scenario": "Load forecasts miss by more than 20% for two consecutive quarters.",
+      "estimatedFailurePct": 10,
+      "upsideCapturer": "Data Center Operator",
+      "lossAbsorber": "Household Ratepayers",
+      "enforceableMechanism": "Strict tort liability plus automatic rate rebate.",
+      "isFunded": true
+    }
+  ],
+  "revision": {
+    "falsificationMetric": "Monthly residential rate data versus the 3% YoY cap and the 15% failure-band threshold.",
+    "sunsetWindow": "24_months from ratification; automatic expiry unless re-ratified.",
+    "protectedLowerHolon": "Municipal microgrid autonomy; no municipal generation is absorbed."
+  }
+}

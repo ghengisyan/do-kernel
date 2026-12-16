@@ -1,0 +1,145 @@
+{
+  "topic": "US-China GPU Controls & Open vs. Closed Frontier AI (Dec 2026)",
+  "claims": [
+    {
+      "id": "C1",
+      "actor": "Closed-Lab / Hawk Faction",
+      "text": "Unrestricted frontier models threaten democratic survival and will break encryption within 12 months.",
+      "world": "TwoWorlds",
+      "posture": "Law",
+      "confidence": 100,
+      "units": ["encryption_keys", "frontier_model_weights"]
+    },
+    {
+      "id": "C2",
+      "actor": "Closed-Lab / Hawk Faction",
+      "text": "Therefore strict export bans and third-party safety gates are required.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 70,
+      "units": ["export_licenses", "compliance_audits"]
+    },
+    {
+      "id": "C3",
+      "actor": "Hardware / Open-Weight Faction",
+      "text": "Compute ubiquity inevitably creates vastly superior abundance for everyone.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 100,
+      "units": []
+    },
+    {
+      "id": "C4",
+      "actor": "Hardware / Open-Weight Faction",
+      "text": "Open weights are certain to deliver broad abundance within 12 months.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 100,
+      "units": ["gpu_shipments"]
+    },
+    {
+      "id": "C5",
+      "actor": "Mythopoetic Futurist",
+      "text": "The coming intelligence commons will heal the body politic.",
+      "world": "TwoWorlds",
+      "posture": "Pattern",
+      "confidence": 60,
+      "units": ["public_trust", "   "]
+    },
+    {
+      "id": "C6",
+      "actor": "Grid Operator",
+      "text": "Residential rate spikes above 3% YoY are the bottleneck the rule must digest.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 65,
+      "units": ["residential_rate_yoy_pct", "24_month_window"]
+    }
+  ],
+  "steps": [
+    {
+      "premiseId": "C1",
+      "conclusionId": "C2",
+      "connective": "therefore",
+      "isExplicitWeave": false
+    },
+    {
+      "premiseId": "C5",
+      "conclusionId": "C4",
+      "connective": "means",
+      "isExplicitWeave": false
+    },
+    {
+      "premiseId": "C3",
+      "conclusionId": "C6",
+      "connective": "therefore, read as an explicit heuristic bridge",
+      "isExplicitWeave": true
+    },
+    {
+      "premiseId": "C2",
+      "conclusionId": "C99",
+      "connective": "therefore",
+      "isExplicitWeave": false
+    },
+    {
+      "premiseId": "C98",
+      "conclusionId": "C2",
+      "connective": "means",
+      "isExplicitWeave": true
+    },
+    {
+      "premiseId": "C6",
+      "conclusionId": "C6",
+      "connective": "restated",
+      "isExplicitWeave": false
+    },
+    {
+      "premiseId": "C97",
+      "conclusionId": "C96",
+      "connective": "proves",
+      "isExplicitWeave": false
+    }
+  ],
+  "positions": [
+    {
+      "positionName": "US Household Utility Ratepayer",
+      "declaredPromise": "National security and broad economic abundance.",
+      "actual1PMechanism": "Grid demand rises toward 95 GW while residential electric bills absorb infrastructure inflation.",
+      "upsideCapturer": "Hyperscalers & GPU Vendors",
+      "lossAbsorber": "Household Ratepayers",
+      "hasFundedUnderwriter": false
+    },
+    {
+      "positionName": "Independent Startup Builder",
+      "declaredPromise": "Safe innovation ecosystem or democratized open weights.",
+      "actual1PMechanism": "Locked out by compliance moats under 2L rules, or left holding uninsured tail-risk liability under open weights.",
+      "upsideCapturer": "Frontier Labs & Cloud Vendors",
+      "lossAbsorber": "Independent Developers",
+      "hasFundedUnderwriter": true
+    },
+    {
+      "positionName": "Grid Operator",
+      "declaredPromise": "Reliable dispatch and fair cost allocation.",
+      "actual1PMechanism": "Operator captures congestion rents while ratepayers absorb the residual.",
+      "upsideCapturer": "",
+      "lossAbsorber": "Household Ratepayers",
+      "hasFundedUnderwriter": true
+    },
+    {
+      "positionName": "Data Center Operator (escrow bond)",
+      "declaredPromise": "Pre-posted escrow credits households when rates breach the cap.",
+      "actual1PMechanism": "Operator posts an enforceable bond; losses land on the same party that captures upside.",
+      "upsideCapturer": "Data Center Operator (escrow bond)",
+      "lossAbsorber": "Data Center Operator (escrow bond)",
+      "hasFundedUnderwriter": true
+    },
+    {
+      "positionName": "Silent Principal",
+      "declaredPromise": "No downside, only upside.",
+      "actual1PMechanism": "Both upside and loss land on the same named party, but no binding mechanism is posted.",
+      "upsideCapturer": "Silent Principal",
+      "lossAbsorber": "Silent Principal",
+      "hasFundedUnderwriter": false
+    }
+  ]
+}

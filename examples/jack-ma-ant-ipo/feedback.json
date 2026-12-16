@@ -1,0 +1,205 @@
+[
+  {
+    "id": 1,
+    "run_id": "run-20261216-061656-39f1",
+    "target": "claim:C1",
+    "verdict": "note",
+    "note": "The quote combines two non-contiguous sentences from the speech. Use only a contiguous verbatim span, or split into separate quoted spans with an ellipsis.",
+    "context_json": "{\"summary\": {\"run_id\": \"run-20261216-061656-39f1\", \"topic\": \"Jack Ma's Bund Summit speech, the suspended Ant Group IPO, and China's fintech policy reversal (2020-2023)\", \"route\": \"f6_Now\", \"risk_score\": 22}, \"target\": {\"kind\": \"claim\", \"id\": \"C1\"}, \"item\": {\"id\": \"C1\", \"actor\": \"Jack Ma (Alibaba founder), Bund Summit speech\", \"text\": \"Ant Group's IPO pricing was fixed in Shanghai on the night of Oct 23, 2020, and this is the first time the largest listing in human history has been priced outside New York.\", \"world\": \"OneWorld\", \"posture\": \"Pattern\", \"confidence\": 90, \"units\": [\"Ant Group IPO\", \"Shanghai pricing\", \"New York\", \"Oct 23 2020\"], \"sourceId\": \"D\", \"quote\": \"昨晚在上海确定了蚂蚁金服的上市定价。这么大一次全人类有史以来最大的上市，在纽约以外定价，这是第一次\", \"quoteTranslation\": \"Last night in Shanghai the listing price of Ant Financial was set. Such a listing, the largest in human history, priced outside New York — this is the first time.\"}}",
+    "corrected_payload_json": null,
+    "source": "cli",
+    "created_at": "2026-12-16T06:18:35Z",
+    "context": {
+      "summary": {
+        "run_id": "run-20261216-061656-39f1",
+        "topic": "Jack Ma's Bund Summit speech, the suspended Ant Group IPO, and China's fintech policy reversal (2020-2023)",
+        "route": "f6_Now",
+        "risk_score": 22
+      },
+      "target": {
+        "kind": "claim",
+        "id": "C1"
+      },
+      "item": {
+        "id": "C1",
+        "actor": "Jack Ma (Alibaba founder), Bund Summit speech",
+        "text": "Ant Group's IPO pricing was fixed in Shanghai on the night of Oct 23, 2020, and this is the first time the largest listing in human history has been priced outside New York.",
+        "world": "OneWorld",
+        "posture": "Pattern",
+        "confidence": 90,
+        "units": [
+          "Ant Group IPO",
+          "Shanghai pricing",
+          "New York",
+          "Oct 23 2020"
+        ],
+        "sourceId": "D",
+        "quote": "昨晚在上海确定了蚂蚁金服的上市定价。这么大一次全人类有史以来最大的上市，在纽约以外定价，这是第一次",
+        "quoteTranslation": "Last night in Shanghai the listing price of Ant Financial was set. Such a listing, the largest in human history, priced outside New York — this is the first time."
+      }
+    },
+    "corrected_payload": null
+  },
+  {
+    "id": 2,
+    "run_id": "run-20261216-061656-39f1",
+    "target": "claim:C8",
+    "verdict": "note",
+    "note": "Units must be concrete boundaries, not slogans or abstract goals. Terms like new finance, inclusion, greenness, sustainability, innovation, risk control, the future, market, technology, and big data are not units unless the source ties them to a named population, resource, amount, metric, date/time window, or geography. If no concrete boundary is stated, leave units empty so Lean flags StrippedUnits.",
+    "context_json": "{\"summary\": {\"run_id\": \"run-20261216-061656-39f1\", \"topic\": \"Jack Ma's Bund Summit speech, the suspended Ant Group IPO, and China's fintech policy reversal (2020-2023)\", \"route\": \"f6_Now\", \"risk_score\": 22}, \"target\": {\"kind\": \"claim\", \"id\": \"C8\"}, \"item\": {\"id\": \"C8\", \"actor\": \"Jack Ma, Bund Summit speech\", \"text\": \"New finance is the direction of the future and will rise regardless of whether anyone likes it or does it; if inclusion, greenness and sustainability are a mistake, Ant is willing to be wrong to the end.\", \"world\": \"TwoWorlds\", \"posture\": \"Law\", \"confidence\": 85, \"units\": [\"new finance\", \"Ant Group\", \"16 years of exploration\", \"inclusion\", \"green\", \"sustainability\"], \"sourceId\": \"D\", \"quote\": \"新金融是未来的方向，不管我们高兴不高兴，它一定会起来；不管我们做不做，一定会有人去做\", \"quoteTranslation\": \"New finance is the direction of the future; whether we are happy or not, it will certainly rise; whether we do it or not, someone certainly will.\"}}",
+    "corrected_payload_json": null,
+    "source": "cli",
+    "created_at": "2026-12-16T06:18:36Z",
+    "context": {
+      "summary": {
+        "run_id": "run-20261216-061656-39f1",
+        "topic": "Jack Ma's Bund Summit speech, the suspended Ant Group IPO, and China's fintech policy reversal (2020-2023)",
+        "route": "f6_Now",
+        "risk_score": 22
+      },
+      "target": {
+        "kind": "claim",
+        "id": "C8"
+      },
+      "item": {
+        "id": "C8",
+        "actor": "Jack Ma, Bund Summit speech",
+        "text": "New finance is the direction of the future and will rise regardless of whether anyone likes it or does it; if inclusion, greenness and sustainability are a mistake, Ant is willing to be wrong to the end.",
+        "world": "TwoWorlds",
+        "posture": "Law",
+        "confidence": 85,
+        "units": [
+          "new finance",
+          "Ant Group",
+          "16 years of exploration",
+          "inclusion",
+          "green",
+          "sustainability"
+        ],
+        "sourceId": "D",
+        "quote": "新金融是未来的方向，不管我们高兴不高兴，它一定会起来；不管我们做不做，一定会有人去做",
+        "quoteTranslation": "New finance is the direction of the future; whether we are happy or not, it will certainly rise; whether we do it or not, someone certainly will."
+      }
+    },
+    "corrected_payload": null
+  },
+  {
+    "id": 3,
+    "run_id": "run-20261216-061656-39f1",
+    "target": "claim:C5",
+    "verdict": "note",
+    "note": "Innovation and regulatory tolerance are not concrete units. This claim does not specify what is counted, for whom, or over what horizon; units should be empty and the StrippedUnits check should fire.",
+    "context_json": "{\"summary\": {\"run_id\": \"run-20261216-061656-39f1\", \"topic\": \"Jack Ma's Bund Summit speech, the suspended Ant Group IPO, and China's fintech policy reversal (2020-2023)\", \"route\": \"f6_Now\", \"risk_score\": 22}, \"target\": {\"kind\": \"claim\", \"id\": \"C5\"}, \"item\": {\"id\": \"C5\", \"actor\": \"Jack Ma, Bund Summit speech\", \"text\": \"Doing risk-free innovation is strangling innovation; setting risk control to zero is the greatest risk, and innovation necessarily makes mistakes that must be corrected and sustained.\", \"world\": \"OneWorld\", \"posture\": \"Pattern\", \"confidence\": 80, \"units\": [\"innovation\", \"risk control\", \"regulatory tolerance\"], \"sourceId\": \"D\", \"quote\": \"做没有风险的创新，就是扼杀创新，很多时候，把风险控制为零才是最大的风险\", \"quoteTranslation\": \"Doing risk-free innovation is strangling innovation; often, setting risk control to zero is the greatest risk.\"}}",
+    "corrected_payload_json": null,
+    "source": "cli",
+    "created_at": "2026-12-16T06:18:36Z",
+    "context": {
+      "summary": {
+        "run_id": "run-20261216-061656-39f1",
+        "topic": "Jack Ma's Bund Summit speech, the suspended Ant Group IPO, and China's fintech policy reversal (2020-2023)",
+        "route": "f6_Now",
+        "risk_score": 22
+      },
+      "target": {
+        "kind": "claim",
+        "id": "C5"
+      },
+      "item": {
+        "id": "C5",
+        "actor": "Jack Ma, Bund Summit speech",
+        "text": "Doing risk-free innovation is strangling innovation; setting risk control to zero is the greatest risk, and innovation necessarily makes mistakes that must be corrected and sustained.",
+        "world": "OneWorld",
+        "posture": "Pattern",
+        "confidence": 80,
+        "units": [
+          "innovation",
+          "risk control",
+          "regulatory tolerance"
+        ],
+        "sourceId": "D",
+        "quote": "做没有风险的创新，就是扼杀创新，很多时候，把风险控制为零才是最大的风险",
+        "quoteTranslation": "Doing risk-free innovation is strangling innovation; often, setting risk control to zero is the greatest risk."
+      }
+    },
+    "corrected_payload": null
+  },
+  {
+    "id": 4,
+    "run_id": "run-20261216-061904-5934",
+    "target": "claim:C8",
+    "verdict": "note",
+    "note": "This is a documented regulatory act, not an exploratory 1P pattern. For authoritative legal or administrative acts, use posture Law when the source presents them as binding, or keep confidence below 100; do not emit OneWorld+Pattern with confidence 100.",
+    "context_json": "{\"summary\": {\"run_id\": \"run-20261216-061904-5934\", \"topic\": \"Jack Ma's Bund Summit speech, the suspended Ant Group IPO, and China's fintech policy reversal (2020-2023)\", \"route\": \"f6_Now\", \"risk_score\": 27}, \"target\": {\"kind\": \"claim\", \"id\": \"C8\"}, \"item\": {\"id\": \"C8\", \"actor\": \"PBC, CBIRC, CSRC, SAFE (four regulators)\", \"text\": \"On 2 November 2020 the four regulators jointly summoned Ant Group's actual controller Jack Ma, chairman Eric Jing and president Simon Hu to a regulatory talk.\", \"world\": \"OneWorld\", \"posture\": \"Pattern\", \"confidence\": 100, \"units\": [\"2 November 2020\", \"four regulators: PBC, CBIRC, CSRC, SAFE\", \"Ant Group actual controller, chairman, president\"], \"sourceId\": \"T1\", \"quote\": \"今天，中国人民银行、中国银保监会、中国证监会、国家外汇管理局对蚂蚁集团实际控制人马云、董事长井贤栋、总裁胡晓明进行了监管约谈。\", \"quoteTranslation\": \"Today the People's Bank of China, China Banking and Insurance Regulatory Commission, China Securities Regulatory Commission and State Administration of Foreign Exchange conducted a regulatory talk with Ant Group's actual controller Jack Ma, chairman Eric Jing and president Simon Hu.\"}}",
+    "corrected_payload_json": null,
+    "source": "cli",
+    "created_at": "2026-12-16T06:21:26Z",
+    "context": {
+      "summary": {
+        "run_id": "run-20261216-061904-5934",
+        "topic": "Jack Ma's Bund Summit speech, the suspended Ant Group IPO, and China's fintech policy reversal (2020-2023)",
+        "route": "f6_Now",
+        "risk_score": 27
+      },
+      "target": {
+        "kind": "claim",
+        "id": "C8"
+      },
+      "item": {
+        "id": "C8",
+        "actor": "PBC, CBIRC, CSRC, SAFE (four regulators)",
+        "text": "On 2 November 2020 the four regulators jointly summoned Ant Group's actual controller Jack Ma, chairman Eric Jing and president Simon Hu to a regulatory talk.",
+        "world": "OneWorld",
+        "posture": "Pattern",
+        "confidence": 100,
+        "units": [
+          "2 November 2020",
+          "four regulators: PBC, CBIRC, CSRC, SAFE",
+          "Ant Group actual controller, chairman, president"
+        ],
+        "sourceId": "T1",
+        "quote": "今天，中国人民银行、中国银保监会、中国证监会、国家外汇管理局对蚂蚁集团实际控制人马云、董事长井贤栋、总裁胡晓明进行了监管约谈。",
+        "quoteTranslation": "Today the People's Bank of China, China Banking and Insurance Regulatory Commission, China Securities Regulatory Commission and State Administration of Foreign Exchange conducted a regulatory talk with Ant Group's actual controller Jack Ma, chairman Eric Jing and president Simon Hu."
+      }
+    },
+    "corrected_payload": null
+  },
+  {
+    "id": 5,
+    "run_id": "run-20261216-061904-5934",
+    "target": "claim:C9",
+    "verdict": "note",
+    "note": "Do not mark a documented stock-exchange suspension as OneWorld/Pattern with 100% confidence. It is an authoritative legal act (Law), not a pattern forecast.",
+    "context_json": "{\"summary\": {\"run_id\": \"run-20261216-061904-5934\", \"topic\": \"Jack Ma's Bund Summit speech, the suspended Ant Group IPO, and China's fintech policy reversal (2020-2023)\", \"route\": \"f6_Now\", \"risk_score\": 27}, \"target\": {\"kind\": \"claim\", \"id\": \"C9\"}, \"item\": {\"id\": \"C9\", \"actor\": \"Shanghai Stock Exchange\", \"text\": \"Because Ant reported material matters including a change in the regulatory environment for fintech, it may no longer meet listing or disclosure conditions, so the SSE suspended its STAR Market listing on 3 November 2020.\", \"world\": \"OneWorld\", \"posture\": \"Pattern\", \"confidence\": 100, \"units\": [\"3 November 2020\", \"STAR Market listing scheduled 5 November 2020\", \"Article 26 registration measures, Article 60 SSE rules\"], \"sourceId\": \"T2\", \"quote\": \"Due to the material matters reported, your company may no longer meet the conditions for offering and listing, or the requirements for information disclosure.\"}}",
+    "corrected_payload_json": null,
+    "source": "cli",
+    "created_at": "2026-12-16T06:21:26Z",
+    "context": {
+      "summary": {
+        "run_id": "run-20261216-061904-5934",
+        "topic": "Jack Ma's Bund Summit speech, the suspended Ant Group IPO, and China's fintech policy reversal (2020-2023)",
+        "route": "f6_Now",
+        "risk_score": 27
+      },
+      "target": {
+        "kind": "claim",
+        "id": "C9"
+      },
+      "item": {
+        "id": "C9",
+        "actor": "Shanghai Stock Exchange",
+        "text": "Because Ant reported material matters including a change in the regulatory environment for fintech, it may no longer meet listing or disclosure conditions, so the SSE suspended its STAR Market listing on 3 November 2020.",
+        "world": "OneWorld",
+        "posture": "Pattern",
+        "confidence": 100,
+        "units": [
+          "3 November 2020",
+          "STAR Market listing scheduled 5 November 2020",
+          "Article 26 registration measures, Article 60 SSE rules"
+        ],
+        "sourceId": "T2",
+        "quote": "Due to the material matters reported, your company may no longer meet the conditions for offering and listing, or the requirements for information disclosure."
+      }
+    },
+    "corrected_payload": null
+  }
+]

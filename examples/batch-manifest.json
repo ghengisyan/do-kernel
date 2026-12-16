@@ -1,0 +1,8 @@
+[
+  {
+    "declared": "utility-cost-shift/declared.md",
+    "traces": ["utility-cost-shift/trace.md"],
+    "payload": "utility-cost-shift/payload.json",
+    "topic": "Grain reserve cost shift"
+  }
+]

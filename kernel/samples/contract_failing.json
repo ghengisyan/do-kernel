@@ -1,0 +1,23 @@
+{
+  "title": "Permanent National Compute Mandate (Dec 2026)",
+  "world": "TwoWorlds",
+  "posture": "Law",
+  "statedConfidencePct": 100,
+  "bottleneckWhy": "",
+  "units": [],
+  "failureBranches": [
+    {
+      "scenario": "The mandate fails to deliver abundance.",
+      "estimatedFailurePct": 0,
+      "upsideCapturer": "National Compute Authority",
+      "lossAbsorber": "",
+      "enforceableMechanism": "",
+      "isFunded": false
+    }
+  ],
+  "revision": {
+    "falsificationMetric": "",
+    "sunsetWindow": "",
+    "protectedLowerHolon": ""
+  }
+}

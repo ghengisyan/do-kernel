@@ -1,0 +1,37 @@
+{
+  "title": "Regional Grid-Share Pilot (18-Month 1P Trial)",
+  "world": "OneWorld",
+  "posture": "Pattern",
+  "statedConfidencePct": 65,
+  "bottleneckWhy": "Peak-hour transformer overload caused by unbuffered data-center interconnection requests.",
+  "units": [
+    {
+      "boundaryName": "interconnection_requests_mw",
+      "timeHorizon": "",
+      "exclusions": "Emergency generation and municipal water utilities are excluded."
+    }
+  ],
+  "failureBranches": [
+    {
+      "scenario": "Transformer overload events exceed 4 per month for two straight quarters.",
+      "estimatedFailurePct": 20,
+      "upsideCapturer": "Interconnection Developer",
+      "lossAbsorber": "Interconnection Developer",
+      "enforceableMechanism": "Escrow bond posted before energization.",
+      "isFunded": true
+    },
+    {
+      "scenario": "Peak-hour curtailment falls on households without compensation.",
+      "estimatedFailurePct": 12,
+      "upsideCapturer": "Interconnection Developer",
+      "lossAbsorber": "Household Ratepayers",
+      "enforceableMechanism": "Tort liability, not yet bonded.",
+      "isFunded": false
+    }
+  ],
+  "revision": {
+    "falsificationMetric": "Monthly transformer overload count and peak-hour curtailment minutes.",
+    "sunsetWindow": "18_months from ratification.",
+    "protectedLowerHolon": "Municipal distribution co-ops retain dispatch autonomy."
+  }
+}

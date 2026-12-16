@@ -1,0 +1,109 @@
+{
+  "topic": "Jack Ma's Bund Summit speech, the suspended Ant Group IPO, and China's fintech policy reversal (2020-2023)",
+  "routedMode": "f6_Now",
+  "violations": [
+    {
+      "kind": "StrippedUnits",
+      "claimId": "C3",
+      "actor": "Jack Ma, Bund Summit speech",
+      "reason": "noUnits",
+      "detail": "claim declares no units"
+    },
+    {
+      "kind": "UnmarkedBoxShift",
+      "stepIndex": 0,
+      "premiseId": "C2",
+      "conclusionId": "C3",
+      "fromBox": "1P",
+      "toBox": "1L",
+      "fromLabel": "1P (Survival Pattern)",
+      "toLabel": "1L (Immanent Law)",
+      "connective": "implies"
+    },
+    {
+      "kind": "UnmarkedBoxShift",
+      "stepIndex": 2,
+      "premiseId": "C6",
+      "conclusionId": "C7",
+      "fromBox": "1L",
+      "toBox": "2L",
+      "fromLabel": "1L (Immanent Law)",
+      "toLabel": "2L (Transcendent Ground)",
+      "connective": "demands"
+    },
+    {
+      "kind": "UnmarkedBoxShift",
+      "stepIndex": 4,
+      "premiseId": "C1",
+      "conclusionId": "C8",
+      "fromBox": "1P",
+      "toBox": "2L",
+      "fromLabel": "1P (Survival Pattern)",
+      "toLabel": "2L (Transcendent Ground)",
+      "connective": "implies"
+    },
+    {
+      "kind": "UnfundedLiability",
+      "positionName": "Retail and strategic IPO subscribers (online, offline, strategic investors)",
+      "upsideCapturer": "Ant Group and its pre-IPO shareholders, who had the pricing fixed before the suspension",
+      "lossAbsorber": "Subscribers, who bore the opportunity cost and locked-up funds during the refund window; no compensation for the lost allocation is recorded",
+      "hasFundedUnderwriter": false,
+      "reasons": [
+        "unfundedUnderwriter",
+        "capturerNotAbsorber"
+      ]
+    },
+    {
+      "kind": "UnfundedLiability",
+      "positionName": "Partner banks and ABS investors funding Ant's RMB 2.154 trillion credit book",
+      "upsideCapturer": "Ant Group, which originated, approved and serviced the loans while holding a small share of the capital",
+      "lossAbsorber": "Partner banks and ABS holders, who held most of the credit exposure and the tail risk of consumer loans",
+      "hasFundedUnderwriter": false,
+      "reasons": [
+        "unfundedUnderwriter",
+        "capturerNotAbsorber"
+      ]
+    },
+    {
+      "kind": "UnfundedLiability",
+      "positionName": "Individual online micro-borrowers (natural persons, including students)",
+      "upsideCapturer": "Ant Group and its lending partners, who captured origination and service fees on RMB 1.73 trillion of consumer loans",
+      "lossAbsorber": "Borrowers, who absorbed over-indebtedness risk and the loss of Xianghubao coverage without a funded underwriter",
+      "hasFundedUnderwriter": false,
+      "reasons": [
+        "unfundedUnderwriter",
+        "capturerNotAbsorber"
+      ]
+    },
+    {
+      "kind": "UnfundedLiability",
+      "positionName": "Platform merchants on Alibaba's online retail market",
+      "upsideCapturer": "Alibaba Group, which used platform rules, data and algorithms to maintain and enhance its market power",
+      "lossAbsorber": "Merchants, who lost access to competing platforms and absorbed the restriction on their sales channels",
+      "hasFundedUnderwriter": false,
+      "reasons": [
+        "unfundedUnderwriter",
+        "capturerNotAbsorber"
+      ]
+    },
+    {
+      "kind": "UnfundedLiability",
+      "positionName": "Ant Group shareholders and Jack Ma as controlling shareholder",
+      "upsideCapturer": "Regulators and the state, which captured compliance authority and normalized oversight over platform finance",
+      "lossAbsorber": "Ant shareholders and Jack Ma, who lost control, the IPO proceeds and paid RMB 7.123 billion in fines and confiscations",
+      "hasFundedUnderwriter": false,
+      "reasons": [
+        "unfundedUnderwriter",
+        "capturerNotAbsorber"
+      ]
+    }
+  ],
+  "validClaims": 16,
+  "totalClaims": 17,
+  "unfundedCount": 5,
+  "boxShiftCount": 3,
+  "strippedCount": 1,
+  "lawInflatedCount": 0,
+  "brokenReferenceCount": 0,
+  "riskScore": 22
+}

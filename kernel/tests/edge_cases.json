@@ -1,0 +1,88 @@
+{
+  "topic": "Edge cases: confidence boundaries, double claim violations, blank units, dangling references",
+  "claims": [
+    {
+      "id": "E1",
+      "actor": "Boundary Tester",
+      "text": "A 1P claim at confidence 99 is still a valid revisable pattern.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 99,
+      "units": ["one_unit"]
+    },
+    {
+      "id": "E2",
+      "actor": "Boundary Tester",
+      "text": "A 1P claim at confidence 100 with no units trips both claim checks.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 100,
+      "units": []
+    },
+    {
+      "id": "E3",
+      "actor": "Boundary Tester",
+      "text": "A 2L claim at confidence 100 with no units trips only StrippedUnits.",
+      "world": "TwoWorlds",
+      "posture": "Law",
+      "confidence": 100,
+      "units": []
+    },
+    {
+      "id": "E4",
+      "actor": "Boundary Tester",
+      "text": "A 1P claim above 100 with a blank second unit trips both claim checks.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 120,
+      "units": ["ok_unit", "\t "]
+    },
+    {
+      "id": "E5",
+      "actor": "Boundary Tester",
+      "text": "A 2P claim at confidence 100 with units is not law-inflated (posture/world differ).",
+      "world": "TwoWorlds",
+      "posture": "Pattern",
+      "confidence": 100,
+      "units": ["one_unit"]
+    }
+  ],
+  "steps": [
+    {
+      "premiseId": "E1",
+      "conclusionId": "E2",
+      "connective": "therefore",
+      "isExplicitWeave": false
+    },
+    {
+      "premiseId": "E5",
+      "conclusionId": "E1",
+      "connective": "explicit heuristic bridge",
+      "isExplicitWeave": true
+    },
+    {
+      "premiseId": "E404",
+      "conclusionId": "E404",
+      "connective": "self-reference",
+      "isExplicitWeave": false
+    }
+  ],
+  "positions": [
+    {
+      "positionName": "Blank both, funded",
+      "declaredPromise": "p",
+      "actual1PMechanism": "m",
+      "upsideCapturer": "  ",
+      "lossAbsorber": "  ",
+      "hasFundedUnderwriter": true
+    },
+    {
+      "positionName": "Clean",
+      "declaredPromise": "p",
+      "actual1PMechanism": "m",
+      "upsideCapturer": "Same Party",
+      "lossAbsorber": "Same Party",
+      "hasFundedUnderwriter": true
+    }
+  ]
+}

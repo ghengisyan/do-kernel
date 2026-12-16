@@ -1,0 +1,355 @@
+{
+  "topic": "Jack Ma's Bund Summit speech, the suspended Ant Group IPO, and China's fintech policy reversal (2020-2023)",
+  "claims": [
+    {
+      "id": "C1",
+      "actor": "Jack Ma (Alibaba founder), Bund Summit speech",
+      "text": "Ant Group's listing price was fixed in Shanghai the night before, and pricing the largest IPO in human history outside New York is a first.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 90,
+      "units": [
+        "Ant Group IPO listing price fixed in Shanghai, 23 October 2020",
+        "largest IPO in human history priced outside New York"
+      ],
+      "sourceId": "D",
+      "quote": "昨晚在上海确定了蚂蚁金服的上市定价。“这么大一次全人类有史以来最大的上市，在纽约以外定价，这是第一次",
+      "quoteTranslation": "Last night in Shanghai the listing price of Ant Financial was fixed. 'Such a huge listing, the largest in human history, priced outside New York — this is the first time.'"
+    },
+    {
+      "id": "C2",
+      "actor": "Jack Ma, Bund Summit speech",
+      "text": "Internet finance requires three core elements — rich data, big-data-based risk control technology, and a credit system — and by that standard P2P is not internet finance at all.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 85,
+      "units": [
+        "three core elements: rich data, big-data risk control technology, big-data credit system",
+        "several thousand P2P companies in China"
+      ],
+      "sourceId": "D",
+      "quote": "互联网金融必须要有三个核心的要素——丰富的数据、基于大数据的风控技术和信用体系。用这三个标准来衡量，P2P根本不是互联网金融",
+      "quoteTranslation": "Internet finance must have three core elements — rich data, big-data-based risk control technology, and a credit system. Measured by these three standards, P2P is not internet finance at all."
+    },
+    {
+      "id": "C3",
+      "actor": "Jack Ma, Bund Summit speech",
+      "text": "Doing risk-free innovation is killing innovation; setting risk control to zero is the biggest risk of all.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 95,
+      "units": [],
+      "sourceId": "D",
+      "quote": "做没有风险的创新，就是扼杀创新，很多时候，把风险控制为零才是最大的风险。",
+      "quoteTranslation": "Doing risk-free innovation is strangling innovation; often, setting risk control to zero is the greatest risk."
+    },
+    {
+      "id": "C4",
+      "actor": "Jack Ma, Bund Summit speech",
+      "text": "Supervision and control are two different things: supervision watches you develop, control intervenes when there is a problem; China's control capacity is strong but its supervision capacity is insufficient.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 80,
+      "units": [
+        "supervision (监) capacity vs control (管) capacity of Chinese regulators"
+      ],
+      "sourceId": "D",
+      "quote": "监和管是两回事，监是看着你发展，管是有问题的时候来管。我们现在是管的能力越来越强，而监的能力不足。",
+      "quoteTranslation": "Supervision and control are two different things: supervision watches you develop, control intervenes when there is a problem. Our control capacity is growing stronger while our supervision capacity is insufficient."
+    },
+    {
+      "id": "C5",
+      "actor": "Jack Ma, Bund Summit speech",
+      "text": "China's problem is not systemic financial risk but a lack of a financial ecosystem; the Basel Accords resemble an old-age club treating the aging of a decades-old financial system.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 75,
+      "units": [
+        "Basel Accords risk-control standards",
+        "China's financial ecosystem (lakes, ponds, streams, wetlands)"
+      ],
+      "sourceId": "D",
+      "quote": "巴塞尔比较象一个老年人俱乐部，要解决的是运转了几十年的金融体系老化的问题，系统复杂的问题。但是中国的问题正好相反，不是金融系统性风险，而是缺乏金融生态系统的风险。",
+      "quoteTranslation": "Basel is like an old-age club, solving the aging and complexity of a financial system that has run for decades. But China's problem is the opposite: not systemic financial risk, but the risk of lacking a financial ecosystem."
+    },
+    {
+      "id": "C6",
+      "actor": "Jack Ma, Bund Summit speech",
+      "text": "The essence of finance is credit; banks still operate on a pawnshop mentality of collateral and guarantees, which must be replaced by a big-data-based credit system.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 90,
+      "units": [
+        "collateral and guarantee requirements of Chinese banks",
+        "big-data-based credit system"
+      ],
+      "sourceId": "D",
+      "quote": "金融的本质是信用，我们必须改掉金融的当铺思想，依靠信用体系。",
+      "quoteTranslation": "The essence of finance is credit; we must abandon the pawnshop mentality in finance and rely on a credit system."
+    },
+    {
+      "id": "C7",
+      "actor": "Jack Ma, Bund Summit speech",
+      "text": "The future financial system must move from serving 20% of people to serving 80% small businesses and young people, judged solely by inclusiveness, greenness and sustainability, with big data, cloud computing and blockchain decisive.",
+      "world": "TwoWorlds",
+      "posture": "Law",
+      "confidence": 85,
+      "units": [
+        "20% of people served today vs 80% small businesses and young people",
+        "big data, cloud computing, blockchain technologies"
+      ],
+      "sourceId": "D",
+      "quote": "未来的金融体系，要从帮助20%的人，到帮助80%的小企业和年轻人",
+      "quoteTranslation": "The future financial system must move from helping 20% of people to helping 80% small businesses and young people."
+    },
+    {
+      "id": "C8",
+      "actor": "Jack Ma, Bund Summit speech",
+      "text": "New finance is the direction of the future and will rise regardless of whether anyone likes it or does it; if inclusiveness, greenness and sustainability are a mistake, Ant is willing to be wrong to the end.",
+      "world": "TwoWorlds",
+      "posture": "Law",
+      "confidence": 90,
+      "units": [
+        "Ant Group's 16 years of exploration"
+      ],
+      "sourceId": "D",
+      "quote": "新金融是未来的方向，不管我们高兴不高兴，它一定会起来；不管我们做不做，一定会有人去做。",
+      "quoteTranslation": "New finance is the direction of the future; whether we are happy or not, it will surely rise; whether we do it or not, someone will surely do it."
+    },
+    {
+      "id": "C9",
+      "actor": "PBC, CBIRC, CSRC, SAFE (four financial regulators)",
+      "text": "On 2 November 2020 the four regulators jointly conducted a regulatory talk with Ant Group's actual controller Jack Ma, chairman Eric Jing and president Simon Hu.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 100,
+      "units": [
+        "four regulators: PBC, CBIRC, CSRC, SAFE",
+        "Ant Group actual controller Jack Ma, chairman Jing Xiandong, president Hu Xiaoming",
+        "2 November 2020"
+      ],
+      "sourceId": "T1",
+      "quote": "中国人民银行、中国银保监会、中国证监会、国家外汇管理局对蚂蚁集团实际控制人马云、董事长井贤栋、总裁胡晓明进行了监管约谈。",
+      "quoteTranslation": "The People's Bank of China, China Banking and Insurance Regulatory Commission, China Securities Regulatory Commission and State Administration of Foreign Exchange conducted a regulatory talk with Ant Group's actual controller Jack Ma, chairman Jing Xiandong and president Hu Xiaoming."
+    },
+    {
+      "id": "C10",
+      "actor": "Shanghai Stock Exchange",
+      "text": "Because Ant Group reported material matters including a change in the regulatory environment for fintech, it may no longer meet listing or disclosure conditions, and the SSE suspended its STAR Market listing under Article 26 of the registration measures and Article 60 of the SSE review rules.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 100,
+      "units": [
+        "Ant Group STAR Market listing application of 5 November 2020",
+        "Article 26, Measures for Administration of Registration of IPO Stocks on the STAR Board",
+        "Article 60, SSE Rules Governing Review of Offering and Listing of Stocks on the STAR Board",
+        "3 November 2020"
+      ],
+      "sourceId": "T2",
+      "quote": "Due to the material matters reported, your company may no longer meet the conditions for offering and listing, or the requirements for information disclosure."
+    },
+    {
+      "id": "C11",
+      "actor": "Ant Group and lead underwriters, as reported by CSRC",
+      "text": "Following the SSE suspension, Ant Group and its lead underwriters agreed to refund IPO subscription funds to all online, offline and strategic investors starting 6 November 2020.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 100,
+      "units": [
+        "online, offline and strategic IPO investors",
+        "refund process starting 6 November 2020",
+        "A-share subscription funds"
+      ],
+      "sourceId": "T10",
+      "quote": "The Ant Group and its lead underwriters have therefore reached consensus to refund IPO subscription funds to all online, offline and strategic investors, with a process starting from Friday, November 6, 2020."
+    },
+    {
+      "id": "C12",
+      "actor": "CBIRC and PBC (draft rules), reported by NIFD",
+      "text": "The draft online micro-lending rules require a micro-lender's own contribution in any single joint loan to be at least 30%, cap a natural person's single-borrower balance at RMB 300,000 or one-third of three-year average annual income, and bar cross-provincial lending without CBIRC approval, with a three-year transition period.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 95,
+      "units": [
+        "30% minimum own contribution per joint loan",
+        "RMB 300,000 single natural-person balance cap",
+        "one-third of three-year average annual income",
+        "RMB 1 million single corporate borrower cap",
+        "3-year transition period",
+        "provincial administrative region boundary"
+      ],
+      "sourceId": "T4",
+      "quote": "在单笔联合贷款中，经营网络小额贷款业务的小额贷款公司的出资比例不得低于30%。",
+      "quoteTranslation": "In a single joint loan, the contribution ratio of a micro-lending company operating online micro-lending business must not be lower than 30%."
+    },
+    {
+      "id": "C13",
+      "actor": "NIFD report on Ant Group's lending structure",
+      "text": "As of end-June 2020 Ant Group had RMB 2.154 trillion in credit scale, of which 98% of funds came from partner banks and ABS issuance, with RMB 1.73 trillion consumer loans and RMB 0.42 trillion business loans.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 90,
+      "units": [
+        "RMB 2.154 trillion credit scale as of end-June 2020",
+        "98% of funds from partner banks and ABS",
+        "RMB 1.73 trillion consumer loans",
+        "RMB 0.42 trillion business loans",
+        "RMB 12 billion and RMB 4 billion registered capital of the two Chongqing micro-lending subsidiaries"
+      ],
+      "sourceId": "T4",
+      "quote": "蚂蚁集团目前有共计21540亿元信贷规模，其中98%的资金来自合作银行和发行ABS。",
+      "quoteTranslation": "Ant Group currently has a total credit scale of RMB 2,154 billion, of which 98% of funds come from partner banks and ABS issuance."
+    },
+    {
+      "id": "C14",
+      "actor": "PBC Deputy Governor Pan Gongsheng, on behalf of four regulators",
+      "text": "Regulators found Ant Group's governance unsound, its legal awareness weak with regulatory arbitrage, its use of market dominance to exclude competitors, and consumer rights harmed, and demanded rectification including returning to payment fundamentals, licensed credit reporting, forming a financial holding company, and curbing high leverage.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 100,
+      "units": [
+        "five rectification requirements: payment fundamentals, licensed personal credit reporting, financial holding company, prudential lending/insurance/wealth rectification, Yu'ebao liquidity",
+        "26 December 2020 joint regulatory talk"
+      ],
+      "sourceId": "T5",
+      "quote": "公司治理机制不健全；法律意识淡漠，藐视监管合规要求，存在违规监管套利行为；利用市场优势地位排斥同业经营者；损害消费者合法权益，引发消费者投诉等。",
+      "quoteTranslation": "Corporate governance mechanisms are unsound; legal awareness is weak, regulatory compliance requirements are disregarded, and there is regulatory arbitrage; market dominance is used to exclude同业 competitors; consumer rights are harmed, triggering consumer complaints."
+    },
+    {
+      "id": "C15",
+      "actor": "State Administration for Market Regulation (SAMR)",
+      "text": "SAMR found Alibaba abused dominance in China's online retail platform services market since 2015 through 'choose one of two' requirements on merchants, and on 10 April 2021 fined it RMB 18.228 billion, 4% of its 2019 China sales of RMB 455.712 billion, with three years of self-inspection compliance reports.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 100,
+      "units": [
+        "RMB 18.228 billion fine",
+        "4% of RMB 455.712 billion 2019 China sales",
+        "conduct since 2015",
+        "three years of compliance self-inspection reports",
+        "10 April 2021"
+      ],
+      "sourceId": "T6",
+      "quote": "并处以其2019年中国境内销售额4557.12亿元4%的罚款，计182.28亿元。",
+      "quoteTranslation": "and imposed a fine of 4% of its 2019 China sales of RMB 455.712 billion, totaling RMB 18.228 billion."
+    },
+    {
+      "id": "C16",
+      "actor": "Financial regulators (PBC, CBIRC, CSRC, SAFE)",
+      "text": "On 7 July 2023 regulators fined Ant Group and its subsidiaries RMB 7.123 billion including confiscated illegal gains, ordered the shutdown of the irregular 'Xianghubao' mutual-aid business with consumer compensation, and shifted from concentrated rectification to normalized regulation.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 100,
+      "units": [
+        "RMB 7.123 billion fine including confiscated illegal gains",
+        "Xianghubao business shutdown",
+        "7 July 2023",
+        "normalized regulation transition"
+      ],
+      "sourceId": "T9",
+      "quote": "对蚂蚁集团及旗下机构处以罚款（含没收违法所得）71.23亿元。要求蚂蚁集团关停违规开展的“相互宝”业务，并依法补偿消费者利益。",
+      "quoteTranslation": "Imposed a fine (including confiscation of illegal gains) of RMB 7.123 billion on Ant Group and its subsidiaries, and required Ant Group to shut down the irregularly operated 'Xianghubao' business and compensate consumers according to law."
+    },
+    {
+      "id": "C17",
+      "actor": "Ant Group spokesperson",
+      "text": "Ant Group has no plan to launch an IPO and no shareholder, alone or jointly, will control the company after voting-rights adjustments, meaning Jack Ma no longer controls Ant.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 90,
+      "units": [
+        "Ant Group IPO plan",
+        "shareholder voting rights adjustments, January 2023"
+      ],
+      "sourceId": "T8",
+      "quote": "Ant Group has been focusing on its business rectification and optimization, and does not have a plan for an IPO"
+    }
+  ],
+  "steps": [
+    {
+      "premiseId": "C2",
+      "conclusionId": "C3",
+      "connective": "implies",
+      "isExplicitWeave": false
+    },
+    {
+      "premiseId": "C4",
+      "conclusionId": "C5",
+      "connective": "implies",
+      "isExplicitWeave": false
+    },
+    {
+      "premiseId": "C6",
+      "conclusionId": "C7",
+      "connective": "demands",
+      "isExplicitWeave": false
+    },
+    {
+      "premiseId": "C7",
+      "conclusionId": "C8",
+      "connective": "proves",
+      "isExplicitWeave": false
+    },
+    {
+      "premiseId": "C1",
+      "conclusionId": "C8",
+      "connective": "implies",
+      "isExplicitWeave": false
+    }
+  ],
+  "positions": [
+    {
+      "positionName": "Retail and strategic IPO subscribers (online, offline, strategic investors)",
+      "declaredPromise": "A record IPO priced outside New York, with the listing price already fixed in Shanghai on 23 October 2020 and debut scheduled for 5 November 2020.",
+      "actual1PMechanism": "The SSE suspended the STAR Market listing on 3 November 2020 and Ant and its underwriters refunded subscription funds from 6 November 2020; the Hong Kong listing was also suspended.",
+      "upsideCapturer": "Ant Group and its pre-IPO shareholders, who had the pricing fixed before the suspension",
+      "lossAbsorber": "Subscribers, who bore the opportunity cost and locked-up funds during the refund window; no compensation for the lost allocation is recorded",
+      "hasFundedUnderwriter": false,
+      "sourceId": "T10",
+      "quote": "The Ant Group and its lead underwriters have therefore reached consensus to refund IPO subscription funds to all online, offline and strategic investors, with a process starting from Friday, November 6, 2020."
+    },
+    {
+      "positionName": "Partner banks and ABS investors funding Ant's RMB 2.154 trillion credit book",
+      "declaredPromise": "Big-data risk control and a credit system would replace the pawnshop mentality and extend finance to 80% small businesses and young people.",
+      "actual1PMechanism": "98% of Ant's credit funds came from partner banks and ABS while Ant's own micro-lending subsidiaries contributed roughly 1:9 in joint loans; the draft rules raise Ant's own contribution to at least 30% per joint loan and cap leverage at 5x net assets, forcing capital replenishment and shifting risk back onto Ant's balance sheet.",
+      "upsideCapturer": "Ant Group, which originated, approved and serviced the loans while holding a small share of the capital",
+      "lossAbsorber": "Partner banks and ABS holders, who held most of the credit exposure and the tail risk of consumer loans",
+      "hasFundedUnderwriter": false,
+      "sourceId": "T4",
+      "quote": "蚂蚁集团目前有共计21540亿元信贷规模，其中98%的资金来自合作银行和发行ABS。",
+      "quoteTranslation": "Ant Group currently has a total credit scale of RMB 2,154 billion, of which 98% of funds come from partner banks and ABS issuance."
+    },
+    {
+      "positionName": "Individual online micro-borrowers (natural persons, including students)",
+      "declaredPromise": "Inclusive finance serving 80% small businesses and young people, with credit equal to wealth and no collateral required.",
+      "actual1PMechanism": "Regulators capped single natural-person balances at RMB 300,000 or one-third of three-year average annual income, barred inducing over-indebtedness, and ordered Ant to shut Xianghubao and compensate consumers; regulators cited harmed consumer rights and complaints.",
+      "upsideCapturer": "Ant Group and its lending partners, who captured origination and service fees on RMB 1.73 trillion of consumer loans",
+      "lossAbsorber": "Borrowers, who absorbed over-indebtedness risk and the loss of Xianghubao coverage without a funded underwriter",
+      "hasFundedUnderwriter": false,
+      "sourceId": "T4",
+      "quote": "对自然人的单户网络小额贷款余额原则上不得超过人民币30万元，不得超过其最近3年年均收入的三分之一",
+      "quoteTranslation": "For a natural person, the single-borrower online micro-loan balance in principle must not exceed RMB 300,000 and must not exceed one-third of their average annual income over the last three years."
+    },
+    {
+      "positionName": "Platform merchants on Alibaba's online retail market",
+      "declaredPromise": "A platform ecosystem governed by rules such as 'add one, subtract three' that would keep regulation thin and let merchants operate freely.",
+      "actual1PMechanism": "SAMR found Alibaba since 2015 required merchants to 'choose one of two' platforms, excluding competitors and harming merchant rights, and fined Alibaba RMB 18.228 billion with three years of compliance reporting.",
+      "upsideCapturer": "Alibaba Group, which used platform rules, data and algorithms to maintain and enhance its market power",
+      "lossAbsorber": "Merchants, who lost access to competing platforms and absorbed the restriction on their sales channels",
+      "hasFundedUnderwriter": false,
+      "sourceId": "T6",
+      "quote": "对平台内商家提出“二选一”要求，禁止平台内商家在其他竞争性平台开店或参加促销活动",
+      "quoteTranslation": "Imposed 'choose one of two' requirements on platform merchants, prohibiting them from opening stores or joining promotions on other competing platforms."
+    },
+    {
+      "positionName": "Ant Group shareholders and Jack Ma as controlling shareholder",
+      "declaredPromise": "Ant's 16-year exploration of inclusiveness, greenness and sustainability would be vindicated by history, with new finance rising regardless of regulators.",
+      "actual1PMechanism": "Ant was summoned twice, forced into a five-part rectification including a financial holding company, fined RMB 7.123 billion in 2023, and in January 2023 restructured voting rights so no shareholder controls the company and Jack Ma no longer controls Ant, with no IPO plan.",
+      "upsideCapturer": "Regulators and the state, which captured compliance authority and normalized oversight over platform finance",
+      "lossAbsorber": "Ant shareholders and Jack Ma, who lost control, the IPO proceeds and paid RMB 7.123 billion in fines and confiscations",
+      "hasFundedUnderwriter": false,
+      "sourceId": "T8",
+      "quote": "The move means Alibaba's founder Jack Ma will no longer control the Chinese financial technology company after a series of adjustments that change the exercise of voting rights from Ant's major shareholders."
+    }
+  ]
+}

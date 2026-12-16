@@ -1,0 +1,16 @@
+{
+  "topic": "Bad schema: unknown world enum value",
+  "claims": [
+    {
+      "id": "B1",
+      "actor": "Bad Tester",
+      "text": "This claim uses an invalid world tag.",
+      "world": "oneworld",
+      "posture": "Pattern",
+      "confidence": 50,
+      "units": ["u"]
+    }
+  ],
+  "steps": [],
+  "positions": []
+}

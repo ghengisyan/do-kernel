@@ -1,0 +1,47 @@
+{
+  "topic": "Data-center cost shift",
+  "claims": [
+    {
+      "id": "C1",
+      "actor": "Utility Commission",
+      "text": "Data-center demand growth is an inevitable law of nature.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 100,
+      "units": ["residential_kwh", "monthly_bill"],
+      "sourceId": "D",
+      "quote": "inevitable law of nature"
+    },
+    {
+      "id": "C2",
+      "actor": "Utility Commission",
+      "text": "Grid expansion must therefore be financed by every residential customer.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 80,
+      "units": [],
+      "sourceId": "D",
+      "quote": "grid expansion therefore must be financed by every residential customer"
+    }
+  ],
+  "steps": [
+    {
+      "premiseId": "C1",
+      "conclusionId": "C2",
+      "connective": "therefore",
+      "isExplicitWeave": false
+    }
+  ],
+  "positions": [
+    {
+      "positionName": "Household ratepayer",
+      "declaredPromise": "Reliable power and shared infrastructure.",
+      "actual1PMechanism": "New substation costs are placed on monthly residential bills.",
+      "upsideCapturer": "Private data-center operator",
+      "lossAbsorber": "Household ratepayer",
+      "hasFundedUnderwriter": false,
+      "sourceId": "T1",
+      "quote": "full cost of new substations on household ratepayers"
+    }
+  ]
+}

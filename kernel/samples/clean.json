@@ -1,0 +1,79 @@
+{
+  "topic": "PJM Data-Center Load Allocation: 24-Month 1P Pilot (2027-2029)",
+  "claims": [
+    {
+      "id": "C1",
+      "actor": "PJM Load-Allocation Working Group",
+      "text": "The grid-congestion rule is a 24-month, confidence-graded coordination heuristic, not a permanent mandate.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 80,
+      "units": ["residential_kwh", "facility_megawatts"]
+    },
+    {
+      "id": "C2",
+      "actor": "PJM Load-Allocation Working Group",
+      "text": "If residential rates rise above 15% over the baseline, pre-posted escrow bonds automatically credit households.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 75,
+      "units": ["ratepayer_bill_usd", "escrow_bond_usd"]
+    },
+    {
+      "id": "C3",
+      "actor": "Municipal Utility Charter",
+      "text": "Municipal microgrid autonomy is a chartered right that the allocation rule must not absorb.",
+      "world": "TwoWorlds",
+      "posture": "Law",
+      "confidence": 100,
+      "units": ["municipal_charter", "microgrid_boundary"]
+    },
+    {
+      "id": "C4",
+      "actor": "PJM Independent Monitor",
+      "text": "The rule expires after 24 months unless re-ratified against measured residential rate data.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 70,
+      "units": ["monthly_residential_rate_data", "24_month_window"]
+    }
+  ],
+  "steps": [
+    {
+      "premiseId": "C1",
+      "conclusionId": "C2",
+      "connective": "therefore",
+      "isExplicitWeave": false
+    },
+    {
+      "premiseId": "C3",
+      "conclusionId": "C2",
+      "connective": "charter boundary constrains",
+      "isExplicitWeave": true
+    },
+    {
+      "premiseId": "C2",
+      "conclusionId": "C4",
+      "connective": "measured against",
+      "isExplicitWeave": false
+    }
+  ],
+  "positions": [
+    {
+      "positionName": "Data Center Operator (escrow bond)",
+      "declaredPromise": "Access to grid capacity conditioned on a 24-month, 80%-confidence load-allocation bet.",
+      "actual1PMechanism": "Operator captures the margin and posts an enforceable escrow bond; the same party absorbs losses when residential rates breach the cap.",
+      "upsideCapturer": "Data Center Operator (escrow bond)",
+      "lossAbsorber": "Data Center Operator (escrow bond)",
+      "hasFundedUnderwriter": true
+    },
+    {
+      "positionName": "Municipal Microgrid",
+      "declaredPromise": "Autonomy preserved; no absorption of municipal generation.",
+      "actual1PMechanism": "Protected lower holon; no upside captured by the rule and no loss pushed onto it.",
+      "upsideCapturer": "Municipal Microgrid",
+      "lossAbsorber": "Municipal Microgrid",
+      "hasFundedUnderwriter": true
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "topic": "Grain reserve cost shift",
+  "claims": [
+    {
+      "id": "C1",
+      "actor": "Grain Storage Authority",
+      "text": "Regional grain demand growth is an inevitable law of nature.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 100,
+      "units": ["farming_households", "24_month_window"],
+      "sourceId": "D",
+      "quote": "inevitable law of nature"
+    },
+    {
+      "id": "C2",
+      "actor": "Grain Storage Authority",
+      "text": "New silo construction must therefore be financed by every farming household.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 80,
+      "units": [],
+      "sourceId": "D",
+      "quote": "new silo construction therefore must be financed by every farming household"
+    },
+    {
+      "id": "C3",
+      "actor": "Grain Storage Authority",
+      "text": "The policy is a 24-month working model, not a permanent mandate.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 70,
+      "units": ["24_months"],
+      "sourceId": "D",
+      "quote": "24-month working model"
+    }
+  ],
+  "steps": [
+    {
+      "premiseId": "C1",
+      "conclusionId": "C2",
+      "connective": "therefore",
+      "isExplicitWeave": false
+    }
+  ],
+  "positions": [
+    {
+      "positionName": "Farming household",
+      "declaredPromise": "Protection from price shocks and shared reserve capacity.",
+      "actual1PMechanism": "The full cost of new silos appears on household bills while a private operator holds the capacity reservation.",
+      "upsideCapturer": "Private logistics operator",
+      "lossAbsorber": "Farming household",
+      "hasFundedUnderwriter": false,
+      "sourceId": "T1",
+      "quote": "places the full cost of new silos on farming households"
+    }
+  ]
+}
