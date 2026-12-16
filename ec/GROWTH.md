@@ -34,6 +34,19 @@ The avatar is **not** "the AI that writes hot takes." It is **"the ledger that r
 internets."** The tech demo is that an AI can do this daily, with sources; the philosophy is
 that the record should govern power. That is the thing people follow.
 
+## The short list (Kairos radar)
+
+The avatar does not wait for a feed to tell it what to think. It keeps a **capped short list
+of six topics** in `ec/radar.json` (rendered in `radar.md`): one `hot`, five `watching`, each
+with a trigger, a kill condition, and the QQ/Google/Grok queries to run when the trigger
+fires. The daily `watch` sweep matches new candidates to those topics and updates their
+signals; `radar due` shows what is inside 24 hours. A trigger is a reason to run the four
+lenses, not a quota to publish.
+
+Current hot topic: **Nvidia / Lutnick** — the Senate Banking hearing is 22:00 CST on 17 Dec.
+The radar is also how the account stays legible: people can see what it is waiting for,
+which is a stronger promise than "I post takes."
+
 ## Cadence (growth level)
 
 | Surface | Cadence | Form |

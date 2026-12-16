@@ -14,6 +14,7 @@ decision remain human-supervised until the gates below are met. See
 | Source watch (RSS/Atom → candidate queue) | automated | `ec/scripts/ec_pipeline.py watch` |
 | Four-lens research (DeepSeek, Google/Gemini, QQ/WeChat, Grok/X) | automated and tested | `ec_pipeline.py lenses` / `ec_lenses.py` |
 | Attention brief (hooks, X thread, Threads, Substack title/deck, Unknowns) | automated and tested | `ec_pipeline.py attention` / `ec_attention.py` |
+| Kairos editorial radar (short list, triggers, feed signals) | automated and tested | `ec_pipeline.py radar` / `ec_radar.py` |
 | One-pass research + attention + queue item | automated | `ec_pipeline.py auto` |
 | Case intake + research prompt | automated | `ec_pipeline.py research` |
 | Source packet, payload, report, critic | **agent-in-the-loop** | `ec/templates/story-prompt.md` + DSH skill `ec-research` (can consume the four lenses) |
@@ -88,6 +89,11 @@ python ec\scripts\ec_pipeline.py status
 
 # 2. Fetch candidate stories from the watchlist (network; no posting)
 python ec\scripts\ec_pipeline.py watch
+
+# 2b. Kairos radar: what the avatar is actively watching
+python ec\scripts\ec_pipeline.py radar list
+python ec\scripts\ec_pipeline.py radar check --fetch
+python ec\scripts\ec_pipeline.py radar due
 
 # 3. Collect the four lenses for a topic (DeepSeek, Google, QQ/WeChat, Grok/X)
 python ec\scripts\ec_pipeline.py lenses --topic "Nvidia China chip scandal and Lutnick" `
@@ -249,6 +255,46 @@ powershell -NoProfile -ExecutionPolicy Bypass -File ec\schedule\register_task.ps
 
 On this machine the current task is `EC Commentary Daily (dry run)` (Ready, daily 08:30).
 Live publishing still requires Firefox logged in and the machine unlocked at the run time.
+
+## Kairos editorial radar
+
+The avatar keeps a **short list** of what it is actively watching: `ec/radar.json`, rendered
+as [`radar.md`](radar.md). "Kairos" is a working name for the editorial persona; rename it
+in `ec/radar.json` if a better name arrives.
+
+The list is capped at **six active topics**, one marked `hot`. Each topic carries:
+
+- the unresolved question (`why`) and the angle;
+- `watch` indicators — the specific records/events that would move it;
+- a dated `next_trigger` where one exists, plus a trigger note;
+- the exact QQ / Google / Grok queries to run when it fires;
+- a `kill` condition (what would make the piece die);
+- recent feed signals matched from the daily watch sweep;
+- the linked case/pilot (if any).
+
+Current short list (17 Dec 2026):
+
+| Status | Topic | Trigger |
+|---|---|---|
+| **HOT** | Nvidia / Lutnick: one witness, no public case list | **tonight, 22:00 CST** — Senate Banking hearing |
+| watching | Japan: visible relief now, missing buyer later | FY2027 budget / BOJ / JGB auction |
+| watching | AI tail risk: the state makes rules, not underwriting | backstop/insurance proposal or loss event |
+| watching | Trump vs the BBC: who pays for speech risk? | 19 Jan 2027 deposition |
+| watching | Alaska schools at $80k a student | carrier/regulator response |
+| watching | The Range, Wilko, Homebase data breach | ICO/regulator/shared-vendor disclosure |
+
+Parked: Liang (sensitive; no auto-monitoring) and Ant (archive; revisit on a new event).
+
+**Monitoring mechanics.** `ec_pipeline.py watch` (the daily 08:30 cycle) matches each new
+candidate against the radar's keywords and updates `signals` + `last_checked`; `radar check`
+does the matching without fetching; `radar check --fetch` runs the watch sweep first; `radar
+due` shows triggers inside 24 hours or overdue. `status` includes the radar summary. A
+trigger is a reason to run the four lenses, not a quota to publish: run the lens queries,
+apply the kill condition, and only then decide whether there is a piece.
+
+`auto` does not pick a radar topic by itself; the operator chooses the topic (or the hot
+one) and runs it. That is deliberate: the radar is the editorial shortlist, the human/agent
+owns the decision.
 
 ## Alpha gates (before calling this beta)
 

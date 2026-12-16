@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "persona": "Kairos",
+  "editorial_question": "Who bears the residual when the promise fails?",
+  "updated_at": "2026-12-17T06:12:47+08:00",
+  "policy": {
+    "max_active": 6,
+    "one_hot": true,
+    "monitor": "daily watch sweep + trigger checks",
+    "lens_run_when": "trigger fires or a publishable contradiction appears",
+    "auto_publish": false,
+    "rule": "No piece without a verified two-sided contradiction. A trigger is a reason to look, not a quota."
+  },
+  "topics": [
+    {
+      "id": "nvidia-lutnick",
+      "title": "Nvidia / Lutnick: one witness, no public case list",
+      "status": "hot",
+      "priority": 1,
+      "why": "The export-control gate is accused of letting cases die inside Commerce; the only witness is the secretary his investigators reportedly accuse. It is a clean test of whether a public promise (control the gate) has a public execution trace (case list, dispositions, license records).",
+      "angle": "Four internets: Washington's documentary fight; Google's synthesis; Beijing's buyer-side story; X's stalled-probe narrative. The residual falls on career BIS investigators and on the Senate, which has one witness and no case list.",
+      "watch": [
+        "Dec 17 hearing transcript: sworn testimony vs CBS anonymous account vs Lutnick's X numbers",
+        "Any public case list, BIS docket, or Megaspeed Entity List notice",
+        "Warren's 50 U.S.C. 4820(h)(2) records demand; Commerce production",
+        "Huang's status: Nov 12 release said former CEO; Dec 14 Warren release said CEO",
+        "Whether the 25% Section 232 tariff and the 25% remittance claim are the same mechanism (currently different claims)",
+        "Nvidia guidance / China data-center revenue; Chinese H200 response"
+      ],
+      "keywords": [
+        "lutnick",
+        "nvidia",
+        "h200",
+        "megaspeed",
+        "export control",
+        "export-control",
+        "bis",
+        "commerce",
+        "英伟达",
+        "卢特尼克",
+        "出口管制"
+      ],
+      "next_trigger": "2026-12-17T22:00:00+08:00",
+      "trigger_note": "Senate Banking hearing, 'Oversight of U.S. Export Controls', 9:00 a.m. ET / 22:00 CST; sole witness Howard Lutnick.",
+      "lens_queries": {
+        "qq": "英伟达 中国 芯片 卢特尼克 听证会",
+        "google": "Lutnick Nvidia hearing December 17 transcript",
+        "grok": "What happened at the Lutnick Nvidia hearing? Key sworn claims, conflicts, and what is unverified."
+      },
+      "sources": [
+        {
+          "label": "Senate Banking hearing notice",
+          "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+        },
+        {
+          "label": "Pilot FOUR INTERNETS",
+          "url": "https://ghengisyan.substack.com/p/four-internets-one-witness-no-public"
+        },
+        {
+          "label": "CBS News",
+          "url": "https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/"
+        },
+        {
+          "label": "BBC: key questions",
+          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo"
+        },
+        {
+          "label": "BBC: rival chip makers",
+          "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o"
+        }
+      ],
+      "pilot": "nvidia-lutnick-2026-12-16",
+      "pilot_url": "https://ghengisyan.substack.com/p/four-internets-one-witness-no-public",
+      "case": null,
+      "kill": "If the hearing produces no new record and Commerce produces the case list/license records with no contradiction, the follow-up dies. One witness alone is not a second piece.",
+      "next_action": "After the hearing: run the four lenses on the transcript + statements; write a receipts thread only if there is a new two-sided contradiction; otherwise post one short receipt and move on.",
+      "signals": [
+        {
+          "candidate_id": "cand-eb887cb657e3",
+          "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 05:55:59 GMT",
+          "matched": [
+            "commerce",
+            "lutnick",
+            "nvidia"
+          ],
+          "fetched_at": "2026-12-16T20:48:33+08:00"
+        },
+        {
+          "candidate_id": "cand-8f5298d21854",
+          "title": "Will the Nvidia scandal help rival chip makers?",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 15 Dec 2026 00:03:13 GMT",
+          "matched": [
+            "nvidia"
+          ],
+          "fetched_at": "2026-12-16T20:48:33+08:00"
+        },
+        {
+          "candidate_id": "cand-3292557a0d55",
+          "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+          "source": "The Guardian Business",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+          "published": "Wed, 16 Dec 2026 18:58:28 GMT",
+          "matched": [
+            "nvidia"
+          ],
+          "fetched_at": "2026-12-17T06:12:28+08:00"
+        }
+      ],
+      "last_checked": "2026-12-17T06:12:47+08:00",
+      "required_any": [
+        "lutnick",
+        "nvidia",
+        "h200",
+        "megaspeed",
+        "英伟达",
+        "卢特尼克"
+      ]
+    },
+    {
+      "id": "japan-fiscal-gamble",
+      "title": "Japan: visible relief now, missing buyer later",
+      "status": "watching",
+      "priority": 2,
+      "why": "The benefit is permanent and visible; the funding source is temporary. The yen unit looks funded while the year unit is not. It is the cleanest temporal-deferral case in the corpus.",
+      "angle": "The buyer of last resort is not missing from the current budget; it is missing from the future path. Who holds the residual when the bond market reprices the promise?",
+      "watch": [
+        "FY2027 budget and any supplementary stimulus",
+        "BOJ policy meeting and JGB purchase operations",
+        "Long-end JGB yields and auction tails",
+        "Household relief measures vs. future tax/repayment path"
+      ],
+      "keywords": [
+        "japan",
+        "jgb",
+        "boj",
+        "bond",
+        "yen",
+        "budget",
+        "takaichi",
+        "stimulus",
+        "日本",
+        "国债",
+        "日元",
+        "财政",
+        "高市"
+      ],
+      "next_trigger": null,
+      "trigger_note": "Waiting on the FY2027 budget / next BOJ decision / a long-end JGB auction that forces the funding question.",
+      "lens_queries": {
+        "qq": "日本 国债 财政 高市 预算",
+        "google": "Japan FY2027 budget JGB yields BOJ",
+        "grok": "What are people on X saying about Japan's fiscal expansion and JGB yields?"
+      },
+      "sources": [
+        {
+          "label": "Case dossier",
+          "url": "https://github.com/ghengisyan/do-kernel/tree/main/reports/cases/japan-fiscal-gamble"
+        },
+        {
+          "label": "Public report",
+          "url": "https://github.com/ghengisyan/do-kernel/blob/main/reports/japan-fiscal-gamble.md"
+        }
+      ],
+      "case": "reports/cases/japan-fiscal-gamble",
+      "kill": "A credible permanent funding source or a clear bond-market endorsement closes the temporal mismatch. Do not recycle the same case without a new event.",
+      "next_action": "Wait for a dated trigger; then refresh the four lenses and compare the official funding path with the market pricing.",
+      "signals": [],
+      "last_checked": "2026-12-17T06:12:47+08:00",
+      "required_any": [
+        "japan",
+        "jgb",
+        "boj",
+        "yen",
+        "takaichi",
+        "日本",
+        "国债",
+        "日元",
+        "高市"
+      ]
+    },
+    {
+      "id": "ai-tail-risk",
+      "title": "AI tail risk: the state makes rules, not underwriting",
+      "status": "watching",
+      "priority": 3,
+      "why": "A coordination function can be created before its constituent representation and feedback loop exist. Rule-making is not underwriting; the missing function is an issuer that can make the residual whole.",
+      "angle": "If the state only writes rules, who issues the backstop when the tail arrives? Watch for a liability/insurance mechanism, a public backstop, or a frontier incident that forces the question.",
+      "watch": [
+        "Any government AI liability/insurance/backstop proposal",
+        "Frontier model incident with a measurable third-party loss",
+        "Insurance/underwriting products for AI risk",
+        "Nvidia/Jensen angle only if it changes the underwriting question"
+      ],
+      "keywords": [
+        "ai liability",
+        "ai insurance",
+        "ai backstop",
+        "frontier model",
+        "tail risk",
+        "underwriting",
+        "ai regulation",
+        "人工智能",
+        "风险",
+        "保险",
+        "兜底"
+      ],
+      "next_trigger": null,
+      "trigger_note": "Waiting on a concrete backstop/insurance proposal or a loss event that makes the missing issuer visible.",
+      "lens_queries": {
+        "qq": "人工智能 风险 保险 政府 兜底",
+        "google": "AI tail risk state underwriting insurance 2026",
+        "grok": "What are people on X saying about AI liability and who pays for tail risk?"
+      },
+      "sources": [
+        {
+          "label": "Case dossier",
+          "url": "https://github.com/ghengisyan/do-kernel/tree/main/reports/cases/jensen"
+        },
+        {
+          "label": "Public report",
+          "url": "https://github.com/ghengisyan/do-kernel/blob/main/reports/jensen-ai-tail-risk.md"
+        }
+      ],
+      "case": "reports/cases/jensen",
+      "kill": "A funded underwriting mechanism with loss data closes the 'missing issuer' reading; a pure think-piece without a new instrument is not a second case.",
+      "next_action": "Monitor for a concrete instrument or incident; then test whether representation exists before the rule.",
+      "signals": [],
+      "last_checked": "2026-12-17T06:12:47+08:00",
+      "required_any": [
+        "ai liability",
+        "ai insurance",
+        "ai backstop",
+        "tail risk",
+        "underwriting",
+        "frontier model",
+        "人工智能",
+        "兜底",
+        "保险"
+      ]
+    },
+    {
+      "id": "trump-bbc-defamation",
+      "title": "Trump vs the BBC: who pays for speech risk?",
+      "status": "watching",
+      "priority": 4,
+      "why": "A $10bn defamation suit turns political speech into a risk-transfer problem: the broadcaster carries the residual; the president is both litigant and state actor. The Jan 19 deposition makes the power asymmetry concrete.",
+      "angle": "Not 'free speech' as a slogan: who is forced to buy insurance against a political adversary, and what does that do to the next investigation? Name the residual and the chilling effect.",
+      "watch": [
+        "Jan 19, 2027 deposition",
+        "Any ruling on the $10bn claim or US long-arm jurisdiction over BBC",
+        "BBC's legal/insurance reserves and editorial decisions",
+        "Whether other outlets change coverage after the suit"
+      ],
+      "keywords": [
+        "bbc",
+        "trump",
+        "defamation",
+        "deposition",
+        "libel",
+        "lawsuit",
+        "10bn",
+        "特朗普",
+        "bbc",
+        "诽谤",
+        "诉讼"
+      ],
+      "next_trigger": "2027-01-19",
+      "trigger_note": "Trump deposition in the $10bn BBC lawsuit, scheduled to begin 19 January 2027.",
+      "lens_queries": {
+        "qq": "特朗普 BBC 诽谤 诉讼 10亿",
+        "google": "Trump BBC defamation lawsuit deposition January 2027",
+        "grok": "What are people on X saying about Trump's $10bn BBC lawsuit and the deposition?"
+      },
+      "sources": [
+        {
+          "label": "The Guardian: Trump agrees to deposition",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition"
+        }
+      ],
+      "case": null,
+      "kill": "If the claim is dismissed on jurisdiction or the deposition produces no new record, there may be no EC case; the risk-transfer frame is not enough without a concrete shift in who pays.",
+      "next_action": "Wait for the deposition/first substantive ruling; then run the four lenses and test whether the BBC's residual is real or rhetorical.",
+      "signals": [
+        {
+          "candidate_id": "cand-d85c45e8de16",
+          "title": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+          "source": "The Guardian Business",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
+          "published": "Tue, 15 Dec 2026 17:36:26 GMT",
+          "matched": [
+            "10bn",
+            "bbc",
+            "defamation",
+            "deposition",
+            "lawsuit",
+            "trump"
+          ],
+          "fetched_at": "2026-12-16T20:48:34+08:00"
+        }
+      ],
+      "last_checked": "2026-12-17T06:12:47+08:00",
+      "required_any": [
+        "bbc",
+        "defamation",
+        "libel",
+        "10bn",
+        "诽谤"
+      ]
+    },
+    {
+      "id": "alaska-telecom",
+      "title": "Alaska schools at $80k a student: who buys the residual?",
+      "status": "watching",
+      "priority": 5,
+      "why": "A telecom charging some Alaska schools $80,000+ per student for internet is a public-procurement and natural-monopoly problem: the school or state absorbs the loss, while the carrier captures the rent. It asks who is the buyer of last resort for universal service.",
+      "angle": "The promise is 'connect the schools'; the trace is a price that looks like a capture. Name the buyer of last resort: the state, the district, or the child's future. Check whether the subsidy is a buyer or a fig leaf.",
+      "watch": [
+        "ProPublica follow-up and carrier response",
+        "Alaska regulators/legislature; federal E-rate or USF role",
+        "Per-student prices vs. cost of service; contract awards",
+        "Whether other rural districts face similar pricing"
+      ],
+      "keywords": [
+        "alaska",
+        "telecom",
+        "broadband",
+        "school",
+        "internet",
+        "propublica",
+        "e-rate",
+        "阿拉斯加",
+        "电信",
+        "学校",
+        "宽带"
+      ],
+      "next_trigger": null,
+      "trigger_note": "Waiting on the carrier response, regulator action, or a second district with comparable numbers.",
+      "lens_queries": {
+        "qq": "阿拉斯加 电信 学校 网费 80000",
+        "google": "Alaska telecom $80,000 per student ProPublica",
+        "grok": "What are people on X saying about the Alaska telecom $80,000 per student story?"
+      },
+      "sources": [
+        {
+          "label": "ProPublica: Alaska schools internet",
+          "url": "https://www.propublica.org/article/alaska-schools-internet-gci"
+        }
+      ],
+      "case": null,
+      "kill": "If the $80k figure is a one-off with a documented cost/regulatory explanation and no comparable districts, kill the systemic reading; it is a local story, not an EC case.",
+      "next_action": "Pull the ProPublica piece and the carrier/regulator responses; verify whether the number is comparable across districts.",
+      "signals": [
+        {
+          "candidate_id": "cand-20f980036db9",
+          "title": "This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet",
+          "source": "ProPublica",
+          "url": "https://www.propublica.org/article/alaska-schools-internet-gci",
+          "published": "Tue, 15 Dec 2026 10:00:00 +0000",
+          "matched": [
+            "alaska",
+            "internet",
+            "propublica",
+            "school",
+            "telecom"
+          ],
+          "fetched_at": "2026-12-16T20:48:37+08:00"
+        }
+      ],
+      "last_checked": "2026-12-17T06:12:47+08:00",
+      "required_any": [
+        "alaska",
+        "阿拉斯加"
+      ]
+    },
+    {
+      "id": "customer-data-breaches",
+      "title": "The Range, Wilko, Homebase: who absorbs the data breach?",
+      "status": "watching",
+      "priority": 6,
+      "why": "Customer data is the promise; the breach is the trace. The question is not 'was there a hack' but who carries the residual: the customer, the retailer, the processor, the insurer, or the regulator.",
+      "angle": "Breach notices are a risk-transfer document: how much residual is pushed to customers (re-credentialing, fraud risk) versus retained by the firms? The UK ICO/insurance lane will show who actually pays.",
+      "watch": [
+        "Which data fields were accessed; number of customers",
+        "ICO/regulator filings and enforcement",
+        "Insurance/cyber-reserve disclosures",
+        "Whether the three breaches share a processor/vendor"
+      ],
+      "keywords": [
+        "data breach",
+        "cyber breach",
+        "customer data",
+        "wilko",
+        "homebase",
+        "the range",
+        "cyber",
+        "数据泄露",
+        "网络安全",
+        "客户数据"
+      ],
+      "next_trigger": null,
+      "trigger_note": "Waiting on ICO/regulator action, a shared-vendor disclosure, or a class action/compensation number.",
+      "lens_queries": {
+        "qq": "英国 数据泄露 Wilko Homebase The Range",
+        "google": "The Range Wilko Homebase customer data breach",
+        "grok": "What are people on X saying about the Wilko Homebase Range data breach?"
+      },
+      "sources": [
+        {
+          "label": "BBC: customer data accessed",
+          "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo"
+        }
+      ],
+      "case": null,
+      "kill": "If there is no meaningful residual shift (standard notice, no special harm, no shared-vendor pattern), it is a routine breach; no EC case.",
+      "next_action": "Read the three notices and check the ICO register; decide whether a shared processor is the real story.",
+      "signals": [
+        {
+          "candidate_id": "cand-dffa0447854a",
+          "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 12:01:59 GMT",
+          "matched": [
+            "customer data",
+            "cyber",
+            "cyber breach",
+            "homebase",
+            "the range",
+            "wilko"
+          ],
+          "fetched_at": "2026-12-16T20:48:33+08:00"
+        }
+      ],
+      "last_checked": "2026-12-17T06:12:47+08:00",
+      "required_any": [
+        "data breach",
+        "cyber breach",
+        "wilko",
+        "homebase",
+        "数据泄露",
+        "客户数据"
+      ]
+    }
+  ],
+  "parked": [
+    {
+      "id": "liang-safety-contract",
+      "status": "parked",
+      "reason": "Sensitive case; no auto-monitoring. Revisit only on a court/DA record, a permanent funded safety standard, or an outcome metric.",
+      "case": "reports/cases/liang-safety-contract"
+    },
+    {
+      "id": "ant-platform-finance",
+      "status": "archive",
+      "reason": "Founding case; the regulatory-closure reading is recorded. Revisit on a new platform-finance IPO/closure event, not by recycling.",
+      "case": "reports/cases/ant"
+    }
+  ]
+}

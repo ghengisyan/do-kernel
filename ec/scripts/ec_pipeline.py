@@ -174,7 +174,13 @@ def cmd_watch(args: argparse.Namespace, config: dict[str, Any]) -> int:
     existing["candidates"] = existing.get("candidates", [])[-300:]
     existing["updated_at"] = now_iso()
     write_json(candidate_path, existing)
-    payload = {"new": new_candidates, "errors": errors, "total_candidates": len(existing["candidates"])}
+    radar_summary: Optional[dict[str, Any]] = None
+    try:
+        import ec_radar
+        radar_summary = ec_radar.update_from_candidates(candidates=existing.get("candidates", []))
+    except Exception as exc:
+        radar_summary = {"error": str(exc)}
+    payload = {"new": new_candidates, "errors": errors, "total_candidates": len(existing["candidates"]), "radar": radar_summary}
     print(json.dumps(payload, ensure_ascii=False, indent=2))
     return 0 if not errors or new_candidates else 0
 
@@ -524,11 +530,18 @@ def cmd_status(args: argparse.Namespace, config: dict[str, Any]) -> int:
     counts: dict[str, int] = {}
     for item in items:
         counts[str(item.get("status", "?"))] = counts.get(str(item.get("status", "?")), 0) + 1
+    radar_info: dict[str, Any] = {}
+    try:
+        import ec_radar
+        radar_info = ec_radar.summarize()
+    except Exception as exc:
+        radar_info = {"error": str(exc)}
     print(json.dumps({
         "status": config.get("status", "alpha"),
         "broadcast_level": config.get("broadcast", {}).get("level", "low"),
         "queue": counts,
         "candidates": len(candidates),
+        "radar": radar_info,
         "last_publish": (log[-1] if log else None),
         "paths": {k: str(repo_path(config, k)) for k in ("cases", "queue", "watchlist", "state")},
     }, ensure_ascii=False, indent=2))
@@ -595,6 +608,16 @@ def cmd_attention(args: argparse.Namespace, config: dict[str, Any]) -> int:
     if args.out:
         argv += ["--out", args.out]
     return ec_attention.main(argv)
+
+
+def cmd_radar(args: argparse.Namespace, config: dict[str, Any]) -> int:
+    import ec_radar
+    argv = [args.action]
+    if getattr(args, "id", None):
+        argv += ["--id", args.id]
+    if getattr(args, "fetch", False):
+        argv += ["--fetch"]
+    return ec_radar.main(argv)
 
 
 def cmd_auto(args: argparse.Namespace, config: dict[str, Any]) -> int:
@@ -683,6 +706,12 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--out")
     p.add_argument("--timeout", type=int, default=300)
     p.set_defaults(func=cmd_attention)
+
+    p = sub.add_parser("radar", help="Kairos editorial radar: short list of watched topics and triggers")
+    p.add_argument("action", choices=["list", "show", "check", "due", "render"])
+    p.add_argument("--id", help="topic id for show")
+    p.add_argument("--fetch", action="store_true", help="check: run the watch sweep first")
+    p.set_defaults(func=cmd_radar)
 
     p = sub.add_parser("auto", help="one automated pass: four lenses -> attention brief -> queue item")
     p.add_argument("--topic", required=True)
