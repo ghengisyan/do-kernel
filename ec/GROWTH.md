@@ -54,7 +54,8 @@ The growth plan is **format + cadence + truth + manual engagement**, not bot vol
 ## 90-day plan
 
 ### Days 1–14: prove the format
-- Publish the Nvidia pilot thread (done) and the Substack essay; pin the thread.
+- Publish the Nvidia pilot thread and the Substack essay (done 16 Dec; essay live at
+  `https://ghengisyan.substack.com/p/four-internets-one-witness-no-public`); pin the thread.
 - Rewrite bio around the format: "I read four internets — Washington, Beijing's WeChat,
   Google's AI, X — and keep the ledger." Add the Four Internets index link.
 - Publish 6–8 daily receipts; 3 FOUR INTERNETS threads. Test hooks, not just topics.

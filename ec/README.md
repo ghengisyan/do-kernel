@@ -141,9 +141,13 @@ state. It never deletes; test cleanup is manual.
 **Substack caveat:** the alpha adapter creates an article draft with a plain title and body.
 It does **not** preserve Markdown formatting/inline links, and it does not press Publish or
 send email. Treat the draft as a staging surface; the human editor formats and publishes.
-The first pilot draft (`229591946`) was filled manually after the adapter's title selector
-missed the editor field; the adapter now falls back to `Add a title...` and body matching,
-but the Substack lane remains the least reliable part of the alpha.
+The pilot (`229591946`) exposed that Substack's editor has **two title fields** — the
+newsletter `Add a title...` and the `post-title` edit — and both must be set before
+`Continue` accepts the post. It also showed that raw Markdown pastes as literal text; the
+working rich-text path is: render Markdown to HTML (`ec/scripts/md_to_html.py`), open the
+local HTML in a browser, copy the rendered page, and paste into the editor. That path was
+tested and produced formatted paragraphs, bold/italics and clickable links. The adapter now
+falls back to both title fields, but Substack remains the least reliable part of the alpha.
 
 ## Queue item
 
@@ -200,15 +204,19 @@ The first real `FOUR INTERNETS` piece was produced end-to-end:
 - Lenses: `ec/var/lenses/2026-12-16-nvidia-lutnick/`
 - Attention brief: `attention-brief.md`; essay draft: `essay-draft.md`
 - Queue item: `nvidia-lutnick-2026-12-16` (published)
-- X: 8-post thread live on `@Ghengisyan`; Threads: native post live on `@nyaany`
-- Substack: draft `229591946` (`Four Internets, One Witness, No Public Case List`)
-- Not linked publicly: the Substack draft is not published; do not invent a URL.
+- X: 8-post thread live on `@Ghengisyan`; link reply posted to the thread; Threads: native
+  post live on `@nyaany`
+- Substack: published at 21:43 CST — `https://ghengisyan.substack.com/p/four-internets-one-witness-no-public`
+  (`Four Internets, One Witness, No Public Case List`); email + app delivery to everyone.
 
-The run surfaced three real alpha issues, now documented: the X thread verifier initially
+The run surfaced five real alpha issues, now documented: the X thread verifier initially
 reported false because the UIA tree contained hidden tabs; the Substack title selector
-missed `Add a title...`; and the publish loop did not mark partial success. The first two are
-patched; the third now marks `partial`/`failed` status and saves the queue/log. The pilot
-itself was reconciled manually in `ec/queue.json` after verifying each platform.
+missed `Add a title...` and the separate `post-title` field; the publish loop did not mark
+partial success; and the X inline link reply did not submit via the UIA `Reply` button
+(clipboard paste + **Ctrl+Enter** worked). The verifier and partial-state handling are
+patched; the Substack lane now uses the rendered-HTML paste path; the X reply is a manual
+operator step. The pilot itself was reconciled in `ec/queue.json` after verifying each
+platform.
 
 ## Distribution skill (DSH skill `ec-publish`)
 

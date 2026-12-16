@@ -71,9 +71,9 @@
         "Unknown: whether “stalled” means dropped, delayed, or referred; which cases are meant; and whether Huang is “former” or current Nvidia CEO. Two official releases disagree. There is no public list of those cases, no sworn testimony yet, and no complete license record.",
         "One hearing, one witness, dozens of allegedly stalled cases, and a 25% tariff alleged only in a partisan letter. Next receipt: the Dec. 17 transcript, then the records request that should follow. The ledger keeps score."
       ],
-      "link": "",
+      "link": "https://ghengisyan.substack.com/p/four-internets-one-witness-no-public",
       "source": "D:\\2027Vault\\DO Kernel\\ec\\var\\lenses\\2026-12-16-nvidia-lutnick\\attention-brief.md",
-      "notes": "Pilot FOUR INTERNETS piece posted live. X thread (8 posts) and Threads native post live; Substack draft 229591946 created (manual fill; needs link formatting and human publish). No live Substack URL; do not add link until published.",
+      "notes": "Pilot FOUR INTERNETS piece fully published: X 8-post thread + link reply; Threads native; Substack essay live at https://ghengisyan.substack.com/p/four-internets-one-witness-no-public. Formatted with HTML copy/paste; Substack required both Add a title and post-title fields; X reply submitted with Ctrl+Enter after paste.",
       "unknown": [
         "**Alleged:** Current and former Commerce officials told [CBS News](https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/) that Lutnick and deputies “impeded or stalled dozens” of BIS probes into Nvidia-chip smuggling and that “cases died inside Commerce.” Missing: a public list of the cases, a BIS docket, or sworn testimony identifying the cases and dispositions. Lutnick denies it.",
         "**Alleged (partisan):** Neal and Wyden [say](https://democrats-waysandmeans.house.gov/media-center/press-releases/neal-wyden-begin-investigate-trump-administrations-scheme-take-cut) Commerce ran an arrangement in which Taiwan-made Nvidia chips would enter the U.S., incur a 25% Section 232 tariff, and then be licensed for export to China, and that Commerce suspended a smuggling probe after Nvidia outreach. Missing: the license records, suspension memo, or case file. Not independently verified here.",
@@ -87,7 +87,10 @@
         "body_path": "ec/var/lenses/2026-12-16-nvidia-lutnick/essay-draft.md",
         "draft_id": "229591946",
         "draft_url": "https://ghengisyan.substack.com/publish/post/229591946",
-        "status": "draft"
+        "status": "published",
+        "url": "https://ghengisyan.substack.com/p/four-internets-one-witness-no-public",
+        "published_at": "2026-12-16T21:46:12+08:00",
+        "published_to": "everyone (email + app)"
       },
       "created_at": "2026-12-16T21:28:44+08:00",
       "published_at": "2026-12-16T21:31:24+08:00",
@@ -111,6 +114,21 @@
           "draft_id": "229591946",
           "draft_url": "https://ghengisyan.substack.com/publish/post/229591946",
           "note": "draft created/filled manually after adapter title selector failure; Markdown links need manual formatting; not published/emailed"
+        },
+        {
+          "platform": "substack",
+          "ok": true,
+          "mode": "publish",
+          "url": "https://ghengisyan.substack.com/p/four-internets-one-witness-no-public",
+          "note": "published to everyone; email sent; formatted links"
+        },
+        {
+          "platform": "x",
+          "thread": true,
+          "ok": true,
+          "reply": true,
+          "url": "https://x.com/Ghengisyan/status/2133192864830292244",
+          "note": "link reply posted to thread; verified reply count 2"
         }
       ]
     }
