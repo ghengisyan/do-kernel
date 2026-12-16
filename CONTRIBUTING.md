@@ -7,12 +7,13 @@ Thanks for taking the time to improve the kernel, the case work, or the document
 - **DO Kernel** is the contribution repository: code, schemas, Lean kernels, protocols,
   tests, case dossiers, and public reports.
 - **[Laozi Inspired Philosophy](https://github.com/ghengisyan/laozi-inspired-philosophy)** is
-  maintained as a read-only reference corpus. It is not the place to open issues or pull
-  requests for code or edits; discuss a corpus-related proposal in a DO Kernel issue first.
+  the companion corpus and is also open to public issues and pull requests. The author
+  retains final review and merge there as well.
 
-Public pull requests are welcome. Fork the repository, make a focused branch, and open a PR
-against `main`; direct write access is reserved for maintainers. For substantial changes,
-open an issue first so the design can be agreed before a large patch.
+Public issues and pull requests are welcome on both repositories. Fork the repository, make
+a focused branch, and open a PR against `main`; direct write access is reserved for the
+author, who retains final review and merge. For substantial changes, open an issue first so
+the design can be agreed before a large patch.
 
 ## Before you start
 
@@ -75,8 +76,9 @@ to make a PR pass without explaining why it was wrong.
 - **Lean is the formal gate, not a truth oracle.** The kernel checks the structure and
   consistency of an extracted analysis; extraction, source selection, and factual accuracy
   remain the author's and reviewer's responsibility.
-- **Keep the philosophy corpus read-only.** Do not add commits or PRs to
-  `laozi-inspired-philosophy`; the author maintains it separately.
+- **Corpus changes.** [Laozi Inspired Philosophy](https://github.com/ghengisyan/laozi-inspired-philosophy)
+  is open to public issues and PRs under the same final-review rule. Keep corpus edits
+  separate from code, schema, and report changes, and cite the text or source being changed.
 
 ## Pull requests
 

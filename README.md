@@ -573,11 +573,11 @@ do-kernel/
 
 ## Contributing
 
-Contributions are welcome through public forked pull requests; see
+Contributions are welcome through public issues and forked pull requests; see
 [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow, tests, and analysis conventions. The
 companion [Laozi Inspired Philosophy](https://github.com/ghengisyan/laozi-inspired-philosophy)
-corpus is maintained read-only; this repository is the contribution point for code,
-tooling, case audits, and reports.
+corpus is also open to public issues and pull requests; the author retains final review and
+merge on both repositories.
 
 ## License
 
