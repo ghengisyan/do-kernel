@@ -144,6 +144,20 @@ tokens, `ec/var/`, `automation-proof/`, sqlite state and similar files. It also 
 `STATUS.md` and the ALPHA banner in the kernel README. Run `ec_pipeline.py sync --push` to
 regenerate the story-scope index first.
 
+## Scheduling
+
+`ec/schedule/run_cycle.ps1` is the scheduler entry point; it writes a daily log to
+`ec/var/cycle-YYYYMMDD.log`. `ec/schedule/register_task.ps1` registers a Windows Task
+Scheduler job. The default registration is a **dry run** at 08:30 local time (watch +
+dry-run publish; no posts, no pushes). To go live, re-register explicitly:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File ec\schedule\register_task.ps1 -Live -Approve -Push
+```
+
+On this machine the current task is `EC Commentary Daily (dry run)` (Ready, daily 08:30).
+Live publishing still requires Firefox logged in and the machine unlocked at the run time.
+
 ## Alpha gates (before calling this beta)
 
 1. At least 20 published cases with independent critic sign-off; corrections rate measured
