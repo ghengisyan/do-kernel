@@ -1,0 +1,250 @@
+[
+  {
+    "source_id": "D",
+    "role": "declared",
+    "title": "Kernel Applied to Jensen Case (internal working paper / chat-style LLM memo)",
+    "url": "../../../Kernel Applied to Jensen Case.md",
+    "status": "primary memo; not a canonical source audit",
+    "used_for": "reconstruction of the declared story, hawk/containment framing, four welfare positions, and the memo's own characterizations; all Google search links omitted"
+  },
+  {
+    "source_id": "T1",
+    "role": "trace",
+    "title": "Wccftech: Anthropic's Dario Amodei Says NVIDIA's Jensen Huang Fundamentally Misunderstands AI Risks, Warns Chinese Models Could Break Internet Encryption Within 12 Months (Dec 14, 2026)",
+    "url": "https://wccftech.com/anthropics-dario-amodei-says-nvidias-jensen-huang-fundamentally-misunderstands-ai-risks-warns-chinese-models-could-break-internet-encryption-within-12-months/",
+    "status": "verified (fetched; used for quotes and Model 7 report)",
+    "used_for": "Amodei encryption forecast, 'stay ahead of China' quotes, circuit breakers/held-back next generation, Anthropic Model 7 alignment-risk update"
+  },
+  {
+    "source_id": "T2",
+    "role": "trace",
+    "title": "Yahoo News: Anthropic employees donated more than $1.1M to Congress — including most senators who pressed Nvidia's Jensen Huang",
+    "url": "https://www.yahoo.com/news/politics/articles/anthropic-employees-donated-more-1-233134264.html",
+    "status": "verified (title fetched; body not parsed)",
+    "used_for": "employee political donations; correction from 'Anthropic-linked' to 'Anthropic employees' and 'most' senators"
+  },
+  {
+    "source_id": "T3",
+    "role": "trace",
+    "title": "RITS / NYU Shanghai: Jensen Huang's First X Post: 150+ Companies Sign Open-Weights Letter, Anthropic Doesn't (July 28, 2026)",
+    "url": "https://rits.shanghai.nyu.edu/ai/jensen-huangs-first-x-post-150-companies-sign-open-weights-letter-anthropic-doesnt/",
+    "status": "verified (fetched; long excerpt)",
+    "used_for": "Open Weights and American AI Leadership letter, 150+ signatories, Anthropic/xAI absence, Huang quotes, Anthropic position statement (never advocated a ban; testing-first), commercial-coalition analysis"
+  },
+  {
+    "source_id": "T4",
+    "role": "trace",
+    "title": "ThinkChina: Beyond Nvidia: How China is forging its own AI standards with open code",
+    "url": "https://www.thinkchina.sg/technology/beyond-nvidia-how-china-forging-its-own-ai-standards-open-code",
+    "status": "primary link; title fetched; body not parsed",
+    "used_for": "context on Chinese open-code/standards strategy; not load-bearing"
+  },
+  {
+    "source_id": "T5",
+    "role": "trace",
+    "title": "Tom's Hardware: Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro 5500 servers",
+    "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
+    "status": "verified (title fetched; body truncated)",
+    "used_for": "Nvidia suspension of legally permitted China shipments; RTX Pro 5500 cancellation; state/export-control effects"
+  },
+  {
+    "source_id": "T6",
+    "role": "trace",
+    "title": "Wall Street Journal: China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips (Dec 14, 2026)",
+    "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec",
+    "status": "paywalled (HTTP 401); title and facts corroborated by T7 and T23",
+    "used_for": "DeepSeek V4.1-Flash-1214 joint Nvidia/Huawei training"
+  },
+  {
+    "source_id": "T7",
+    "role": "trace",
+    "title": "Tom's Hardware: China's DeepSeek trained its newest AI on Huawei's Ascend 950DT alongside Nvidia GPUs — claims the V4.1 Flash model now writes Ascend kernels that run about 3.57x faster than its predecessor",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor",
+    "status": "verified (title fetched; body truncated; benchmark details corroborated by T23 and search excerpt)",
+    "used_for": "V4.1-Flash-1214 first-try solve rate 65.3% vs 50.0% (October 1017) and 6.7% (V4-Pro); 3.57x kernel speedup; Ascend 950DT vs GB300 specs (2 vs 15 PFLOPS FP4; 144GB vs 288GB HBM)"
+  },
+  {
+    "source_id": "T8",
+    "role": "trace",
+    "title": "The Register: DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs (Dec 14, 2026)",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510",
+    "status": "verified (title fetched; body truncated)",
+    "used_for": "DeepSeek stack spreading across Huawei NPUs while still using Nvidia GPUs"
+  },
+  {
+    "source_id": "T9",
+    "role": "trace",
+    "title": "Caixin Global: DeepSeek Opens a Way to Run Its AI Models on Huawei Chips (Dec 2, 2026)",
+    "url": "https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html",
+    "status": "verified (fetched; article and timeline)",
+    "used_for": "DeepInfer production inference code open-sourced for Huawei Ascend (Dec 1); BIS interim rule (Nov 16); Nvidia Fleet Intelligence for non-U.S. neoclouds (Nov 30); DeepSeek V4.1 Flash production traffic; hardware/software optimization context"
+  },
+  {
+    "source_id": "T10",
+    "role": "trace",
+    "title": "Bloomberg Opinion: Jensen Huang's Nvidia Return Is Terrible News for Anthropic and Dario Amodei (Nov 24, 2026)",
+    "url": "https://www.bloomberg.com/opinion/articles/2026-11-24/jensen-huang-nvidia-return-is-terrible-news-for-anthropic-and-dario-amodei",
+    "status": "paywalled; primary link; not load-bearing",
+    "used_for": "context only"
+  },
+  {
+    "source_id": "T11",
+    "role": "trace",
+    "title": "NPR: Four takeaways from Nvidia CEO Jensen Huang's Senate testimony (Dec 3, 2026)",
+    "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+    "status": "verified (title fetched; body truncated)",
+    "used_for": "Huang Senate Banking Committee testimony; political scrutiny of Nvidia's China business"
+  },
+  {
+    "source_id": "T12",
+    "role": "trace",
+    "title": "The Independent: Nvidia suspends China AI chips",
+    "url": "https://www.independent.co.uk/tech/nvidia-suspends-china-ai-chips-b3102859.html",
+    "status": "primary link; not load-bearing",
+    "used_for": "context on Nvidia suspension; T5/T24 used instead"
+  },
+  {
+    "source_id": "T13",
+    "role": "trace",
+    "title": "CBS News: 60 Minutes Transcript — Anthropic CEO Dario Amodei on the promises and perils of AI (Dec 13, 2026)",
+    "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+    "status": "verified (fetched; transcript body truncated; quotes corroborated by T1)",
+    "used_for": "primary interview transcript for Amodei's safety/security claims"
+  },
+  {
+    "source_id": "T14",
+    "role": "trace",
+    "title": "The Independent: Why electric bills have gone up so much — and data centers are only part of the problem",
+    "url": "https://www.independent.co.uk/us/money/electricity-bills-rate-hikes-data-centers-ai-b3102669.html",
+    "status": "title verified; body truncated",
+    "used_for": "multi-causal bill increases; data centers only part of the problem; grid upgrades baked into rate hikes"
+  },
+  {
+    "source_id": "T15",
+    "role": "trace",
+    "title": "CNBC: Anthropic's Dario Amodei on AI safety (Dec 13, 2026)",
+    "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+    "status": "primary link; fetch returned empty body; not load-bearing",
+    "used_for": "context only"
+  },
+  {
+    "source_id": "T16",
+    "role": "trace",
+    "title": "Consumer Reports: AI Data Centers Impact on Electric Bills, Water, and More",
+    "url": "https://www.consumerreports.org/data-centers/ai-data-centers-impact-on-electric-bills-water-and-more-a1040338678/",
+    "status": "verified (title fetched; body truncated; 7.1% corroborated by search excerpts)",
+    "used_for": "U.S. residential electricity prices rose 7.1% in 2025; household bill pressure"
+  },
+  {
+    "source_id": "T17",
+    "role": "trace",
+    "title": "Washington Informer: data centers electricity cost protections",
+    "url": "https://www.washingtoninformer.com/data-centers-electricity-cost-protections/",
+    "status": "primary link; not load-bearing",
+    "used_for": "context only"
+  },
+  {
+    "source_id": "T18",
+    "role": "trace",
+    "title": "Yahoo Finance: Democratic Senators Introduce Bill To Tax AI Data Centers On Power Usage",
+    "url": "https://finance.yahoo.com/economy/policy/articles/democratic-senators-introduce-bill-tax-215928147.html",
+    "status": "verified (title fetched; details corroborated by T25)",
+    "used_for": "data-center power tax proposal, $0.10–$0.20/kWh tiers"
+  },
+  {
+    "source_id": "T19",
+    "role": "trace",
+    "title": "Axios: Behind the Curtain — Jensen vs. Dario: 'There will be more jobs' (July 14, 2025)",
+    "url": "https://www.axios.com/2025/07/14/ai-jobs-nvidia-jensen-huang-dario-amodei",
+    "status": "fetch blocked (HTTP 403); quotes verified via search excerpt from Axios",
+    "used_for": "Huang 'vastly more and superior jobs' claim; Amodei white-collar warning"
+  },
+  {
+    "source_id": "T20",
+    "role": "trace",
+    "title": "Yahoo Finance: 'Don't think [they] understand the nature...'",
+    "url": "https://finance.yahoo.com/technology/ai/articles/don-t-think-understand-nature-174034583.html",
+    "status": "primary link; not load-bearing",
+    "used_for": "context only"
+  },
+  {
+    "source_id": "T21",
+    "role": "trace",
+    "title": "Consumer Reports: Inside the Energy Affordability Crisis — 'We Will All Be Affected By This'",
+    "url": "https://www.consumerreports.org/data-centers/affordability-crisis-utility-bills-rate-hikes-profits-a6567329925/",
+    "status": "verified (title fetched; 1-in-6 / $25B quote via search excerpt)",
+    "used_for": "1 in 6 U.S. households behind entering 2026; NEADA June projection that combined arrears could reach $25B by year-end"
+  },
+  {
+    "source_id": "T22",
+    "role": "trace",
+    "title": "Goldman Sachs: US Data Center Power Demand Projected to Double by 2027",
+    "url": "https://www.goldmansachs.com/insights/articles/us-data-center-power-demand-projected-to-double-by-2027",
+    "status": "verified (title fetched; figures via Goldman/publicpower excerpts)",
+    "used_for": "31 GW (2025) / 41 GW (2026) / ~66 GW (2027) demand; ~95 GW capacity at 70% utilization — corrects v0's '95 GW power draw'"
+  },
+  {
+    "source_id": "T23",
+    "role": "trace",
+    "title": "China Daily: DeepSeek leverages Huawei, Nvidia chips to train upgraded AI model (Dec 15, 2026)",
+    "url": "https://www.chinadaily.com.cn/a/202612/15/WS6b21473ae4b03ebf851a26fb.html",
+    "status": "verified (fetched; full article)",
+    "used_for": "V4.1-Flash-1214 jointly trained on Nvidia GPUs and Ascend 950DT; did not disclose proportions/stages; kernel solve rate 65.3% vs 50% predecessor; Terminal-Bench 61.1 vs 39.2; math 65.7 vs 42.7; open weights"
+  },
+  {
+    "source_id": "T24",
+    "role": "trace",
+    "title": "CNBC: Nvidia halts China shipments of several AI chips that meet U.S. export rules — Reuters (Dec 15, 2026)",
+    "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+    "status": "title fetched; body truncated; corroborates T5",
+    "used_for": "Nvidia suspension / RTX Pro 5500 cancellation; 256-card rack would exceed export limits"
+  },
+  {
+    "source_id": "T25",
+    "role": "trace",
+    "title": "Office of Senator Elizabeth Warren: Warren, Blunt Rochester, Schneider Introduce Bill to Tax AI Data Centers (Dec 15, 2026)",
+    "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/",
+    "status": "verified (page fetched; details via search excerpt)",
+    "used_for": "Tax AI Data Centers Act: $0.10/kWh at the 20 MW peak-usage threshold, $0.20/kWh above the 500 MW threshold"
+  },
+  {
+    "source_id": "T26",
+    "role": "trace",
+    "title": "Office of Rep. Tim Walberg: Walberg Applauds Signing of Historic Legislation to Cut Red Tape and Lower Costs (Dec 3, 2026)",
+    "url": "https://www.walberg.house.gov/media/press-releases/walberg-applauds-signing-historic-legislation-cut-red-tape-and-lower-costs",
+    "status": "verified via search excerpt (House press release)",
+    "used_for": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347), signed Dec 3, 2026; Ratepayer Protection Act provisions"
+  },
+  {
+    "source_id": "T27",
+    "role": "trace",
+    "title": "NPR: Understanding the stakes of Jensen Huang's heated appearance before Congress (Dec 5, 2026)",
+    "url": "https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress",
+    "status": "search excerpt verified; body not fully fetched",
+    "used_for": "export-control policy oscillation across administrations; Megaspeed/Southeast Asia smuggling context; political scrutiny"
+  },
+  {
+    "source_id": "T28",
+    "role": "trace",
+    "title": "NPR Illinois: Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing (Dec 10, 2026)",
+    "url": "https://www.nprillinois.org/2026-12-10/lawmakers-call-nvidia-scandal-a-counterintelligence-catastrophe-after-hearing",
+    "status": "search excerpt verified; context only",
+    "used_for": "Megaspeed description; third congressional appearance; 'counterintelligence catastrophe' framing"
+  },
+  {
+    "source_id": "T29",
+    "role": "trace",
+    "title": "Fortune: There are now more centimillionaires at Anthropic than in all of L.A. thanks to its IPO — staff gained a total of $430 billion overnight (Nov 23, 2026)",
+    "url": "https://fortune.com/2026/11/23/anthropic-centimillionaires-more-than-major-cities-or-third-of-us-households-wealth-distribution-warnings-billionaire-ceo-dario-amodei/",
+    "status": "verified (fetched; full article)",
+    "used_for": "IPO $83/share; Amodei net worth ~$21B; founders' ~$20B stakes; founders' 80% philanthropy pledge; IPO framed partly as safety financing"
+  },
+  {
+    "source_id": "T30",
+    "role": "trace",
+    "title": "Reuters (via Charles Schwab): UPDATE 4-Anthropic valued at $1.5 trillion as IPO raises record $81 billion (Nov 19, 2026)",
+    "url": "https://www.schwab.wallst.com/schwab/Prospect/research/stocks/news.asp?doc=3200-nL2N46Z14L-10&symbol=NVDA",
+    "status": "verified (fetched; full Reuters article via Schwab)",
+    "used_for": "IPO fully diluted valuation about $1.5T; $83/share; $81.3B raise; added during report review to support the valuation claim"
+  }
+]

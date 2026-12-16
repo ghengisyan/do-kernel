@@ -1,4 +1,4 @@
-> **Internal primary document.** This is the audit working paper that feeds the user-facing report at `reports/jensen-huang-ai-chip-controls.md`. The public report, not this file, is the version for readers.
+> **Historical internal working paper.** The current public report at `reports/jensen-huang-ai-chip-controls.md` is built from the structured coordination dossier and approved brief in `reports/cases/jensen/`; this chat-style memo is retained as source material and provenance. It is not a canonical audit: see `reports/cases/jensen/notes.md` for its limits and corrections. The public report, not this file, is the version for readers.
 
 An automated **1P Contract Compiler / De-Yi Computer** does not generate pundit "hot takes." Instead, it ingests both sides' public statements alongside their actual capital and lobbying traces, strips away all `1L`/`2L` prestige language, and prints a **Risk-Transfer Ledger** showing what each faction is actually betting on—and who pays when they are wrong.
 

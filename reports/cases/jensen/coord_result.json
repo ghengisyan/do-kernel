@@ -1,0 +1,19 @@
+{
+  "topic": "Jensen Huang, Dario Amodei, and the AI export-control standoff (structured dossier reconstructed from the working paper and its direct links; not a canonical source audit)",
+  "asOf": "2026-12-16",
+  "routedMode": "f6_Now",
+  "violations": [
+    {
+      "kind": "UnassignedBuyerOfLastResort",
+      "subject": "X0",
+      "detail": "resolution is Unresolved but buyerOfLastResortHolonId is blank"
+    }
+  ],
+  "holonCount": 10,
+  "contradictionCount": 3,
+  "promiseCount": 7,
+  "deyiCount": 4,
+  "unassignedBuyerCount": 1,
+  "unassignedDefaultCount": 0,
+  "unknownDeYiTestCount": 7
+}

@@ -12,19 +12,28 @@ The repository is also an Agent Skill. Any agent that supports `SKILL.md` can lo
 The companion theory repository is
 [Laozi Inspired Philosophy](https://github.com/ghengisyan/laozi-inspired-philosophy).
 
-It has five moving parts:
+It has six moving parts:
 
 1. **Ingest** real documents — local text/Markdown/HTML/PDF or URLs, optionally with a
    web-search auto-trace step.
 2. **Extract** structured claims, inference steps, and welfare positions with an
-   OpenAI-compatible LLM.
-3. **Verify** the extracted payload with a Lean 4 kernel (`kernel/ECKernel.lean`), which
-   deterministically flags stripped units, unmarked box-shifts, inflated 1P claims,
-   unfunded liabilities, and broken claim references.
-4. **Write the public report** — turn the internal audit into one clean essay in the
-   register of Actuarial Constitutionalism, with inline source links. The raw audit and
-   ledger become primary working documents; they are not the final user-facing output.
-5. **Feedback loop** — store human corrections in SQLite, inject recent feedback into the
+   OpenAI-compatible LLM. An optional **coordination pass** adds the philosophy's other
+   three lenses: the holon map, contradictions and the buyer of last resort, the
+   promise/redemption ledger, and the De-Yi tests.
+3. **Verify** the extracted payload with a Lean 4 kernel (`kernel/ECKernel.lean`): the core
+   audit flags stripped units, unmarked box-shifts, inflated 1P claims, unfunded
+   liabilities, and broken claim references; a separate coordination audit checks the
+   optional layer's structure and references without assigning a legitimacy score.
+4. **Build a report brief** — deterministically assemble the source map, holon map,
+   contradictions and buyer of last resort, promise ledger, De-Yi assessments, core
+   positions/findings, and explicit Unknowns. The brief is the internal analysis the writer
+   renders.
+5. **Write the public report from the brief** — one clean essay in plain prose with inline
+   source links, grounded in the philosophy brief and carrying the coordination problem,
+   the tests, the promise trace, the role distinctions, and the limits. Actuarial
+   Constitutionalism supplies the public vocabulary for the repair. The raw audit and
+   ledger are working documents; they are not the final user-facing output.
+6. **Feedback loop** — store human corrections in SQLite, inject recent feedback into the
    next extraction, consolidate it into versioned lessons, and score re-extractions against
    human-corrected gold payloads.
 
@@ -50,28 +59,52 @@ There are two ways to use it:
 - **Kernel pipeline:** invoke ``python -m do_kernel audit`` (or the other CLI commands).
   The built-in pipeline runs its own LLM extraction and public-report writer.
 - **Host-orchestrated:** the host agent uses its own model for extraction and writing,
-  builds an `AuditPayload`, and calls the deterministic verifier with
-  ``python -m do_kernel verify``. The extraction and report rules are in
-  [references/EXTRACTION_PROTOCOL.md](references/EXTRACTION_PROTOCOL.md) and
-  [references/REPORT_PROTOCOL.md](references/REPORT_PROTOCOL.md).
+  builds an `AuditPayload`, and calls the deterministic audits with
+  ``python -m do_kernel verify`` and (when the optional coordination layer is present)
+  ``python -m do_kernel coord``. The protocols are
+  [references/EXTRACTION_PROTOCOL.md](references/EXTRACTION_PROTOCOL.md),
+  [references/COORDINATION_PROTOCOL.md](references/COORDINATION_PROTOCOL.md) (schema:
+  [references/COORDINATION_SCHEMA.md](references/COORDINATION_SCHEMA.md)),
+  [references/REPORT_PROTOCOL.md](references/REPORT_PROTOCOL.md),
+  [references/PHILOSOPHY_BRIEF.md](references/PHILOSOPHY_BRIEF.md), and the editorial gates
+  in [references/REPORT_RUBRIC.md](references/REPORT_RUBRIC.md).
 
 The kernel can be invoked and chained by whatever agent harness is running; it does not
 schedule itself. Both paths use the same Lean verifier.
 
 ## Worked examples
 
-- [Who Underwrites the AI Race](<reports/jensen-huang-ai-chip-controls.md>) —
-  the clean public version of the Jensen Huang / Dario Amodei case.
-- [The Cancelled Listing That Tested Who Underwrites "New Finance"](<reports/jack-ma-ant-ipo.md>) —
-  the clean public version of the Jack Ma / Ant Group case, generated from the internal
-  primary document after a live DeepSeek extraction over 11 public sources and two rounds
-  of reviewed feedback.
-- `examples/utility-cost-shift/` — a small offline example with a pre-extracted payload.
+The two current reports render approved briefs built from verified payloads and their
+case dossiers:
 
-The working papers that feed the public versions remain in the project as internal primary
-documents: [Kernel Applied to Jensen Case.md](<Kernel Applied to Jensen Case.md>) and
+- [The 80% and the 98%: Ant's Promise and the State That Closed the Contradiction](<reports/jack-ma-ant-ipo.md>) —
+  Jack Ma's Bund Summit speech, the suspended Ant Group IPO and China's 2020–2023
+  platform-finance rectification. The state is the buyer of last resort, not the insurer
+  or loss bearer; the ledger distinguishes returned principal from unredeemed listing gain,
+  and the open questions are stated as Unknown.
+- [The Missing Buyer of Last Resort: AI's Tail Risk and the State That Only Makes Rules](<reports/jensen-huang-ai-chip-controls.md>) —
+  Jensen Huang, Dario Amodei, export controls and the AI buildout. The report finds no
+  named buyer for the tail-risk contradiction, separates buyer, loss absorber, residual
+  bearer and funded underwriter, and reads the buildout as a new organ whose feedback loop
+  is incomplete.
+
+Each report is built from `reports/cases/<slug>/payload_full.json`, `sources.json` and an
+approved `brief.md`; the case directories hold the verification output, coordination audit,
+notes, and limits. The Jensen dossier is a structured reconstruction rather than a canonical
+source audit and the report says so. Reviewers apply
+[references/REPORT_RUBRIC.md](references/REPORT_RUBRIC.md); `check-report` is necessary but
+not sufficient. See [reports/README.md](reports/README.md) for provenance, commands, and
+the archived v0 reports under [reports/archive/v0/](reports/archive/v0/), which fail the new
+rubric and the new deterministic checks.
+
+- `examples/utility-cost-shift/` — a small offline example with a pre-extracted payload.
+- `reports/cases/` — case dossiers and approved report briefs.
+
+The historical working papers remain in the project as internal primary material:
+[Kernel Applied to Jensen Case.md](<Kernel Applied to Jensen Case.md>) and
 [Kernel Applied to Jack Ma and Ant IPO Case.md](<Kernel Applied to Jack Ma and Ant IPO Case.md>).
-They should not be handed to a reader as the final report.
+The Jensen memo predates the new report and is not a canonical audit; the current reports,
+not those papers, are the versions for readers.
 
 ```
 declared + trace documents
@@ -79,12 +112,18 @@ declared + trace documents
         ▼
   LLM extraction ◄──────────── feedback memory / versioned lessons / gold examples
         │
-        ▼
-  Lean 4 ECKernel ──► internal audit + primary document (ledger, payload, report, sources)
+        ├── core payload (claims, steps, positions)
+        └── optional coordination pass (holons, contradictions/BoLR, promises, De-Yi tests)
         │
-        ├──► public report writer ──► user_report.md (one essay, register, inline source links)
+        ▼
+  Lean 4 ECKernel ──► core audit + coordination audit (ledger, payload, reports, sources)
+        │
+        ├──► report brief (deterministic: source map, holons, contradictions, promises, tests, Unknowns)
+        ├──► public report writer ──► user_report.md (one essay from the brief, inline source links)
+        ├──► check-report ──► critic applies REPORT_RUBRIC.md
         ├──► SQLite (runs, sources, violations, feedback, lesson versions, gold, eval)
         └──► outputs/<run_id>/{payload,report,meta,sources}.json + ledger.md + user_report.md
+             reports/cases/<slug>/{payload_full,verify_result,coord_result,sources,brief}.json/md
 ```
 
 ## Requirements
@@ -173,6 +212,9 @@ path.
 python -m do_kernel list
 python -m do_kernel show --run <run_id>
 python -m do_kernel show --run <run_id> --internal
+python -m do_kernel coord --payload payload_full.json --output coord_result.json
+python -m do_kernel brief --payload payload_full.json --sources sources.json --out reports\cases\<slug>\brief.md
+python -m do_kernel report --brief reports\cases\<slug>\brief.md --out report.md
 python -m do_kernel report --run <run_id>
 python -m do_kernel report --primary "Kernel Applied to Jack Ma and Ant IPO Case.md"
 python -m do_kernel check-report --file reports\jack-ma-ant-ipo.md
@@ -182,6 +224,13 @@ python -m do_kernel batch --manifest manifest.json
 python -m do_kernel batch --manifest examples\batch-manifest.json   # offline payload demo
 python -m do_kernel serve --port 8765
 ```
+
+`brief` and `report --brief` are now wired alongside `verify` and `coord`; the Python entry
+points `do_kernel.report_brief.build_report_brief` and
+`do_kernel.reporting.generate_public_report_from_brief` remain available for host
+orchestration. The staged process is documented in
+[references/REPORT_PROTOCOL.md](references/REPORT_PROTOCOL.md). `report --primary` and
+`report --run` remain the legacy path for old working papers and stored runs.
 
 `batch --manifest` expects a JSON list (or `{"items": [...]}`) of items such as:
 
@@ -202,41 +251,102 @@ python -m do_kernel serve --port 8765
 
 Relative paths in a manifest resolve relative to the manifest file.
 
-## The public report
+## The coordination layer and the report brief
 
-The internal audit remains a working document: `ledger.md`, payload, kernel report, source
-metadata and source copies. A second LLM stage turns that primary document into the
-user-facing report: one title, paragraph prose, inline links, and the vocabulary of
-Actuarial Constitutionalism. The register reference is
-[references/actuarial-constitutionalism.md](<references/actuarial-constitutionalism.md>);
-the writer uses it for terms and standards, never for case facts.
+The core audit answers the discourse and risk-transfer questions (declared promise,
+actual mechanism, upside capturer, loss absorber, funded-underwriter status). The optional
+`coordination` object adds the philosophy's other three lenses:
 
-With an LLM configured, a normal `audit` writes `user_report.md` beside the internal
-artifacts and prints it to stdout. The report writer is explicitly told to use only the
-primary document's facts, keep thesis, support and conclusion in the flow of paragraphs,
-avoid section labels and lists, use direct source links inline, and avoid tool jargon and
-stock AI phrasing. A validator checks those structural and style rules and retries once when
-they fail; remaining warnings go to stderr.
+- **holons** — which levels of coordination exist, what each provides that its constituents
+  cannot, and how they nest;
+- **contradictions and the buyer of last resort** — the conflict between legitimate claims,
+  the level where it arises, the entity that closes it, its performance, and its self-audit;
+- **promises and De-Yi tests** — what was promised, redeemed, or defaulted; and whether the
+  coordinating centre is functional, upwardly accountable, nesting, and calibrated
+  (functional substitution with a removal counterfactual, upward accountability, nesting,
+  optional subsidiarity/calcification).
 
-If the host agent writes the public report itself, follow
-[references/REPORT_PROTOCOL.md](references/REPORT_PROTOCOL.md) and run
-`python -m do_kernel check-report --file report.md`. The validator checks the title and
-paragraph contract, direct source links, internal jargon, and the main stock AI phrasing
-patterns.
+The shape is in [references/COORDINATION_SCHEMA.md](references/COORDINATION_SCHEMA.md);
+the extraction and honesty rules are in
+[references/COORDINATION_PROTOCOL.md](references/COORDINATION_PROTOCOL.md); the framework
+questions are in [references/PHILOSOPHY_BRIEF.md](references/PHILOSOPHY_BRIEF.md).
 
 ```powershell
-python -m do_kernel report --run <run_id>
-python -m do_kernel report --primary "Kernel Applied to Jack Ma and Ant IPO Case.md"
-python -m do_kernel report --primary "Kernel Applied to Jack Ma and Ant IPO Case.md" `
-  --run <run_id> --out reports\jack-ma-ant-ipo.md
-python -m do_kernel show --run <run_id> --internal
+python -m do_kernel verify --payload payload_full.json
+python -m do_kernel coord --payload payload_full.json --output coord_result.json
 ```
 
-`show` defaults to the public report; `--internal` opens the audit ledger. The two worked
-examples were produced this way: the Jensen and Jack Ma/Ant files in this folder are the
-internal primary documents, and the clean user versions are
-[Who Underwrites the AI Race](<reports/jensen-huang-ai-chip-controls.md>) and
-[The Cancelled Listing That Tested Who Underwrites "New Finance"](<reports/jack-ma-ant-ipo.md>).
+`coord` checks the coordination layer with Lean and reports structural findings: holon
+references and cycles, unassigned buyers of last resort, unsupported performance, status
+or De-Yi verdicts, missing promise terms, and inconsistent failure modes. It does not
+assign a legitimacy score or decide whether the levels are the "true" ones. The kernel
+checks structure, not truth.
+
+The **report brief** is the bridge between the audit and the essay. It is assembled
+deterministically by `do_kernel.report_brief.build_report_brief` (no LLM, no clock) from
+the payload, the core audit, the coordination audit, and the source map. It contains:
+topic and observation date; source map; holon map; contradictions and buyer of last resort
+(resolution, performance, self-audit, Unknown); promise ledger (issuer, beneficiary, basis,
+horizon, status, shortfall, residual bearer, buyer); De-Yi assessments (outcomes, bases,
+counterfactuals, indicators, evidence); core positions and findings; an explicit Unknowns
+and limits section; and writer cautions. Headings, tables, and IDs are fine in the brief
+because it is internal; the public report must not reproduce them. Store a case brief at
+`reports/cases/<slug>/brief.md` (a short copy may live at
+`outputs/<run_id>/report_brief.md`).
+
+## The public report
+
+The public report renders the brief, not the raw ledger. The writer receives the approved
+brief, [references/PHILOSOPHY_BRIEF.md](references/PHILOSOPHY_BRIEF.md), and the
+Actuarial Constitutionalism register
+([references/actuarial-constitutionalism.md](<references/actuarial-constitutionalism.md>)).
+The register supplies the public vocabulary for the repair; it is not the whole theory and
+not a source for case facts.
+
+The essay should make the coordination problem, the holon-level story, the
+promise/redemption trace, the De-Yi tests (or their explicit Unknowns), and the buyer of
+last resort legible in plain language. It distinguishes the buyer from the loss absorber,
+residual bearer, and funded underwriter; applies the tests to the actor treated as
+legitimate (state, regulator, buyer) as well as the "villain"; keeps Unknown as Unknown;
+does not invent a bond or mechanism; states its limits and falsifiers; and does not use
+internal IDs or turn into a framework glossary. The format contract is unchanged: one
+title, continuous paragraphs, inline direct links, thesis/support/conclusion in the flow,
+no headings/lists/tables, no tool jargon, no stock AI phrasing, 900–1,600 words for a
+simple case and up to about 1,900 for a complex one.
+
+```powershell
+python -m do_kernel brief --payload payload_full.json --sources sources.json `
+  --core-report verify_result.json --coord-report coord_result.json `
+  --out reports\cases\<slug>\brief.md
+python -m do_kernel report --brief reports\cases\<slug>\brief.md --out report.md
+python -m do_kernel check-report --file report.md
+```
+
+If the host agent writes the report itself, follow
+[references/REPORT_PROTOCOL.md](references/REPORT_PROTOCOL.md) and run `check-report`. The
+deterministic check covers the format contract, direct links, internal and legacy terms
+(including coordination IDs such as H0, X0, P0, with ordinary uses such as H100 GPUs,
+H2 2026, and P0 incident exempted), audit-structure leakage ("all five positions", "the
+fourth position", "the report brief", "the kernel found..."), banned antithetical
+templates, and the AI-phrase list. It does not check whether the argument is right or
+whether it carries the framework's questions.
+
+The editorial gates are in [references/REPORT_RUBRIC.md](references/REPORT_RUBRIC.md).
+A human or LLM critic marks the gates against the brief and sources: coordination
+contradiction, holon-level analysis, promise/redemption trace, De-Yi tests applied or
+explicitly Unknown, buyer-of-last-resort vs loss-absorber/underwriter distinction,
+symmetry, limits/falsifiers, anti-generic and anti-name-drop tests, and both reader tests
+(a framework-naive reader can retell the case; a framework-aware reader can locate the
+tests). Passing `check-report` is necessary, not sufficient. If an editorial gate fails
+because the analysis is wrong, fix the brief and re-render; do not patch the analysis in
+prose. Published reports must derive from a verified run/payload and an approved brief,
+with the provenance recorded.
+
+The built-in `audit` pipeline and the `report --primary` / `report --run` commands remain
+the **legacy** path: they render a working paper without a coordination brief and should
+not be used for a new full report. The new path is `verify` → `coord` → `brief` →
+`report --brief` → `check-report`; the current top-level reports in [reports/](reports/)
+were written from approved case briefs. See [reports/README.md](reports/README.md).
 
 ## What the Lean kernel checks
 
@@ -261,6 +371,27 @@ The report contains:
 
 `riskScore = unfunded*3 + boxShift*2 + stripped + lawInflated + brokenReference`.
 Any violation routes to `f6_Now`; no violations routes to `f4_Then`.
+
+### Coordination audit (optional layer)
+
+`python -m do_kernel coord --payload payload_full.json` runs a separate Lean audit on the
+payload's optional `coordination` object. It prints JSON with `topic`, `asOf`,
+`routedMode`, `violations`, and counters; violations use a separate
+`{kind, subject, detail}` shape. Structural checks cover holon ids, references, cycles and
+self-constitution; contradiction claim/level/buyer references, resolution bases, named
+buyers for resolved/unresolved contradictions, and evidence for non-Unknown buyer
+performance; promise references and terms, evidence for non-Unknown statuses, and a
+residual bearer or buyer for `Partial`/`Defaulted` promises; the three core De-Yi tests,
+case-specific bases, evidence for non-Unknown outcomes, a counterfactual for non-Unknown
+functional-substitution findings, and consistency between failure modes and test
+outcomes. The exact checks are listed in
+[references/COORDINATION_SCHEMA.md](references/COORDINATION_SCHEMA.md).
+
+The coordination audit **does not** emit a De score, a legitimacy score, a macro-organism
+health score, a monetary redemption rate, or a verdict that an institution is
+legitimate/illegitimate. It checks that the analysis names the holons, tests, promises,
+evidence, and unknowns; the public report makes the argument, and the critic applies the
+rubric. `Unknown` is a first-class outcome and is never treated as `Fail`.
 
 The build also includes the five-condition `SocialContract` / `Valid1PContract` gate from
 `Kernel Part 3.md` (`python -m do_kernel contract --contract <file>`), and the f(0–7)
@@ -356,7 +487,12 @@ Default paths are under this folder:
 
 - SQLite database: `var/do_kernel.sqlite3`
 - Run artifacts: `outputs/<run_id>/payload.json`, `report.json`, `meta.json`,
-  `sources.json`, `ledger.md`, `user_report.md`
+  `sources.json`, `ledger.md`, `user_report.md` (plus `report_brief.md` /
+  `coord_report.json` where the brief stages were run)
+- Case dossiers and briefs: `reports/cases/<slug>/` with `payload_full.json`,
+  `verify_result.json`, `coord_result.json`, `sources.json`, and `brief.md`
+- The optional `coordination` layer is stored inside the payload JSON; the core audit and
+  coordination audit are separate reports.
 - Batch report: `outputs/batches/batch-<batch_id>.json`
 - CSV ranking: `ec_ranked_audits.csv` (override with `--csv`/`--out`)
 
@@ -374,10 +510,12 @@ python -m unittest discover -s tests -v
 
 The suite covers schema normalization, HTML/text ingestion, evidence-quote checking, the
 Lean bridge, storage/feedback/lesson versioning and rollback, evaluation metrics, the
-HTTP LLM client (including JSON-mode fallback), public-report validation, and end-to-end
-pipeline runs with a scripted LLM.
+HTTP LLM client (including JSON-mode fallback), coordination parsing and auditing,
+public-report validation (including audit-leakage and antithetical-template checks),
+report-brief assembly, the brief-driven writer prompt, and end-to-end pipeline runs with a
+scripted LLM.
 
-The Lean kernel has its own 48-assertion acceptance script:
+The Lean kernel has its own acceptance script:
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File "kernel\tests\verify.ps1"
@@ -391,8 +529,8 @@ do-kernel/
 ├── do_kernel/            Python package (CLI, pipeline, storage, learning, web)
 ├── kernel/               self-contained Lean 4 verifier + samples + contract gate
 ├── examples/             synthetic quick-start example and the worked Ant run snapshot
-├── reports/              clean, single-essay public reports
-├── references/           register, extraction, and report protocol references
+├── reports/              public reports; reports/cases/<slug>/ holds briefs and dossiers; reports/archive/v0/ holds the superseded first reports
+├── references/           extraction, coordination, report, philosophy, register, rubric
 ├── tests/                standard-library unittest suite and fixtures
 ├── LICENSE               MIT
 ├── .env.example          provider configuration template
@@ -407,9 +545,19 @@ MIT © 2026 Yan Yan. See [LICENSE](LICENSE).
 
 - The extraction quality depends on the configured model; the Lean kernel only formally
   checks the extracted structure.
-- The public report is LLM-written prose. Validation catches structural and style
-  violations, not every factual or tonal problem; read it before publishing. The primary
-  documents remain the audit of record.
+- The report brief is deterministic assembly, not verification: it carries what the audit
+  supplied, including its Unknowns and unresolved references. A wrong extraction produces
+  a clean-looking brief.
+- The public report is LLM-written (or host-written) prose rendered from the brief.
+  `check-report` catches structural, style, and leakage violations, not every factual,
+  tonal, or analytical problem; the editorial gates in
+  [references/REPORT_RUBRIC.md](references/REPORT_RUBRIC.md) require a human or LLM critic.
+  The case payloads, source maps, and approved briefs are the provenance record; the
+  historical primary working papers are internal material.
+- There is no automatic rubric critic and no De score, legitimacy score, or macro-organism
+  health score. The coordination audit checks structure and references; it does not decide
+  whether a holon boundary is the right perspective or whether a removal counterfactual is
+  true.
 - The search fallback is best-effort. For repeatable evidence retrieval, use explicit trace
   documents/URLs or a Tavily key.
 - `eval` uses feedback-derived gold examples; treat it as a regression check, not a
@@ -417,11 +565,16 @@ MIT © 2026 Yan Yan. See [LICENSE](LICENSE).
 - There is no multi-user authentication on the local dashboard. Bind it to localhost.
 - The f(0–7) state machine is formally present in Lean but the CLI currently routes to
   `f4_Then`/`f6_Now` as in the prototype.
-- The three longitudinal De-Yi differentials from the notes (functional substitution,
-  nesting/inversion over time, and the upward-accountability trace) are only partly
-  represented by the current `positions` fields; `positions` capture declared promise vs.
-  actual mechanism, upside capturer, loss absorber, and funded-underwriter status.
-  Functional-substitution and nesting claims need domain-specific longitudinal data that
-  the current schema and prompts do not yet collect.
+- The coordination layer represents the three De-Yi differentials (functional
+  substitution, upward accountability, nesting) and the promise/redemption ledger, but
+  longitudinal indicators and removal counterfactuals still depend on the source packet;
+  where they are missing the layer records `Unknown`.
+- The built-in `audit` pipeline still writes its public report from the working paper
+  (legacy path) rather than from a coordination brief; it does not automatically extract the
+  optional coordination layer. Use `verify` → `coord` → `brief` → `report --brief` for a
+  new-style report, or the staged host-orchestrated path in [SKILL.md](SKILL.md).
+- The Jensen case has no canonical source-audit run; its dossier is a structured
+  reconstruction with recorded provenance and limits. New reports must derive from a
+  verified payload and an approved report brief with recorded provenance.
 - The five-condition `SocialContract` validator is implemented, but automatically drafting
   a repaired passing contract from a failed audit is not part of the pipeline yet.

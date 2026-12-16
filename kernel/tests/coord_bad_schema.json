@@ -1,0 +1,55 @@
+{
+  "topic": "Coordination schema error: unknown resolution enum value",
+  "claims": [
+    {
+      "id": "C1",
+      "actor": "Schema Tester",
+      "text": "A valid core claim so that the coordination schema error is reached.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 60,
+      "units": ["one_unit"]
+    }
+  ],
+  "steps": [],
+  "positions": [
+    {
+      "positionName": "Schema position",
+      "declaredPromise": "p",
+      "actual1PMechanism": "m",
+      "upsideCapturer": "Same Party",
+      "lossAbsorber": "Same Party",
+      "hasFundedUnderwriter": true
+    }
+  ],
+  "coordination": {
+    "asOf": "2026-12-16",
+    "holons": [
+      {
+        "id": "H0",
+        "name": "Households",
+        "kind": "household",
+        "coordinationFunction": "absorb fixed costs",
+        "constituents": [],
+        "basis": "billing unit",
+        "evidenceRefs": []
+      }
+    ],
+    "contradictions": [
+      {
+        "id": "X0",
+        "description": "This contradiction uses an invalid resolution value.",
+        "claimIds": ["C1", "C1"],
+        "levelHolonId": "H0",
+        "buyerOfLastResortHolonId": "H0",
+        "resolution": "Pending",
+        "resolutionBasis": "Not a valid Resolution constructor.",
+        "buyerPerformance": "Unknown",
+        "selfAuditMechanism": "",
+        "evidenceRefs": []
+      }
+    ],
+    "promises": [],
+    "deyi": []
+  }
+}

@@ -2,7 +2,7 @@
 
 *A second worked example of the DO Kernel (Discourse Ontology).*
 
-> **Internal primary document.** The user-facing report is `reports/jack-ma-ant-ipo.md`. This working paper and its audit artifacts are the primary record behind that report.
+> **Internal primary document.** The user-facing report at `reports/jack-ma-ant-ipo.md` now extends this working paper with the coordination dossier and approved brief in `reports/cases/ant/`. This file and its audit artifacts remain the core audit's primary record and the historical working paper.
 
 Prepared 2026-12-16 from public sources dated 2020–2023. The **declared text** is
 Jack Ma's keynote at the Bund Summit on 24 October 2020. The **execution trace** is the
@@ -357,7 +357,7 @@ ledger shows the learning version used in its header.
 ## Reproduce
 
 ```powershell
-cd "D:\2027Vault\DO Kernel"
+cd "DO Kernel"
 python -m do_kernel show --run run-20261216-062327-d7ba
 python -m do_kernel lessons list
 python -m do_kernel feedback list

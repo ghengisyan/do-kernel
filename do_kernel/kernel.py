@@ -130,3 +130,60 @@ def run_contract(settings: Settings, contract: dict[str, Any]) -> dict[str, Any]
     if not isinstance(value, dict):
         raise KernelError(f"Unexpected Lean contract output: {stdout[:1000]!r}")
     return value
+
+
+_COORD_REPORT_FIELDS = (
+    "topic",
+    "asOf",
+    "routedMode",
+    "violations",
+    "holonCount",
+    "contradictionCount",
+    "promiseCount",
+    "deyiCount",
+    "unassignedBuyerCount",
+    "unassignedDefaultCount",
+    "unknownDeYiTestCount",
+)
+
+
+def _parse_coord_output(stdout: str) -> dict[str, Any]:
+    if not stdout:
+        raise KernelError("Lean kernel produced no output")
+    try:
+        value = extract_json(stdout)
+    except ValueError as exc:
+        raise KernelError(f"Lean kernel output was not JSON: {stdout[:1000]!r}") from exc
+    if not isinstance(value, dict):
+        raise KernelError(f"Unexpected Lean coord output: {stdout[:1000]!r}")
+    missing = [field for field in _COORD_REPORT_FIELDS if field not in value]
+    if missing or not isinstance(value.get("violations"), list):
+        raise KernelError(
+            "Unexpected Lean coord output shape "
+            f"(missing {missing or ['violations list']}): {stdout[:1000]!r}"
+        )
+    return value
+
+
+def run_coord_payload(settings: Settings, payload: dict[str, Any]) -> dict[str, Any]:
+    """Run the Lean ``coord`` audit on an in-memory payload dict."""
+    with tempfile.TemporaryDirectory(prefix="dokernel-") as tmp:
+        path = _write_payload(Path(tmp), 0, payload)
+        stdout = _run_lean(settings, ["coord", str(path)])
+    return _parse_coord_output(stdout)
+
+
+def run_coord_file(settings: Settings, payload_path: str | Path) -> dict[str, Any]:
+    """Run the Lean ``coord`` audit on an existing payload JSON file."""
+    path = Path(payload_path).resolve()
+    stdout = _run_lean(settings, ["coord", str(path)])
+    return _parse_coord_output(stdout)
+
+
+def run_coord(
+    settings: Settings, payload: dict[str, Any] | str | Path
+) -> dict[str, Any]:
+    """Run the Lean ``coord`` audit on a payload dict or a payload JSON file path."""
+    if isinstance(payload, dict):
+        return run_coord_payload(settings, payload)
+    return run_coord_file(settings, payload)

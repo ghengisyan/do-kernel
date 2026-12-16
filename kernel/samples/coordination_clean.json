@@ -1,0 +1,284 @@
+{
+  "topic": "Regional Grid Buildout: Household Cost-Shift Audit (Dec 2026)",
+  "claims": [
+    {
+      "id": "C1",
+      "actor": "State Utility Commission",
+      "text": "The buildout will deliver cheaper, abundant intelligence and lower household bills within 24 months.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 70,
+      "units": ["household_electricity_bill_usd", "small_builder_grid_access"]
+    },
+    {
+      "id": "C2",
+      "actor": "State Utility Commission",
+      "text": "Ratepayers carry the fixed grid cost while data-center operators capture the compute margin.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 75,
+      "units": ["residential_kwh", "data_center_megawatts"]
+    },
+    {
+      "id": "C3",
+      "actor": "Independent Monitor",
+      "text": "The rate-case rule expires after 24 months unless re-ratified against measured household bills.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 65,
+      "units": ["monthly_residential_bill", "24_month_window"]
+    },
+    {
+      "id": "C4",
+      "actor": "Household Association",
+      "text": "Households are a lower holon whose billing boundary the state commission must not absorb.",
+      "world": "TwoWorlds",
+      "posture": "Law",
+      "confidence": 100,
+      "units": ["municipal_billing_boundary", "household_arrears"]
+    }
+  ],
+  "steps": [
+    {
+      "premiseId": "C1",
+      "conclusionId": "C2",
+      "connective": "therefore",
+      "isExplicitWeave": false
+    },
+    {
+      "premiseId": "C2",
+      "conclusionId": "C3",
+      "connective": "measured against",
+      "isExplicitWeave": false
+    },
+    {
+      "premiseId": "C4",
+      "conclusionId": "C2",
+      "connective": "charter boundary constrains",
+      "isExplicitWeave": true
+    }
+  ],
+  "positions": [
+    {
+      "positionName": "Data Center Operator (escrow bond)",
+      "declaredPromise": "Access to grid capacity conditioned on a 24-month, 70%-confidence load-allocation bet.",
+      "actual1PMechanism": "Operator captures the margin and posts an enforceable escrow bond; the same party absorbs losses when household bills breach the cap.",
+      "upsideCapturer": "Data Center Operator (escrow bond)",
+      "lossAbsorber": "Data Center Operator (escrow bond)",
+      "hasFundedUnderwriter": true
+    },
+    {
+      "positionName": "Household Ratepayer (capped bill)",
+      "declaredPromise": "Capped household bills and an independent monthly bill release.",
+      "actual1PMechanism": "Ratepayers carry the fixed cost; the commission and the independent monitor are the same named party for the cap and the release.",
+      "upsideCapturer": "Household Ratepayer (capped bill)",
+      "lossAbsorber": "Household Ratepayer (capped bill)",
+      "hasFundedUnderwriter": true
+    }
+  ],
+  "coordination": {
+    "asOf": "2026-12-16",
+    "holons": [
+      {
+        "id": "H0",
+        "name": "Utility-bill households",
+        "kind": "household",
+        "coordinationFunction": "reproduce labour and absorb the grid's fixed costs",
+        "constituents": [],
+        "basis": "billing unit nested in the local grid and state rate case",
+        "evidenceRefs": ["T3"]
+      },
+      {
+        "id": "H1",
+        "name": "Regional grid operator",
+        "kind": "firm",
+        "coordinationFunction": "dispatch power and collect fixed-cost revenue",
+        "constituents": ["H0"],
+        "basis": "the operator's service territory is a firm-level coordination unit over household connections",
+        "evidenceRefs": ["T3"]
+      },
+      {
+        "id": "H2",
+        "name": "State utility commission",
+        "kind": "state",
+        "coordinationFunction": "close rate-case contradictions and enforce the 24-month rule",
+        "constituents": ["H1"],
+        "basis": "the rate case is the level at which grid-cost conflicts are closed",
+        "evidenceRefs": ["T1"]
+      },
+      {
+        "id": "H3",
+        "name": "Data-center operators",
+        "kind": "firm",
+        "coordinationFunction": "build compute capacity and post escrow bonds",
+        "constituents": [],
+        "basis": "firms contracting for grid capacity inside the same state",
+        "evidenceRefs": ["T2"]
+      }
+    ],
+    "contradictions": [
+      {
+        "id": "X0",
+        "description": "The declared containment promise conflicts with the observed parallel buildout and rising household bills.",
+        "claimIds": ["C1", "C2"],
+        "levelHolonId": "H2",
+        "buyerOfLastResortHolonId": "H2",
+        "resolution": "Resolved",
+        "resolutionBasis": "The commission opened a rate case, capped the household charge, and required operators to post escrow.",
+        "buyerPerformance": "Partial",
+        "selfAuditMechanism": "Independent monitor re-ratifies the rule after 24 months.",
+        "evidenceRefs": ["T1", "T3"]
+      },
+      {
+        "id": "X1",
+        "description": "The 24-month sunset conflicts with the operators' longer buildout horizon.",
+        "claimIds": ["C3", "C4"],
+        "levelHolonId": "H2",
+        "buyerOfLastResortHolonId": "H2",
+        "resolution": "Deferred",
+        "resolutionBasis": "The commission deferred the sunset question to the next rate case.",
+        "buyerPerformance": "Unknown",
+        "selfAuditMechanism": "",
+        "evidenceRefs": []
+      }
+    ],
+    "promises": [
+      {
+        "id": "P0",
+        "issuerHolonId": "H2",
+        "beneficiaryHolonId": "H0",
+        "promise": "The buildout will deliver cheaper, abundant intelligence.",
+        "unit": "household electricity bill and access to AI services",
+        "horizon": "2025-2027",
+        "redemptionCondition": "Measurable net reduction in household cost or increase in access.",
+        "basis": "declared",
+        "status": "Partial",
+        "shortfall": "Bills rose while access gains are not measured in the packet.",
+        "outcomeBasis": "Rate increases and arrears appear in the trace; the dividend is not measured.",
+        "residualBearerHolonId": "H0",
+        "buyerOfLastResortHolonId": "H2",
+        "evidenceRefs": ["T3", "T4"]
+      },
+      {
+        "id": "P1",
+        "issuerHolonId": "H2",
+        "beneficiaryHolonId": "H3",
+        "promise": "Operators may connect to the grid once escrow bonds are posted.",
+        "unit": "data-center grid connection",
+        "horizon": "2026-2027",
+        "redemptionCondition": "Connection granted only with a funded escrow bond.",
+        "basis": "regulatory",
+        "status": "Issued",
+        "shortfall": "",
+        "outcomeBasis": "",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": ["T1"]
+      },
+      {
+        "id": "P2",
+        "issuerHolonId": "H1",
+        "beneficiaryHolonId": "H0",
+        "promise": "Fixed-cost relief will be credited automatically when bills breach the cap.",
+        "unit": "monthly household bill",
+        "horizon": "2027-2028",
+        "redemptionCondition": "Automatic credit on the first bill above the cap.",
+        "basis": "declared",
+        "status": "Unknown",
+        "shortfall": "",
+        "outcomeBasis": "",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": []
+      },
+      {
+        "id": "P3",
+        "issuerHolonId": "H2",
+        "beneficiaryHolonId": "H0",
+        "promise": "The independent monitor will publish monthly household bill data.",
+        "unit": "monthly bill release",
+        "horizon": "2026",
+        "redemptionCondition": "Monthly publication in the rate-case docket.",
+        "basis": "regulatory",
+        "status": "Redeemed",
+        "shortfall": "",
+        "outcomeBasis": "Monthly releases appear in the docket from January through November 2026.",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": ["T3"]
+      }
+    ],
+    "deyi": [
+      {
+        "holonId": "H2",
+        "tests": [
+          {
+            "kind": "FunctionalSubstitution",
+            "outcome": "Unknown",
+            "basis": "No removal counterfactual is available in the packet.",
+            "counterfactual": "",
+            "indicators": ["household_bill_usd", "small_builder_entry"],
+            "evidenceRefs": []
+          },
+          {
+            "kind": "UpwardAccountability",
+            "outcome": "Partial",
+            "basis": "The commission depends on ratepayers but can externalise part of the bill onto them.",
+            "counterfactual": "",
+            "indicators": ["liability_cap", "rate_case_exposure"],
+            "evidenceRefs": ["T3"]
+          },
+          {
+            "kind": "Nesting",
+            "outcome": "Partial",
+            "basis": "The buildout creates capacity but raises fixed costs for marginal households.",
+            "counterfactual": "",
+            "indicators": ["small_builder_entry", "household_arrears"],
+            "evidenceRefs": ["T3", "T4"]
+          }
+        ],
+        "failureModes": ["AccountabilityDecoupling"],
+        "notes": "Performance evidence is incomplete; do not turn Unknown into a failure."
+      },
+      {
+        "holonId": "H3",
+        "tests": [
+          {
+            "kind": "FunctionalSubstitution",
+            "outcome": "Pass",
+            "basis": "Removing data-center demand would remove the escrow contributions and the operators' own compute capacity.",
+            "counterfactual": "With no operators, the commission would fund the substation from the general rate base and the compute capacity would not be built.",
+            "indicators": ["escrow_bond_usd", "substation_capacity_mw"],
+            "evidenceRefs": ["T2"]
+          },
+          {
+            "kind": "UpwardAccountability",
+            "outcome": "Pass",
+            "basis": "Operators are exposed to the same rate case and bond forfeiture.",
+            "counterfactual": "",
+            "indicators": ["bond_forfeiture", "rate_case_exposure"],
+            "evidenceRefs": ["T2"]
+          },
+          {
+            "kind": "Nesting",
+            "outcome": "Pass",
+            "basis": "The operators' function stays inside the state's rate-case boundary.",
+            "counterfactual": "",
+            "indicators": ["state_boundary", "bond_forfeiture"],
+            "evidenceRefs": ["T2"]
+          },
+          {
+            "kind": "Subsidiarity",
+            "outcome": "Pass",
+            "basis": "The commission defers to municipal billing boundaries for household relief.",
+            "counterfactual": "",
+            "indicators": ["municipal_billing_boundary"],
+            "evidenceRefs": ["T1"]
+          }
+        ],
+        "failureModes": [],
+        "notes": "All tests rest on the docket and the bond filings."
+      }
+    ]
+  }
+}

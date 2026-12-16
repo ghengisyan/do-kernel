@@ -1,6 +1,6 @@
 ---
 name: do-kernel
-description: Audit a policy, contract, speech, or institutional claim with the DO Kernel. Use when the user wants a source-grounded risk-transfer audit, a five-condition social-contract check, or Lean 4 verification of an extracted AuditPayload.
+description: Audit a policy, contract, speech, or institutional claim with the DO Kernel. Use when the user wants a source-grounded risk-transfer and coordination audit (holons, De-Yi tests, promise/redemption ledger, buyer of last resort), a five-condition social-contract check, or Lean 4 verification of an AuditPayload and a brief-driven public report.
 license: MIT
 ---
 
@@ -9,9 +9,21 @@ license: MIT
 **Author:** Yan Yan · **License:** MIT
 
 DO Kernel is a deterministic Lean 4 verifier with a Python audit harness. It turns a
-declared document and its execution traces into a structured risk ledger, checks that
-ledger, and can render a clean public report in the Actuarial Constitutionalism register.
-The companion theory repository is
+declared document and its execution traces into a structured audit, checks that audit, and
+renders a public report from an approved **report brief**. The audit has two layers:
+
+- the **core layer**: discourse claims and the risk-transfer ledger (declared promise,
+  actual mechanism, upside capturer, loss absorber, funded-underwriter status);
+- the optional **coordination layer**: the macro-organism / holarchy, contradictions and
+  the buyer of last resort, the promise/redemption ledger, and the De-Yi tests. See
+  [references/COORDINATION_SCHEMA.md](references/COORDINATION_SCHEMA.md) and
+  [references/COORDINATION_PROTOCOL.md](references/COORDINATION_PROTOCOL.md).
+
+The report is written from the brief and checked against
+[references/REPORT_RUBRIC.md](references/REPORT_RUBRIC.md), with
+[references/PHILOSOPHY_BRIEF.md](references/PHILOSOPHY_BRIEF.md) as the framework and
+[references/actuarial-constitutionalism.md](references/actuarial-constitutionalism.md) as
+the public vocabulary for the repair. The companion theory repository is
 [Laozi Inspired Philosophy](https://github.com/ghengisyan/laozi-inspired-philosophy).
 
 **The host agent owns the loop.** The kernel is a tool, not an autonomous agent. You decide
@@ -25,19 +37,27 @@ Use this skill when the user wants to:
 
 - audit a policy, law, contract, speech, corporate filing, or institutional claim for
   hidden risk transfers;
+- ask who is the **buyer of last resort** for a contradiction, who actually paid, and
+  whether a funded underwriter exists — without conflating those roles;
+- trace what was promised and what was redeemed or defaulted, and who carried the
+  residual;
+- apply the De-Yi tests (functional substitution with a real removal counterfactual,
+  upward accountability, nesting, and optionally subsidiarity/calcification) to a
+  coordinating centre — including a state or regulator — without turning Unknown into
+  failure;
 - check whether a proposal has bounded units, a confidence bound, a named bottleneck, a
   funded underwriter, and a sunset trigger;
 - run the Lean kernel on a structured `AuditPayload` or a five-condition `SocialContract`;
-- produce a clean Actuarial Constitutionalism report with inline source links.
+- produce a clean, source-linked public report from a verified brief.
 
 ## Requirements
 
 - Python 3.10+ for the CLI (`python -m do_kernel`).
-- Lean 4.37.0 via elan for verification; see [README.md](README.md) and
-  [kernel/README.md](kernel/README.md).
+- Lean 4.37.0 via elan for verification (core and coordination audits); see
+  [README.md](README.md) and [kernel/README.md](kernel/README.md).
 - For the built-in LLM stages only: an OpenAI-compatible endpoint configured in `.env`
-  (copy `.env.example`). Verification, contract checking, and report checking need no API
-  key.
+  (copy `.env.example`). Verification, contract checking, coordination audits, brief
+  assembly, and report checking need no API key.
 - Run commands from the repository root (the directory containing this file).
 
 Check the local setup with:
@@ -64,9 +84,6 @@ python -m do_kernel audit \
   `--trace` arguments for explicit sources.
 - Use `--internal` to print the internal ledger and audit summary instead of the public
   report, and `--quiet` for only the summary.
-- Regenerate a clean report from a stored run with `python -m do_kernel report --run <id>`,
-  or from a primary Markdown working paper with
-  `python -m do_kernel report --primary <file>`.
 - To verify an existing payload without LLM extraction:
 
 ```bash
@@ -79,7 +96,8 @@ Or use the standalone verifier:
 python -m do_kernel verify --payload payload.json
 ```
 
-For the full CLI, artifacts, and storage/feedback model, see [README.md](README.md).
+The full brief-driven staged workflow is below; see [README.md](README.md) for the current
+CLI status.
 
 ## Path B — host-orchestrated (use your own model)
 
@@ -88,27 +106,50 @@ deterministic checks.
 
 1. Gather the declared text and its execution traces. Keep a source map so the final report
    can link directly to each source.
-2. Read [kernel/README.md](kernel/README.md) for the `AuditPayload` schema and
-   [references/EXTRACTION_PROTOCOL.md](references/EXTRACTION_PROTOCOL.md) for the
-   extraction rubric. Build `payload.json`.
-3. Run the deterministic verifier:
+2. Build the core payload. Read [kernel/README.md](kernel/README.md) for the `AuditPayload`
+   schema and [references/EXTRACTION_PROTOCOL.md](references/EXTRACTION_PROTOCOL.md) for the
+   extraction rubric.
+3. **Optional coordination pass.** Follow
+   [references/COORDINATION_PROTOCOL.md](references/COORDINATION_PROTOCOL.md) to add the
+   `coordination` object: holons, contradictions and buyer of last resort, promises, De-Yi
+   tests, coverage gaps. Schema:
+   [references/COORDINATION_SCHEMA.md](references/COORDINATION_SCHEMA.md).
+4. Run the deterministic audits:
 
    ```bash
    python -m do_kernel verify --payload payload.json
+   python -m do_kernel coord --payload payload.json
    ```
 
    Or call Lean directly: `lean --run kernel/ECKernel.lean audit payload.json`.
-4. Read the report, inspect every violation, and revise only genuine extraction errors.
-   Do not relabel a claim just to make it pass. The kernel checks structure, not truth.
-5. Write the clean public report following
-   [references/REPORT_PROTOCOL.md](references/REPORT_PROTOCOL.md) and
-   [references/actuarial-constitutionalism.md](references/actuarial-constitutionalism.md).
-   Use the reports in [reports/](reports/) as examples.
-6. Check the report against the writing contract:
+5. Read the findings, inspect every violation, and revise only genuine extraction errors.
+   Do not relabel a claim or delete an `Unknown` just to make it pass. The kernel checks
+   structure, not truth.
+6. **Build the report brief.** The brief is the analysis the report must render: source
+   map, holon map, contradictions and buyer of last resort, promise ledger, De-Yi tests,
+   core positions/findings, explicit Unknowns, and writer cautions. The deterministic
+   Python entry point is `do_kernel.report_brief.build_report_brief(payload=...,
+   core_report=..., coord_report=..., sources=...)`; the staged CLI command is
+   `python -m do_kernel brief --payload payload.json --sources sources.json --out
+   reports/cases/<slug>/brief.md`.
+7. **Write the clean public report from the brief.** Follow
+   [references/REPORT_PROTOCOL.md](references/REPORT_PROTOCOL.md),
+   [references/PHILOSOPHY_BRIEF.md](references/PHILOSOPHY_BRIEF.md), and the editorial gates
+   in [references/REPORT_RUBRIC.md](references/REPORT_RUBRIC.md). The built-in writer is
+   `generate_public_report_from_brief`; the staged CLI command is
+   `python -m do_kernel report --brief reports/cases/<slug>/brief.md --out report.md`.
+   Do not write a new-style report from a raw working paper; the legacy `report --primary`
+   / `--run` path remains for old material only.
+8. Check the writing contract:
 
    ```bash
    python -m do_kernel check-report --file report.md
    ```
+
+   Passing the check is necessary, not sufficient. A human or LLM critic applies
+   [references/REPORT_RUBRIC.md](references/REPORT_RUBRIC.md); fix analysis in the brief,
+   not by patching prose. Publish with provenance (run, payload, coordination report,
+   brief, sources, critic sign-off).
 
 You can also run the five-condition contract gate directly:
 
@@ -116,22 +157,37 @@ You can also run the five-condition contract gate directly:
 python -m do_kernel contract --contract contract.json
 ```
 
+**Command status.** `verify`, `coord`, `brief`, `report --brief`, `report --primary`/`--run`,
+and `check-report` are available. The built-in `audit` pipeline still writes its public report
+from the core working paper; use the staged `brief` / `report --brief` path above for a new
+coordination-layer report.
+
 ## Reading the audit
 
 - `routedMode` is `f4_Then` when there are no violations and `f6_Now` otherwise.
-- Violations: `StrippedUnits`, `LawInflatedAs1P`, `UnmarkedBoxShift`,
+- Core violations: `StrippedUnits`, `LawInflatedAs1P`, `UnmarkedBoxShift`,
   `UnfundedLiability`, `BrokenReference`.
-- The report is a check of the extracted structure. Extraction quality, quote fidelity, and
-  source choice remain your responsibility.
-- Do not show the raw ledger as the user-facing report unless the user asks for the
+- Coordination findings (separate shape `{kind, subject, detail}`) cover well-formedness,
+  unassigned buyers of last resort, unsupported performance/status/De-Yi verdicts,
+  inconsistent failure modes, and incomplete promise terms. See
+  [references/COORDINATION_SCHEMA.md](references/COORDINATION_SCHEMA.md).
+- **Unknown is not failure.** A missing counterfactual, indicator, or source is not a
+  `Fail`; `Issued`/`Unknown` promises are not `Defaulted`.
+- The audit is a check of the extracted structure. Extraction quality, quote fidelity, and
+  source choice remain your responsibility. There is no De score or legitimacy score.
+- Do not show the raw ledger or brief as the user-facing report unless the user asks for the
   internal working paper.
 
 ## Public report
 
 The clean report is one title plus continuous paragraphs, with the thesis in the opening
 paragraph and direct source links inline. No section headings, lists, tables, separate
-source list, or internal tool jargon. If the user wants only internal analysis, provide the
-ledger path and summary instead.
+source list, or internal tool jargon. It carries the coordination problem, the levels, the
+promise/redemption trace, the De-Yi tests (or their explicit Unknowns), and the buyer of
+last resort distinct from the loss absorber and the funded underwriter; it tests the actor
+treated as legitimate too, and states its limits. A v0 report that only answers "who
+captured upside and who absorbed loss?" does not meet the rubric. If the user wants only
+internal analysis, provide the ledger/brief path and summary instead.
 
 ## Feedback and learning (optional)
 
@@ -144,7 +200,9 @@ formal kernel.
 
 - [README.md](README.md) — installation, full CLI, architecture, limits.
 - [kernel/README.md](kernel/README.md) — Lean verifier schema, CLI, checks, contract gate.
-- [references/](references/) — extraction, report, and register references.
+- [references/](references/) — extraction, coordination, report, philosophy, register, and
+  rubric references.
 - [examples/](examples/) — small offline payloads and worked artifacts.
-- [reports/](reports/) — clean public report examples.
+- [reports/](reports/) — current public reports, archived v0 versions, and case dossiers
+  with their briefs.
 - [.env.example](.env.example) — provider configuration template.

@@ -1,0 +1,29 @@
+[
+  {
+    "source_id": "D",
+    "role": "declared",
+    "title": "Utility Commission announcement",
+    "uri": "https://example.org/declaration",
+    "final_uri": "https://example.org/declaration",
+    "chars": 260,
+    "channel": "input"
+  },
+  {
+    "source_id": "T1",
+    "role": "trace",
+    "title": "Utility Commission tariff sheet",
+    "uri": "https://example.org/tariff",
+    "final_uri": "https://example.org/tariff",
+    "chars": 190,
+    "channel": "input"
+  },
+  {
+    "source_id": "T2",
+    "role": "trace",
+    "title": "Operator capacity filing",
+    "uri": "https://example.org/filing",
+    "final_uri": "https://example.org/filing",
+    "chars": 210,
+    "channel": "input"
+  }
+]

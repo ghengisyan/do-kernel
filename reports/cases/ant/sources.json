@@ -1,0 +1,190 @@
+[
+  {
+    "source_id": "D",
+    "role": "declared",
+    "uri": "https://finance.sina.cn/2020-10-24/detail-iiznezxr7822222.d.html?sinawapsharesource=newsapp",
+    "final_uri": "https://finance.sina.cn/2020-10-24/detail-iiznezxr7822222.d.html?sinawapsharesource=newsapp",
+    "title": "【直击外滩峰会】马云谈蚂蚁金服：已经确定上市定价，史上最大规模IPO在纽约之外定价“这是第一次”_手机新浪网",
+    "content_type": "text/html",
+    "fetched_at": "2026-12-16T06:23:01Z",
+    "sha256": "98cc5fa4f8262fe1a178b06c48b8647284ff7ef471157c4ba0c6ce7eff22b768",
+    "channel": "input",
+    "metadata": {
+      "chars": 4618
+    },
+    "chars": 4618,
+    "dossier_checked_at": "2026-12-16"
+  },
+  {
+    "source_id": "T1",
+    "role": "trace",
+    "uri": "https://www.csrc.gov.cn/csrc/c100028/c1000675/content.shtml",
+    "final_uri": "https://www.csrc.gov.cn/csrc/c100028/c1000675/content.shtml",
+    "title": "四部门联合约谈蚂蚁集团有关人员_中国证券监督管理委员会",
+    "content_type": "text/html",
+    "fetched_at": "2026-12-16T06:23:05Z",
+    "sha256": "59b737b801582a2dce0ed13c29b8efddcef16941157a171a4d1558342ccc3611",
+    "channel": "input",
+    "metadata": {
+      "chars": 393
+    },
+    "chars": 393,
+    "dossier_checked_at": "2026-12-16"
+  },
+  {
+    "source_id": "T2",
+    "role": "trace",
+    "uri": "https://english.sse.com.cn/news/newsrelease/c/5253317.shtml",
+    "final_uri": "https://english.sse.com.cn/news/newsrelease/c/5253317.shtml",
+    "title": "Decision to Suspend the Listing of Ant Group Co., Ltd. on the STAR Market | SHANGHAI STOCK EXCHANGE",
+    "content_type": "text/html",
+    "fetched_at": "2026-12-16T06:23:07Z",
+    "sha256": "e28593a81686bb17899da0098af9c6d49a8ac49a692f4a865cb8e7cfc088ccea",
+    "channel": "input",
+    "metadata": {
+      "chars": 1413
+    },
+    "chars": 1413,
+    "dossier_checked_at": "2026-12-16"
+  },
+  {
+    "source_id": "T3",
+    "role": "trace",
+    "uri": "http://global.chinadaily.com.cn/a/202011/03/WS5fa15639a31024ad0ba82dc9.html",
+    "final_uri": "http://global.chinadaily.com.cn/a/202011/03/WS5fa15639a31024ad0ba82dc9.html",
+    "title": "Ant Group's IPO suspended - Chinadaily.com.cn",
+    "content_type": "text/html",
+    "fetched_at": "2026-12-16T06:23:10Z",
+    "sha256": "b136969119ca172e70ecf397c18de281c17a059d7d8492e03edea72d371f8391",
+    "channel": "input",
+    "metadata": {
+      "chars": 1911
+    },
+    "chars": 1911,
+    "dossier_checked_at": "2026-12-16"
+  },
+  {
+    "source_id": "T4",
+    "role": "trace",
+    "uri": "http://www.nifd.cn/mediacoverage/Details/454",
+    "final_uri": "http://www.nifd.cn/mediacoverage/Details/454",
+    "title": "严禁跨省、联合贷款\"限杠杆\"，网络小贷新规对蚂蚁影响多大",
+    "content_type": "text/html",
+    "fetched_at": "2026-12-16T06:23:11Z",
+    "sha256": "bc1904f2f3cfc76a0a845034830c466ba57651ec65f6e49008be7d48705c42be",
+    "channel": "input",
+    "metadata": {
+      "chars": 3242
+    },
+    "chars": 3242,
+    "dossier_checked_at": "2026-12-16"
+  },
+  {
+    "source_id": "T5",
+    "role": "trace",
+    "uri": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2025092212551250640/index.html",
+    "final_uri": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2025092212551250640/index.html",
+    "title": "中国人民银行副行长潘功胜就金融管理部门约谈蚂蚁集团有关情况答记者问",
+    "content_type": "text/html",
+    "fetched_at": "2026-12-16T06:23:15Z",
+    "sha256": "2688b320af7fceb7370d145914c74fec5f1c2bbbbe68b024e17d36fd78fab2e1",
+    "channel": "input",
+    "metadata": {
+      "chars": 1413
+    },
+    "chars": 1413,
+    "dossier_checked_at": "2026-12-16"
+  },
+  {
+    "source_id": "T6",
+    "role": "trace",
+    "uri": "https://www.samr.gov.cn/zt/qhfldzf/art/2021/art_a10f74fa09cd49ee8db7804ba834db2a.html",
+    "final_uri": "https://www.samr.gov.cn/zt/qhfldzf/art/2021/art_a10f74fa09cd49ee8db7804ba834db2a.html",
+    "title": "市场监管总局依法对阿里巴巴集团控股有限公司在中国境内网络零售平台服务市场实施\"二选一\"垄断行为作出行政处罚",
+    "content_type": "text/html",
+    "fetched_at": "2026-12-16T06:23:17Z",
+    "sha256": "e4b07e82976081b30c1f1b808e5c673808233fa24769aaa04cb65cfeca392ba9",
+    "channel": "input",
+    "metadata": {
+      "chars": 918
+    },
+    "chars": 918,
+    "dossier_checked_at": "2026-12-16"
+  },
+  {
+    "source_id": "T7",
+    "role": "trace",
+    "uri": "https://www.pbc.gov.cn/en/3688110/3688175/2025080817533693660/index.html",
+    "final_uri": "https://www.pbc.gov.cn/en/3688110/3688175/2025080817533693660/index.html",
+    "title": "PBC Deputy Governor Pan Gongsheng Answers Press Questions on Second Regulatory Talk with Ant Group",
+    "content_type": "text/html",
+    "fetched_at": "2026-12-16T06:23:20Z",
+    "sha256": "5032ddc1692c87c324eaecac6635a26e0fa7d36fdc6b46044d177e41312288d0",
+    "channel": "input",
+    "metadata": {
+      "chars": 8561
+    },
+    "chars": 8561,
+    "dossier_checked_at": "2026-12-16",
+    "note": "Packet English page; body not fully readable through the fetch. Chinese companion T7-CN was fetched for the five-point wording."
+  },
+  {
+    "source_id": "T8",
+    "role": "trace",
+    "uri": "http://global.chinadaily.com.cn/a/202301/09/WS63bb7c69a31057c47eba8747.html",
+    "final_uri": "http://global.chinadaily.com.cn/a/202301/09/WS63bb7c69a31057c47eba8747.html",
+    "title": "No plan to launch IPO, Ant Group says - Chinadailyglobal.com",
+    "content_type": "text/html",
+    "fetched_at": "2026-12-16T06:23:22Z",
+    "sha256": "1d8f423c500c7485c428708fd3c2d2c7dc415c76390f74bb1ed203abae64842c",
+    "channel": "input",
+    "metadata": {
+      "chars": 986
+    },
+    "chars": 986,
+    "dossier_checked_at": "2026-12-16"
+  },
+  {
+    "source_id": "T9",
+    "role": "trace",
+    "uri": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2025092212553350317/index.html",
+    "final_uri": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2025092212553350317/index.html",
+    "title": "金融管理部门善始善终推进平台企业金融业务整改 着力提升平台企业常态化金融监管水平",
+    "content_type": "text/html",
+    "fetched_at": "2026-12-16T06:23:23Z",
+    "sha256": "d848c18126f2fc184a52cf0b844a5bbebd2b50d9ce987b7005e44108291a7748",
+    "channel": "input",
+    "metadata": {
+      "chars": 773
+    },
+    "chars": 773,
+    "dossier_checked_at": "2026-12-16"
+  },
+  {
+    "source_id": "T10",
+    "role": "trace",
+    "uri": "http://www.csrc.gov.cn/csrc_en/c102030/c1370477/content.shtml",
+    "final_uri": "https://www.csrc.gov.cn/csrc_en/c102030/c1370477/content.shtml",
+    "title": "CSRC Spokesman Commented on Ant Group’s Plan to Refund Investors’ A-share Subscription Funds_CSRC",
+    "content_type": "text/html",
+    "fetched_at": "2026-12-16T06:23:25Z",
+    "sha256": "a4cb06270d9e50bc57245e94b241833aead27d58098a705827a3938eb8b15e26",
+    "channel": "input",
+    "metadata": {
+      "chars": 1129
+    },
+    "chars": 1129,
+    "dossier_checked_at": "2026-12-16"
+  },
+  {
+    "source_id": "T7-CN",
+    "role": "trace-companion (fetched outside original packet)",
+    "uri": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2025092212551563271/index.html",
+    "final_uri": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2025092212551563271/index.html",
+    "title": "中国人民银行副行长潘功胜就金融管理部门再次约谈蚂蚁集团情况答记者问",
+    "content_type": "text/html",
+    "fetched_at": "2026-12-16",
+    "channel": "web_fetch",
+    "note": "Official Chinese companion to T7; fetched 2026-12-16 to verify the five rectification points and the service-continuity/inclusive-finance pledge. Not in the original packet; not used as a source id in coordination.json."
+  }
+]

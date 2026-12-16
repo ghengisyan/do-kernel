@@ -1,0 +1,13 @@
+{
+  "topic": "Data-center grid cost shift",
+  "asOf": "2026-12-16",
+  "routedMode": "f4_Then",
+  "violations": [],
+  "holonCount": 3,
+  "contradictionCount": 1,
+  "promiseCount": 3,
+  "deyiCount": 2,
+  "unassignedBuyerCount": 0,
+  "unassignedDefaultCount": 0,
+  "unknownDeYiTestCount": 4
+}

@@ -1,0 +1,109 @@
+{
+  "topic": "Jensen Huang, Dario Amodei, and the AI export-control standoff (structured dossier reconstructed from the working paper and its direct links; not a canonical source audit)",
+  "routedMode": "f6_Now",
+  "violations": [
+    {
+      "kind": "StrippedUnits",
+      "claimId": "C25",
+      "actor": "Declared story of both camps (as characterized in the working paper)",
+      "reason": "noUnits",
+      "detail": "claim declares no units"
+    },
+    {
+      "kind": "UnmarkedBoxShift",
+      "stepIndex": 0,
+      "premiseId": "C1",
+      "conclusionId": "C2",
+      "fromBox": "1P",
+      "toBox": "1L",
+      "fromLabel": "1P (Survival Pattern)",
+      "toLabel": "1L (Immanent Law)",
+      "connective": "therefore"
+    },
+    {
+      "kind": "UnfundedLiability",
+      "positionName": "U.S. household / utility ratepayer",
+      "upsideCapturer": "Closed labs (API rents and a reported ~$1.5 trillion valuation) and Nvidia/open-weight hardware vendors (volume margin); the state captures tax base and regulatory authority.",
+      "lossAbsorber": "Ratepayer households, including those behind on bills.",
+      "hasFundedUnderwriter": false,
+      "reasons": [
+        "unfundedUnderwriter",
+        "capturerNotAbsorber"
+      ]
+    },
+    {
+      "kind": "UnfundedLiability",
+      "positionName": "U.S. white-collar knowledge worker",
+      "upsideCapturer": "Labs and employers that capture labor-cost compression and productivity gains.",
+      "lossAbsorber": "Displaced or downgraded workers; no funded transition mechanism named.",
+      "hasFundedUnderwriter": false,
+      "reasons": [
+        "unfundedUnderwriter",
+        "capturerNotAbsorber"
+      ]
+    },
+    {
+      "kind": "UnfundedLiability",
+      "positionName": "Independent developer / small builder / startup",
+      "upsideCapturer": "Large labs (compliance capacity and API rents) and hardware vendors (volume margin).",
+      "lossAbsorber": "Small builders/deployers and downstream users; no funded underwriter named.",
+      "hasFundedUnderwriter": false,
+      "reasons": [
+        "unfundedUnderwriter",
+        "capturerNotAbsorber"
+      ]
+    },
+    {
+      "kind": "UnfundedLiability",
+      "positionName": "Middle power / non-U.S. citizen (Europe, Global South, allies)",
+      "upsideCapturer": "Both superpower blocs and their hardware/software vendors; alignment rents.",
+      "lossAbsorber": "Middle-power states, data centers, and citizens; sovereignty and access risk.",
+      "hasFundedUnderwriter": false,
+      "reasons": [
+        "unfundedUnderwriter",
+        "capturerNotAbsorber"
+      ]
+    },
+    {
+      "kind": "UnfundedLiability",
+      "positionName": "Closed frontier labs / Anthropic and its shareholders",
+      "upsideCapturer": "Anthropic shareholders/founders (IPO valuation and stakes); labs that can absorb compliance costs.",
+      "lossAbsorber": "The public and deployers if tail risk materializes; small builders if compliance costs rise; no funded underwriter named.",
+      "hasFundedUnderwriter": false,
+      "reasons": [
+        "unfundedUnderwriter",
+        "capturerNotAbsorber"
+      ]
+    },
+    {
+      "kind": "UnfundedLiability",
+      "positionName": "Nvidia / open-weight coalition and its shareholders",
+      "upsideCapturer": "Nvidia/shareholders (hardware margin), hyperscalers, open-model startups, VCs.",
+      "lossAbsorber": "Public and deployers if open-weight agents cause harm; small builders; middle powers; ratepayers (grid strain).",
+      "hasFundedUnderwriter": false,
+      "reasons": [
+        "unfundedUnderwriter",
+        "capturerNotAbsorber"
+      ]
+    },
+    {
+      "kind": "UnfundedLiability",
+      "positionName": "AI/corpus/compute substrate — the new organ and the analyst inside it",
+      "upsideCapturer": "Labs, chipmakers, cloud providers, and the coordinating centres that own the organ.",
+      "lossAbsorber": "Households/ratepayers, workers, middle powers, and the biosphere; the organ itself is exposed to tail risk.",
+      "hasFundedUnderwriter": false,
+      "reasons": [
+        "unfundedUnderwriter",
+        "capturerNotAbsorber"
+      ]
+    }
+  ],
+  "validClaims": 26,
+  "totalClaims": 27,
+  "unfundedCount": 7,
+  "boxShiftCount": 1,
+  "strippedCount": 1,
+  "lawInflatedCount": 0,
+  "brokenReferenceCount": 0,
+  "riskScore": 24
+}

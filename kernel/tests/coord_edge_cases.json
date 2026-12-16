@@ -1,0 +1,477 @@
+{
+  "topic": "Coordination edge cases: Unknown, blank fields, duplicates, evidence and failure modes",
+  "claims": [
+    {
+      "id": "C1",
+      "actor": "Edge Tester",
+      "text": "Households are a lower holon in the rate case.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 70,
+      "units": ["household_bill_usd"]
+    },
+    {
+      "id": "C2",
+      "actor": "Edge Tester",
+      "text": "The commission closes rate-case contradictions.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 70,
+      "units": ["rate_case_docket"]
+    }
+  ],
+  "steps": [
+    {
+      "premiseId": "C1",
+      "conclusionId": "C2",
+      "connective": "therefore",
+      "isExplicitWeave": false
+    }
+  ],
+  "positions": [
+    {
+      "positionName": "Edge position",
+      "declaredPromise": "p",
+      "actual1PMechanism": "m",
+      "upsideCapturer": "Same Party",
+      "lossAbsorber": "Same Party",
+      "hasFundedUnderwriter": true
+    }
+  ],
+  "coordination": {
+    "asOf": "",
+    "holons": [
+      {
+        "id": "H0",
+        "name": "Households",
+        "kind": "household",
+        "coordinationFunction": "absorb fixed costs",
+        "constituents": [],
+        "basis": "billing unit",
+        "evidenceRefs": ["T1"]
+      },
+      {
+        "id": "H1",
+        "name": "Grid operator",
+        "kind": "firm",
+        "coordinationFunction": "dispatch power",
+        "constituents": ["H0"],
+        "basis": "service territory",
+        "evidenceRefs": ["T1"]
+      },
+      {
+        "id": "H2",
+        "name": "State commission",
+        "kind": "state",
+        "coordinationFunction": "close rate-case contradictions",
+        "constituents": ["H1"],
+        "basis": "rate-case level",
+        "evidenceRefs": ["T1"]
+      },
+      {
+        "id": "",
+        "name": "",
+        "kind": "firm",
+        "coordinationFunction": "unnamed function",
+        "constituents": [],
+        "basis": "unnamed basis",
+        "evidenceRefs": []
+      },
+      {
+        "id": "H0",
+        "name": "Duplicate household entry",
+        "kind": "household",
+        "coordinationFunction": "duplicate entry",
+        "constituents": [],
+        "basis": "duplicate of H0",
+        "evidenceRefs": []
+      }
+    ],
+    "contradictions": [
+      {
+        "id": "X0",
+        "description": "Unknown resolution may leave basis and buyer blank.",
+        "claimIds": ["C1", "C2"],
+        "levelHolonId": "H0",
+        "buyerOfLastResortHolonId": "",
+        "resolution": "Unknown",
+        "resolutionBasis": "",
+        "buyerPerformance": "Unknown",
+        "selfAuditMechanism": "",
+        "evidenceRefs": []
+      },
+      {
+        "id": "X1",
+        "description": "Deferred resolution may leave the buyer blank.",
+        "claimIds": ["C1", "C2"],
+        "levelHolonId": "H0",
+        "buyerOfLastResortHolonId": "",
+        "resolution": "Deferred",
+        "resolutionBasis": "Deferred to the next rate case.",
+        "buyerPerformance": "Unknown",
+        "selfAuditMechanism": "",
+        "evidenceRefs": []
+      },
+      {
+        "id": "X2",
+        "description": "Two entries naming the same claim are still two claimIds entries.",
+        "claimIds": ["C1", "C1"],
+        "levelHolonId": "H0",
+        "buyerOfLastResortHolonId": "H0",
+        "resolution": "Resolved",
+        "resolutionBasis": "Closed by the rate case.",
+        "buyerPerformance": "Partial",
+        "selfAuditMechanism": "",
+        "evidenceRefs": ["   "]
+      },
+      {
+        "id": "X3",
+        "description": "Unresolved without a named buyer is an unassigned buyer of last resort.",
+        "claimIds": ["C1", "C2"],
+        "levelHolonId": "H0",
+        "buyerOfLastResortHolonId": "",
+        "resolution": "Unresolved",
+        "resolutionBasis": "No buyer has closed the conflict.",
+        "buyerPerformance": "Unknown",
+        "selfAuditMechanism": "",
+        "evidenceRefs": []
+      },
+      {
+        "id": "X0",
+        "description": "Duplicate contradiction id.",
+        "claimIds": ["C1", "C2"],
+        "levelHolonId": "H0",
+        "buyerOfLastResortHolonId": "",
+        "resolution": "Unknown",
+        "resolutionBasis": "",
+        "buyerPerformance": "Unknown",
+        "selfAuditMechanism": "",
+        "evidenceRefs": []
+      }
+    ],
+    "promises": [
+      {
+        "id": "P0",
+        "issuerHolonId": "H2",
+        "beneficiaryHolonId": "H0",
+        "promise": "Issued with evidence needs no outcome basis.",
+        "unit": "grid connection",
+        "horizon": "2026",
+        "redemptionCondition": "Connection granted.",
+        "basis": "regulatory",
+        "status": "Issued",
+        "shortfall": "",
+        "outcomeBasis": "",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": ["T1"]
+      },
+      {
+        "id": "P1",
+        "issuerHolonId": "H2",
+        "beneficiaryHolonId": "H0",
+        "promise": "Issued without evidence is unsupported even with an outcome basis.",
+        "unit": "grid connection",
+        "horizon": "2026",
+        "redemptionCondition": "Connection granted.",
+        "basis": "regulatory",
+        "status": "Issued",
+        "shortfall": "",
+        "outcomeBasis": "Connected in the docket.",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": []
+      },
+      {
+        "id": "P2",
+        "issuerHolonId": "H2",
+        "beneficiaryHolonId": "H0",
+        "promise": "Unknown status requires nothing.",
+        "unit": "bill credit",
+        "horizon": "2027",
+        "redemptionCondition": "Credit received.",
+        "basis": "declared",
+        "status": "Unknown",
+        "shortfall": "",
+        "outcomeBasis": "",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": []
+      },
+      {
+        "id": "P3",
+        "issuerHolonId": "H2",
+        "beneficiaryHolonId": "H0",
+        "promise": "Redeemed with blank evidence only is unsupported.",
+        "unit": "bill release",
+        "horizon": "2026",
+        "redemptionCondition": "Monthly release.",
+        "basis": "regulatory",
+        "status": "Redeemed",
+        "shortfall": "",
+        "outcomeBasis": "Published monthly.",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": ["  "]
+      },
+      {
+        "id": "P4",
+        "issuerHolonId": "H2",
+        "beneficiaryHolonId": "H0",
+        "promise": "Redeemed without an outcome basis is unsupported.",
+        "unit": "bill release",
+        "horizon": "2026",
+        "redemptionCondition": "Monthly release.",
+        "basis": "regulatory",
+        "status": "Redeemed",
+        "shortfall": "",
+        "outcomeBasis": "",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": ["T1"]
+      },
+      {
+        "id": "P5",
+        "issuerHolonId": "H2",
+        "beneficiaryHolonId": "H0",
+        "promise": "Partial with no residual bearer or buyer.",
+        "unit": "bill credit",
+        "horizon": "2027",
+        "redemptionCondition": "Credit received.",
+        "basis": "declared",
+        "status": "Partial",
+        "shortfall": "Credit only partly paid.",
+        "outcomeBasis": "Trace shows a partial credit.",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": ["T1"]
+      },
+      {
+        "id": "P6",
+        "issuerHolonId": "H2",
+        "beneficiaryHolonId": "H0",
+        "promise": "Defaulted with a named residual bearer is assigned.",
+        "unit": "bill credit",
+        "horizon": "2027",
+        "redemptionCondition": "Credit received.",
+        "basis": "contractual",
+        "status": "Defaulted",
+        "shortfall": "No credit paid.",
+        "outcomeBasis": "No credit appears in the trace.",
+        "residualBearerHolonId": "H0",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": ["T1"]
+      },
+      {
+        "id": "P7",
+        "issuerHolonId": "H2",
+        "beneficiaryHolonId": "H0",
+        "promise": "Partial without a shortfall.",
+        "unit": "bill credit",
+        "horizon": "2027",
+        "redemptionCondition": "Credit received.",
+        "basis": "declared",
+        "status": "Partial",
+        "shortfall": "",
+        "outcomeBasis": "Trace shows a partial credit.",
+        "residualBearerHolonId": "H0",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": ["T1"]
+      },
+      {
+        "id": "P0",
+        "issuerHolonId": "H2",
+        "beneficiaryHolonId": "H0",
+        "promise": "Duplicate promise id.",
+        "unit": "bill credit",
+        "horizon": "2027",
+        "redemptionCondition": "Credit received.",
+        "basis": "declared",
+        "status": "Unknown",
+        "shortfall": "",
+        "outcomeBasis": "",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": []
+      },
+      {
+        "id": "P9",
+        "issuerHolonId": "",
+        "beneficiaryHolonId": "H0",
+        "promise": "   ",
+        "unit": "bill credit",
+        "horizon": "2027",
+        "redemptionCondition": "Credit received.",
+        "basis": "declared",
+        "status": "Unknown",
+        "shortfall": "",
+        "outcomeBasis": "",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": []
+      }
+    ],
+    "deyi": [
+      {
+        "holonId": "H2",
+        "tests": [
+          {
+            "kind": "FunctionalSubstitution",
+            "outcome": "Pass",
+            "basis": "Removal would remove the capacity.",
+            "counterfactual": "",
+            "indicators": ["capacity_mw"],
+            "evidenceRefs": ["T1"]
+          },
+          {
+            "kind": "UpwardAccountability",
+            "outcome": "Partial",
+            "basis": "",
+            "counterfactual": "",
+            "indicators": ["rate_case_exposure"],
+            "evidenceRefs": ["T1"]
+          },
+          {
+            "kind": "Nesting",
+            "outcome": "Partial",
+            "basis": "Raises fixed costs for marginal households.",
+            "counterfactual": "",
+            "indicators": [],
+            "evidenceRefs": ["T1"]
+          },
+          {
+            "kind": "Subsidiarity",
+            "outcome": "Partial",
+            "basis": "Defers to municipal billing boundaries.",
+            "counterfactual": "",
+            "indicators": ["municipal_boundary"],
+            "evidenceRefs": []
+          }
+        ],
+        "failureModes": ["FunctionalDrift"],
+        "notes": "Each non-Unknown test is missing exactly one support element."
+      },
+      {
+        "holonId": "H1",
+        "tests": [
+          {
+            "kind": "FunctionalSubstitution",
+            "outcome": "Unknown",
+            "basis": "No removal counterfactual appears in the record.",
+            "counterfactual": "",
+            "indicators": ["household_bill_usd"],
+            "evidenceRefs": []
+          },
+          {
+            "kind": "UpwardAccountability",
+            "outcome": "Unknown",
+            "basis": "",
+            "counterfactual": "",
+            "indicators": [],
+            "evidenceRefs": []
+          },
+          {
+            "kind": "Nesting",
+            "outcome": "Unknown",
+            "basis": "",
+            "counterfactual": "",
+            "indicators": [],
+            "evidenceRefs": []
+          },
+          {
+            "kind": "Subsidiarity",
+            "outcome": "Unknown",
+            "basis": "No revision mechanism appears in the record.",
+            "counterfactual": "",
+            "indicators": ["no_sunset_clause"],
+            "evidenceRefs": []
+          }
+        ],
+        "failureModes": [
+          "FunctionalDrift",
+          "AccountabilityDecoupling",
+          "NestingInversion",
+          "Calcification"
+        ],
+        "notes": "Unknown outcomes never ground a failure mode."
+      },
+      {
+        "holonId": "H0",
+        "tests": [
+          {
+            "kind": "FunctionalSubstitution",
+            "outcome": "Pass",
+            "basis": "Removing the commission would remove rate-case closure.",
+            "counterfactual": "Without the commission no rate case closes the conflict.",
+            "indicators": ["rate_case_count"],
+            "evidenceRefs": ["T1"]
+          }
+        ],
+        "failureModes": [],
+        "notes": "Both UpwardAccountability and Nesting are missing."
+      },
+      {
+        "holonId": "H2",
+        "tests": [
+          {
+            "kind": "FunctionalSubstitution",
+            "outcome": "Unknown",
+            "basis": "",
+            "counterfactual": "",
+            "indicators": [],
+            "evidenceRefs": []
+          },
+          {
+            "kind": "UpwardAccountability",
+            "outcome": "Unknown",
+            "basis": "",
+            "counterfactual": "",
+            "indicators": [],
+            "evidenceRefs": []
+          },
+          {
+            "kind": "Nesting",
+            "outcome": "Unknown",
+            "basis": "",
+            "counterfactual": "",
+            "indicators": [],
+            "evidenceRefs": []
+          }
+        ],
+        "failureModes": [],
+        "notes": "Duplicate assessment for H2."
+      },
+      {
+        "holonId": "",
+        "tests": [
+          {
+            "kind": "FunctionalSubstitution",
+            "outcome": "Unknown",
+            "basis": "",
+            "counterfactual": "",
+            "indicators": [],
+            "evidenceRefs": []
+          },
+          {
+            "kind": "UpwardAccountability",
+            "outcome": "Unknown",
+            "basis": "",
+            "counterfactual": "",
+            "indicators": [],
+            "evidenceRefs": []
+          },
+          {
+            "kind": "Nesting",
+            "outcome": "Unknown",
+            "basis": "",
+            "counterfactual": "",
+            "indicators": [],
+            "evidenceRefs": []
+          }
+        ],
+        "failureModes": [],
+        "notes": "Blank holonId."
+      }
+    ]
+  }
+}

@@ -5,6 +5,13 @@ Use this file when the host agent is building an `AuditPayload` itself, rather t
 `do_kernel/prompts.py::EXTRACTION_SYSTEM`. The schema is documented in
 [kernel/README.md](../kernel/README.md).
 
+The core payload covers the declared text and the risk-transfer trace. The philosophy has
+three further lenses — the macro-organism / holarchy, the De-Yi loop, and the coordination
+ledger — which are carried by an **optional `coordination` object** on the same payload.
+That second pass has its own protocol: [COORDINATION_PROTOCOL.md](COORDINATION_PROTOCOL.md)
+and schema [COORDINATION_SCHEMA.md](COORDINATION_SCHEMA.md). Run it when you want a full
+brief-driven report; the core payload remains valid without it.
+
 ## Inputs
 
 - **Declared text**: the speech, policy, charter, guideline, announcement, or contract
@@ -108,7 +115,7 @@ them; the Python CLI preserves them for the ledger and evidence checks.
 
 ## After extraction
 
-Write the payload to a file and run:
+Write the payload to a file and run the core audit:
 
 ```bash
 python -m do_kernel verify --payload payload.json
@@ -118,3 +125,45 @@ The report lists violations in claim, step, and position order. Fix genuine extr
 errors and re-run. Do not remove a violation by hiding what the text actually says. The
 Lean kernel checks structure, not the truth of the sources. Quote fidelity and source
 selection remain your responsibility.
+
+## Optional coordination pass
+
+The coordination layer adds what the core positions do not model: which levels of
+coordination exist and what they provide; which contradictions cannot be resolved at the
+level where they arise and who closes them; what was promised, redeemed, or defaulted;
+and whether the coordinating centre is functional, upwardly accountable, nesting, and
+calibrated. It is extracted by a **second pass** over the same source packet and core
+claims, following [COORDINATION_PROTOCOL.md](COORDINATION_PROTOCOL.md).
+
+Attach the result as the top-level `coordination` key beside `topic`, `claims`, `steps`,
+and `positions`. The core extraction rules above are unchanged. When you add the second
+pass:
+
+1. **Keep the layers consistent.** Every `claimIds` entry, holon id, and source label in
+   `coordination` must resolve to the core payload and source map. Do not leave two
+   contradictory accounts in one payload: if a core position names the state as the
+   "loss absorber" while the coordination layer identifies it as the buyer of last resort,
+   fix the core position (or explain the role difference) rather than shipping both.
+2. **Use the honesty rules.** `Unknown` is a first-class outcome; do not turn Unknown into
+   failure; do not infer default from `Issued`/`Unknown`; do not assign a buyer, residual
+   bearer, or self-audit the record does not name; do not claim a bond or mechanism exists
+   without evidence; do not treat a price, valuation, margin, or fee as coordination
+   surplus or redemption.
+3. **Test the buyer too.** De-Yi assessments should cover the buyer of last resort and any
+   actor the report treats as legitimate, not only the actor being criticized.
+4. **Record coverage gaps.** Put missing counterfactuals, absent contracts, and missing
+   sources in the fields the schema provides (`Unknown`, `""`, empty `evidenceRefs`, and
+   `notes`); do not invent entries or add non-schema keys.
+
+Then run the coordination audit and build the brief:
+
+```bash
+python -m do_kernel coord --payload payload.json
+```
+
+See [COORDINATION_SCHEMA.md](COORDINATION_SCHEMA.md) for the command and checks, and
+[REPORT_PROTOCOL.md](REPORT_PROTOCOL.md) for how the coordination report and core audit
+become the report brief. The staged commands and their rollout status are tracked in
+[README.md](../README.md). If `coord` is not yet present in your checkout, use the schema
+and protocol directly and build the brief with
+`do_kernel.report_brief.build_report_brief`.

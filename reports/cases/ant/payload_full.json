@@ -1,0 +1,1165 @@
+{
+  "topic": "Jack Ma's Bund Summit speech, the suspended Ant Group IPO, and China's fintech policy reversal (2020-2023)",
+  "claims": [
+    {
+      "id": "C1",
+      "actor": "Jack Ma (Alibaba founder), Bund Summit speech",
+      "text": "Ant Group's listing price was fixed in Shanghai the night before, and pricing the largest IPO in human history outside New York is a first.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 90,
+      "units": [
+        "Ant Group IPO listing price fixed in Shanghai, 23 October 2020",
+        "largest IPO in human history priced outside New York"
+      ],
+      "sourceId": "D",
+      "quote": "昨晚在上海确定了蚂蚁金服的上市定价。“这么大一次全人类有史以来最大的上市，在纽约以外定价，这是第一次",
+      "quoteTranslation": "Last night in Shanghai the listing price of Ant Financial was fixed. 'Such a huge listing, the largest in human history, priced outside New York — this is the first time.'"
+    },
+    {
+      "id": "C2",
+      "actor": "Jack Ma, Bund Summit speech",
+      "text": "Internet finance requires three core elements — rich data, big-data-based risk control technology, and a credit system — and by that standard P2P is not internet finance at all.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 85,
+      "units": [
+        "three core elements: rich data, big-data risk control technology, big-data credit system",
+        "several thousand P2P companies in China"
+      ],
+      "sourceId": "D",
+      "quote": "互联网金融必须要有三个核心的要素——丰富的数据、基于大数据的风控技术和信用体系。用这三个标准来衡量，P2P根本不是互联网金融",
+      "quoteTranslation": "Internet finance must have three core elements — rich data, big-data-based risk control technology, and a credit system. Measured by these three standards, P2P is not internet finance at all."
+    },
+    {
+      "id": "C3",
+      "actor": "Jack Ma, Bund Summit speech",
+      "text": "Doing risk-free innovation is killing innovation; setting risk control to zero is the biggest risk of all.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 95,
+      "units": [],
+      "sourceId": "D",
+      "quote": "做没有风险的创新，就是扼杀创新，很多时候，把风险控制为零才是最大的风险。",
+      "quoteTranslation": "Doing risk-free innovation is strangling innovation; often, setting risk control to zero is the greatest risk."
+    },
+    {
+      "id": "C4",
+      "actor": "Jack Ma, Bund Summit speech",
+      "text": "Supervision and control are two different things: supervision watches you develop, control intervenes when there is a problem; China's control capacity is strong but its supervision capacity is insufficient.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 80,
+      "units": [
+        "supervision (监) capacity vs control (管) capacity of Chinese regulators"
+      ],
+      "sourceId": "D",
+      "quote": "监和管是两回事，监是看着你发展，管是有问题的时候来管。我们现在是管的能力越来越强，而监的能力不足。",
+      "quoteTranslation": "Supervision and control are two different things: supervision watches you develop, control intervenes when there is a problem. Our control capacity is growing stronger while our supervision capacity is insufficient."
+    },
+    {
+      "id": "C5",
+      "actor": "Jack Ma, Bund Summit speech",
+      "text": "China's problem is not systemic financial risk but a lack of a financial ecosystem; the Basel Accords resemble an old-age club treating the aging of a decades-old financial system.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 75,
+      "units": [
+        "Basel Accords risk-control standards",
+        "China's financial ecosystem (lakes, ponds, streams, wetlands)"
+      ],
+      "sourceId": "D",
+      "quote": "巴塞尔比较象一个老年人俱乐部，要解决的是运转了几十年的金融体系老化的问题，系统复杂的问题。但是中国的问题正好相反，不是金融系统性风险，而是缺乏金融生态系统的风险。",
+      "quoteTranslation": "Basel is like an old-age club, solving the aging and complexity of a financial system that has run for decades. But China's problem is the opposite: not systemic financial risk, but the risk of lacking a financial ecosystem."
+    },
+    {
+      "id": "C6",
+      "actor": "Jack Ma, Bund Summit speech",
+      "text": "The essence of finance is credit; banks still operate on a pawnshop mentality of collateral and guarantees, which must be replaced by a big-data-based credit system.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 90,
+      "units": [
+        "collateral and guarantee requirements of Chinese banks",
+        "big-data-based credit system"
+      ],
+      "sourceId": "D",
+      "quote": "金融的本质是信用，我们必须改掉金融的当铺思想，依靠信用体系。",
+      "quoteTranslation": "The essence of finance is credit; we must abandon the pawnshop mentality in finance and rely on a credit system."
+    },
+    {
+      "id": "C7",
+      "actor": "Jack Ma, Bund Summit speech",
+      "text": "The future financial system must move from serving 20% of people to serving 80% small businesses and young people, judged solely by inclusiveness, greenness and sustainability, with big data, cloud computing and blockchain decisive.",
+      "world": "TwoWorlds",
+      "posture": "Law",
+      "confidence": 85,
+      "units": [
+        "20% of people served today vs 80% small businesses and young people",
+        "big data, cloud computing, blockchain technologies"
+      ],
+      "sourceId": "D",
+      "quote": "未来的金融体系，要从帮助20%的人，到帮助80%的小企业和年轻人",
+      "quoteTranslation": "The future financial system must move from helping 20% of people to helping 80% small businesses and young people."
+    },
+    {
+      "id": "C8",
+      "actor": "Jack Ma, Bund Summit speech",
+      "text": "New finance is the direction of the future and will rise regardless of whether anyone likes it or does it; if inclusiveness, greenness and sustainability are a mistake, Ant is willing to be wrong to the end.",
+      "world": "TwoWorlds",
+      "posture": "Law",
+      "confidence": 90,
+      "units": [
+        "Ant Group's 16 years of exploration"
+      ],
+      "sourceId": "D",
+      "quote": "新金融是未来的方向，不管我们高兴不高兴，它一定会起来；不管我们做不做，一定会有人去做。",
+      "quoteTranslation": "New finance is the direction of the future; whether we are happy or not, it will surely rise; whether we do it or not, someone will surely do it."
+    },
+    {
+      "id": "C9",
+      "actor": "PBC, CBIRC, CSRC, SAFE (four financial regulators)",
+      "text": "On 2 November 2020 the four regulators jointly conducted a regulatory talk with Ant Group's actual controller Jack Ma, chairman Eric Jing and president Simon Hu.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 100,
+      "units": [
+        "four regulators: PBC, CBIRC, CSRC, SAFE",
+        "Ant Group actual controller Jack Ma, chairman Jing Xiandong, president Hu Xiaoming",
+        "2 November 2020"
+      ],
+      "sourceId": "T1",
+      "quote": "中国人民银行、中国银保监会、中国证监会、国家外汇管理局对蚂蚁集团实际控制人马云、董事长井贤栋、总裁胡晓明进行了监管约谈。",
+      "quoteTranslation": "The People's Bank of China, China Banking and Insurance Regulatory Commission, China Securities Regulatory Commission and State Administration of Foreign Exchange conducted a regulatory talk with Ant Group's actual controller Jack Ma, chairman Jing Xiandong and president Hu Xiaoming."
+    },
+    {
+      "id": "C10",
+      "actor": "Shanghai Stock Exchange",
+      "text": "Because Ant Group reported material matters including a change in the regulatory environment for fintech, it may no longer meet listing or disclosure conditions, and the SSE suspended its STAR Market listing under Article 26 of the registration measures and Article 60 of the SSE review rules.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 100,
+      "units": [
+        "Ant Group STAR Market listing application of 5 November 2020",
+        "Article 26, Measures for Administration of Registration of IPO Stocks on the STAR Board",
+        "Article 60, SSE Rules Governing Review of Offering and Listing of Stocks on the STAR Board",
+        "3 November 2020"
+      ],
+      "sourceId": "T2",
+      "quote": "Due to the material matters reported, your company may no longer meet the conditions for offering and listing, or the requirements for information disclosure."
+    },
+    {
+      "id": "C11",
+      "actor": "Ant Group and lead underwriters, as reported by CSRC",
+      "text": "Following the SSE suspension, Ant Group and its lead underwriters agreed to refund IPO subscription funds to all online, offline and strategic investors starting 6 November 2020.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 100,
+      "units": [
+        "online, offline and strategic IPO investors",
+        "refund process starting 6 November 2020",
+        "A-share subscription funds"
+      ],
+      "sourceId": "T10",
+      "quote": "The Ant Group and its lead underwriters have therefore reached consensus to refund IPO subscription funds to all online, offline and strategic investors, with a process starting from Friday, November 6, 2020."
+    },
+    {
+      "id": "C12",
+      "actor": "CBIRC and PBC (draft rules), reported by NIFD",
+      "text": "The draft online micro-lending rules require a micro-lender's own contribution in any single joint loan to be at least 30%, cap a natural person's single-borrower balance at RMB 300,000 or one-third of three-year average annual income, and bar cross-provincial lending without CBIRC approval, with a three-year transition period.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 95,
+      "units": [
+        "30% minimum own contribution per joint loan",
+        "RMB 300,000 single natural-person balance cap",
+        "one-third of three-year average annual income",
+        "RMB 1 million single corporate borrower cap",
+        "3-year transition period",
+        "provincial administrative region boundary"
+      ],
+      "sourceId": "T4",
+      "quote": "在单笔联合贷款中，经营网络小额贷款业务的小额贷款公司的出资比例不得低于30%。",
+      "quoteTranslation": "In a single joint loan, the contribution ratio of a micro-lending company operating online micro-lending business must not be lower than 30%."
+    },
+    {
+      "id": "C13",
+      "actor": "NIFD report on Ant Group's lending structure",
+      "text": "As of end-June 2020 Ant Group had RMB 2.154 trillion in credit scale, of which 98% of funds came from partner banks and ABS issuance, with RMB 1.73 trillion consumer loans and RMB 0.42 trillion business loans.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 90,
+      "units": [
+        "RMB 2.154 trillion credit scale as of end-June 2020",
+        "98% of funds from partner banks and ABS",
+        "RMB 1.73 trillion consumer loans",
+        "RMB 0.42 trillion business loans",
+        "RMB 12 billion and RMB 4 billion registered capital of the two Chongqing micro-lending subsidiaries"
+      ],
+      "sourceId": "T4",
+      "quote": "蚂蚁集团目前有共计21540亿元信贷规模，其中98%的资金来自合作银行和发行ABS。",
+      "quoteTranslation": "Ant Group currently has a total credit scale of RMB 2,154 billion, of which 98% of funds come from partner banks and ABS issuance."
+    },
+    {
+      "id": "C14",
+      "actor": "PBC Deputy Governor Pan Gongsheng, on behalf of four regulators",
+      "text": "Regulators found Ant Group's governance unsound, its legal awareness weak with regulatory arbitrage, its use of market dominance to exclude competitors, and consumer rights harmed, and demanded rectification including returning to payment fundamentals, licensed credit reporting, forming a financial holding company, and curbing high leverage.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 100,
+      "units": [
+        "five rectification requirements: payment fundamentals, licensed personal credit reporting, financial holding company, prudential lending/insurance/wealth rectification, Yu'ebao liquidity",
+        "26 December 2020 joint regulatory talk"
+      ],
+      "sourceId": "T5",
+      "quote": "公司治理机制不健全；法律意识淡漠，藐视监管合规要求，存在违规监管套利行为；利用市场优势地位排斥同业经营者；损害消费者合法权益，引发消费者投诉等。",
+      "quoteTranslation": "Corporate governance mechanisms are unsound; legal awareness is weak, regulatory compliance requirements are disregarded, and there is regulatory arbitrage; market dominance is used to exclude同业 competitors; consumer rights are harmed, triggering consumer complaints."
+    },
+    {
+      "id": "C15",
+      "actor": "State Administration for Market Regulation (SAMR)",
+      "text": "SAMR found Alibaba abused dominance in China's online retail platform services market since 2015 through 'choose one of two' requirements on merchants, and on 10 April 2021 fined it RMB 18.228 billion, 4% of its 2019 China sales of RMB 455.712 billion, with three years of self-inspection compliance reports.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 100,
+      "units": [
+        "RMB 18.228 billion fine",
+        "4% of RMB 455.712 billion 2019 China sales",
+        "conduct since 2015",
+        "three years of compliance self-inspection reports",
+        "10 April 2021"
+      ],
+      "sourceId": "T6",
+      "quote": "并处以其2019年中国境内销售额4557.12亿元4%的罚款，计182.28亿元。",
+      "quoteTranslation": "and imposed a fine of 4% of its 2019 China sales of RMB 455.712 billion, totaling RMB 18.228 billion."
+    },
+    {
+      "id": "C16",
+      "actor": "Financial regulators (PBC, CBIRC, CSRC, SAFE)",
+      "text": "On 7 July 2023 regulators fined Ant Group and its subsidiaries RMB 7.123 billion including confiscated illegal gains, ordered the shutdown of the irregular 'Xianghubao' mutual-aid business with consumer compensation, and shifted from concentrated rectification to normalized regulation.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 100,
+      "units": [
+        "RMB 7.123 billion fine including confiscated illegal gains",
+        "Xianghubao business shutdown",
+        "7 July 2023",
+        "normalized regulation transition"
+      ],
+      "sourceId": "T9",
+      "quote": "对蚂蚁集团及旗下机构处以罚款（含没收违法所得）71.23亿元。要求蚂蚁集团关停违规开展的“相互宝”业务，并依法补偿消费者利益。",
+      "quoteTranslation": "Imposed a fine (including confiscation of illegal gains) of RMB 7.123 billion on Ant Group and its subsidiaries, and required Ant Group to shut down the irregularly operated 'Xianghubao' business and compensate consumers according to law."
+    },
+    {
+      "id": "C17",
+      "actor": "Ant Group spokesperson",
+      "text": "Ant Group has no plan to launch an IPO and no shareholder, alone or jointly, will control the company after voting-rights adjustments, meaning Jack Ma no longer controls Ant.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 90,
+      "units": [
+        "Ant Group IPO plan",
+        "shareholder voting rights adjustments, January 2023"
+      ],
+      "sourceId": "T8",
+      "quote": "Ant Group has been focusing on its business rectification and optimization, and does not have a plan for an IPO"
+    }
+  ],
+  "steps": [
+    {
+      "premiseId": "C2",
+      "conclusionId": "C3",
+      "connective": "implies",
+      "isExplicitWeave": false
+    },
+    {
+      "premiseId": "C4",
+      "conclusionId": "C5",
+      "connective": "implies",
+      "isExplicitWeave": false
+    },
+    {
+      "premiseId": "C6",
+      "conclusionId": "C7",
+      "connective": "demands",
+      "isExplicitWeave": false
+    },
+    {
+      "premiseId": "C7",
+      "conclusionId": "C8",
+      "connective": "proves",
+      "isExplicitWeave": false
+    },
+    {
+      "premiseId": "C1",
+      "conclusionId": "C8",
+      "connective": "implies",
+      "isExplicitWeave": false
+    }
+  ],
+  "positions": [
+    {
+      "positionName": "Retail and strategic IPO subscribers (online, offline, strategic investors)",
+      "declaredPromise": "A record IPO priced outside New York, with the listing price already fixed in Shanghai on 23 October 2020 and debut scheduled for 5 November 2020.",
+      "actual1PMechanism": "The SSE suspended the STAR Market listing on 3 November 2020; Ant also suspended its Hong Kong listing; Ant and its lead underwriters agreed to refund online, offline and strategic subscription funds from 6 November 2020. The listing never completed, and Ant said in January 2023 that it had no IPO plan.",
+      "upsideCapturer": "Ant Group and its pre-IPO shareholders, who had the pricing fixed before the suspension",
+      "lossAbsorber": "Subscribers, who recovered principal but bore the opportunity cost and use of their funds during the refund window; no compensation for the lost allocation is recorded",
+      "hasFundedUnderwriter": false,
+      "sourceId": "T10",
+      "quote": "The Ant Group and its lead underwriters have therefore reached consensus to refund IPO subscription funds to all online, offline and strategic investors, with a process starting from Friday, November 6, 2020."
+    },
+    {
+      "positionName": "Partner banks and ABS investors funding Ant's RMB 2.154 trillion credit book",
+      "declaredPromise": "Big-data risk control and a credit system would replace the pawnshop mentality and extend finance to 80% small businesses and young people.",
+      "actual1PMechanism": "At end-June 2020 Ant's RMB 2.154 trillion credit book (RMB 1.73 trillion consumer, RMB 0.42 trillion business) was 98% funded by partner banks and ABS; a commentator's reported estimate put Ant's own joint-loan contribution at about 1:9. Draft rules would require at least 30% own contribution, bar unapproved cross-provincial lending and allow a three-year transition. The packet does not report defaults, losses or fee revenue.",
+      "upsideCapturer": "Ant Group, which originated, approved and serviced the loans while holding a small share of the capital; fee revenue is not disclosed.",
+      "lossAbsorber": "Partner banks and ABS holders, who held most of the credit exposure and tail risk on the record; realized losses are not reported.",
+      "hasFundedUnderwriter": false,
+      "sourceId": "T4",
+      "quote": "蚂蚁集团目前有共计21540亿元信贷规模，其中98%的资金来自合作银行和发行ABS。",
+      "quoteTranslation": "Ant Group currently has a total credit scale of RMB 2,154 billion, of which 98% of funds come from partner banks and ABS issuance."
+    },
+    {
+      "positionName": "Individual online micro-borrowers (natural persons, including students)",
+      "declaredPromise": "Inclusive finance serving 80% small businesses and young people, with credit equal to wealth and no collateral required.",
+      "actual1PMechanism": "Draft rules would cap a natural person's single-borrower balance at RMB 300,000 or one-third of three-year average annual income, bar inducing over-indebtedness, and restrict unapproved cross-provincial lending. Regulators later cited harm to consumer rights and complaints, and in 2023 ordered Ant to shut down Xianghubao and compensate consumers.",
+      "upsideCapturer": "Ant Group and its lending partners, which originated, approved and serviced the RMB 1.73 trillion consumer-loan book; the packet does not disclose fee revenue or net margin.",
+      "lossAbsorber": "Borrowers, who carried over-indebtedness risk and, per regulators, consumer harm; Xianghubao participants lost mutual-aid coverage, with compensation ordered but not evidenced in the packet.",
+      "hasFundedUnderwriter": false,
+      "sourceId": "T4",
+      "quote": "对自然人的单户网络小额贷款余额原则上不得超过人民币30万元，不得超过其最近3年年均收入的三分之一",
+      "quoteTranslation": "For a natural person, the single-borrower online micro-loan balance in principle must not exceed RMB 300,000 and must not exceed one-third of their average annual income over the last three years."
+    },
+    {
+      "positionName": "Platform merchants on Alibaba's online retail market",
+      "declaredPromise": "A platform ecosystem governed by rules such as 'add one, subtract three' that would keep regulation thin and let merchants operate freely.",
+      "actual1PMechanism": "SAMR found Alibaba since 2015 required merchants to 'choose one of two' platforms, excluding competitors and harming merchant rights, and fined Alibaba RMB 18.228 billion with three years of compliance reporting.",
+      "upsideCapturer": "Alibaba Group, which used platform rules, data and algorithms to maintain and enhance its market power",
+      "lossAbsorber": "Merchants, who lost access to competing platforms and promotional channels; no compensation to merchants is recorded.",
+      "hasFundedUnderwriter": false,
+      "sourceId": "T6",
+      "quote": "对平台内商家提出“二选一”要求，禁止平台内商家在其他竞争性平台开店或参加促销活动",
+      "quoteTranslation": "Imposed 'choose one of two' requirements on platform merchants, prohibiting them from opening stores or joining promotions on other competing platforms."
+    },
+    {
+      "positionName": "Ant Group shareholders and Jack Ma as controlling shareholder",
+      "declaredPromise": "Ant's 16-year exploration of inclusiveness, greenness and sustainability would be vindicated by history, with new finance rising regardless of regulators.",
+      "actual1PMechanism": "Three joint regulatory talks (2 November 2020, 26 December 2020 and 12 April 2021) produced a five-part rectification plan including a financial holding company. The SSE suspended the listing; regulators imposed a RMB 7.123 billion penalty (including confiscated illegal gains) on Ant and its units; the January 2023 voting-rights adjustment meant no shareholder alone or jointly controls Ant and Jack Ma no longer controls it; Ant said it had no IPO plan. No IPO proceeds were received. The state closed the contradiction by rules, talks and enforcement; no state-funded insurance or public fiscal transfer is recorded.",
+      "upsideCapturer": "Ant Group and its pre-IPO shareholders, with Jack Ma as controller (the pre-IPO equity and control bloc)",
+      "lossAbsorber": "Ant Group and its pre-IPO shareholders, with Jack Ma as controller (the pre-IPO equity and control bloc)",
+      "hasFundedUnderwriter": false,
+      "sourceId": "T8",
+      "quote": "The move means Alibaba's founder Jack Ma will no longer control the Chinese financial technology company after a series of adjustments that change the exercise of voting rights from Ant's major shareholders."
+    }
+  ],
+  "coordination": {
+    "asOf": "2026-12-16",
+    "holons": [
+      {
+        "id": "H0",
+        "name": "Small businesses and micro-enterprises",
+        "kind": "small-business borrower",
+        "coordinationFunction": "Borrow to operate and smooth cash flow; the declared beneficiaries of the '80%' inclusion promise and the users of the RMB 0.42 trillion business-loan book.",
+        "constituents": [],
+        "basis": "Declared inclusion constituency, kept separate from natural-person borrowers because the draft rules set a distinct corporate-borrower cap (RMB 1 million) and because the packet gives no borrower-level coverage or terms data.",
+        "evidenceRefs": [
+          "D",
+          "T4"
+        ]
+      },
+      {
+        "id": "H1",
+        "name": "Young people, students, low-income households and Xianghubao participants",
+        "kind": "household / consumer borrower",
+        "coordinationFunction": "Borrow for consumption and smooth income; the declared '80%' beneficiaries; bear income-based credit caps and the consumer-protection harms regulators cited; Xianghubao participants lost mutual-aid coverage and were promised compensation.",
+        "constituents": [],
+        "basis": "Natural-person consumer class in the packet. The income cap is in T4; consumer harm and complaints are in T5; Xianghubao and compensation are in T9. Campus lending is discussed as a sector-wide concern in T4; the packet does not show that Ant itself lent to students.",
+        "evidenceRefs": [
+          "D",
+          "T4",
+          "T5",
+          "T9"
+        ]
+      },
+      {
+        "id": "H2",
+        "name": "Platform merchants on Alibaba's online retail market",
+        "kind": "merchant",
+        "coordinationFunction": "Reach consumers through Alibaba's platform; depend on its rules, data, algorithms and traffic. SAMR found that 'choose one of two' requirements forced merchants to choose between platforms and promotional channels.",
+        "constituents": [],
+        "basis": "Merchant holon constituted by the SAMR market investigation (T6) and Ma's 'add one, subtract three' rule-simplification claim (D); the record does not show that Ma ordered the exclusivity.",
+        "evidenceRefs": [
+          "D",
+          "T6"
+        ]
+      },
+      {
+        "id": "H3",
+        "name": "Partner banks and ABS investors",
+        "kind": "capital provider / credit investor",
+        "coordinationFunction": "Supply 98% of the funds for Ant's RMB 2.154 trillion credit book and hold the associated credit exposure; the capital channel through which consumer and business credit was funded.",
+        "constituents": [],
+        "basis": "Funding side of the joint-loan/ABS chain as reported by NIFD (T4); the source aggregates banks and ABS holders at 98% and does not break down exposures, so they are one holon only at that level of aggregation.",
+        "evidenceRefs": [
+          "T4"
+        ]
+      },
+      {
+        "id": "H4",
+        "name": "Retail, offline and strategic IPO subscribers",
+        "kind": "retail and strategic investor",
+        "coordinationFunction": "Provide subscription funds for Ant's A-share listing and, through the dual listing, the Hong Kong offering; recover principal but bear the use-of-funds and expected-allocation cost during the refund window.",
+        "constituents": [],
+        "basis": "Investor holon defined by the IPO subscription and refund record (T10) and the dual-listing report (T3); subscription terms and the prospectus are absent from the packet.",
+        "evidenceRefs": [
+          "T3",
+          "T10"
+        ]
+      },
+      {
+        "id": "H5",
+        "name": "Ant Group",
+        "kind": "fintech platform",
+        "coordinationFunction": "Originate, approve and service loans; operate payment, credit and wealth products; use data and algorithms to allocate credit; the issuer whose listing was suspended. Regulators acknowledged its innovation and inclusion role while finding governance, arbitrage, market-dominance and consumer-protection problems.",
+        "constituents": [],
+        "basis": "The platform at the centre of the credit and IPO record. Treated as distinct from Alibaba Group and from its controlling shareholders.",
+        "evidenceRefs": [
+          "D",
+          "T2",
+          "T4",
+          "T5",
+          "T7",
+          "T9"
+        ]
+      },
+      {
+        "id": "H6",
+        "name": "Alibaba Group",
+        "kind": "e-commerce platform",
+        "coordinationFunction": "Operate the online retail platform and set and enforce merchant rules; SAMR found abuse of dominance through 'choose one of two' and imposed a fine plus three years of compliance self-inspection reports.",
+        "constituents": [],
+        "basis": "Separate legal person and separate regulatory proceeding from Ant. T3 calls Ant an Alibaba affiliate and T8 calls it Alibaba's financial arm; the packet does not establish the ownership structure or make Ant's conduct Alibaba's.",
+        "evidenceRefs": [
+          "T3",
+          "T6",
+          "T8"
+        ]
+      },
+      {
+        "id": "H7",
+        "name": "Ant Group shareholders and Jack Ma as controller",
+        "kind": "controller / shareholder bloc",
+        "coordinationFunction": "Hold the pre-IPO equity and control bloc; Ma made the declared 'new finance' promise as founder and controller; in January 2023 Ant said no shareholder alone or jointly would control it and Ma would no longer control it.",
+        "constituents": [],
+        "basis": "Control and ownership holon, separated from Ant the firm and from the state. The packet does not quantify shareholder gains, losses or valuation marks.",
+        "evidenceRefs": [
+          "D",
+          "T1",
+          "T2",
+          "T8"
+        ]
+      },
+      {
+        "id": "H8",
+        "name": "SSE STAR Market and HKEX dual-listing venues",
+        "kind": "listing market",
+        "coordinationFunction": "Provide listing review, a pricing venue and market access; the SSE suspended the STAR Market listing under its review rules, and Ant also suspended its Hong Kong listing. The venues supplied the listing mechanism but did not fund or insure subscribers.",
+        "constituents": [],
+        "basis": "Combined market holon because the record treats the two listings as one dual-listing event (T3). SSE's decision is primary (T2); the Hong Kong suspension is documented only through media (T3), so the two venues are not equally evidenced.",
+        "evidenceRefs": [
+          "T2",
+          "T3"
+        ]
+      },
+      {
+        "id": "H9",
+        "name": "CPC central leadership (Politburo, Central Economic Work Conference, Central Financial and Economic Affairs Commission)",
+        "kind": "party centre",
+        "coordinationFunction": "Set direction on anti-monopoly, preventing disorderly expansion of capital and risk prevention; financial regulators describe these decisions as the guidance for the Ant talks.",
+        "constituents": [],
+        "basis": "Party centre as direction-setting holon. The packet documents the direction and its invocation by regulators (T5, T7), not a Party decision specifically ordering the Ant suspension or fine.",
+        "evidenceRefs": [
+          "T5",
+          "T7"
+        ]
+      },
+      {
+        "id": "H10",
+        "name": "State Council and Financial Stability and Development Committee",
+        "kind": "state executive",
+        "coordinationFunction": "Coordinate financial regulation and development policy. Two days before the 2 November 2020 talk, the FSDC held a special meeting calling for both encouraging innovation and strengthening regulation, bringing all financial activities into regulation, and equal treatment of same-type business and entities.",
+        "constituents": [],
+        "basis": "Executive coordination holon distinct from the Party centre and from the line regulators; the packet's only FSDC evidence is the NIFD account (T4).",
+        "evidenceRefs": [
+          "T4"
+        ]
+      },
+      {
+        "id": "H11",
+        "name": "People's Bank of China (PBC)",
+        "kind": "central bank",
+        "coordinationFunction": "Co-signed the joint talks and draft online micro-lending rules; Pan Gongsheng spoke for the four regulators after the December 2020 and April 2021 talks; the 2023 penalty notice was published on the PBC site; central bank remit covers macro-prudential policy, payments and credit reporting.",
+        "constituents": [],
+        "basis": "Distinct central-bank holon. The packet usually presents the four regulators jointly, so PBC's separate action is largely as co-issuer and spokesperson.",
+        "evidenceRefs": [
+          "T1",
+          "T4",
+          "T5",
+          "T7",
+          "T9"
+        ]
+      },
+      {
+        "id": "H12",
+        "name": "China Banking and Insurance Regulatory Commission (CBIRC)",
+        "kind": "banking and insurance regulator",
+        "coordinationFunction": "Banking and insurance regulator; co-drafted the online micro-lending rules with the PBC and others and participated in the joint talks; remit covers micro-lending companies, banks and insurers.",
+        "constituents": [],
+        "basis": "Line regulator for banking/insurance and micro-lending; separately identified in T1 and T4, though the packet gives no CBIRC-only action.",
+        "evidenceRefs": [
+          "T1",
+          "T4",
+          "T7"
+        ]
+      },
+      {
+        "id": "H13",
+        "name": "China Securities Regulatory Commission (CSRC)",
+        "kind": "securities regulator",
+        "coordinationFunction": "Securities regulator; participated in the joint talks; commented on and guided the refund arrangement for A-share subscribers; regulates securities and fund activity.",
+        "constituents": [],
+        "basis": "Securities regulator distinct from the SSE, which made the suspension decision, and from the PBC and CBIRC.",
+        "evidenceRefs": [
+          "T1",
+          "T7",
+          "T10"
+        ]
+      },
+      {
+        "id": "H14",
+        "name": "State Administration of Foreign Exchange (SAFE)",
+        "kind": "foreign-exchange regulator",
+        "coordinationFunction": "Participated in the four-regulator joint talks; no separate exchange-control action concerning Ant is documented in the packet.",
+        "constituents": [],
+        "basis": "Named in the four-regulator talks and retained separately to avoid black-boxing the state, even though its specific role is not detailed.",
+        "evidenceRefs": [
+          "T1",
+          "T7"
+        ]
+      },
+      {
+        "id": "H15",
+        "name": "State Administration for Market Regulation (SAMR)",
+        "kind": "competition regulator",
+        "coordinationFunction": "Competition regulator; investigated Alibaba (not Ant), found abuse of dominance in online retail platform services, fined it RMB 18.228 billion and required three years of compliance self-inspection reports.",
+        "constituents": [],
+        "basis": "Distinct competition authority and distinct target (Alibaba). Included because the merchant promise sits in the same platform ecosystem, not because SAMR sanctioned Ant.",
+        "evidenceRefs": [
+          "T6"
+        ]
+      },
+      {
+        "id": "H16",
+        "name": "Local governments and local financial regulators",
+        "kind": "local state",
+        "coordinationFunction": "Registration and prior local supervision of micro-lending companies; cross-provincial lending rules move approval to CBIRC; the two Ant micro-lending subsidiaries are registered in Chongqing; local financial regulators were the prior supervisors referenced by NIFD.",
+        "constituents": [],
+        "basis": "Sub-national state holon. The packet gives only prior-regime and registration facts, not specific local enforcement actions or local fiscal exposure.",
+        "evidenceRefs": [
+          "T4"
+        ]
+      },
+      {
+        "id": "H17",
+        "name": "Chinese state and regulatory apparatus (composite)",
+        "kind": "state (composite)",
+        "coordinationFunction": "Close contradictions that market participants and individual regulators cannot close alone: set direction, coordinate across agencies, issue rules, suspend or condition a listing, enforce penalties and order compensation. Its components are not a single decision-maker.",
+        "constituents": [
+          "H9",
+          "H10",
+          "H11",
+          "H12",
+          "H13",
+          "H14",
+          "H15",
+          "H16"
+        ],
+        "basis": "Composite used only to locate the buyer-of-last-resort function across the Party centre, State Council committee, line regulators, exchange and competition authority. Specific acts are attributed to the component holons in the contradictions and promises.",
+        "evidenceRefs": [
+          "T1",
+          "T2",
+          "T4",
+          "T5",
+          "T6",
+          "T7",
+          "T9",
+          "T10"
+        ]
+      },
+      {
+        "id": "H18",
+        "name": "Ant-centred joint-loan/ABS credit chain",
+        "kind": "credit-intermediation network",
+        "coordinationFunction": "Intermediates credit from 98% bank/ABS funding through Ant's origination, approval, servicing and data risk control to borrowers; Ant's own micro-lending subsidiaries supplied a small share of joint-loan capital (a commentator's estimate of about 1:9, not an Ant disclosure).",
+        "constituents": [
+          "H3",
+          "H5"
+        ],
+        "basis": "Meso holon where the capital and risk allocation meets Ant's fee and valuation claim; its constituents are the platform and the capital providers. The 1:9 figure is an estimate reported by NIFD, not a reported fact.",
+        "evidenceRefs": [
+          "T4"
+        ]
+      },
+      {
+        "id": "H19",
+        "name": "China's financial macro-organism",
+        "kind": "macro-organism",
+        "coordinationFunction": "Reproduces the credit, payment and merchant coordination on which households, small businesses, platforms and the state depend; allocates gains and losses across balance sheets; the level at which financial stability and inclusion are claimed as public goods.",
+        "constituents": [
+          "H0",
+          "H1",
+          "H2",
+          "H4",
+          "H6",
+          "H7",
+          "H8",
+          "H17",
+          "H18"
+        ],
+        "basis": "Broadest level used in this dossier. It is a frame for locating the coordination problem, not a claim that China's financial system has a single will; the kernel does not score its health.",
+        "evidenceRefs": [
+          "T4",
+          "T6",
+          "T7",
+          "T9"
+        ]
+      }
+    ],
+    "contradictions": [
+      {
+        "id": "X0",
+        "description": "Ant's declared inclusion-and-innovation claim conflicts with financial stability and consumer protection. The same credit model that promised to reach the 80% with data-based, collateral-free lending produced a regulator finding that consumer rights were harmed and complaints triggered; the rules responded with income-based caps, a ban on inducing over-indebtedness and, later, a shutdown of Xianghubao with a compensation order. Ant cannot close this contradiction by itself because it cannot credibly self-certify consumer protection or impose the prudential boundary on its own lending; the people who bear the harm cannot close it either.",
+        "claimIds": [
+          "C7",
+          "C12",
+          "C14",
+          "C16"
+        ],
+        "levelHolonId": "H18",
+        "buyerOfLastResortHolonId": "H17",
+        "resolution": "Resolved",
+        "resolutionBasis": "Draft online micro-lending rules capped a natural person's balance at RMB 300,000 or one-third of three-year average income, barred inducing over-indebtedness and restricted unapproved cross-provincial lending with a three-year transition (T4). The four regulators found consumer rights harmed and complaints triggered (T5). In 2023 the financial regulators imposed a RMB 7.123 billion penalty on Ant and its units, ordered Xianghubao shut and consumer compensation, and shifted to normalized regulation (T9).",
+        "buyerPerformance": "Partial",
+        "selfAuditMechanism": "None stated for the regulators' own rule choices; the record shows regulator-led rectification and a public penalty notice (T5, T9), not an independent audit of whether the caps and compensation left borrowers better off.",
+        "evidenceRefs": [
+          "D",
+          "T4",
+          "T5",
+          "T9"
+        ]
+      },
+      {
+        "id": "X1",
+        "description": "The light-capital innovation claim conflicts with prudential stability and risk retention. Ant originated, approved and serviced a RMB 2.154 trillion credit book while 98% of the funds came from partner banks and ABS and Ant's own joint-loan contribution was estimated at about one-tenth. That structure supported the growth and valuation claim, but it left the loss-bearing capital with other institutions; regulators found that a financial holding company, capital adequacy, licensed credit reporting and controls on high leverage and risk contagion were required. The credit chain cannot close this contradiction internally: Ant does not hold the loss-bearing capital, and the banks and ABS holders cannot set the licensing and capital rules.",
+        "claimIds": [
+          "C5",
+          "C12",
+          "C13",
+          "C14"
+        ],
+        "levelHolonId": "H18",
+        "buyerOfLastResortHolonId": "H17",
+        "resolution": "Deferred",
+        "resolutionBasis": "The State Council Financial Stability and Development Committee called for all financial activities to be brought into regulation (T4). Draft rules required at least 30% own contribution in a joint loan and a three-year transition (T4). Regulators demanded a financial holding company, licensed credit reporting and controls on high leverage and risk contagion (T5, T7). In July 2023 the regulators said most prominent problems had been rectified and moved to normalized regulation (T9); the end-state capital, leverage and risk-transfer outcomes are not in the packet.",
+        "buyerPerformance": "Partial",
+        "selfAuditMechanism": "None stated for the regulators' own capital and transition choices; follow-up talks and rectification review are regulator-led (T5, T7, T9), with no independent audit of whether the 30% draft rule reduced risk without cutting credit to the 80%.",
+        "evidenceRefs": [
+          "D",
+          "T4",
+          "T5",
+          "T7",
+          "T9"
+        ]
+      },
+      {
+        "id": "X2",
+        "description": "The priced listing and subscriber expectation conflict with the regulator's disclosure and listing conditions. Ma announced that Ant's listing price had been fixed in Shanghai and that the record IPO would debut on 5 November 2020; on 3 November the SSE suspended the STAR Market listing after reported material matters including a change in the fintech regulatory environment, and Ant also suspended its Hong Kong listing. The contradiction arises at the listing market: Ant and the subscribers could not resolve it, and the exchange and securities regulator had to close it.",
+        "claimIds": [
+          "C1",
+          "C10",
+          "C11"
+        ],
+        "levelHolonId": "H8",
+        "buyerOfLastResortHolonId": "H17",
+        "resolution": "Resolved",
+        "resolutionBasis": "The SSE suspended the STAR Market listing on 3 November 2020 under Articles 26 and 60 after consulting the sponsors (T2); Ant also suspended its Hong Kong listing (T3); Ant and its lead underwriters agreed to refund online, offline and strategic subscription funds from 6 November 2020, and the CSRC recognized the arrangement and guided the refund through market entities (T10). No listing occurred, and Ant said in January 2023 that it had no IPO plan (T8).",
+        "buyerPerformance": "Partial",
+        "selfAuditMechanism": "None stated for the suspension or refund decision; the SSE applied its review rules and consulted sponsors (T2), and the CSRC guided the refund (T10), but no independent review of the suspension or the lost-gain allocation is recorded.",
+        "evidenceRefs": [
+          "D",
+          "T2",
+          "T3",
+          "T8",
+          "T10"
+        ]
+      }
+    ],
+    "promises": [
+      {
+        "id": "P0",
+        "issuerHolonId": "H7",
+        "beneficiaryHolonId": "H1",
+        "promise": "Finance would move from serving 20% of people to serving 80% small businesses and young people, with credit based on data and transaction history rather than collateral.",
+        "unit": "Share of the declared 80% reached; borrowing terms; incidence of over-indebtedness and consumer harm.",
+        "horizon": "From the 24 October 2020 speech onward; no end date or target year stated.",
+        "redemptionCondition": "Measured expansion of access for young people, students and low-income households on terms compatible with consumer protection, with no increase in over-indebtedness or consumer harm.",
+        "basis": "declared",
+        "status": "Partial",
+        "shortfall": "No baseline or borrower-level measure of the 80% target; regulators found consumer rights harmed and complaints (T5), barred inducing over-indebtedness and capped natural-person balances (T4), and ordered Xianghubao shut with consumer compensation (T9). The record does not show whether access improved.",
+        "outcomeBasis": "The packet records RMB 1.73 trillion of consumer loans (T4) and acknowledges Ant's innovation and inclusion role (T5), but gives no coverage or terms data; the consumer-harm findings and caps are an evidenced shortfall, not proof that access failed.",
+        "residualBearerHolonId": "H1",
+        "buyerOfLastResortHolonId": "H17",
+        "evidenceRefs": [
+          "D",
+          "T4",
+          "T5",
+          "T9"
+        ]
+      },
+      {
+        "id": "P1",
+        "issuerHolonId": "H7",
+        "beneficiaryHolonId": "H0",
+        "promise": "The same inclusion and data-credit promise would extend finance to 80% small businesses, with data substituting for collateral.",
+        "unit": "Share of small businesses reached; business-loan terms; default and loss outcomes.",
+        "horizon": "From the 24 October 2020 speech onward; no end date or target year stated.",
+        "redemptionCondition": "Measured coverage and terms for small businesses on data-based, non-collateral lending, with sustainable repayment outcomes.",
+        "basis": "declared",
+        "status": "Unknown",
+        "shortfall": "",
+        "outcomeBasis": "The packet records RMB 0.42 trillion of business loans at end-June 2020 (T4) and acknowledges Ant's inclusion role (T5), but gives no count of small businesses reached, pricing, collateral use or post-2023 outcomes; the status cannot be determined from this packet.",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": [
+          "D",
+          "T4",
+          "T5"
+        ]
+      },
+      {
+        "id": "P2",
+        "issuerHolonId": "H5",
+        "beneficiaryHolonId": "H4",
+        "promise": "Shares in Ant Group would be listed and delivered to subscribers at the fixed price, with a dual listing on the STAR Market and HKEX and a debut scheduled for 5 November 2020.",
+        "unit": "Listing completion; shares delivered; subscription principal; expected listing gain.",
+        "horizon": "Pricing on 23 October 2020 to scheduled debut on 5 November 2020; refund from 6 November 2020.",
+        "redemptionCondition": "Listing completed and shares delivered on the subscribed terms; if aborted, subscription principal returned plus compensation for the cancelled allocation.",
+        "basis": "marketExpectation",
+        "status": "Partial",
+        "shortfall": "Listing not completed (SSE suspension; Hong Kong listing also suspended); no shares delivered; expected listing gain and use of subscription funds during the refund window are not compensated in the packet; Ant said in January 2023 that it had no IPO plan.",
+        "outcomeBasis": "The SSE suspended the STAR Market listing on 3 November 2020 (T2); Ant also suspended its Hong Kong listing (T3); Ant and its lead underwriters would refund principal from 6 November (T10); Ant said it had no IPO plan in January 2023 (T8). Principal return is delivery; the listing and expected gain are not.",
+        "residualBearerHolonId": "H4",
+        "buyerOfLastResortHolonId": "H17",
+        "evidenceRefs": [
+          "D",
+          "T2",
+          "T3",
+          "T8",
+          "T10"
+        ]
+      },
+      {
+        "id": "P3",
+        "issuerHolonId": "H17",
+        "beneficiaryHolonId": "H19",
+        "promise": "Bring all platform financial activity into regulation on equal rules, protect consumer rights, break monopoly and preserve service continuity and inclusive finance while rectifying Ant and other platforms.",
+        "unit": "Scope of licensed and regulated financial activity; consumer complaints and compensation; fair competition; continuity of service and inclusive-finance outcomes.",
+        "horizon": "From November 2020 onward; the draft micro-lending rules proposed a three-year transition; normalized regulation was announced in July 2023.",
+        "redemptionCondition": "All relevant platform financial activity licensed and under equal rules; consumer harm remedied; competition protected; service experience and inclusive finance not reduced; outcomes publicly evidenced.",
+        "basis": "regulatory",
+        "status": "Partial",
+        "shortfall": "Rules, talks, penalties and a shift to normalized regulation are recorded; the packet contains no verified consumer-compensation completion and no borrower-access or service-quality measure. T9's statement that most prominent problems were rectified is a regulator claim, not an outcome audit.",
+        "outcomeBasis": "The FSDC called for all financial activities to be regulated (T4); the four regulators held talks and demanded rectification (T5, T7); in 2023 regulators imposed a penalty and shifted to normalized regulation (T9). T9 says most prominent problems have been rectified, but that is a regulator statement, not an outcome audit.",
+        "residualBearerHolonId": "H1",
+        "buyerOfLastResortHolonId": "H17",
+        "evidenceRefs": [
+          "T4",
+          "T5",
+          "T7",
+          "T9"
+        ]
+      },
+      {
+        "id": "P4",
+        "issuerHolonId": "H5",
+        "beneficiaryHolonId": "H3",
+        "promise": "Ant's data-based risk control would let partner banks and ABS investors safely fund the credit book; Ant would originate, approve and service the loans while capital providers supplied 98% of the funding.",
+        "unit": "RMB 2.154 trillion credit book; 98% bank and ABS funding; default and loss rate; independent credit review.",
+        "horizon": "End-June 2020 stock; 2020-2023 and the three-year transition.",
+        "redemptionCondition": "Performing book with no material capital-provider losses; risk control validated by loss data; core credit review and risk control not outsourced.",
+        "basis": "marketExpectation",
+        "status": "Unknown",
+        "shortfall": "",
+        "outcomeBasis": "The packet shows 98% bank and ABS funding and Ant's full participation in approval, risk management and servicing (T4); the draft rule bars outsourcing core credit review and risk control and raises Ant's own contribution to at least 30% (T4). No default, loss or bank risk-control data are in the packet, so the risk-control promise is neither redeemed nor defaulted on this record.",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": [
+          "T4"
+        ]
+      },
+      {
+        "id": "P5",
+        "issuerHolonId": "H6",
+        "beneficiaryHolonId": "H2",
+        "promise": "Platform rules would be simplified by 'add one rule, subtract three' so merchants would not be pushed into breaking rules.",
+        "unit": "Platform rule count and merchant compliance burden under platform rules.",
+        "horizon": "From the 24 October 2020 speech onward; the SAMR finding covers conduct from 2015 to 2021.",
+        "redemptionCondition": "Measured simplification of platform rules and merchant operation without coercive rule-based restrictions.",
+        "basis": "declared",
+        "status": "Partial",
+        "shortfall": "SAMR found that since 2015 Alibaba used platform rules, data and algorithms to enforce 'choose one of two' exclusivity, restricting merchants' access to competing platforms and harming their rights; the packet contains no evidence that 'add one, subtract three' reduced rule count or burden, and no merchant compensation is recorded.",
+        "outcomeBasis": "Ma's speech states the rule (D); SAMR's 10 April 2021 penalty and findings (T6) show platform rules used for exclusion and harm, with a RMB 18.228 billion fine and three years of compliance self-inspection reports.",
+        "residualBearerHolonId": "H2",
+        "buyerOfLastResortHolonId": "H15",
+        "evidenceRefs": [
+          "D",
+          "T6"
+        ]
+      },
+      {
+        "id": "P6",
+        "issuerHolonId": "H17",
+        "beneficiaryHolonId": "H1",
+        "promise": "Ant would shut down the irregularly operated Xianghubao business and compensate consumers according to law.",
+        "unit": "Verified shutdown; consumer compensation amount and coverage.",
+        "horizon": "From 7 July 2023 onward.",
+        "redemptionCondition": "Verified shutdown of Xianghubao and compensation to affected consumers.",
+        "basis": "regulatory",
+        "status": "Issued",
+        "shortfall": "",
+        "outcomeBasis": "T9 records the order to shut down Xianghubao and compensate consumers; the packet contains no evidence of completion, amounts or coverage. Issued, not Defaulted.",
+        "residualBearerHolonId": "H1",
+        "buyerOfLastResortHolonId": "H17",
+        "evidenceRefs": [
+          "T9"
+        ]
+      },
+      {
+        "id": "P7",
+        "issuerHolonId": "H5",
+        "beneficiaryHolonId": "H17",
+        "promise": "Ant would complete the rectification plan, establish a financial holding company, bring its financial activities under licensing and prudential regulation, and operate under normalized regulation.",
+        "unit": "Rectification milestones: financial holding company, licensed credit reporting, separated payment links, capital and leverage, Yu'ebao liquidity; verified completion.",
+        "horizon": "From November 2020; normalized regulation announced on 7 July 2023; no end date stated.",
+        "redemptionCondition": "Independent verification that the financial holding company exists, relevant activities are licensed and capitalised, and consumer-protection commitments are met.",
+        "basis": "regulatory",
+        "status": "Partial",
+        "shortfall": "Regulators say most prominent problems were rectified and Ant reported a rectification plan; the packet does not show independent verification, financial-holding-company establishment or licensing details, capital and leverage outcomes, or post-2023 compliance. An issued compliance order is not evidence of completed redemption.",
+        "outcomeBasis": "T7 records the five-part plan; T9 says most prominent problems were rectified and shifts to normalized regulation; T8 says Ant has no IPO plan. No independent completion audit is in the packet.",
+        "residualBearerHolonId": "H1",
+        "buyerOfLastResortHolonId": "H17",
+        "evidenceRefs": [
+          "T7",
+          "T8",
+          "T9"
+        ]
+      }
+    ],
+    "deyi": [
+      {
+        "holonId": "H5",
+        "tests": [
+          {
+            "kind": "FunctionalSubstitution",
+            "outcome": "Unknown",
+            "basis": "The packet credits Ant with improving financial-service efficiency and inclusion (T5) and records a RMB 2.154 trillion credit book, but supplies no removal counterfactual, baseline access measure or evidence of what partner banks or other lenders would have done without Ant. Lower-rung harm from removing Ant's function cannot be measured on this record.",
+            "counterfactual": "",
+            "indicators": [
+              "RMB 2.154 trillion credit book at end-June 2020",
+              "RMB 1.73 trillion consumer loans and RMB 0.42 trillion business loans",
+              "98% of funding from partner banks and ABS",
+              "regulators' acknowledgment of Ant's innovation and inclusion role"
+            ],
+            "evidenceRefs": [
+              "T4",
+              "T5"
+            ]
+          },
+          {
+            "kind": "UpwardAccountability",
+            "outcome": "Partial",
+            "basis": "Ant depended on borrowers, merchants, partner banks and regulators for revenue and licences, but the record also shows risk capital supplied mainly by banks and ABS (98%), consumer harm and complaints, regulatory arbitrage, and a draft rule raising Ant's own contribution to at least 30%. Dependence was real but was not structurally enforced against consumer harm until regulators intervened; the 2023 penalty and loss of control show consequences eventually reached the centre.",
+            "counterfactual": "",
+            "indicators": [
+              "98% external funding and an estimated 1:9 own contribution",
+              "draft minimum 30% own contribution",
+              "consumer harm and complaints finding (T5)",
+              "RMB 7.123 billion penalty imposed (T9)",
+              "voting-rights adjustment and loss of control (T8)"
+            ],
+            "evidenceRefs": [
+              "T4",
+              "T5",
+              "T8",
+              "T9"
+            ]
+          },
+          {
+            "kind": "Nesting",
+            "outcome": "Partial",
+            "basis": "Ant expanded payment and credit access and was credited with an inclusion role (T5), but the record also finds consumer harm and market-dominance exclusion (T5), imposes income-based caps and no-inducement rules (T4), and orders Xianghubao shut with consumer compensation (T9). Whether lower-rung access improved after the rules is not measured.",
+            "counterfactual": "",
+            "indicators": [
+              "consumer complaints and harm finding",
+              "RMB 300,000 or one-third of income cap",
+              "Xianghubao shutdown and compensation order",
+              "no post-2023 borrower-access indicator"
+            ],
+            "evidenceRefs": [
+              "T4",
+              "T5",
+              "T9"
+            ]
+          },
+          {
+            "kind": "Subsidiarity",
+            "outcome": "Unknown",
+            "basis": "The state required a financial holding company and licensed credit reporting (T5, T7), but the packet does not establish that Ant's functions could have been performed at a lower level or that Ant over-reached relative to lower capacities, and it gives no post-2023 calibration evidence.",
+            "counterfactual": "",
+            "indicators": [
+              "financial holding company requirement",
+              "licensed personal credit reporting",
+              "minimum 30% own-contribution draft rule"
+            ],
+            "evidenceRefs": [
+              "T4",
+              "T5",
+              "T7"
+            ]
+          }
+        ],
+        "failureModes": [
+          "AccountabilityDecoupling"
+        ],
+        "notes": "Partial decoupling only: the record shows risk externalised to banks and ABS and consumer harm, but it does not show Ant could thrive indefinitely while users suffered; regulators forced internalisation and the controller lost control. Do not read Unknown outcomes as failure. Contribution versus capture: the packet acknowledges Ant's origination, servicing and data-risk-control role and its innovation contribution (T5); it also shows 98% external funding and an estimated 1:9 own contribution (T4). It does not disclose fee revenue, net margin, funding cost, defaults, or the counterfactual access gain, so the fee stream and the reported USD 315 billion valuation are forward claims about future coordination, not measured coordination surplus. The 30% draft rule and 1:9 estimate suggest a small risk-capital share relative to funding; they do not prove that capture exceeded contribution."
+      },
+      {
+        "holonId": "H6",
+        "tests": [
+          {
+            "kind": "FunctionalSubstitution",
+            "outcome": "Unknown",
+            "basis": "Alibaba operates an online retail platform on which merchants depend, but the packet contains no removal counterfactual or measure of what merchants and consumers would lose without it. SAMR's dominance finding establishes market power, not the counterfactual harm of removal.",
+            "counterfactual": "",
+            "indicators": [
+              "SAMR finding of dominance in online retail platform services",
+              "conduct from 2015 to 2021",
+              "RMB 18.228 billion fine",
+              "three years of compliance self-inspection reports"
+            ],
+            "evidenceRefs": [
+              "T6"
+            ]
+          },
+          {
+            "kind": "UpwardAccountability",
+            "outcome": "Partial",
+            "basis": "Merchants and consumers depended on Alibaba's platform, and SAMR found that Alibaba used market power, platform rules, data and algorithms, with rewards and punishments, to enforce 'choose one of two' and harm merchant rights and consumer interests. The dependence did not produce accountability to merchants before the antitrust proceeding.",
+            "counterfactual": "",
+            "indicators": [
+              "choose one of two requirements",
+              "rewards and punishments enforcing exclusivity",
+              "merchant-rights and consumer-interest findings",
+              "RMB 18.228 billion fine and compliance reports"
+            ],
+            "evidenceRefs": [
+              "T6"
+            ]
+          },
+          {
+            "kind": "Nesting",
+            "outcome": "Partial",
+            "basis": "The platform enabled merchant access to online retail, but SAMR found it restricted merchants from competing platforms and promotional channels. The packet does not measure merchants' longer-run capacity or growth, so the inversion finding is partial, not a full account of merchant atrophy.",
+            "counterfactual": "",
+            "indicators": [
+              "exclusivity enforced through platform rules, data and algorithms",
+              "merchant access to competing platforms restricted",
+              "no longitudinal merchant-outcome measure"
+            ],
+            "evidenceRefs": [
+              "T6"
+            ]
+          },
+          {
+            "kind": "Subsidiarity",
+            "outcome": "Unknown",
+            "basis": "The packet does not show whether merchant self-governance or lower-level rule-making could have performed the function, or how the platform's rule-making adapted after the penalty; SAMR's order is the only recorded correction.",
+            "counterfactual": "",
+            "indicators": [
+              "SAMR order to stop the conduct",
+              "three years of self-inspection reports",
+              "no post-2023 merchant-governance evidence"
+            ],
+            "evidenceRefs": [
+              "T6"
+            ]
+          }
+        ],
+        "failureModes": [
+          "AccountabilityDecoupling",
+          "NestingInversion"
+        ],
+        "notes": "This assessment is of Alibaba under the SAMR case, not of Ant. The speech's 'add one, subtract three' claim is a promised rule-simplification discipline, not evidence that Alibaba followed it. The record supports partial decoupling and partial inversion, because exclusivity and harm to merchant rights are found, but it does not quantify merchant losses or measure whether merchant capacity atrophied over time."
+      },
+      {
+        "holonId": "H7",
+        "tests": [
+          {
+            "kind": "FunctionalSubstitution",
+            "outcome": "Unknown",
+            "basis": "The packet contains no removal counterfactual for the controller/ownership function. Ant's operational origination, servicing and payment function is assessed at H5; what would happen to lower holons if the controller bloc were removed or replaced is not measured. The January 2023 voting-rights change ended Ma's control without a measured effect on borrowers, merchants or banks in the packet.",
+            "counterfactual": "",
+            "indicators": [
+              "Ma identified as actual controller in November 2020",
+              "January 2023 voting-rights adjustment",
+              "no shareholder alone or jointly controls Ant",
+              "no IPO plan"
+            ],
+            "evidenceRefs": [
+              "D",
+              "T1",
+              "T8"
+            ]
+          },
+          {
+            "kind": "UpwardAccountability",
+            "outcome": "Unknown",
+            "basis": "The packet does not show the controller bloc's internal governance, its dependence on borrowers or merchants, or any mechanism by which those lower holons could hold it accountable. The loss of control and the absence of IPO proceeds are recorded, but they do not establish whether dependence was structurally enforced before the intervention.",
+            "counterfactual": "",
+            "indicators": [
+              "control lost after January 2023 voting-rights adjustment",
+              "no IPO proceeds received",
+              "no governance or accountability data in the packet"
+            ],
+            "evidenceRefs": [
+              "T8"
+            ]
+          },
+          {
+            "kind": "Nesting",
+            "outcome": "Unknown",
+            "basis": "Ma's inclusion promise is a declared claim, not a measured effect of the controller's ownership on lower-level capacity. The packet does not show whether the controller bloc enabled or suppressed borrowers, merchants or local institutions over time.",
+            "counterfactual": "",
+            "indicators": [
+              "declared 80% inclusion promise",
+              "no borrower- or merchant-level longitudinal data",
+              "no comparison group"
+            ],
+            "evidenceRefs": [
+              "D"
+            ]
+          },
+          {
+            "kind": "Subsidiarity",
+            "outcome": "Unknown",
+            "basis": "There is no evidence on whether the controller's authority should have been calibrated or yielded to lower-level governance, or on how the January 2023 voting-rights change affected Ant's operations.",
+            "counterfactual": "",
+            "indicators": [
+              "January 2023 voting-rights adjustment",
+              "Ant says no controlling shareholder",
+              "no post-2023 governance or access data"
+            ],
+            "evidenceRefs": [
+              "T8"
+            ]
+          }
+        ],
+        "failureModes": [],
+        "notes": "H7 is the declarant and control holon, not an operating coordination centre. Ma made the inclusion/data-credit promise as founder and controller, but the promise was implemented through Ant (H5), whose operational tests carry the main assessment. The packet lacks controller-level governance, accountability and outcome data, so all four tests are Unknown and no failure mode is asserted. This entry records the promise issuer as untested rather than leaving it without an assessment; it does not turn the controller into a separate service-delivery centre or convert Unknown into failure."
+      },
+      {
+        "holonId": "H17",
+        "tests": [
+          {
+            "kind": "FunctionalSubstitution",
+            "outcome": "Partial",
+            "basis": "The state performed a closure no other actor in the packet could perform: the FSDC called for all financial activities to be regulated, four regulators held talks and drafted rules, the SSE suspended the listing and the CSRC guided the refund, and regulators imposed a penalty and ordered Xianghubao compensation. The packet contains no counterfactual measuring what the lower rungs would have suffered without the intervention or what they gained; the function is real, its net benefit unmeasured.",
+            "counterfactual": "Without the state's intervention, Ant's dual listing would have proceeded on the pre-rectification capital structure at the fixed price; the 98% bank/ABS funding, the estimated 1:9 own contribution and the consumer-protection findings would have continued without the 30% contribution floor, the natural-person caps, the financial holding company requirement or the compensation order. The packet does not quantify the resulting lower-rung loss or the harm avoided.",
+            "indicators": [
+              "SSE suspension and refund mechanism",
+              "draft minimum 30% own contribution and three-year transition",
+              "financial holding company requirement",
+              "RMB 7.123 billion penalty imposed",
+              "Xianghubao shutdown and compensation order",
+              "shift to normalized regulation"
+            ],
+            "evidenceRefs": [
+              "T2",
+              "T4",
+              "T5",
+              "T7",
+              "T9",
+              "T10"
+            ]
+          },
+          {
+            "kind": "UpwardAccountability",
+            "outcome": "Partial",
+            "basis": "The state depends on households, firms and markets for revenue, compliance and legitimacy, and its record cites consumer complaints and pledges service continuity and inclusive finance. But its success metrics are self-defined; the packet contains no independent audit or consumer-outcome measure, and the correction channel shown is regulator-led rectification. That is partial accountability on the record, not evidence of full decoupling.",
+            "counterfactual": "",
+            "indicators": [
+              "consumer complaints cited as a reason for action",
+              "service-continuity and inclusive-finance pledge",
+              "three-year transition",
+              "normalized regulation",
+              "no independent audit or outcome measure"
+            ],
+            "evidenceRefs": [
+              "T4",
+              "T5",
+              "T7",
+              "T9"
+            ]
+          },
+          {
+            "kind": "Nesting",
+            "outcome": "Partial",
+            "basis": "The state preserved Ant's business continuity and promised that service experience would not decline (T7), allowed a three-year transition (T4), and moved to normalized regulation (T9). It also suspended the listing and imposed capital and licensing boundaries; the effect on access for the 80% is unmeasured.",
+            "counterfactual": "",
+            "indicators": [
+              "promise that service experience would not decline",
+              "three-year transition",
+              "normalized regulation",
+              "listing suspended",
+              "no credit-access measure"
+            ],
+            "evidenceRefs": [
+              "T4",
+              "T7",
+              "T9"
+            ]
+          },
+          {
+            "kind": "Subsidiarity",
+            "outcome": "Partial",
+            "basis": "The state moved from concentrated rectification to normalized regulation and set a three-year transition, which is calibration to lower-level capacity and implementation time. It also required a financial holding company and did not publish a sunset or review trigger for the new rules or for its own supervisory posture.",
+            "counterfactual": "",
+            "indicators": [
+              "three-year transition",
+              "shift to normalized regulation",
+              "financial holding company requirement",
+              "no published sunset or review trigger"
+            ],
+            "evidenceRefs": [
+              "T4",
+              "T7",
+              "T9"
+            ]
+          }
+        ],
+        "failureModes": [],
+        "notes": "The buyer is a composite, not a monolith: the Party centre set direction (T5, T7); the State Council FSDC called for regulation (T4); PBC, CBIRC, CSRC and SAFE held the talks and drafted rules (T1, T4, T5, T7); the SSE suspended the listing under its rules (T2); the CSRC guided refunds (T10); SAMR handled Alibaba (T6); local financial regulators were the prior micro-lending supervisors (T4). No Party or State Council document specifically ordering the Ant suspension or fine is in the packet. No state-funded insurance, fiscal transfer or public backstop is recorded: the state bought the contradiction with rules, a refund mechanism, penalties and orders, not by bearing the pecuniary loss. The absence of an independent audit and outcome measure is recorded as a Partial/Unknown gap, not as a Fail; no failure mode is asserted because the record does not show the state thriving while the lower rungs suffered, suppressing lower capacity, or refusing to recalibrate."
+      }
+    ]
+  }
+}

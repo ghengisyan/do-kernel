@@ -9,6 +9,9 @@
   * Five kernel checks: `StrippedUnits`, `LawInflatedAs1P`, `UnmarkedBoxShift`,
     `UnfundedLiability`, `BrokenReference`.
   * Deterministic risk-density report with `f4_Then` / `f6_Now` routing.
+  * Optional coordination layer (holons, contradictions and buyers of last resort,
+    coordination promises and their redemption/default, De-Yi tests) with its own
+    deterministic `coord` audit and `{kind, subject, detail}` findings.
   * Five-condition `SocialContract` validator (`Kernel Part 3.md`).
   * `f(0-7)` `HolonState` transition guards with machine-checked invariants.
 
@@ -18,6 +21,7 @@
   lean --run ECKernel.lean audit <payload.json> [payload2.json ...]
   lean --run ECKernel.lean <payload.json>
   lean --run ECKernel.lean contract <contract.json>
+  lean --run ECKernel.lean coord <payload.json>
   ```
 -/
 
@@ -169,12 +173,132 @@ structure WelfarePosition where
   hasFundedUnderwriter : Bool
   deriving DecidableEq, Repr, FromJson, ToJson
 
+/-! ### 1.1 Coordination layer types (optional `coordination` object)
+
+The coordination layer is specified in `references/COORDINATION_SCHEMA.md`.  All fields
+are required once the optional `coordination` object is present; optional relationships
+use `""` (never a missing key).  `Unknown` is a first-class resolution, promise status,
+and test/performance outcome and is never treated as `Fail`. -/
+
+/-- How a buyer of last resort resolved a contradiction. -/
+inductive Resolution where
+  | Resolved
+  | Unresolved
+  | Deferred
+  | Unknown
+  deriving DecidableEq, Repr, FromJson, ToJson
+
+/-- Redemption status of a coordination promise. -/
+inductive PromiseStatus where
+  | Redeemed
+  | Partial
+  | Defaulted
+  | Issued
+  | Unknown
+  deriving DecidableEq, Repr, FromJson, ToJson
+
+/-- The kind of a De-Yi test.  The first three are core and required in every assessment;
+`Subsidiarity` is optional. -/
+inductive DeYiTestKind where
+  | FunctionalSubstitution
+  | UpwardAccountability
+  | Nesting
+  | Subsidiarity
+  deriving DecidableEq, Repr, FromJson, ToJson
+
+/-- Outcome shared by De-Yi tests and buyer-of-last-resort performance. -/
+inductive TestOutcome where
+  | Pass
+  | Partial
+  | Fail
+  | Unknown
+  deriving DecidableEq, Repr, FromJson, ToJson
+
+/-- Failure modes that must be consistent with the De-Yi test outcomes. -/
+inductive FailureMode where
+  | FunctionalDrift
+  | AccountabilityDecoupling
+  | NestingInversion
+  | Calcification
+  deriving DecidableEq, Repr, FromJson, ToJson
+
+/-- One holon in the (asserted, non-fixed) holarchy. -/
+structure Holon where
+  id : String
+  name : String
+  kind : String
+  coordinationFunction : String
+  constituents : List String
+  basis : String
+  evidenceRefs : List String
+  deriving DecidableEq, Repr, FromJson, ToJson
+
+/-- A contradiction between claims and the buyer of last resort that closes it. -/
+structure Contradiction where
+  id : String
+  description : String
+  claimIds : List String
+  levelHolonId : String
+  buyerOfLastResortHolonId : String
+  resolution : Resolution
+  resolutionBasis : String
+  buyerPerformance : TestOutcome
+  selfAuditMechanism : String
+  evidenceRefs : List String
+  deriving DecidableEq, Repr, FromJson, ToJson
+
+/-- One entry in the coordination promise/redemption ledger. -/
+structure CoordinationPromise where
+  id : String
+  issuerHolonId : String
+  beneficiaryHolonId : String
+  promise : String
+  unit : String
+  horizon : String
+  redemptionCondition : String
+  basis : String
+  status : PromiseStatus
+  shortfall : String
+  outcomeBasis : String
+  residualBearerHolonId : String
+  buyerOfLastResortHolonId : String
+  evidenceRefs : List String
+  deriving DecidableEq, Repr, FromJson, ToJson
+
+/-- One De-Yi test outcome for a holon. -/
+structure DeYiTest where
+  kind : DeYiTestKind
+  outcome : TestOutcome
+  basis : String
+  counterfactual : String
+  indicators : List String
+  evidenceRefs : List String
+  deriving DecidableEq, Repr, FromJson, ToJson
+
+/-- The De-Yi assessment for one holon: tests, failure modes, and free-text notes. -/
+structure DeYiAssessment where
+  holonId : String
+  tests : List DeYiTest
+  failureModes : List FailureMode
+  notes : String
+  deriving DecidableEq, Repr, FromJson, ToJson
+
+/-- The optional coordination layer of an `AuditPayload`. -/
+structure CoordinationData where
+  asOf : String
+  holons : List Holon
+  contradictions : List Contradiction
+  promises : List CoordinationPromise
+  deyi : List DeYiAssessment
+  deriving DecidableEq, Repr, FromJson, ToJson
+
 /-- The full extraction payload handed to the kernel by the compiler front-end. -/
 structure AuditPayload where
   topic : String
   claims : List Claim
   steps : List InferenceStep
   positions : List WelfarePosition
+  coordination : Option CoordinationData := none
   deriving DecidableEq, Repr, FromJson, ToJson
 
 /-! ## 2. Kernel violations and their JSON shape -/
@@ -388,8 +512,10 @@ def fModeName : FMode → String
   | .f6_Now => "f6_Now"
   | .f7_Update => "f7_Update"
 
-/-- A contradiction discovered during execution, and who absorbs its cost. -/
-structure Contradiction where
+/-- A contradiction discovered during execution, and who absorbs its cost.  (The rich
+coordination-layer `Contradiction` is defined in section 1.1; this is the minimal state
+machine record used by the f(0-7) guards.) -/
+structure ExecutionContradiction where
   description : String
   buyerOfLastResort : Option String
   deriving DecidableEq, Repr
@@ -399,7 +525,7 @@ structure HolonState where
   mode : FMode
   activeUnits : List String
   whyStake : Option String
-  contradiction : Option Contradiction
+  contradiction : Option ExecutionContradiction
   deriving DecidableEq, Repr
 
 /-- Transition guard: prevents acting (`f4_Then`) without a why (`f2_Why`), and routes
@@ -426,7 +552,7 @@ theorem no_action_without_why (s : HolonState) (hNoWhy : s.whyStake = none) :
 /-- Theorem 2 (Kernel Sample Code): an active contradiction (勿) forces escalation to
 `f6_Now` instead of blind execution. -/
 theorem contradiction_forces_axis_generation (s : HolonState) (w : String)
-    (k : Contradiction) (hWhy : s.whyStake = some w) (hContra : s.contradiction = some k) :
+    (k : ExecutionContradiction) (hWhy : s.whyStake = some w) (hContra : s.contradiction = some k) :
     (nextState s .f4_Then).mode = .f6_Now := by
   simp [nextState, hWhy, hContra]
 
@@ -447,7 +573,7 @@ theorem explicit_weave_is_exempt (p c : Claim) (s : InferenceStep)
 
 /-- A contradiction present while scanning vulnerability (`f5_What`) also escalates to
 `f6_Now`. -/
-theorem f5_contradiction_forces_f6 (s : HolonState) (k : Contradiction)
+theorem f5_contradiction_forces_f6 (s : HolonState) (k : ExecutionContradiction)
     (hContra : s.contradiction = some k) :
     (nextState s .f5_What).mode = .f6_Now := by
   simp [nextState, hContra]
@@ -557,7 +683,570 @@ theorem violation_forces_f6 (payload : AuditPayload)
   intro hf
   exact h ((routedMode_f4_iff_no_violations payload).mp hf)
 
-/-! ## 6. Five-condition 1P SocialContract (`Kernel Part 3.md`) -/
+/-! ## 6. Coordination layer audit (`coord`)
+
+The optional `coordination` object on an `AuditPayload` is audited by `checkCoordination`.
+Every finding has the uniform shape `{kind, subject, detail}` (`CoordViolation`).  The
+kernel emits no legitimacy score, no De score, no macro-organism health score, and no
+monetary redemption rate, and it never treats `Unknown` as `Fail`. -/
+
+/-! ### 6.1 Finding kinds and the violation shape -/
+
+/-- Every kind of coordination finding the kernel can emit. -/
+inductive CoordViolationKind where
+  | blankCoordinationField
+  | blankHolonField
+  | duplicateHolonId
+  | unknownHolonReference
+  | holonCycle
+  | blankContradictionField
+  | duplicateContradictionId
+  | insufficientContradictionClaims
+  | unknownClaimReference
+  | unassignedBuyerOfLastResort
+  | unsupportedBuyerPerformance
+  | blankPromiseField
+  | duplicatePromiseId
+  | unsupportedPromiseStatus
+  | unassignedDefaultLoss
+  | blankDeYiField
+  | duplicateDeYiAssessment
+  | incompleteDeYiAssessment
+  | unsupportedDeYiVerdict
+  | inconsistentFailureMode
+  deriving DecidableEq, Repr
+
+/-- The stable `"kind"` string of a coordination finding. -/
+def coordViolationKindName : CoordViolationKind → String
+  | .blankCoordinationField => "BlankCoordinationField"
+  | .blankHolonField => "BlankHolonField"
+  | .duplicateHolonId => "DuplicateHolonId"
+  | .unknownHolonReference => "UnknownHolonReference"
+  | .holonCycle => "HolonCycle"
+  | .blankContradictionField => "BlankContradictionField"
+  | .duplicateContradictionId => "DuplicateContradictionId"
+  | .insufficientContradictionClaims => "InsufficientContradictionClaims"
+  | .unknownClaimReference => "UnknownClaimReference"
+  | .unassignedBuyerOfLastResort => "UnassignedBuyerOfLastResort"
+  | .unsupportedBuyerPerformance => "UnsupportedBuyerPerformance"
+  | .blankPromiseField => "BlankPromiseField"
+  | .duplicatePromiseId => "DuplicatePromiseId"
+  | .unsupportedPromiseStatus => "UnsupportedPromiseStatus"
+  | .unassignedDefaultLoss => "UnassignedDefaultLoss"
+  | .blankDeYiField => "BlankDeYiField"
+  | .duplicateDeYiAssessment => "DuplicateDeYiAssessment"
+  | .incompleteDeYiAssessment => "IncompleteDeYiAssessment"
+  | .unsupportedDeYiVerdict => "UnsupportedDeYiVerdict"
+  | .inconsistentFailureMode => "InconsistentFailureMode"
+
+/-- A coordination finding: stable kind, the entity it concerns, and a readable detail. -/
+structure CoordViolation where
+  kind : CoordViolationKind
+  subject : String
+  detail : String
+  deriving DecidableEq, Repr
+
+/-- Explicit JSON shape of a coordination finding: `{kind, subject, detail}`. -/
+def coordViolationToOJson (v : CoordViolation) : OJson :=
+  .obj [
+    ("kind", .str (coordViolationKindName v.kind)),
+    ("subject", .str v.subject),
+    ("detail", .str v.detail)
+  ]
+
+instance : ToJson CoordViolation :=
+  ⟨fun v => ojsonToJson (coordViolationToOJson v)⟩
+
+/-! ### 6.2 Enum names and list helpers -/
+
+def resolutionName : Resolution → String
+  | .Resolved => "Resolved"
+  | .Unresolved => "Unresolved"
+  | .Deferred => "Deferred"
+  | .Unknown => "Unknown"
+
+def promiseStatusName : PromiseStatus → String
+  | .Redeemed => "Redeemed"
+  | .Partial => "Partial"
+  | .Defaulted => "Defaulted"
+  | .Issued => "Issued"
+  | .Unknown => "Unknown"
+
+def deYiTestKindName : DeYiTestKind → String
+  | .FunctionalSubstitution => "FunctionalSubstitution"
+  | .UpwardAccountability => "UpwardAccountability"
+  | .Nesting => "Nesting"
+  | .Subsidiarity => "Subsidiarity"
+
+def testOutcomeName : TestOutcome → String
+  | .Pass => "Pass"
+  | .Partial => "Partial"
+  | .Fail => "Fail"
+  | .Unknown => "Unknown"
+
+def failureModeName : FailureMode → String
+  | .FunctionalDrift => "FunctionalDrift"
+  | .AccountabilityDecoupling => "AccountabilityDecoupling"
+  | .NestingInversion => "NestingInversion"
+  | .Calcification => "Calcification"
+
+/-- Non-blank entries of a string list (used for evidence and indicator checks). -/
+def nonBlankEntries (xs : List String) : List String :=
+  xs.filter (fun s => !isBlank s)
+
+/-- `true` when at least one entry is non-blank. -/
+def hasEvidence (xs : List String) : Bool :=
+  !(nonBlankEntries xs).isEmpty
+
+/-- Join strings as an English list: `a`, `a and b`, `a, b and c`. -/
+def joinWithAnd : List String → String
+  | [] => ""
+  | [x] => x
+  | [x, y] => x ++ " and " ++ y
+  | x :: rest => x ++ ", " ++ joinWithAnd rest
+
+/-- Index a list with 0-based positions. -/
+def indexedAux {α : Type} (i : Nat) : List α → List (Nat × α)
+  | [] => []
+  | x :: rest => (i, x) :: indexedAux (i + 1) rest
+
+def indexed {α : Type} (xs : List α) : List (Nat × α) :=
+  indexedAux 0 xs
+
+/-- Resolve a holon id to the first declared holon with that id. -/
+def findHolon (holons : List Holon) (hid : String) : Option Holon :=
+  holons.find? (fun h => h.id == hid)
+
+/-! ### 6.3 Holon checks: blank fields, unique ids, constituent refs, cycles -/
+
+/-- One `UnknownHolonReference` per blank or unresolved constituent entry, in list order. -/
+def constituentViolations (holons : List Holon) (subject : String) (h : Holon) :
+    List CoordViolation :=
+  (indexed h.constituents).filterMap (fun (k, c) =>
+    if isBlank c then
+      some ⟨.unknownHolonReference, subject, s!"constituents[{k}] is blank"⟩
+    else if (findHolon holons c).isSome then
+      none
+    else
+      some ⟨.unknownHolonReference, subject,
+        s!"constituents[{k}] '{c}' does not resolve to a declared holon"⟩)
+
+/-- Resolved constituent ids of `hid`; blank and dangling ids are ignored. -/
+def resolvedConstituents (holons : List Holon) (hid : String) : List String :=
+  match findHolon holons hid with
+  | none => []
+  | some h => h.constituents.filter (fun c => !isBlank c && (findHolon holons c).isSome)
+
+/-- Search for a path from `start` back to `start` along constituent edges.  `path` is the
+current path starting at `start`; the `Nat` argument is the remaining search depth. -/
+partial def cycleFromAux (holons : List Holon) (start current : String)
+    (path : List String) : Nat → Option (List String)
+  | 0 => none
+  | fuel + 1 =>
+      (resolvedConstituents holons current).findSome? (fun c =>
+        if c == start then
+          some (path ++ [start])
+        else if path.any (fun x => x == c) then
+          none
+        else
+          cycleFromAux holons start c (path ++ [c]) fuel)
+
+/-- A constituent cycle through `start`, as a path `[start, ..., start]`, or `none`. -/
+def cycleFrom (holons : List Holon) (start : String) : Option (List String) :=
+  cycleFromAux holons start start [start] (holons.length + 1)
+
+/-- One `HolonCycle` per detected cycle, reported at the first holon in input order that is
+on the cycle; `reported` suppresses repeat reports for the other members of the cycle. -/
+def holonCycleViolations (holons : List Holon) (reported : List String) (h : Holon) :
+    List CoordViolation × List String :=
+  if isBlank h.id then ([], reported)
+  else if reported.any (fun x => x == h.id) then ([], reported)
+  else if h.constituents.any (fun c => c == h.id) then
+    ([⟨.holonCycle, h.id,
+        s!"self-constitution: '{h.id}' lists itself as a constituent"⟩],
+      h.id :: reported)
+  else
+    match cycleFrom holons h.id with
+    | none => ([], reported)
+    | some cyc =>
+        let members := cyc.take (cyc.length - 1)
+        ([⟨.holonCycle, h.id, "cycle: " ++ String.intercalate " -> " cyc⟩],
+          members ++ reported)
+
+/-- Structural checks for the holon map, in input order.  Per holon: blank mandatory fields
+(`id`, `name`, `kind`, `coordinationFunction`, `basis`), duplicate id, constituent
+references, then cycle membership.  A holon id resolves to the first holon with that id. -/
+def checkHolons (holons : List Holon) : List CoordViolation :=
+  let rec go (idx : Nat) (seen : List String) (reported : List String) :
+      List Holon → List CoordViolation
+    | [] => []
+    | h :: rest =>
+        let subject := if isBlank h.id then s!"holons[{idx}]" else h.id
+        let blankFields :=
+          (if isBlank h.id then ["id"] else []) ++
+          (if isBlank h.name then ["name"] else []) ++
+          (if isBlank h.kind then ["kind"] else []) ++
+          (if isBlank h.coordinationFunction then ["coordinationFunction"] else []) ++
+          (if isBlank h.basis then ["basis"] else [])
+        let blankVs := blankFields.map (fun f =>
+          ⟨.blankHolonField, subject, s!"{f} is blank"⟩)
+        let dupVs :=
+          if !isBlank h.id && seen.any (fun s => s == h.id) then
+            [⟨.duplicateHolonId, h.id,
+              s!"holon id '{h.id}' is declared more than once"⟩]
+          else []
+        let refVs := constituentViolations holons subject h
+        let (cycleVs, reported') := holonCycleViolations holons reported h
+        let seen' := if isBlank h.id then seen else h.id :: seen
+        blankVs ++ dupVs ++ refVs ++ cycleVs ++ go (idx + 1) seen' reported' rest
+  go 0 [] [] holons
+
+/-! ### 6.4 Contradiction checks: claims, level/buyer refs, resolution, buyer performance -/
+
+def contradictionSubject (idx : Nat) (x : Contradiction) : String :=
+  if isBlank x.id then s!"contradictions[{idx}]" else x.id
+
+/-- One `UnknownHolonReference` when `ref` is non-blank and resolves to no declared holon. -/
+def holonRefViolations (holons : List Holon) (subject fieldName ref : String) :
+    List CoordViolation :=
+  if isBlank ref then []
+  else if (findHolon holons ref).isSome then []
+  else
+    [⟨.unknownHolonReference, subject,
+      s!"{fieldName} '{ref}' does not resolve to a declared holon"⟩]
+
+/-- `claimIds` must contain at least two entries and each must resolve to a core claim. -/
+def contradictionClaimViolations (claims : List Claim) (subject : String)
+    (x : Contradiction) : List CoordViolation :=
+  let countVs :=
+    if x.claimIds.length < 2 then
+      [⟨.insufficientContradictionClaims, subject,
+        s!"claimIds must name at least two core claims, got {x.claimIds.length}"⟩]
+    else []
+  let refVs :=
+    (indexed x.claimIds).filterMap (fun (k, cid) =>
+      if isBlank cid then
+        some ⟨.unknownClaimReference, subject, s!"claimIds[{k}] is blank"⟩
+      else if (findClaim claims cid).isSome then
+        none
+      else
+        some ⟨.unknownClaimReference, subject,
+          s!"claimIds[{k}] '{cid}' does not resolve to a core claim"⟩)
+  countVs ++ refVs
+
+/-- Structural checks for contradictions, in input order.  Per contradiction: blank mandatory
+fields (`id`, `description`, `levelHolonId`, and `resolutionBasis` unless resolution is
+`Unknown`), duplicate id, `claimIds` count and references, `levelHolonId` and buyer
+references, unassigned buyer of last resort, and unsupported buyer performance. -/
+def checkContradictions (claims : List Claim) (holons : List Holon)
+    (xs : List Contradiction) : List CoordViolation :=
+  let rec go (idx : Nat) (seen : List String) : List Contradiction → List CoordViolation
+    | [] => []
+    | x :: rest =>
+        let subject := contradictionSubject idx x
+        let blankVs :=
+          (if isBlank x.id then
+              [⟨.blankContradictionField, subject, "id is blank"⟩] else []) ++
+          (if isBlank x.description then
+              [⟨.blankContradictionField, subject, "description is blank"⟩] else []) ++
+          (if isBlank x.levelHolonId then
+              [⟨.blankContradictionField, subject, "levelHolonId is blank"⟩] else []) ++
+          (if x.resolution != .Unknown && isBlank x.resolutionBasis then
+              [⟨.blankContradictionField, subject,
+                s!"resolutionBasis is required when resolution is {resolutionName x.resolution}"⟩]
+            else [])
+        let dupVs :=
+          if !isBlank x.id && seen.any (fun s => s == x.id) then
+            [⟨.duplicateContradictionId, x.id,
+              s!"contradiction id '{x.id}' is declared more than once"⟩]
+          else []
+        let claimVs := contradictionClaimViolations claims subject x
+        let refVs :=
+          holonRefViolations holons subject "levelHolonId" x.levelHolonId ++
+          holonRefViolations holons subject "buyerOfLastResortHolonId"
+            x.buyerOfLastResortHolonId
+        let unassignedVs :=
+          if (x.resolution == .Resolved || x.resolution == .Unresolved) &&
+              isBlank x.buyerOfLastResortHolonId then
+            [⟨.unassignedBuyerOfLastResort, subject,
+              s!"resolution is {resolutionName x.resolution} but buyerOfLastResortHolonId is blank"⟩]
+          else []
+        let perfVs :=
+          if x.buyerPerformance != .Unknown && !hasEvidence x.evidenceRefs then
+            [⟨.unsupportedBuyerPerformance, subject,
+              s!"buyerPerformance is {testOutcomeName x.buyerPerformance} but evidenceRefs has no non-blank source id"⟩]
+          else []
+        let seen' := if isBlank x.id then seen else x.id :: seen
+        blankVs ++ dupVs ++ claimVs ++ refVs ++ unassignedVs ++ perfVs ++
+          go (idx + 1) seen' rest
+  go 0 [] xs
+
+/-! ### 6.5 Promise ledger checks -/
+
+def promiseSubject (idx : Nat) (x : CoordinationPromise) : String :=
+  if isBlank x.id then s!"promises[{idx}]" else x.id
+
+/-- Status/evidence problem for a `Redeemed`/`Partial`/`Defaulted` promise: it needs both a
+non-blank outcome basis and at least one non-blank evidence ref. -/
+def promiseOutcomeProblem (x : CoordinationPromise) : Option String :=
+  let missing :=
+    (if isBlank x.outcomeBasis then ["a non-blank outcomeBasis"] else []) ++
+    (if !hasEvidence x.evidenceRefs then ["at least one non-blank evidenceRef"] else [])
+  if missing.isEmpty then none
+  else some s!"status {promiseStatusName x.status} requires {joinWithAnd missing}"
+
+/-- Status/evidence rule for a promise, if unsatisfied.  `Unknown` requires nothing;
+`Issued` requires evidence but no outcome basis; `Redeemed`, `Partial`, and `Defaulted`
+require both an outcome basis and evidence. -/
+def promiseStatusProblem (x : CoordinationPromise) : Option String :=
+  match x.status with
+  | .Unknown => none
+  | .Issued =>
+      if hasEvidence x.evidenceRefs then none
+      else some "status Issued requires at least one non-blank evidenceRef"
+  | .Redeemed => promiseOutcomeProblem x
+  | .Partial => promiseOutcomeProblem x
+  | .Defaulted => promiseOutcomeProblem x
+
+/-- Structural checks for the promise ledger, in input order.  Per promise: blank mandatory
+terms (`id`, `issuerHolonId`, `beneficiaryHolonId`, `promise`, `unit`, `horizon`,
+`redemptionCondition`, `basis`, and `shortfall` for `Partial`/`Defaulted`), duplicate id,
+holon references, unsupported status, and unassigned default loss. -/
+def checkPromises (holons : List Holon) (xs : List CoordinationPromise) :
+    List CoordViolation :=
+  let rec go (idx : Nat) (seen : List String) : List CoordinationPromise → List CoordViolation
+    | [] => []
+    | x :: rest =>
+        let subject := promiseSubject idx x
+        let blankFields :=
+          (if isBlank x.id then ["id"] else []) ++
+          (if isBlank x.issuerHolonId then ["issuerHolonId"] else []) ++
+          (if isBlank x.beneficiaryHolonId then ["beneficiaryHolonId"] else []) ++
+          (if isBlank x.promise then ["promise"] else []) ++
+          (if isBlank x.unit then ["unit"] else []) ++
+          (if isBlank x.horizon then ["horizon"] else []) ++
+          (if isBlank x.redemptionCondition then ["redemptionCondition"] else []) ++
+          (if isBlank x.basis then ["basis"] else [])
+        let blankVs := blankFields.map (fun f =>
+          ⟨.blankPromiseField, subject, s!"{f} is blank"⟩)
+        let shortfallVs :=
+          if (x.status == .Partial || x.status == .Defaulted) && isBlank x.shortfall then
+            [⟨.blankPromiseField, subject,
+              s!"shortfall is required when status is {promiseStatusName x.status}"⟩]
+          else []
+        let dupVs :=
+          if !isBlank x.id && seen.any (fun s => s == x.id) then
+            [⟨.duplicatePromiseId, x.id,
+              s!"promise id '{x.id}' is declared more than once"⟩]
+          else []
+        let refVs :=
+          holonRefViolations holons subject "issuerHolonId" x.issuerHolonId ++
+          holonRefViolations holons subject "beneficiaryHolonId" x.beneficiaryHolonId ++
+          holonRefViolations holons subject "residualBearerHolonId" x.residualBearerHolonId ++
+          holonRefViolations holons subject "buyerOfLastResortHolonId"
+            x.buyerOfLastResortHolonId
+        let statusVs :=
+          match promiseStatusProblem x with
+          | none => []
+          | some detail => [⟨.unsupportedPromiseStatus, subject, detail⟩]
+        let unassignedVs :=
+          if (x.status == .Partial || x.status == .Defaulted) &&
+              isBlank x.residualBearerHolonId && isBlank x.buyerOfLastResortHolonId then
+            [⟨.unassignedDefaultLoss, subject,
+              s!"status {promiseStatusName x.status} names neither residualBearerHolonId nor buyerOfLastResortHolonId"⟩]
+          else []
+        let seen' := if isBlank x.id then seen else x.id :: seen
+        blankVs ++ shortfallVs ++ dupVs ++ refVs ++ statusVs ++ unassignedVs ++
+          go (idx + 1) seen' rest
+  go 0 [] xs
+
+/-! ### 6.6 De-Yi checks: core tests, verdict support, failure-mode consistency -/
+
+def deYiSubject (idx : Nat) (a : DeYiAssessment) : String :=
+  if isBlank a.holonId then s!"deyi[{idx}]" else a.holonId
+
+/-- The core De-Yi test kinds that every assessment must contain. -/
+def coreDeYiTestKinds : List DeYiTestKind :=
+  [.FunctionalSubstitution, .UpwardAccountability, .Nesting]
+
+/-- Core test kinds missing from `tests`, in canonical order. -/
+def missingCoreDeYiTests (tests : List DeYiTest) : List DeYiTestKind :=
+  coreDeYiTestKinds.filter (fun k => !(tests.any (fun t => t.kind == k)))
+
+/-- Missing support requirements for one De-Yi test; empty for `Unknown` outcomes. -/
+def deYiVerdictProblems (t : DeYiTest) : List String :=
+  if t.outcome == .Unknown then []
+  else
+    (if isBlank t.basis then ["a non-blank basis"] else []) ++
+    (if !hasEvidence t.indicators then ["at least one non-blank indicator"] else []) ++
+    (if !hasEvidence t.evidenceRefs then ["at least one non-blank evidenceRef"] else []) ++
+    (if t.kind == .FunctionalSubstitution && isBlank t.counterfactual then
+        ["a non-blank counterfactual"] else [])
+
+/-- One `UnsupportedDeYiVerdict` per non-`Unknown` test that lacks required support. -/
+def deYiTestViolations (subject : String) (t : DeYiTest) : List CoordViolation :=
+  let problems := deYiVerdictProblems t
+  if problems.isEmpty then []
+  else
+    [⟨.unsupportedDeYiVerdict, subject ++ ":" ++ deYiTestKindName t.kind,
+      s!"outcome {testOutcomeName t.outcome} requires " ++ joinWithAnd problems⟩]
+
+/-- Outcome of the first test of `kind`, if present. -/
+def deYiOutcomeOf (tests : List DeYiTest) (kind : DeYiTestKind) : Option TestOutcome :=
+  (tests.find? (fun t => t.kind == kind)).map (fun t => t.outcome)
+
+/-- The test kind that must be `Fail` or `Partial` for a listed failure mode to be grounded.
+`Calcification` requires a `Subsidiarity` test with outcome `Fail` or `Partial`; the
+schema's free-text "explicit absence of revision" is not a structured field, so the kernel
+does not infer calcification from prose. -/
+def failureModeTestKind : FailureMode → DeYiTestKind
+  | .FunctionalDrift => .FunctionalSubstitution
+  | .AccountabilityDecoupling => .UpwardAccountability
+  | .NestingInversion => .Nesting
+  | .Calcification => .Subsidiarity
+
+/-- One `InconsistentFailureMode` per listed failure mode not grounded in a matching
+`Fail`/`Partial` test outcome.  `Unknown` never grounds a failure mode. -/
+def failureModeViolations (subject : String) (tests : List DeYiTest)
+    (mode : FailureMode) : List CoordViolation :=
+  let kind := failureModeTestKind mode
+  let kindName := deYiTestKindName kind
+  let modeName := failureModeName mode
+  match deYiOutcomeOf tests kind with
+  | none =>
+      [⟨.inconsistentFailureMode, subject,
+        s!"failure mode {modeName} requires a {kindName} test, but none is present"⟩]
+  | some outcome =>
+      if outcome == .Fail || outcome == .Partial then []
+      else
+        [⟨.inconsistentFailureMode, subject,
+          s!"failure mode {modeName} requires {kindName} outcome Fail or Partial, got {testOutcomeName outcome}"⟩]
+
+/-- Structural checks for De-Yi assessments, in input order.  Per assessment: blank holonId,
+unknown holon reference, duplicate assessment for the same holon, missing core tests,
+unsupported non-`Unknown` verdicts, and failure modes inconsistent with test outcomes. -/
+def checkDeYi (holons : List Holon) (xs : List DeYiAssessment) : List CoordViolation :=
+  let rec go (idx : Nat) (seen : List String) : List DeYiAssessment → List CoordViolation
+    | [] => []
+    | a :: rest =>
+        let subject := deYiSubject idx a
+        let blankVs :=
+          if isBlank a.holonId then
+            [⟨.blankDeYiField, subject, "holonId is blank"⟩]
+          else []
+        let refVs := holonRefViolations holons subject "holonId" a.holonId
+        let dupVs :=
+          if !isBlank a.holonId && seen.any (fun s => s == a.holonId) then
+            [⟨.duplicateDeYiAssessment, a.holonId,
+              s!"holon '{a.holonId}' has more than one De-Yi assessment"⟩]
+          else []
+        let incompleteVs :=
+          let missing := missingCoreDeYiTests a.tests
+          if missing.isEmpty then []
+          else
+            [⟨.incompleteDeYiAssessment, subject,
+              "missing required core tests: " ++
+                String.intercalate ", " (missing.map deYiTestKindName)⟩]
+        let testVs := a.tests.flatMap (fun t => deYiTestViolations subject t)
+        let modeVs := a.failureModes.flatMap (fun m => failureModeViolations subject a.tests m)
+        let seen' := if isBlank a.holonId then seen else a.holonId :: seen
+        blankVs ++ refVs ++ dupVs ++ incompleteVs ++ testVs ++ modeVs ++
+          go (idx + 1) seen' rest
+  go 0 [] xs
+
+/-! ### 6.7 Coordination report and routing -/
+
+/-- Run every coordination-layer check.  Order: coordination-level fields, holons,
+contradictions, promises, De-Yi assessments (input order within each section). -/
+def checkCoordination (claims : List Claim) (coord : CoordinationData) :
+    List CoordViolation :=
+  let asOfVs :=
+    if isBlank coord.asOf then
+      [⟨.blankCoordinationField, "coordination", "asOf is blank"⟩]
+    else []
+  asOfVs ++
+    checkHolons coord.holons ++
+    checkContradictions claims coord.holons coord.contradictions ++
+    checkPromises coord.holons coord.promises ++
+    checkDeYi coord.holons coord.deyi
+
+/-- Coordination routing: no findings route to `f4_Then`; any finding routes to `f6_Now`. -/
+def coordRouteMode : List CoordViolation → FMode
+  | [] => .f4_Then
+  | _ :: _ => .f6_Now
+
+/-- Count coordination findings of a given kind. -/
+def countCoordKind (kind : CoordViolationKind) : List CoordViolation → Nat
+  | [] => 0
+  | v :: vs => (if v.kind == kind then 1 else 0) + countCoordKind kind vs
+
+/-- Number of De-Yi tests with outcome `Unknown` across all assessments. -/
+def countUnknownDeYiTests (assessments : List DeYiAssessment) : Nat :=
+  (assessments.map (fun a => (a.tests.filter (fun t => t.outcome == .Unknown)).length)).sum
+
+/-- The verified coordination audit report.  All fields are explicit and ordered. -/
+structure CoordReport where
+  topic : String
+  asOf : String
+  routedMode : FMode
+  violations : List CoordViolation
+  holonCount : Nat
+  contradictionCount : Nat
+  promiseCount : Nat
+  deyiCount : Nat
+  unassignedBuyerCount : Nat
+  unassignedDefaultCount : Nat
+  unknownDeYiTestCount : Nat
+  deriving DecidableEq, Repr
+
+/-- Audit the optional coordination layer of a payload.  The report counts are raw ledger
+sizes (`holonCount`, `contradictionCount`, `promiseCount`, `deyiCount` = number of De-Yi
+assessments), the two unassigned counts count `UnassignedBuyerOfLastResort` and
+`UnassignedDefaultLoss` findings, and `unknownDeYiTestCount` counts De-Yi tests whose
+outcome is `Unknown` (which is not a failure). -/
+def coordinationReport (payload : AuditPayload) (coord : CoordinationData) : CoordReport :=
+  let violations := checkCoordination payload.claims coord
+  { topic := payload.topic
+    asOf := coord.asOf
+    routedMode := coordRouteMode violations
+    violations := violations
+    holonCount := coord.holons.length
+    contradictionCount := coord.contradictions.length
+    promiseCount := coord.promises.length
+    deyiCount := coord.deyi.length
+    unassignedBuyerCount := countCoordKind .unassignedBuyerOfLastResort violations
+    unassignedDefaultCount := countCoordKind .unassignedDefaultLoss violations
+    unknownDeYiTestCount := countUnknownDeYiTests coord.deyi }
+
+/-- Explicit coordination report JSON shape, in the documented field order. -/
+def coordReportToOJson (r : CoordReport) : OJson :=
+  .obj [
+    ("topic", .str r.topic),
+    ("asOf", .str r.asOf),
+    ("routedMode", .str (fModeName r.routedMode)),
+    ("violations", .arr (r.violations.map coordViolationToOJson)),
+    ("holonCount", .nat r.holonCount),
+    ("contradictionCount", .nat r.contradictionCount),
+    ("promiseCount", .nat r.promiseCount),
+    ("deyiCount", .nat r.deyiCount),
+    ("unassignedBuyerCount", .nat r.unassignedBuyerCount),
+    ("unassignedDefaultCount", .nat r.unassignedDefaultCount),
+    ("unknownDeYiTestCount", .nat r.unknownDeYiTestCount)
+  ]
+
+instance : ToJson CoordReport :=
+  ⟨fun r => ojsonToJson (coordReportToOJson r)⟩
+
+/-- A coordination report with no findings routes to `f4_Then`; any finding routes to
+`f6_Now`. -/
+theorem coord_routedMode_f4_iff_no_violations (payload : AuditPayload)
+    (coord : CoordinationData) :
+    (coordinationReport payload coord).routedMode = .f4_Then ↔
+      (coordinationReport payload coord).violations = [] := by
+  simp only [coordinationReport, coordRouteMode]
+  cases checkCoordination payload.claims coord <;> simp
+
+/-! ## 7. Five-condition 1P SocialContract (`Kernel Part 3.md`) -/
 
 /-- A concrete boundary: what counts as one, over what window, with explicit exclusions. -/
 structure PracticeUnit where
@@ -698,13 +1387,14 @@ def contractToOJson (sc : SocialContract) : OJson :=
     ("rejections", .arr ((auditContract sc).map (fun r => .str (rejectionName r))))
   ]
 
-/-! ## 7. CLI -/
+/-! ## 8. CLI -/
 
 def usageText : String :=
   "Usage:\n" ++
   "  lean --run ECKernel.lean audit <payload.json> [payload2.json ...]\n" ++
   "  lean --run ECKernel.lean <payload.json>\n" ++
-  "  lean --run ECKernel.lean contract <contract.json>"
+  "  lean --run ECKernel.lean contract <contract.json>\n" ++
+  "  lean --run ECKernel.lean coord <payload.json>"
 
 /-- Read and audit one payload file.  Read, parse and schema errors are returned as
 `Except.error` so the CLI can report the offending path and exit non-zero. -/
@@ -730,6 +1420,24 @@ def loadContract (path : String) : IO (Except String SocialContract) := do
         match fromJson? (α := SocialContract) json with
         | .error err => pure (.error s!"{path}: contract schema mismatch: {err}")
         | .ok sc => pure (.ok sc)
+  catch e =>
+    pure (.error s!"{path}: cannot read file: {e}")
+
+/-- Read and audit the coordination layer of one payload file.  Read, parse, schema and
+missing-coordination errors are returned as `Except.error` so the CLI can report the
+offending path and exit non-zero. -/
+def coordFile (path : String) : IO (Except String CoordReport) := do
+  try
+    let raw ← IO.FS.readFile path
+    match Json.parse raw with
+    | .error err => pure (.error s!"{path}: JSON parse error: {err}")
+    | .ok json =>
+        match fromJson? (α := AuditPayload) json with
+        | .error err => pure (.error s!"{path}: payload schema mismatch: {err}")
+        | .ok payload =>
+            match payload.coordination with
+            | none => pure (.error s!"{path}: payload has no coordination section")
+            | some coord => pure (.ok (coordinationReport payload coord))
   catch e =>
     pure (.error s!"{path}: cannot read file: {e}")
 
@@ -761,6 +1469,15 @@ def runCli (args : List String) : IO Unit := do
           IO.eprintln msg
           IO.Process.exit 1
       | .ok sc => IO.println (OJson.render (contractToOJson sc))
+  | ["coord"] =>
+      IO.eprintln usageText
+      IO.Process.exit 1
+  | ["coord", path] =>
+      match ← coordFile path with
+      | .error msg =>
+          IO.eprintln msg
+          IO.Process.exit 1
+      | .ok report => IO.println (OJson.render (coordReportToOJson report))
   | [path] =>
       match ← auditFile path with
       | .error msg =>

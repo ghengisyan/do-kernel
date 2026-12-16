@@ -17,11 +17,15 @@
 $ErrorActionPreference = 'Stop'
 
 $kernelDir = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
-if (-not $env:ELAN_HOME) { $env:ELAN_HOME = 'D:\2027Vault\.lean\elan' }
-$env:Path = (Join-Path $env:ELAN_HOME 'bin') + ';' + $env:Path
+$repoDir = (Resolve-Path (Join-Path $kernelDir '..')).Path
+if (-not $env:ELAN_HOME) {
+    $siblingElan = Join-Path (Split-Path $repoDir -Parent) '.lean\elan'
+    if (Test-Path $siblingElan) { $env:ELAN_HOME = $siblingElan }
+}
+if ($env:ELAN_HOME) { $env:Path = (Join-Path $env:ELAN_HOME 'bin') + ';' + $env:Path }
 $leanCmd = Get-Command lean -ErrorAction SilentlyContinue
 if (-not $leanCmd) {
-    Write-Host '[FATAL] lean not found. Set ELAN_HOME (default D:\2027Vault\.lean\elan) and retry.'
+    Write-Host '[FATAL] lean not found. Set ELAN_HOME to your elan directory and retry.'
     exit 2
 }
 $leanExe = $leanCmd.Source
@@ -93,6 +97,19 @@ function Get-ShapeError {
     return $null
 }
 
+function Get-CoordShapeError {
+    param($Violations)
+    $i = 0
+    foreach ($v in @($Violations | Where-Object { $null -ne $_ })) {
+        $actual = (@($v.PSObject.Properties.Name) | Sort-Object) -join ','
+        if ($actual -ne 'detail,kind,subject') {
+            return ('violation ' + $i + ' (' + [string]$v.kind + '): fields [' + $actual + '], expected [detail,kind,subject]')
+        }
+        $i++
+    }
+    return $null
+}
+
 function Get-JsonArray {
     param($Result)
     $parsed = Convert-JsonText $Result.StdOut
@@ -122,6 +139,10 @@ $violationFields = @{
     UnfundedLiability = ((@('kind', 'positionName', 'upsideCapturer', 'lossAbsorber', 'hasFundedUnderwriter', 'reasons') | Sort-Object) -join ',')
     BrokenReference   = ((@('kind', 'stepIndex', 'field', 'missingId', 'premiseId', 'conclusionId') | Sort-Object) -join ',')
 }
+
+$coordReportFields = (@('topic', 'asOf', 'routedMode', 'violations', 'holonCount',
+    'contradictionCount', 'promiseCount', 'deyiCount', 'unassignedBuyerCount',
+    'unassignedDefaultCount', 'unknownDeYiTestCount') | Sort-Object) -join ','
 
 Write-Host ('ECKernel verification (project: ' + $kernelDir + ')')
 
@@ -202,7 +223,56 @@ $c = (Get-JsonArray $r)[0]
 $rej = (@($c.rejections | Where-Object { $null -ne $_ } | ForEach-Object { [string]$_ }) -join ',')
 Check 'contract failing: valid=false, all five rejections in condition order' ($r.ExitCode -eq 0 -and $c.valid -eq $false -and $rej -eq 'DishonestRegister,UnboundedUnits,MissingBottleneck,UnfundedTailRisk,MissingSunsetOrNesting') ('got ' + $rej)
 
-# --- 5. edge cases --------------------------------------------------------------
+# --- 5. coordination layer ------------------------------------------------------
+$r = Invoke-Lean -LeanArgs @('--run', 'ECKernel.lean', 'coord', 'samples/coordination_clean.json')
+Check 'coord clean: exit 0, stderr empty' ($r.ExitCode -eq 0 -and $r.StdErr.Trim() -eq '') ('exit=' + $r.ExitCode + ' stderr=[' + $r.StdErr.Trim() + ']')
+$c = Convert-JsonText $r.StdOut
+Check 'coord clean: stdout is one report object with exactly the documented fields' ($r.StdOut.TrimStart().StartsWith('{') -and $null -ne $c -and (((@($c.PSObject.Properties.Name) | Sort-Object) -join ',') -eq $coordReportFields))
+Check 'coord clean: f4_Then, zero findings, topic and asOf preserved' ($c.routedMode -eq 'f4_Then' -and @($c.violations | Where-Object { $null -ne $_ }).Count -eq 0 -and $c.topic -eq 'Regional Grid Buildout: Household Cost-Shift Audit (Dec 2026)' -and $c.asOf -eq '2026-12-16')
+Check 'coord clean: holon=4 contradiction=2 promise=4 deyi=2 unassignedBuyer=0 unassignedDefault=0 unknownDeYi=1' ($c.holonCount -eq 4 -and $c.contradictionCount -eq 2 -and $c.promiseCount -eq 4 -and $c.deyiCount -eq 2 -and $c.unassignedBuyerCount -eq 0 -and $c.unassignedDefaultCount -eq 0 -and $c.unknownDeYiTestCount -eq 1)
+
+$r = Invoke-Lean -LeanArgs @('--run', 'ECKernel.lean', 'coord', 'samples/coordination_findings.json')
+Check 'coord findings: exit 0, stderr empty (findings are a report, not an error)' ($r.ExitCode -eq 0 -and $r.StdErr.Trim() -eq '') ('exit=' + $r.ExitCode + ' stderr=[' + $r.StdErr.Trim() + ']')
+$c = Convert-JsonText $r.StdOut
+$cv = @($c.violations | Where-Object { $null -ne $_ })
+Check 'coord findings: f6_Now, 25 findings, exact report fields' ($c.routedMode -eq 'f6_Now' -and $cv.Count -eq 25 -and (((@($c.PSObject.Properties.Name) | Sort-Object) -join ',') -eq $coordReportFields)) ('count=' + $cv.Count)
+Check 'coord findings: every finding has exactly kind, subject, detail' ($null -eq (Get-CoordShapeError -Violations $cv)) ([string](Get-CoordShapeError -Violations $cv))
+$expectedFindingsKinds = 'BlankHolonField,UnknownHolonReference,HolonCycle,HolonCycle,DuplicateHolonId,BlankContradictionField,InsufficientContradictionClaims,UnassignedBuyerOfLastResort,UnsupportedBuyerPerformance,UnknownClaimReference,UnknownHolonReference,UnknownHolonReference,BlankPromiseField,UnknownHolonReference,UnsupportedPromiseStatus,UnassignedDefaultLoss,UnsupportedPromiseStatus,IncompleteDeYiAssessment,UnsupportedDeYiVerdict,InconsistentFailureMode,InconsistentFailureMode,IncompleteDeYiAssessment,UnsupportedDeYiVerdict,InconsistentFailureMode,UnknownHolonReference'
+Check 'coord findings: finding kinds in documented order (holons, contradictions, promises, deyi)' ((Get-Kinds $cv) -eq $expectedFindingsKinds) ('got ' + (Get-Kinds $cv))
+Check 'coord findings: holon=8 contradiction=3 promise=4 deyi=3 unassignedBuyer=1 unassignedDefault=1 unknownDeYi=1' ($c.holonCount -eq 8 -and $c.contradictionCount -eq 3 -and $c.promiseCount -eq 4 -and $c.deyiCount -eq 3 -and $c.unassignedBuyerCount -eq 1 -and $c.unassignedDefaultCount -eq 1 -and $c.unknownDeYiTestCount -eq 1)
+$cyc = @($cv | Where-Object { $_.kind -eq 'HolonCycle' })
+Check 'coord findings: H4/H5 cycle reported once at H4, H6 self-constitution separate' ($cyc.Count -eq 2 -and $cyc[0].subject -eq 'H4' -and $cyc[0].detail -eq 'cycle: H4 -> H5 -> H4' -and $cyc[1].subject -eq 'H6' -and $cyc[1].detail -eq "self-constitution: 'H6' lists itself as a constituent") ('got ' + (($cyc | ForEach-Object { $_.subject + ':' + $_.detail }) -join ';'))
+$x1 = @($cv | Where-Object { $_.subject -eq 'X1' })
+Check 'coord findings: X1 gets blank basis, too-few claims, unassigned buyer, unsupported performance' ($x1.Count -eq 4 -and (Get-Kinds $x1) -eq 'BlankContradictionField,InsufficientContradictionClaims,UnassignedBuyerOfLastResort,UnsupportedBuyerPerformance') ('got ' + (Get-Kinds $x1))
+$h1fs = @($cv | Where-Object { $_.kind -eq 'UnsupportedDeYiVerdict' -and $_.subject -eq 'H1:FunctionalSubstitution' })
+Check 'coord findings: H1 functional-substitution Pass without counterfactual is flagged' ($h1fs.Count -eq 1 -and $h1fs[0].detail -eq 'outcome Pass requires a non-blank counterfactual') ('got ' + (($h1fs | ForEach-Object { $_.detail }) -join ';'))
+Check 'coord findings: Unknown FS outcome is not a verdict failure and does not ground FunctionalDrift' (@($cv | Where-Object { $_.kind -eq 'UnsupportedDeYiVerdict' -and $_.subject -eq 'H2:FunctionalSubstitution' }).Count -eq 0 -and @($cv | Where-Object { $_.kind -eq 'InconsistentFailureMode' -and $_.subject -eq 'H2' -and $_.detail -match 'FunctionalDrift.*got Unknown' }).Count -eq 1)
+$r = Invoke-Lean -LeanArgs @('--run', 'ECKernel.lean', 'audit', 'samples/coordination_findings.json')
+$rep = (Get-JsonArray $r)[0]
+Check 'audit ignores coordination: findings payload still audits core to f4_Then, riskScore 0, claims 4/4' ($r.ExitCode -eq 0 -and $rep.routedMode -eq 'f4_Then' -and $rep.riskScore -eq 0 -and $rep.validClaims -eq 4 -and $rep.totalClaims -eq 4)
+
+$r = Invoke-Lean -LeanArgs @('--run', 'ECKernel.lean', 'coord', 'tests/coord_edge_cases.json')
+Check 'coord edge: exit 0, stderr empty' ($r.ExitCode -eq 0 -and $r.StdErr.Trim() -eq '') ('exit=' + $r.ExitCode + ' stderr=[' + $r.StdErr.Trim() + ']')
+$c = Convert-JsonText $r.StdOut
+$cv = @($c.violations | Where-Object { $null -ne $_ })
+Check 'coord edge: f6_Now, 27 findings, exact report fields' ($c.routedMode -eq 'f6_Now' -and $cv.Count -eq 27 -and (((@($c.PSObject.Properties.Name) | Sort-Object) -join ',') -eq $coordReportFields)) ('count=' + $cv.Count)
+Check 'coord edge: every finding has exactly kind, subject, detail' ($null -eq (Get-CoordShapeError -Violations $cv)) ([string](Get-CoordShapeError -Violations $cv))
+$expectedEdgeKinds = 'BlankCoordinationField,BlankHolonField,BlankHolonField,DuplicateHolonId,UnsupportedBuyerPerformance,UnassignedBuyerOfLastResort,DuplicateContradictionId,UnsupportedPromiseStatus,UnsupportedPromiseStatus,UnsupportedPromiseStatus,UnassignedDefaultLoss,BlankPromiseField,DuplicatePromiseId,BlankPromiseField,BlankPromiseField,UnsupportedDeYiVerdict,UnsupportedDeYiVerdict,UnsupportedDeYiVerdict,UnsupportedDeYiVerdict,InconsistentFailureMode,InconsistentFailureMode,InconsistentFailureMode,InconsistentFailureMode,InconsistentFailureMode,IncompleteDeYiAssessment,DuplicateDeYiAssessment,BlankDeYiField'
+Check 'coord edge: finding kinds in documented order' ((Get-Kinds $cv) -eq $expectedEdgeKinds) ('got ' + (Get-Kinds $cv))
+Check 'coord edge: holon=5 contradiction=5 promise=10 deyi=5 unassignedBuyer=1 unassignedDefault=1 unknownDeYi=10' ($c.holonCount -eq 5 -and $c.contradictionCount -eq 5 -and $c.promiseCount -eq 10 -and $c.deyiCount -eq 5 -and $c.unassignedBuyerCount -eq 1 -and $c.unassignedDefaultCount -eq 1 -and $c.unknownDeYiTestCount -eq 10)
+Check 'coord edge: blank-id holon and blank De-Yi holonId fall back to indexed subjects' (@($cv | Where-Object { $_.kind -eq 'BlankHolonField' -and $_.subject -eq 'holons[3]' }).Count -eq 2 -and @($cv | Where-Object { $_.kind -eq 'BlankDeYiField' -and $_.subject -eq 'deyi[4]' }).Count -eq 1)
+$x0 = @($cv | Where-Object { $_.subject -eq 'X0' })
+Check 'coord edge: Unknown resolution and Deferred resolution are clean; duplicate X0 only trips duplicate id' ($x0.Count -eq 1 -and $x0[0].kind -eq 'DuplicateContradictionId' -and @($cv | Where-Object { $_.subject -eq 'X1' }).Count -eq 0 -and @($cv | Where-Object { $_.subject -eq 'X2' }).Count -eq 1 -and @($cv | Where-Object { $_.subject -eq 'X3' }).Count -eq 1)
+Check 'coord edge: Issued-with-evidence, Unknown status and Defaulted-with-residual-bearer are clean' (@($cv | Where-Object { $_.subject -eq 'P0' -and $_.kind -ne 'DuplicatePromiseId' }).Count -eq 0 -and @($cv | Where-Object { $_.subject -eq 'P2' }).Count -eq 0 -and @($cv | Where-Object { $_.subject -eq 'P6' }).Count -eq 0 -and @($cv | Where-Object { $_.subject -eq 'P4' -and $_.detail -eq 'status Redeemed requires a non-blank outcomeBasis' }).Count -eq 1)
+$h1modes = @($cv | Where-Object { $_.kind -eq 'InconsistentFailureMode' -and $_.subject -eq 'H1' })
+Check 'coord edge: all four failure modes against Unknown outcomes are inconsistent (got Unknown)' ($h1modes.Count -eq 4 -and @($h1modes | Where-Object { $_.detail -match 'got Unknown' }).Count -eq 4)
+$h2v = @($cv | Where-Object { $_.kind -eq 'UnsupportedDeYiVerdict' -and $_.subject -like 'H2:*' })
+Check 'coord edge: each non-Unknown H2 test is missing exactly one support element' ($h2v.Count -eq 4 -and $h2v[0].subject -eq 'H2:FunctionalSubstitution' -and $h2v[0].detail -eq 'outcome Pass requires a non-blank counterfactual' -and $h2v[1].detail -eq 'outcome Partial requires a non-blank basis' -and $h2v[2].detail -eq 'outcome Partial requires at least one non-blank indicator' -and $h2v[3].detail -eq 'outcome Partial requires at least one non-blank evidenceRef') ('got ' + (($h2v | ForEach-Object { $_.subject + '=' + $_.detail }) -join ';'))
+$h0inc = @($cv | Where-Object { $_.kind -eq 'IncompleteDeYiAssessment' -and $_.subject -eq 'H0' })
+Check 'coord edge: missing core tests are listed in canonical order' ($h0inc.Count -eq 1 -and $h0inc[0].detail -eq 'missing required core tests: UpwardAccountability, Nesting') ('got ' + (($h0inc | ForEach-Object { $_.detail }) -join ';'))
+Check 'coord edge: blank asOf and duplicate De-Yi assessment are flagged' (@($cv | Where-Object { $_.kind -eq 'BlankCoordinationField' }).Count -eq 1 -and @($cv | Where-Object { $_.kind -eq 'DuplicateDeYiAssessment' -and $_.subject -eq 'H2' }).Count -eq 1)
+
+# --- 6. edge cases --------------------------------------------------------------
 $r = Invoke-Lean -LeanArgs @('--run', 'ECKernel.lean', 'audit', 'tests/edge_cases.json')
 $rep = (Get-JsonArray $r)[0]
 $viols = @($rep.violations | Where-Object { $null -ne $_ })
@@ -222,7 +292,7 @@ $r = Invoke-Lean -LeanArgs @('--run', 'ECKernel.lean', 'audit', 'tests/empty.jso
 $rep = (Get-JsonArray $r)[0]
 Check 'empty payload: f4_Then, zero violations, 0/0 claims, riskScore 0' ($r.ExitCode -eq 0 -and $rep.routedMode -eq 'f4_Then' -and @($rep.violations | Where-Object { $null -ne $_ }).Count -eq 0 -and $rep.validClaims -eq 0 -and $rep.totalClaims -eq 0 -and $rep.riskScore -eq 0)
 
-# --- 6. error handling ----------------------------------------------------------
+# --- 7. error handling ----------------------------------------------------------
 $r = Invoke-Lean -LeanArgs @('--run', 'ECKernel.lean', 'audit', 'tests/bad_json.json')
 Check 'bad JSON: exit 1, stderr JSON parse error, stdout empty' ($r.ExitCode -eq 1 -and $r.StdOut.Trim() -eq '' -and $r.StdErr -match 'JSON parse error')
 $r = Invoke-Lean -LeanArgs @('--run', 'ECKernel.lean', 'audit', 'tests/bad_schema.json')
@@ -239,6 +309,18 @@ $r = Invoke-Lean -LeanArgs @('--run', 'ECKernel.lean', 'contract')
 Check 'contract without path: exit 1, usage on stderr' ($r.ExitCode -eq 1 -and $r.StdOut.Trim() -eq '' -and $r.StdErr -match 'Usage:')
 $r = Invoke-Lean -LeanArgs @('--run', 'ECKernel.lean', 'contract', 'samples/clean.json')
 Check 'contract on a non-contract JSON: exit 1, contract schema mismatch' ($r.ExitCode -eq 1 -and $r.StdOut.Trim() -eq '' -and $r.StdErr -match 'contract schema mismatch')
+$r = Invoke-Lean -LeanArgs @('--run', 'ECKernel.lean', 'coord')
+Check 'coord without path: exit 1, usage on stderr, stdout empty' ($r.ExitCode -eq 1 -and $r.StdOut.Trim() -eq '' -and $r.StdErr -match 'Usage:')
+$r = Invoke-Lean -LeanArgs @('--run', 'ECKernel.lean', 'coord', 'samples/clean.json')
+Check 'coord on a payload without coordination: exit 1, no coordination section, stdout empty' ($r.ExitCode -eq 1 -and $r.StdOut.Trim() -eq '' -and $r.StdErr -match 'payload has no coordination section')
+$r = Invoke-Lean -LeanArgs @('--run', 'ECKernel.lean', 'coord', 'tests/coord_bad_schema.json')
+Check 'coord bad schema: exit 1, payload schema mismatch, stdout empty' ($r.ExitCode -eq 1 -and $r.StdOut.Trim() -eq '' -and $r.StdErr -match 'payload schema mismatch')
+$r = Invoke-Lean -LeanArgs @('--run', 'ECKernel.lean', 'coord', 'tests/bad_json.json')
+Check 'coord bad JSON: exit 1, JSON parse error, stdout empty' ($r.ExitCode -eq 1 -and $r.StdOut.Trim() -eq '' -and $r.StdErr -match 'JSON parse error')
+$r = Invoke-Lean -LeanArgs @('--run', 'ECKernel.lean', 'coord', 'tests/does_not_exist.json')
+Check 'coord missing file: exit 1, cannot read file, stdout empty' ($r.ExitCode -eq 1 -and $r.StdOut.Trim() -eq '' -and $r.StdErr -match 'cannot read file')
+$r = Invoke-Lean -LeanArgs @('--run', 'ECKernel.lean', 'coord', 'samples/coordination_clean.json', 'samples/clean.json')
+Check 'coord with an extra path: exit 1, usage on stderr, stdout empty' ($r.ExitCode -eq 1 -and $r.StdOut.Trim() -eq '' -and $r.StdErr -match 'Usage:')
 
 # --- summary --------------------------------------------------------------------
 Write-Host ''

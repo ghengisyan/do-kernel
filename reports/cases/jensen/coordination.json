@@ -1,0 +1,405 @@
+{
+  "asOf": "2026-12-16",
+  "holons": [
+    {
+      "id": "H0",
+      "name": "U.S. households / utility ratepayers",
+      "kind": "household",
+      "coordinationFunction": "Reproduce the labour and demand the buildout depends on and, through the tariff and rate case, carry the fixed cost of the distribution grid and the energy transition.",
+      "constituents": [],
+      "basis": "The billing unit nested in a local grid and a state rate case; the affected lower-holon position in the working paper. Workers (H1) overlap this level but are separated because the packet treats income risk as a distinct exposure.",
+      "evidenceRefs": ["T16", "T21", "T14", "T22"]
+    },
+    {
+      "id": "H1",
+      "name": "U.S. white-collar knowledge workers",
+      "kind": "worker",
+      "coordinationFunction": "Supply skilled labour, organizational knowledge, and tax base; absorb income risk when tasks are automated.",
+      "constituents": [],
+      "basis": "A cross-cutting position within households and firms; separated because the working paper and the Axios/China Daily record treat white-collar displacement and autonomous task execution as a distinct exposure.",
+      "evidenceRefs": ["T19", "T23"]
+    },
+    {
+      "id": "H2",
+      "name": "Small builders / independent developers / startups",
+      "kind": "firm",
+      "coordinationFunction": "Experiment, deploy, and diffuse models downstream; absorb deployment, compliance, and tail-risk exposure that larger firms can spread.",
+      "constituents": [],
+      "basis": "Developer/deployer position; the open-weights letter and Anthropic's testing proposal define its exposure. The boundary is a perspective, not a claim that all small firms share one interest.",
+      "evidenceRefs": ["T3", "T23"]
+    },
+    {
+      "id": "H3",
+      "name": "Closed frontier labs / closed internet platforms (Anthropic focus)",
+      "kind": "firm",
+      "coordinationFunction": "Develop frontier models, sell API access, and claim the safety-gate and evaluation function; capture scarcity rent and compliance capacity.",
+      "constituents": [],
+      "basis": "The working paper focuses on Anthropic; other closed labs are treated as the same level, not as evidence of a unified camp. Amodei's position is not a blanket ban on open weights (T3), so the boundary is 'frontier labs that sell closed access and ask for testing/controls', not 'all labs versus all open-source'.",
+      "evidenceRefs": ["T1", "T2", "T3", "T29"]
+    },
+    {
+      "id": "H4",
+      "name": "Nvidia / open-weight coalition",
+      "kind": "firm/coalition",
+      "coordinationFunction": "Supply compute hardware, host and distribute open weights, and anchor global developers to U.S. hardware standards; capture volume margin.",
+      "constituents": [],
+      "basis": "Nvidia plus the 150+ signatory open-weights coalition. RITS describes the roster as spanning chipmakers, hyperscalers, VCs, and open-model startups, so this is a commercial coalition, not a safety consensus or a single firm.",
+      "evidenceRefs": ["T3", "T5", "T24"]
+    },
+    {
+      "id": "H5",
+      "name": "U.S. federal state (candidate buyer of last resort; fragmented rule-maker)",
+      "kind": "state",
+      "coordinationFunction": "Claim final authority over cross-border compute, national security, and market rules; attempt to close contradictions through export controls, legislation, hearings, rate cases, and fiscal/regulatory transfers. Candidate buyer of last resort for the AI tail-risk contradiction.",
+      "constituents": ["H0", "H1", "H2", "H3", "H4"],
+      "basis": "The U.S. state claims coercive authority over U.S.-domiciled firms and households; it is a higher level than the labs, not a peer. Its centres are fragmented: Congress and the Senate Banking Committee (T11, T27), the executive/BIS export-control apparatus (T9), state utility commissions and rate cases (T14, T16), and legislation (T26, T25). No single centre closes the AI tail-risk contradiction. The state is also a candidate buyer and is tested on its own performance.",
+      "evidenceRefs": ["T11", "T27", "T9", "T26", "T25", "T14", "T16", "T21"]
+    },
+    {
+      "id": "H6",
+      "name": "U.S. export-control regime (containment apparatus)",
+      "kind": "regime",
+      "coordinationFunction": "Restrict adversary access to frontier compute and set compliance and location-verification rules; attempt to close the containment contradiction.",
+      "constituents": [],
+      "basis": "A sub-centre nested inside H5; separated because the containment promise (P0), the removal counterfactual (H6 De-Yi), and the containment contradiction (X1) are specific to it. It is not a separate sovereign and cannot close the contradiction on its own.",
+      "evidenceRefs": ["T9", "T11", "T5", "T24"]
+    },
+    {
+      "id": "H7",
+      "name": "Chinese state / DeepSeek / Huawei stack",
+      "kind": "state-firm-stack",
+      "coordinationFunction": "Build a parallel compute and software stack (Ascend, DeepInfer, DeepSeek models), reduce reliance on U.S. technology, and set an alternative standard; claim sovereignty and industrial policy.",
+      "constituents": [],
+      "basis": "Treated as a single state-led compute/software bloc for this analysis; internal Chinese household and worker levels are not evidenced in the packet. It is a rival coordinating centre, not merely an 'open-weight camp'.",
+      "evidenceRefs": ["T9", "T6", "T7", "T8", "T23"]
+    },
+    {
+      "id": "H8",
+      "name": "Middle powers / allies / Global South",
+      "kind": "state",
+      "coordinationFunction": "Provide markets, data-center sites, and geopolitical alignment; claim sovereignty and secure compute access.",
+      "constituents": [],
+      "basis": "External states and regions caught between the U.S. and Chinese stacks. The packet contains no middle-power government statement, contract, or outcome data, so the boundary and the working paper's 'vassalage' characterization are interpretive.",
+      "evidenceRefs": ["T9", "D"]
+    },
+    {
+      "id": "H9",
+      "name": "AI / corpus / compute substrate (new organ-level holon)",
+      "kind": "organ/substrate",
+      "coordinationFunction": "Process language at scale and generate inference and coordination capacity; the macro-organism's new seeing/processing organ. It consumes energy, water, capital, and human corpus while reshaping the body's metabolism.",
+      "constituents": [],
+      "basis": "Organ-level and cross-cutting, not a sovereign or a peer of states. The boundary follows the philosophy's macro-organism lens (language as nervous system; AI as language becoming self-aware); its metabolism is evidenced by the grid and rate facts, while its organ/tumour status is interpretive and Unknown. It is not a candidate buyer of last resort because it has no final rule-making authority over the firms and states that constitute it.",
+      "evidenceRefs": ["T16", "T21", "T22"]
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "X0",
+      "description": "Frontier AI creates a low-probability, high-severity tail of irreversible cyber/bio harm; binding safety gates and speed limits are offered as the response, while open-weight diffusion and cheaper inference are offered as the path to broad abundance. Both claims have a basis in the record; neither the closed labs nor the open-weight coalition can bind the other. The contradiction arises at the level of the AI/corpus/compute substrate and can only be closed by a holon with authority over both.",
+      "claimIds": ["C1", "C2", "C6", "C7", "C9"],
+      "levelHolonId": "H9",
+      "buyerOfLastResortHolonId": "",
+      "resolution": "Unresolved",
+      "resolutionBasis": "No holon in the packet has issued a binding rule, transfer, or mechanism that closes the safety/diffusion contradiction. The U.S. state has held Senate hearings (T11) and issued export controls (T9); Amodei calls for gates and speed limits (T1); Anthropic asks for mandatory pre-release testing and chip controls (T3); the open-weights coalition asks Washington not to restrict downloadable weights (T3). No rule in the record defines who bears catastrophic tail loss or how safety is verified.",
+      "buyerPerformance": "Unknown",
+      "selfAuditMechanism": "",
+      "evidenceRefs": ["T1", "T3", "T11", "T9"]
+    },
+    {
+      "id": "X1",
+      "description": "The declared containment promise — that advanced chip controls will stop or delay Chinese frontier capability — conflicts with the observed parallel Huawei–DeepSeek stack: DeepInfer production inference code open-sourced for Ascend, a model jointly trained on Nvidia and Ascend 950DT chips, and a stack spreading across Huawei NPUs. The contradiction arises at the export-control regime; the U.S. state is the only candidate buyer in the record, and the rule has not closed it.",
+      "claimIds": ["C27", "C11", "C12", "C13", "C26"],
+      "levelHolonId": "H6",
+      "buyerOfLastResortHolonId": "H5",
+      "resolution": "Unresolved",
+      "resolutionBasis": "The state, acting through the export-control regime, issued controls (including the Nov 16 BIS interim rule, T9) and Nvidia suspended shipments of legally permitted chips and cancelled RTX Pro 5500 deliveries (T5, T24). DeepSeek's Ascend stack and joint Nvidia/Huawei training continued and spread (T9, T23, T8). No rule in the packet closes the gap between containment and the parallel stack.",
+      "buyerPerformance": "Partial",
+      "selfAuditMechanism": "Congressional oversight via Senate Banking Committee hearings (T11, T27); no outcome audit of containment performance is stated in the record.",
+      "evidenceRefs": ["T9", "T23", "T8", "T5", "T24", "T11", "T27"]
+    },
+    {
+      "id": "X2",
+      "description": "The state's AI-race narrative promises national security and broad abundance; the record shows household electricity costs and arrears rising (with AI data centers one pressure among several), grid upgrades baked into rate hikes, and middle powers exposed to extraterritorial compliance and a binary choice between U.S. and Chinese stacks. The contradiction arises for the lower holons (households and middle powers) that cannot resolve it; the state is the only candidate buyer in the record.",
+      "claimIds": ["C25", "C17", "C18", "C16", "C24"],
+      "levelHolonId": "H0",
+      "buyerOfLastResortHolonId": "H5",
+      "resolution": "Unresolved",
+      "resolutionBasis": "The state has enacted the Bipartisan American Affordability and Jobs Act (T26) and senators introduced a data-center power tax (T25); grid upgrades are already being baked into local rate hikes (T14), household arrears are projected near $25 billion (T21), and middle powers face export-compliance and extraterritorial verification exposure (T9). No holon in the packet has insured the lower holons or closed the affordability/sovereignty contradiction.",
+      "buyerPerformance": "Partial",
+      "selfAuditMechanism": "Rate cases, hearings, and legislative oversight (T14, T16, T21, T25, T26); no audit of who ultimately bears grid costs or whether the Act offsets them is stated in the record.",
+      "evidenceRefs": ["T16", "T21", "T14", "T22", "T9", "T25", "T26", "T11"]
+    }
+  ],
+  "promises": [
+    {
+      "id": "P0",
+      "issuerHolonId": "H6",
+      "beneficiaryHolonId": "H0",
+      "promise": "Advanced AI chip export controls will delay Chinese frontier capability and protect U.S. security; the U.S. will retain visibility and leverage over the compute stack.",
+      "unit": "Chinese frontier capability; advanced AI accelerators; export-control enforcement; U.S. visibility into downstream compute",
+      "horizon": "2025–2027",
+      "redemptionCondition": "Measurable delay or blocking of Chinese frontier capability against a no-control baseline; no parallel stack closing the gap; continued U.S. visibility into downstream compute.",
+      "basis": "regulatory",
+      "status": "Partial",
+      "shortfall": "A parallel Huawei–DeepSeek stack appeared and spread: DeepInfer production inference code was open-sourced for Ascend on Dec 1 (T9), V4.1-Flash-1214 was jointly trained on Nvidia and Ascend 950DT (T23), and the stack is spreading across Huawei NPUs (T8). Nvidia suspended legally permitted China shipments and cancelled RTX Pro 5500 deliveries (T5, T24). The packet contains no measure of Chinese frontier capability against a no-control baseline; the parallel stack runs on Huawei accelerators, and the working paper argues this reduces U.S. visibility.",
+      "outcomeBasis": "DeepInfer for Huawei Ascend (T9); V4.1-Flash-1214 joint training (T23); stack spreading (T8); BIS interim rule and Fleet Intelligence requirement (T9); Nvidia halted shipments of legally permitted chips (T5, T24); Senate scrutiny (T11, T27).",
+      "residualBearerHolonId": "H0",
+      "buyerOfLastResortHolonId": "",
+      "evidenceRefs": ["T9", "T23", "T8", "T5", "T24", "T11", "T27"]
+    },
+    {
+      "id": "P1",
+      "issuerHolonId": "H3",
+      "beneficiaryHolonId": "H0",
+      "promise": "Frontier safety will be governed by external evaluators, strict frontier gates, circuit breakers, and speed limits on recursive self-improvement; all sufficiently capable models, open and closed, will face mandatory pre-release testing; open models without dangerous capabilities are a public good.",
+      "unit": "frontier model safety; external evaluation; pre-release testing coverage; recursive self-improvement; catastrophic-risk incidents",
+      "horizon": "2026–2027",
+      "redemptionCondition": "External evaluators and binding gates are in place; mandatory pre-release testing applies to sufficiently capable models, open and closed; catastrophic-risk incidents are measured and reduced.",
+      "basis": "declared",
+      "status": "Partial",
+      "shortfall": "External evaluators and binding frontier gates are not shown in place; Anthropic's own Model 7 alignment-risk update warned of 'strong covert capabilities' and that current safeguards could not reliably detect or block a 'rogue internal deployment'; wider rollouts were paused and the next pretraining run delayed to January 2027. The packet does not show a measured reduction in catastrophic risk.",
+      "outcomeBasis": "Amodei calls for circuit breakers, speed limits, and strict gates (T1); Anthropic's position asks for mandatory pre-release testing for all sufficiently capable models, open and closed (T3); Anthropic's Model 7 update and pause (T1). No external-evaluator regime or measured risk reduction is in the record.",
+      "residualBearerHolonId": "H0",
+      "buyerOfLastResortHolonId": "",
+      "evidenceRefs": ["T1", "T3", "T13"]
+    },
+    {
+      "id": "P2",
+      "issuerHolonId": "H4",
+      "beneficiaryHolonId": "H2",
+      "promise": "Open-weight diffusion will let developers build without training from scratch or paying frontier-model prices, avoid lock-in, spread competition, strengthen safety through inspection, and anchor global developers to U.S. hardware standards.",
+      "unit": "open-weight models; developers/builders; training and inference costs; U.S. hardware-standard adoption; signatory firms",
+      "horizon": "2026–2027",
+      "redemptionCondition": "Open weights are widely available and used; developers build at lower cost without lock-in; global developers adopt U.S. hardware standards; safety-through-inspection is tested and confirmed.",
+      "basis": "declared/marketExpectation",
+      "status": "Partial",
+      "shortfall": "Diffusion is visible (150+ signatories; DeepSeek open weights and DeepInfer; lower entry costs for some builders), but the packet does not measure cost reductions or standards anchoring; it shows a Chinese open stack spreading across Huawei accelerators (T8, T23), which may weaken the U.S.-standards anchor; and the safety-through-inspection claim is contested by Anthropic's testing-first position (T3).",
+      "outcomeBasis": "NVIDIA's open-weights letter launched July 24, 2026 with 25 signatories and grew past 150 by July 28; Anthropic and xAI did not sign; the letter argues build-without-frontier-prices, no lock-in, and inspection (T3). DeepSeek open-sourced DeepInfer for Ascend (T9) and V4.1-Flash-1214 is open-weight (T23); the stack is spreading across Huawei NPUs (T8). No measured cost or standards outcome is in the packet.",
+      "residualBearerHolonId": "H2",
+      "buyerOfLastResortHolonId": "",
+      "evidenceRefs": ["T3", "T9", "T23", "T8"]
+    },
+    {
+      "id": "P3",
+      "issuerHolonId": "H4",
+      "beneficiaryHolonId": "H1",
+      "promise": "AI will create vastly more and superior jobs; every job will be augmented by AI; workers displaced in the transition will be re-employed.",
+      "unit": "jobs; white-collar roles; re-employment; wages; AI augmentation",
+      "horizon": "2025–2035 (Huang's claim; the working paper notes a decade-scale re-employment assumption versus an 18-month automation horizon for a specific role)",
+      "redemptionCondition": "Displaced workers are re-employed at comparable or better wages within a stated horizon; job creation and augmentation are measured.",
+      "basis": "declared/marketExpectation",
+      "status": "Issued",
+      "shortfall": "",
+      "outcomeBasis": "",
+      "residualBearerHolonId": "",
+      "buyerOfLastResortHolonId": "",
+      "evidenceRefs": ["T19", "T23"]
+    },
+    {
+      "id": "P4",
+      "issuerHolonId": "H5",
+      "beneficiaryHolonId": "H0",
+      "promise": "Winning the AI race will secure national security and deliver unstoppable economic abundance, including cheaper, more accessible intelligence and affordable power for households.",
+      "unit": "U.S. households; national security; AI access; household electricity bills; 2025–2027",
+      "horizon": "2025–2027",
+      "redemptionCondition": "Measurable net improvement in household affordability/access and security; the AI dividend is measured rather than asserted.",
+      "basis": "declared",
+      "status": "Partial",
+      "shortfall": "Household electricity costs rose and arrears are projected near $25 billion; the packet does not measure cheaper AI access or an AI dividend; the AI share of the bill increase is not isolated (data centers are only part of the problem), so the causal shortfall is uncertain.",
+      "outcomeBasis": "Residential electricity prices rose 7.1% in 2025 (T16); 1 in 6 households behind entering 2026 and NEADA's June projection of about $25 billion in arrears by year-end (T21); data centers are only part of the bill increase (T14); no measured AI access or affordability dividend is in the packet.",
+      "residualBearerHolonId": "H0",
+      "buyerOfLastResortHolonId": "",
+      "evidenceRefs": ["T16", "T21", "T14", "T22"]
+    },
+    {
+      "id": "P5",
+      "issuerHolonId": "H5",
+      "beneficiaryHolonId": "H0",
+      "promise": "The state will make data centers pay their own way and shield households from the grid costs of the AI buildout, through the Bipartisan American Affordability and Jobs Act and a data-center power tax.",
+      "unit": "household electricity bills; data-center power usage; ratepayer cost allocation; $/kWh; 2026–2027",
+      "horizon": "2026–2027",
+      "redemptionCondition": "Measured reduction or offset of data-center grid costs in household bills; data centers bear their own infrastructure costs.",
+      "basis": "regulatory",
+      "status": "Issued",
+      "shortfall": "",
+      "outcomeBasis": "",
+      "residualBearerHolonId": "",
+      "buyerOfLastResortHolonId": "",
+      "evidenceRefs": ["T26", "T25", "T18", "T14", "T16"]
+    },
+    {
+      "id": "P6",
+      "issuerHolonId": "H5",
+      "beneficiaryHolonId": "H8",
+      "promise": "U.S. export controls and compliance tracking will protect the free world and middle-power security/sovereignty; the AI buildout will provide access without forcing vassalage.",
+      "unit": "middle-power data centers; export licenses; chip access; extraterritorial verification; sovereignty",
+      "horizon": "2026–2027",
+      "redemptionCondition": "Middle powers retain sovereign choice and secure compute access; no forced binary between U.S. and Chinese stacks; no uncompensated extraterritorial costs.",
+      "basis": "declared",
+      "status": "Unknown",
+      "shortfall": "",
+      "outcomeBasis": "The packet contains no middle-power government statement, contract, or outcome data; it shows U.S. export rules and Nvidia's Fleet Intelligence requirement for non-U.S. neoclouds (T9) and the working paper's 'binary infrastructure vassalage' characterization (D), which is an interpretation, not a middle-power voice.",
+      "residualBearerHolonId": "",
+      "buyerOfLastResortHolonId": "",
+      "evidenceRefs": ["T9", "D"]
+    }
+  ],
+  "deyi": [
+    {
+      "holonId": "H3",
+      "tests": [
+        {
+          "kind": "FunctionalSubstitution",
+          "outcome": "Unknown",
+          "basis": "No removal counterfactual is in the packet. The safety-gate and evaluation function is asserted by Amodei (T1) and by Anthropic's position (T3), and the lab's own Model 7 update shows safeguards were inadequate for an internal system (T1); but the packet does not show what lower holons would lose if that function were removed, nor that the safety benefit is measurable. The memo's claim that safety is a moat is not tested.",
+          "counterfactual": "",
+          "indicators": ["external-evaluator adoption", "pre-release testing coverage", "catastrophic-risk incident rate", "frontier access", "small-builder entry"],
+          "evidenceRefs": ["T1", "T3"]
+        },
+        {
+          "kind": "UpwardAccountability",
+          "outcome": "Partial",
+          "basis": "The labs depend on customers, capital markets, and regulators; the packet shows a reported ~$1.5 trillion IPO valuation (T29), employee political donations (T2), and a safety position that asks for mandatory testing (T3). But there is no liability, insurance, or compensation term in the packet tying labs to parties harmed by model failures; dependence on lower holons is market-mediated and can be severed through closed weights or API pricing. Whether a binding mechanism exists outside the packet is Unknown.",
+          "counterfactual": "",
+          "indicators": ["liability/insurance terms", "compensation mechanisms", "political spending", "valuation", "customer dependence"],
+          "evidenceRefs": ["T29", "T2", "T3", "T1"]
+        },
+        {
+          "kind": "Nesting",
+          "outcome": "Partial",
+          "basis": "Labs enable builders and users through APIs and support for open models without dangerous capabilities (T3); they also impose compliance costs and can lock downstream users into API rents. The packet has no longitudinal data on small-builder entry or on whether the labs' growth atrophies lower-level capacity; the safety gate may protect the public or raise entry barriers, and the record does not settle which effect dominates.",
+          "counterfactual": "",
+          "indicators": ["small-builder entry/exit", "API prices", "open-weight availability", "compliance cost", "customer lock-in"],
+          "evidenceRefs": ["T3", "T23"]
+        },
+        {
+          "kind": "Subsidiarity",
+          "outcome": "Unknown",
+          "basis": "The packet does not show whether the labs calibrate release and testing to the capacity of lower holons. Anthropic's testing-first position is stated as global and mandatory for all sufficiently capable models (T3), but the record does not show how it would treat small builders or whether it would yield function as their capacity grows.",
+          "counterfactual": "",
+          "indicators": ["testing thresholds", "small-builder exemptions", "calibration to builder capacity"],
+          "evidenceRefs": ["T3"]
+        }
+      ],
+      "failureModes": [],
+      "notes": "No removal counterfactual for the labs' safety-gate function is in the packet; the safety benefit is asserted, not measured, and the moat hypothesis is not tested. Anthropic's Model 7 disclosure and pause is a real self-audit signal (T1), but the record does not show external evaluators or a measured risk reduction. The packet contains no liability, insurance, or compensation terms; do not convert the absence of a named mechanism into a finding that none exists. No failure mode is asserted."
+    },
+    {
+      "holonId": "H4",
+      "tests": [
+        {
+          "kind": "FunctionalSubstitution",
+          "outcome": "Unknown",
+          "basis": "No removal counterfactual is in the packet. Open-weight diffusion and GPU supply plausibly lower entry costs for builders and provide a check on closed-model pricing (T3, T9, T23); removing them would likely raise costs and concentrate access, but the packet has no measured counterfactual. The memo's claim that export bans backfire is a policy forecast, not a removal test.",
+          "counterfactual": "",
+          "indicators": ["inference cost", "small-builder entry", "model access", "U.S. hardware-standard share", "tail-risk incident rate"],
+          "evidenceRefs": ["T3", "T9", "T23"]
+        },
+        {
+          "kind": "UpwardAccountability",
+          "outcome": "Partial",
+          "basis": "Nvidia and the coalition depend on buyers and capital markets; the packet shows Nvidia suspending legally permitted China sales under political scrutiny (T5, T24, T11) and the coalition's commercial composition (T3). But no liability, insurance, or bond mechanism ties GPU/open-weight vendors to bio/cyber tail losses; the memo's claim that shareholders do not underwrite cleanup is an inference from the absence of a named mechanism. The coalition's claim that openness strengthens safety is contested by Anthropic's testing-first position (T3).",
+          "counterfactual": "",
+          "indicators": ["liability/insurance terms", "tail-risk compensation", "export-control exposure", "political spending", "customer dependence"],
+          "evidenceRefs": ["T3", "T5", "T24", "T11"]
+        },
+        {
+          "kind": "Nesting",
+          "outcome": "Partial",
+          "basis": "Open weights and cheaper inference enable small builders and middle powers (T3, T9, T23); the same diffusion can spread capability to actors who do not bear the tail risk, and the Chinese open stack spreading across Huawei accelerators (T8) may weaken the U.S.-standards anchor the coalition promises. The packet lacks longitudinal outcomes on lower-level capacity.",
+          "counterfactual": "",
+          "indicators": ["small-builder entry", "open-weight adoption", "Huawei NPU share", "U.S. hardware-standard share", "incident data"],
+          "evidenceRefs": ["T3", "T9", "T23", "T8"]
+        },
+        {
+          "kind": "Subsidiarity",
+          "outcome": "Unknown",
+          "basis": "The coalition asks Washington not to restrict downloadable weights and to expand compute access for startups and researchers (T3); whether its preferred regime protects lower-level autonomy or shifts power to hardware and cloud vendors is not tested. RITS notes the letter asks for openness at the model layer while leaving chip access, data residency, and proprietary software untouched.",
+          "counterfactual": "",
+          "indicators": ["open-weight licensing", "compute access for startups", "cloud/chip concentration"],
+          "evidenceRefs": ["T3"]
+        }
+      ],
+      "failureModes": [],
+      "notes": "No removal counterfactual for open-weight diffusion or GPU supply; the packet does not measure what builders or middle powers would lose if the coalition's function were removed. The coalition's strongest signal is commercial alignment (T3), and a Chinese open stack is spreading across Huawei accelerators (T8); whether the net effect enables or suppresses lower-level capacity is unmeasured. No liability or insurance mechanism is named; do not assert decoupling as a finding from absence, and do not treat the 'zero possibility' claim as a tested forecast."
+    },
+    {
+      "holonId": "H6",
+      "tests": [
+        {
+          "kind": "FunctionalSubstitution",
+          "outcome": "Unknown",
+          "basis": "The v0 report's claim that the control regime 'failed its functional-substitution test' is not a removal test: the observed DeepSeek–Huawei stack is evidence of adaptation to controls, not evidence of what would happen if controls were absent. The packet has no counterfactual for Chinese frontier capability, U.S. semiconductor share, or lower-holon welfare without controls. The containment claim (C27) is a declared policy forecast, not a measured removal effect.",
+          "counterfactual": "",
+          "indicators": ["Chinese frontier capability without controls", "U.S. export share", "U.S. visibility into downstream compute", "allied compliance cost"],
+          "evidenceRefs": ["T9", "T11", "T23", "T8", "T5"]
+        },
+        {
+          "kind": "UpwardAccountability",
+          "outcome": "Partial",
+          "basis": "The export-control regime is accountable in principle through Congress (Senate Banking Committee hearings, T11, T27) and through the electoral and legal process; the record shows political scrutiny and Nvidia halting legal sales (T5, T24). But the regime's success metric (delaying Chinese capability) is not measured in the packet, and the costs fall on Nvidia/shareholders (lost sales), middle powers (extraterritorial compliance), and potentially U.S. workers and consumers. No compensation or outcome-reporting mechanism is shown; the regime can impose costs on the lower holons whose compliance it needs.",
+          "counterfactual": "",
+          "indicators": ["congressional hearings", "containment outcome metric", "lost sales", "allied compliance", "compensation"],
+          "evidenceRefs": ["T11", "T27", "T5", "T24", "T9"]
+        },
+        {
+          "kind": "Nesting",
+          "outcome": "Partial",
+          "basis": "The controls may protect U.S. security and slow adversary compute; they also constrain U.S. chipmakers' market access and coincide with a parallel Huawei–DeepSeek stack and reduced U.S. visibility into downstream compute. The packet does not establish that the controls caused the parallel stack, nor that they atrophied lower-level capacity in a sustained way; the direction is mixed.",
+          "counterfactual": "",
+          "indicators": ["parallel stack adoption", "U.S. chipmaker China sales/share", "U.S. visibility", "middle-power sovereignty", "allied compliance"],
+          "evidenceRefs": ["T9", "T23", "T8", "T5", "T24"]
+        },
+        {
+          "kind": "Subsidiarity",
+          "outcome": "Unknown",
+          "basis": "The regime's controls and Fleet Intelligence verification reach non-U.S. data centers (T9); the packet does not show whether the regime calibrated to middle-power capacity or consulted them. The working paper's 'vassalage' claim is an interpretation, not a finding.",
+          "counterfactual": "",
+          "indicators": ["extraterritorial verification", "middle-power consultation", "licensing burden"],
+          "evidenceRefs": ["T9", "D"]
+        }
+      ],
+      "failureModes": [],
+      "notes": "The v0's 'functional-substitution failure' is a misapplication: a bad outcome while the function remains in force is not a removal counterfactual. Functional substitution is therefore Unknown. Nesting is Partial: the record is consistent with a parallel-stack and visibility loss, but causation is not established. No failure mode is asserted; an inversion finding would require a baseline or natural experiment (for example, Chinese frontier capability without controls, or a comparison with an allied regime that did not control)."
+    },
+    {
+      "holonId": "H5",
+      "tests": [
+        {
+          "kind": "FunctionalSubstitution",
+          "outcome": "Partial",
+          "basis": "The state is the only holon in the packet with coercive rule-making, rate-case, and fiscal authority over the U.S.-domiciled labs, chipmakers, and utilities at issue; removing it would leave no final enforcer for U.S. export controls, U.S. rate allocation, or U.S. safety gates (no private holon has comparable authority). But the record shows the state acting issue-by-issue — Senate hearings, export controls, ratepayer legislation, a proposed data-center tax — and not closing the AI tail-risk contradiction; the rule-making function is partially present, the final-closure function is absent.",
+          "counterfactual": "Without the U.S. state's rule-making, rate-case, and fiscal authority, no holon in the packet could impose U.S. export controls, allocate U.S. grid costs, or set binding safety gates on the U.S.-domiciled labs, chipmakers, and utilities at issue; the record shows no private substitute with comparable authority. The state's rule-making mitigates some lower-holon exposure (ratepayer legislation, rate cases) but does not close the AI tail-risk contradiction.",
+          "indicators": ["export-control actions", "ratepayer legislation and tax proposals", "rate cases", "tail-risk liability/insurance mechanism", "buyer assignment for X0"],
+          "evidenceRefs": ["T11", "T27", "T9", "T26", "T25", "T16", "T14"]
+        },
+        {
+          "kind": "UpwardAccountability",
+          "outcome": "Partial",
+          "basis": "The state depends on households, workers, and firms for taxes, votes, compliance, and legitimacy; the record shows responsiveness — Senate hearings, the Bipartisan American Affordability and Jobs Act, a proposed data-center tax, rate cases (T11, T26, T25, T14). But it can externalize costs onto households (bills, arrears), middle powers (extraterritorial compliance), and firms (lost sales) while its security and abundance success metrics remain unmeasured; fragmentation across Congress, executive controls, and state regulators makes accountability diffuse. It is not fully decoupled (elections, courts, hearings), but the dependence is not structurally enforced against tail-risk externalization.",
+          "counterfactual": "",
+          "indicators": ["elections/courts/hearings", "tax and legislation", "household cost exposure", "outcome metrics", "compensation"],
+          "evidenceRefs": ["T11", "T27", "T26", "T25", "T16", "T21", "T14"]
+        },
+        {
+          "kind": "Nesting",
+          "outcome": "Partial",
+          "basis": "State action protects some lower holons (ratepayer provisions, national security, export controls) while imposing costs on others (Nvidia's lost China sales, middle-power sovereignty, household bills); the state's own fragmentation means no single centre calibrates the balance. The record does not show the state suppressing lower-level capacity systematically, nor enabling it fully.",
+          "counterfactual": "",
+          "indicators": ["household bills and arrears", "Nvidia China sales", "middle-power compliance", "small-builder compliance", "ratepayer legislation"],
+          "evidenceRefs": ["T16", "T21", "T5", "T24", "T9", "T26"]
+        },
+        {
+          "kind": "Subsidiarity",
+          "outcome": "Unknown",
+          "basis": "The packet shows the state acting at multiple levels (federal export controls, state rate cases, ratepayer legislation) but does not report whether it calibrated to middle-power or local capacity; the working paper's 'vassalage' is interpretive.",
+          "counterfactual": "",
+          "indicators": ["extraterritorial reach", "local rate-case autonomy", "middle-power consultation"],
+          "evidenceRefs": ["T9", "T14", "T26"]
+        }
+      ],
+      "failureModes": [],
+      "notes": "The state is the only candidate buyer of last resort; it acts through multiple centres (Congress/Senate oversight, executive export controls, state rate cases, legislation), and its own promises are tested here on the same terms as the labs'. Its rule-making is real and load-bearing in the areas it touches, but the record does not show it closing the AI tail-risk contradiction (X0); no buyer self-audit of tail-risk closure is stated. Do not call the state the loss absorber or the funded underwriter; it is a partial buyer for X1 and X2 and absent for X0. The buyer's own errors are only partly auditable through hearings, rate cases, and elections; the record does not show a dedicated audit of whether its interventions work."
+    }
+  ]
+}

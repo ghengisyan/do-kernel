@@ -1,0 +1,48 @@
+{
+  "topic": "Data-center grid cost shift",
+  "routedMode": "f6_Now",
+  "violations": [
+    {
+      "kind": "StrippedUnits",
+      "claimId": "C2",
+      "actor": "Utility Commission",
+      "reason": "noUnits",
+      "detail": "claim declares no units"
+    },
+    {
+      "kind": "UnmarkedBoxShift",
+      "stepIndex": 0,
+      "premiseId": "C1",
+      "conclusionId": "C2",
+      "fromBox": "1L",
+      "toBox": "1P",
+      "fromLabel": "1L (Immanent Law)",
+      "toLabel": "1P (Survival Pattern)",
+      "connective": "therefore"
+    },
+    {
+      "kind": "UnfundedLiability",
+      "positionName": "Household ratepayer",
+      "upsideCapturer": "Private data-center operator",
+      "lossAbsorber": "Household ratepayer",
+      "hasFundedUnderwriter": false,
+      "reasons": ["unfundedUnderwriter", "capturerNotAbsorber"]
+    },
+    {
+      "kind": "UnfundedLiability",
+      "positionName": "Private data-center operator",
+      "upsideCapturer": "Private data-center operator",
+      "lossAbsorber": "Household ratepayer",
+      "hasFundedUnderwriter": false,
+      "reasons": ["unfundedUnderwriter", "capturerNotAbsorber"]
+    }
+  ],
+  "validClaims": 5,
+  "totalClaims": 6,
+  "unfundedCount": 2,
+  "boxShiftCount": 1,
+  "strippedCount": 1,
+  "lawInflatedCount": 0,
+  "brokenReferenceCount": 0,
+  "riskScore": 9
+}

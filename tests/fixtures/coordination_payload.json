@@ -1,0 +1,269 @@
+{
+  "topic": "Data-center grid cost shift",
+  "claims": [
+    {
+      "id": "C1",
+      "actor": "Utility Commission",
+      "text": "Data-center demand growth is an inevitable law of nature.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 100,
+      "units": ["residential_kwh", "monthly_bill"],
+      "sourceId": "D",
+      "quote": "inevitable law of nature"
+    },
+    {
+      "id": "C2",
+      "actor": "Utility Commission",
+      "text": "Grid expansion must therefore be financed by every residential customer.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 80,
+      "units": [],
+      "sourceId": "D",
+      "quote": "grid expansion therefore must be financed by every residential customer"
+    },
+    {
+      "id": "C3",
+      "actor": "Utility Commission",
+      "text": "The policy is a 24-month working model, not a permanent mandate.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 70,
+      "units": ["24_months"],
+      "sourceId": "D",
+      "quote": "24-month working model"
+    },
+    {
+      "id": "C4",
+      "actor": "Utility Commission tariff sheet",
+      "text": "The tariff places the full cost of new substations on household ratepayers.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 90,
+      "units": ["household_ratepayers", "new_substations"],
+      "sourceId": "T1",
+      "quote": "places the full cost of new substations on household ratepayers"
+    },
+    {
+      "id": "C5",
+      "actor": "Operator filing",
+      "text": "The operator is not required to post a bond or reimburse ratepayers if the demand forecast fails.",
+      "world": "OneWorld",
+      "posture": "Law",
+      "confidence": 90,
+      "units": ["bond_requirement", "ratepayer_reimbursement"],
+      "sourceId": "T2",
+      "quote": "not required to post a bond or reimburse ratepayers if the demand forecast fails"
+    },
+    {
+      "id": "C6",
+      "actor": "Operator filing",
+      "text": "The operator holds the capacity reservation for the new substations.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 80,
+      "units": ["capacity_reservation"],
+      "sourceId": "T2",
+      "quote": "operator holds the capacity reservation"
+    }
+  ],
+  "steps": [
+    {
+      "premiseId": "C1",
+      "conclusionId": "C2",
+      "connective": "therefore",
+      "isExplicitWeave": false
+    }
+  ],
+  "positions": [
+    {
+      "positionName": "Household ratepayer",
+      "declaredPromise": "Reliable power and shared infrastructure at an affordable household charge.",
+      "actual1PMechanism": "New substation costs are placed on monthly residential bills while the operator holds the capacity reservation.",
+      "upsideCapturer": "Private data-center operator",
+      "lossAbsorber": "Household ratepayer",
+      "hasFundedUnderwriter": false,
+      "sourceId": "T1",
+      "quote": "places the full cost of new substations on household ratepayers"
+    },
+    {
+      "positionName": "Private data-center operator",
+      "declaredPromise": "A capacity reservation without a funding obligation.",
+      "actual1PMechanism": "Holds the capacity reservation; the filing records no bond or reimbursement obligation if demand falls short.",
+      "upsideCapturer": "Private data-center operator",
+      "lossAbsorber": "Household ratepayer",
+      "hasFundedUnderwriter": false,
+      "sourceId": "T2",
+      "quote": "not required to post a bond or reimburse ratepayers if the demand forecast fails"
+    }
+  ],
+  "coordination": {
+    "asOf": "2026-12-16",
+    "holons": [
+      {
+        "id": "H0",
+        "name": "Household ratepayers",
+        "kind": "household",
+        "coordinationFunction": "Reproduce the district's demand and, through the tariff, carry the fixed cost of the distribution grid.",
+        "constituents": [],
+        "basis": "Households are the billing unit nested in the tariff district and the Commission's rate case.",
+        "evidenceRefs": ["D", "T1"]
+      },
+      {
+        "id": "H1",
+        "name": "Utility Commission",
+        "kind": "regulator",
+        "coordinationFunction": "Set and enforce the tariff rule and the 24-month review for the distribution district.",
+        "constituents": ["H0", "H2"],
+        "basis": "Statutory rate-setting authority over the district; the Commission is the level in the record that can change the tariff.",
+        "evidenceRefs": ["D", "T1"]
+      },
+      {
+        "id": "H2",
+        "name": "Private data-center operator",
+        "kind": "firm",
+        "coordinationFunction": "Build and operate the substation capacity and hold the capacity reservation.",
+        "constituents": [],
+        "basis": "The operator is the firm contracted to provide the substation capacity and is the beneficiary of the reservation.",
+        "evidenceRefs": ["T1", "T2"]
+      }
+    ],
+    "contradictions": [
+      {
+        "id": "X0",
+        "description": "The Commission's promise that grid expansion is shared protection financed by every residential customer conflicts with a tariff that assigns the full cost of new substations to households while the operator holds the capacity reservation and bears no bond or reimbursement obligation.",
+        "claimIds": ["C2", "C5"],
+        "levelHolonId": "H1",
+        "buyerOfLastResortHolonId": "H1",
+        "resolution": "Resolved",
+        "resolutionBasis": "The Commission issued the tariff assigning the full cost of new substations to household ratepayers, reserved capacity for the operator, and set a 24-month review; no bond or reimbursement mechanism appears in the tariff.",
+        "buyerPerformance": "Fail",
+        "selfAuditMechanism": "A 24-month review is stated in the declared document; the record states no affordability test, performance metric, or ratepayer remedy for the review.",
+        "evidenceRefs": ["D", "T1", "T2"]
+      }
+    ],
+    "promises": [
+      {
+        "id": "P0",
+        "issuerHolonId": "H1",
+        "beneficiaryHolonId": "H0",
+        "promise": "The new substations will provide reliable shared grid capacity at an affordable household charge.",
+        "unit": "monthly residential bill and reserved substation capacity",
+        "horizon": "2026-2028 (24-month working model)",
+        "redemptionCondition": "Household bills cover only an affordable share of the new capacity while the shared reserve is available to the district.",
+        "basis": "regulatory",
+        "status": "Partial",
+        "shortfall": "The tariff assigns the full cost of new substations to household ratepayers, the operator holds the capacity reservation, and no affordability test or household share is recorded.",
+        "outcomeBasis": "The declared document calls the policy a 24-month working model for shared protection; the tariff places the full cost of new substations on household ratepayers.",
+        "residualBearerHolonId": "H0",
+        "buyerOfLastResortHolonId": "H1",
+        "evidenceRefs": ["D", "T1"]
+      },
+      {
+        "id": "P1",
+        "issuerHolonId": "H1",
+        "beneficiaryHolonId": "H0",
+        "promise": "The 24-month working model will be reviewed and re-ratified against outcomes before it continues.",
+        "unit": "24-month review",
+        "horizon": "2026-2028",
+        "redemptionCondition": "A published review against measured affordability and capacity outcomes before the tariff continues.",
+        "basis": "declared",
+        "status": "Issued",
+        "shortfall": "",
+        "outcomeBasis": "",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": ["D"]
+      },
+      {
+        "id": "P2",
+        "issuerHolonId": "H1",
+        "beneficiaryHolonId": "H2",
+        "promise": "The operator will hold the capacity reservation for the new substations without posting a bond or bearing demand risk.",
+        "unit": "capacity reservation",
+        "horizon": "2026-2028",
+        "redemptionCondition": "The tariff grants the reservation and imposes no bond or reimbursement obligation on the operator.",
+        "basis": "regulatory",
+        "status": "Redeemed",
+        "shortfall": "",
+        "outcomeBasis": "The tariff reserves capacity for the operator, and the filing states the operator is not required to post a bond or reimburse ratepayers if the forecast fails.",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "H1",
+        "evidenceRefs": ["T1", "T2"]
+      }
+    ],
+    "deyi": [
+      {
+        "holonId": "H1",
+        "tests": [
+          {
+            "kind": "FunctionalSubstitution",
+            "outcome": "Unknown",
+            "basis": "The packet contains no removal counterfactual for the Commission's rate-setting function; it does not show what would happen to substation capacity or household bills without it.",
+            "counterfactual": "",
+            "indicators": ["household monthly bill", "substation capacity"],
+            "evidenceRefs": []
+          },
+          {
+            "kind": "UpwardAccountability",
+            "outcome": "Fail",
+            "basis": "The Commission can issue a tariff that places the full cost of new substations on households while the operator holds the reservation and bears no bond or reimbursement obligation; the record shows no consequence reaching the Commission when household costs rise.",
+            "counterfactual": "",
+            "indicators": ["tariff cost allocation", "bond requirement", "reimbursement clause"],
+            "evidenceRefs": ["T1", "T2"]
+          },
+          {
+            "kind": "Nesting",
+            "outcome": "Partial",
+            "basis": "The tariff adds substation capacity, but it raises the fixed cost of the households that constitute the district and states no affordability test; whether it leaves households more capable is not measured.",
+            "counterfactual": "",
+            "indicators": ["household monthly bill", "reserved substation capacity"],
+            "evidenceRefs": ["T1"]
+          },
+          {
+            "kind": "Subsidiarity",
+            "outcome": "Unknown",
+            "basis": "The 24-month review is a stated revision point, but the record does not show whether the tariff is recalibrated to household capacity or what metric the review uses.",
+            "counterfactual": "",
+            "indicators": ["24-month review", "affordability metric"],
+            "evidenceRefs": []
+          }
+        ],
+        "failureModes": ["AccountabilityDecoupling"],
+        "notes": "No removal counterfactual and no affordability metric are in the packet; the functional-substitution and subsidiarity outcomes are Unknown. The buyer's review is stated, but its criteria and remedy are not. Do not turn the Unknowns into failures."
+      },
+      {
+        "holonId": "H2",
+        "tests": [
+          {
+            "kind": "FunctionalSubstitution",
+            "outcome": "Unknown",
+            "basis": "The packet contains no removal counterfactual for the operator's role; it does not show what would happen to substation capacity without the operator.",
+            "counterfactual": "",
+            "indicators": ["substation capacity"],
+            "evidenceRefs": []
+          },
+          {
+            "kind": "UpwardAccountability",
+            "outcome": "Partial",
+            "basis": "The operator holds the capacity reservation and the filing records no bond or reimbursement obligation to ratepayers; the packet does not show whether the operator's return depends on household outcomes.",
+            "counterfactual": "",
+            "indicators": ["capacity reservation", "bond requirement", "reimbursement clause"],
+            "evidenceRefs": ["T2"]
+          },
+          {
+            "kind": "Nesting",
+            "outcome": "Unknown",
+            "basis": "The packet does not measure whether the operator's presence enables or suppresses local capacity; it records only the reservation.",
+            "counterfactual": "",
+            "indicators": [],
+            "evidenceRefs": []
+          }
+        ],
+        "failureModes": [],
+        "notes": "The operator's contract and performance record are not in the packet; the outcomes are limited to the tariff and the filing."
+      }
+    ]
+  }
+}

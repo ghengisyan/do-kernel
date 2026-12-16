@@ -1,0 +1,339 @@
+{
+  "topic": "Regional Grid Buildout: Coordination Layer Findings (Dec 2026)",
+  "claims": [
+    {
+      "id": "C1",
+      "actor": "State Utility Commission",
+      "text": "The buildout will deliver cheaper, abundant intelligence and lower household bills within 24 months.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 70,
+      "units": ["household_electricity_bill_usd", "small_builder_grid_access"]
+    },
+    {
+      "id": "C2",
+      "actor": "State Utility Commission",
+      "text": "Ratepayers carry the fixed grid cost while data-center operators capture the compute margin.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 75,
+      "units": ["residential_kwh", "data_center_megawatts"]
+    },
+    {
+      "id": "C3",
+      "actor": "Independent Monitor",
+      "text": "The rate-case rule expires after 24 months unless re-ratified against measured household bills.",
+      "world": "OneWorld",
+      "posture": "Pattern",
+      "confidence": 65,
+      "units": ["monthly_residential_bill", "24_month_window"]
+    },
+    {
+      "id": "C4",
+      "actor": "Household Association",
+      "text": "Households are a lower holon whose billing boundary the state commission must not absorb.",
+      "world": "TwoWorlds",
+      "posture": "Law",
+      "confidence": 100,
+      "units": ["municipal_billing_boundary", "household_arrears"]
+    }
+  ],
+  "steps": [
+    {
+      "premiseId": "C1",
+      "conclusionId": "C2",
+      "connective": "therefore",
+      "isExplicitWeave": false
+    },
+    {
+      "premiseId": "C2",
+      "conclusionId": "C3",
+      "connective": "measured against",
+      "isExplicitWeave": false
+    },
+    {
+      "premiseId": "C4",
+      "conclusionId": "C2",
+      "connective": "charter boundary constrains",
+      "isExplicitWeave": true
+    }
+  ],
+  "positions": [
+    {
+      "positionName": "Data Center Operator (escrow bond)",
+      "declaredPromise": "Access to grid capacity conditioned on a 24-month, 70%-confidence load-allocation bet.",
+      "actual1PMechanism": "Operator captures the margin and posts an enforceable escrow bond; the same party absorbs losses when household bills breach the cap.",
+      "upsideCapturer": "Data Center Operator (escrow bond)",
+      "lossAbsorber": "Data Center Operator (escrow bond)",
+      "hasFundedUnderwriter": true
+    },
+    {
+      "positionName": "Household Ratepayer (capped bill)",
+      "declaredPromise": "Capped household bills and an independent monthly bill release.",
+      "actual1PMechanism": "Ratepayers carry the fixed cost; the commission and the independent monitor are the same named party for the cap and the release.",
+      "upsideCapturer": "Household Ratepayer (capped bill)",
+      "lossAbsorber": "Household Ratepayer (capped bill)",
+      "hasFundedUnderwriter": true
+    }
+  ],
+  "coordination": {
+    "asOf": "2026-12-16",
+    "holons": [
+      {
+        "id": "H0",
+        "name": "Utility-bill households",
+        "kind": "household",
+        "coordinationFunction": "reproduce labour and absorb the grid's fixed costs",
+        "constituents": [],
+        "basis": "billing unit nested in the local grid and state rate case",
+        "evidenceRefs": ["T3"]
+      },
+      {
+        "id": "H1",
+        "name": "Regional grid operator",
+        "kind": "firm",
+        "coordinationFunction": "dispatch power and collect fixed-cost revenue",
+        "constituents": ["H0"],
+        "basis": "the operator's service territory is a firm-level coordination unit over household connections",
+        "evidenceRefs": ["T3"]
+      },
+      {
+        "id": "H2",
+        "name": "State utility commission",
+        "kind": "state",
+        "coordinationFunction": "close rate-case contradictions and enforce the 24-month rule",
+        "constituents": ["H1"],
+        "basis": "the rate case is the level at which grid-cost conflicts are closed",
+        "evidenceRefs": ["T1"]
+      },
+      {
+        "id": "H3",
+        "name": "",
+        "kind": "firm",
+        "coordinationFunction": "build compute capacity and post escrow bonds",
+        "constituents": ["H9"],
+        "basis": "firms contracting for grid capacity inside the same state",
+        "evidenceRefs": ["T2"]
+      },
+      {
+        "id": "H4",
+        "name": "Federal export-control regime",
+        "kind": "state",
+        "coordinationFunction": "close export-control contradictions across allied jurisdictions",
+        "constituents": ["H5"],
+        "basis": "the federal regime is asserted as the level that closes cross-border chip controls",
+        "evidenceRefs": ["T5"]
+      },
+      {
+        "id": "H5",
+        "name": "Allied export-control bloc",
+        "kind": "state",
+        "coordinationFunction": "coordinate allied licensing rules",
+        "constituents": ["H4"],
+        "basis": "the allied bloc is asserted as a coordination level over the federal regime",
+        "evidenceRefs": ["T5"]
+      },
+      {
+        "id": "H6",
+        "name": "Self-nested market",
+        "kind": "market",
+        "coordinationFunction": "clear the market that constitutes it",
+        "constituents": ["H6"],
+        "basis": "an invalid self-constituting level included as an edge case",
+        "evidenceRefs": []
+      },
+      {
+        "id": "H1",
+        "name": "Duplicate grid operator entry",
+        "kind": "firm",
+        "coordinationFunction": "duplicate entry used to test id uniqueness",
+        "constituents": [],
+        "basis": "duplicate of H1 included as an edge case",
+        "evidenceRefs": []
+      }
+    ],
+    "contradictions": [
+      {
+        "id": "X0",
+        "description": "The declared containment promise conflicts with the observed parallel buildout and rising household bills.",
+        "claimIds": ["C1", "C2"],
+        "levelHolonId": "H2",
+        "buyerOfLastResortHolonId": "H2",
+        "resolution": "Resolved",
+        "resolutionBasis": "The commission opened a rate case, capped the household charge, and required operators to post escrow.",
+        "buyerPerformance": "Partial",
+        "selfAuditMechanism": "Independent monitor re-ratifies the rule after 24 months.",
+        "evidenceRefs": ["T1", "T3"]
+      },
+      {
+        "id": "X1",
+        "description": "The declared containment promise conflicts with the parallel Chinese stack and rising household bills.",
+        "claimIds": ["C1"],
+        "levelHolonId": "H2",
+        "buyerOfLastResortHolonId": "",
+        "resolution": "Resolved",
+        "resolutionBasis": "",
+        "buyerPerformance": "Pass",
+        "selfAuditMechanism": "",
+        "evidenceRefs": []
+      },
+      {
+        "id": "X2",
+        "description": "The 24-month sunset conflicts with the operators' longer buildout horizon.",
+        "claimIds": ["C3", "C99"],
+        "levelHolonId": "H9",
+        "buyerOfLastResortHolonId": "H9",
+        "resolution": "Unresolved",
+        "resolutionBasis": "No buyer has closed the conflict.",
+        "buyerPerformance": "Unknown",
+        "selfAuditMechanism": "",
+        "evidenceRefs": ["T4"]
+      }
+    ],
+    "promises": [
+      {
+        "id": "P0",
+        "issuerHolonId": "H2",
+        "beneficiaryHolonId": "H0",
+        "promise": "The buildout will deliver cheaper, abundant intelligence.",
+        "unit": "household electricity bill and access to AI services",
+        "horizon": "2025-2027",
+        "redemptionCondition": "Measurable net reduction in household cost or increase in access.",
+        "basis": "declared",
+        "status": "Partial",
+        "shortfall": "Bills rose while access gains are not measured in the packet.",
+        "outcomeBasis": "Rate increases and arrears appear in the trace; the dividend is not measured.",
+        "residualBearerHolonId": "H0",
+        "buyerOfLastResortHolonId": "H2",
+        "evidenceRefs": ["T3", "T4"]
+      },
+      {
+        "id": "P1",
+        "issuerHolonId": "H9",
+        "beneficiaryHolonId": "H0",
+        "promise": "Operators will be credited when household bills breach the cap.",
+        "unit": "monthly household bill",
+        "horizon": "2027-2028",
+        "redemptionCondition": "Automatic credit on the first bill above the cap.",
+        "basis": "declared",
+        "status": "Partial",
+        "shortfall": "",
+        "outcomeBasis": "",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": []
+      },
+      {
+        "id": "P2",
+        "issuerHolonId": "H2",
+        "beneficiaryHolonId": "H0",
+        "promise": "Households will be paid the coordination surplus in cash.",
+        "unit": "household cash transfer",
+        "horizon": "2027",
+        "redemptionCondition": "Cash transfer received.",
+        "basis": "contractual",
+        "status": "Defaulted",
+        "shortfall": "No cash transfer was made.",
+        "outcomeBasis": "The docket shows no transfer line for the period.",
+        "residualBearerHolonId": "H0",
+        "buyerOfLastResortHolonId": "H2",
+        "evidenceRefs": ["T4"]
+      },
+      {
+        "id": "P3",
+        "issuerHolonId": "H2",
+        "beneficiaryHolonId": "H0",
+        "promise": "The independent monitor will publish monthly household bill data.",
+        "unit": "monthly bill release",
+        "horizon": "2026",
+        "redemptionCondition": "Monthly publication in the rate-case docket.",
+        "basis": "regulatory",
+        "status": "Issued",
+        "shortfall": "",
+        "outcomeBasis": "",
+        "residualBearerHolonId": "",
+        "buyerOfLastResortHolonId": "",
+        "evidenceRefs": []
+      }
+    ],
+    "deyi": [
+      {
+        "holonId": "H2",
+        "tests": [
+          {
+            "kind": "FunctionalSubstitution",
+            "outcome": "Unknown",
+            "basis": "No removal counterfactual appears in the record.",
+            "counterfactual": "",
+            "indicators": ["household_bill_usd", "small_builder_entry"],
+            "evidenceRefs": []
+          },
+          {
+            "kind": "UpwardAccountability",
+            "outcome": "Pass",
+            "basis": "",
+            "counterfactual": "",
+            "indicators": [],
+            "evidenceRefs": []
+          }
+        ],
+        "failureModes": ["FunctionalDrift", "AccountabilityDecoupling"],
+        "notes": "The packet does not establish removal or accountability evidence."
+      },
+      {
+        "holonId": "H1",
+        "tests": [
+          {
+            "kind": "FunctionalSubstitution",
+            "outcome": "Pass",
+            "basis": "Removing the operator would stop dispatch on the feeder.",
+            "counterfactual": "",
+            "indicators": ["household_bill_usd"],
+            "evidenceRefs": ["T3"]
+          },
+          {
+            "kind": "UpwardAccountability",
+            "outcome": "Partial",
+            "basis": "The operator depends on ratepayers but can externalise part of the fixed cost.",
+            "counterfactual": "",
+            "indicators": ["rate_case_exposure"],
+            "evidenceRefs": ["T3"]
+          }
+        ],
+        "failureModes": ["NestingInversion"],
+        "notes": "Nesting was not tested in the packet."
+      },
+      {
+        "holonId": "H9",
+        "tests": [
+          {
+            "kind": "FunctionalSubstitution",
+            "outcome": "Pass",
+            "basis": "Removing the unknown holon would remove the named function.",
+            "counterfactual": "Without the unknown holon the function would not be provided.",
+            "indicators": ["function_output"],
+            "evidenceRefs": ["T5"]
+          },
+          {
+            "kind": "UpwardAccountability",
+            "outcome": "Pass",
+            "basis": "The unknown holon is exposed to its upper level.",
+            "counterfactual": "",
+            "indicators": ["exposure_metric"],
+            "evidenceRefs": ["T5"]
+          },
+          {
+            "kind": "Nesting",
+            "outcome": "Pass",
+            "basis": "The unknown holon stays inside the asserted boundary.",
+            "counterfactual": "",
+            "indicators": ["boundary_metric"],
+            "evidenceRefs": ["T5"]
+          }
+        ],
+        "failureModes": [],
+        "notes": "Assessment is attached to an undeclared holon."
+      }
+    ]
+  }
+}

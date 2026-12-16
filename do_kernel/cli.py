@@ -12,7 +12,7 @@ from . import __version__
 from .batch import load_batch_items, run_batch
 from .config import Settings
 from .feedback import FeedbackError, record_feedback
-from .kernel import KernelError, kernel_ready, run_audit_payload, run_contract
+from .kernel import KernelError, kernel_ready, run_audit_payload, run_contract, run_coord_payload
 from .learning import consolidate_feedback, lesson_preview
 from .llm import LLMError, llm_description, make_llm
 from .models import PayloadValidationError, parse_payload
@@ -22,8 +22,10 @@ from .pipeline import (
     evaluate_gold_examples,
     run_audit,
 )
+from .report_brief import build_report_brief
 from .reporting import (
     extract_direct_links,
+    generate_public_report_from_brief,
     generate_public_report as write_public_report,
     validate_public_report,
 )
@@ -226,6 +228,78 @@ def cmd_contract(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_coord(args: argparse.Namespace) -> int:
+    settings = load_settings(args)
+    try:
+        data = read_json(Path(args.payload))
+    except Exception as exc:
+        print(f"Error: could not read payload {args.payload}: {exc}", file=sys.stderr)
+        return 1
+    try:
+        payload = parse_payload(data)
+        if payload.coordination is None:
+            raise PayloadValidationError("payload has no coordination section")
+        report = run_coord_payload(settings, payload.to_lean_dict())
+    except (PayloadValidationError, KernelError, OSError, json.JSONDecodeError) as exc:
+        print(f"Error: {exc}", file=sys.stderr)
+        return 1
+    print(json.dumps(report, ensure_ascii=False, indent=2))
+    if args.output:
+        write_json(Path(args.output), report)
+    return 0
+
+
+def _read_source_records(path: str) -> list[dict[str, Any]]:
+    """Load a source-map JSON file in either list or wrapper-object form."""
+    data = read_json(Path(path))
+    if isinstance(data, list):
+        return [row for row in data if isinstance(row, dict)]
+    if isinstance(data, dict):
+        for key in ("sources", "items", "records"):
+            rows = data.get(key)
+            if isinstance(rows, list):
+                return [row for row in rows if isinstance(row, dict)]
+        return [data]
+    raise ValueError("sources file must contain a JSON list or object")
+
+
+def cmd_brief(args: argparse.Namespace) -> int:
+    settings = load_settings(args)
+    try:
+        payload = parse_payload(read_json(Path(args.payload)))
+        if payload.coordination is None:
+            raise PayloadValidationError("payload has no coordination section")
+        payload_dict = payload.to_lean_dict()
+        core_report = (
+            read_json(Path(args.core_report))
+            if args.core_report
+            else run_audit_payload(settings, payload_dict)
+        )
+        coord_report = (
+            read_json(Path(args.coord_report))
+            if args.coord_report
+            else run_coord_payload(settings, payload_dict)
+        )
+        sources = _read_source_records(args.sources) if args.sources else None
+        brief = build_report_brief(
+            payload=payload,
+            core_report=core_report,
+            coord_report=coord_report,
+            sources=sources,
+            title_hint=args.title or "",
+        )
+    except (OSError, ValueError, json.JSONDecodeError, PayloadValidationError, KernelError) as exc:
+        print(f"Error: {exc}", file=sys.stderr)
+        return 1
+    if args.out:
+        out = Path(args.out)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(brief, encoding="utf-8")
+    if not args.quiet:
+        print(brief)
+    return 0
+
+
 def cmd_list(args: argparse.Namespace) -> int:
     settings = load_settings(args)
     conn = _connect(settings)
@@ -337,8 +411,11 @@ def _dedupe_links(links: list[dict[str, Any]]) -> list[dict[str, Any]]:
 
 def cmd_report(args: argparse.Namespace) -> int:
     settings = load_settings(args)
-    if not args.primary and not args.run_id:
-        print("Error: provide --primary FILE, --run RUN_ID, or both.", file=sys.stderr)
+    if args.primary and args.brief:
+        print("Error: provide either --brief or --primary, not both.", file=sys.stderr)
+        return 1
+    if not args.primary and not args.run_id and not args.brief:
+        print("Error: provide --brief FILE, --primary FILE, --run RUN_ID, or a combination.", file=sys.stderr)
         return 1
     if not settings.llm_configured():
         print("Error: report writing needs an LLM. " + settings.llm_env_hint(), file=sys.stderr)
@@ -353,6 +430,7 @@ def cmd_report(args: argparse.Namespace) -> int:
         run = None
         source_links: list[dict[str, Any]] = []
         primary_md: Optional[str] = None
+        brief_md: Optional[str] = None
         if args.primary:
             try:
                 primary_md = Path(args.primary).read_text(encoding="utf-8-sig")
@@ -360,23 +438,41 @@ def cmd_report(args: argparse.Namespace) -> int:
                 print(f"Error: could not read primary document {args.primary}: {exc}", file=sys.stderr)
                 return 1
             source_links.extend(extract_direct_links(primary_md))
+        if args.brief:
+            try:
+                brief_md = Path(args.brief).read_text(encoding="utf-8-sig")
+            except Exception as exc:
+                print(f"Error: could not read report brief {args.brief}: {exc}", file=sys.stderr)
+                return 1
+            if not brief_md.strip():
+                print("Error: the report brief is empty.", file=sys.stderr)
+                return 1
+            source_links.extend(extract_direct_links(brief_md))
         if args.run_id:
             run = get_run(conn, args.run_id)
             if run is None:
                 print(f"Error: run not found: {args.run_id}", file=sys.stderr)
                 return 1
             source_links.extend(_source_links_for_run(conn, args.run_id))
-            if primary_md is None:
+            if primary_md is None and brief_md is None:
                 primary_md = run.get("ledger_md") or ""
-        if not primary_md:
+        if not primary_md and not brief_md:
             print("Error: the primary document is empty.", file=sys.stderr)
             return 1
-        result = write_public_report(
-            primary_md,
-            llm=llm,
-            title_hint=args.title,
-            source_links=_dedupe_links(source_links),
-        )
+        if brief_md is not None:
+            result = generate_public_report_from_brief(
+                brief_md,
+                llm=llm,
+                title_hint=args.title,
+                source_links=_dedupe_links(source_links),
+            )
+        else:
+            result = write_public_report(
+                primary_md or "",
+                llm=llm,
+                title_hint=args.title,
+                source_links=_dedupe_links(source_links),
+            )
         if args.out:
             out = Path(args.out)
             out.parent.mkdir(parents=True, exist_ok=True)
@@ -668,6 +764,26 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--contract", required=True)
     p.set_defaults(func=cmd_contract)
 
+    p = sub.add_parser("coord", help="audit the optional coordination layer of a payload JSON with Lean")
+    add_common(p)
+    p.add_argument("--payload", required=True)
+    p.add_argument("--output", help="write the coordination report JSON to this path")
+    p.set_defaults(func=cmd_coord)
+
+    p = sub.add_parser(
+        "brief",
+        help="build the deterministic internal report brief from a full payload and source map",
+    )
+    add_common(p)
+    p.add_argument("--payload", required=True, help="full AuditPayload JSON including coordination")
+    p.add_argument("--sources", help="source-map JSON (a list, or an object with sources/items/records)")
+    p.add_argument("--core-report", help="existing verify report JSON; computed with Lean if omitted")
+    p.add_argument("--coord-report", help="existing coord report JSON; computed with Lean if omitted")
+    p.add_argument("--title", help="optional title hint to include in the brief")
+    p.add_argument("--out", help="write the report brief Markdown to this path")
+    p.add_argument("--quiet", action="store_true", help="do not print the brief")
+    p.set_defaults(func=cmd_brief)
+
     p = sub.add_parser("list", help="list stored audits")
     add_common(p)
     p.add_argument("--limit", type=int, default=50)
@@ -683,10 +799,11 @@ def build_parser() -> argparse.ArgumentParser:
 
     p = sub.add_parser(
         "report",
-        help="write a clean public report from a primary document or a stored run",
+        help="write a clean public report from a report brief, primary document, or stored run",
     )
     add_common(p)
     add_llm_options(p)
+    p.add_argument("--brief", help="approved report brief (Markdown) to render as the public report")
     p.add_argument("--primary", help="internal primary document (Markdown) to turn into a public report")
     p.add_argument("--run", dest="run_id", help="use (or attach the report to) a stored run")
     p.add_argument("--title", help="preferred title for the public report")
