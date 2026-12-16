@@ -41,7 +41,7 @@
       "high": {
         "x": true,
         "threads": true,
-        "substack": "publish",
+        "substack": "draft",
         "link_in_opening": false,
         "link_in_reply": true,
         "note": "manual amplification only; still no engagement automation"
