@@ -12,7 +12,7 @@
 | HOT | [Nvidia / Lutnick: one witness, no public case list](#nvidia-lutnick) | DUE within 24h | 3 |
 | WATCHING | [Japan: visible relief now, missing buyer later](#japan-fiscal-gamble) | Waiting on the FY2027 budget / next BOJ decision / a long-end JGB auction that f | 0 |
 | WATCHING | [AI tail risk: the state makes rules, not underwriting](#ai-tail-risk) | Waiting on a concrete backstop/insurance proposal or a loss event that makes the | 0 |
-| WATCHING | [Trump vs the BBC: who pays for speech risk?](#trump-bbc-defamation) | in 32.6d | 2 |
+| WATCHING | [Trump vs the BBC: who pays for speech risk?](#trump-bbc-defamation) | in 32.4d | 2 |
 | WATCHING | [Alaska schools at $80k a student: who buys the residual?](#alaska-telecom) | Waiting on the carrier response, regulator action, or a second district with com | 1 |
 | WATCHING | [The Range, Wilko, Homebase: who absorbs the data breach?](#customer-data-breaches) | Waiting on ICO/regulator action, a shared-vendor disclosure, or a class action/c | 1 |
 
@@ -31,7 +31,7 @@
 - Dec 17 hearing transcript: sworn testimony vs CBS anonymous account vs Lutnick's X numbers
 - Any public case list, BIS docket, or Megaspeed Entity List notice
 - Warren's 50 U.S.C. 4820(h)(2) records demand; Commerce production
-- Huang's status: Nov 12 release said former CEO; Dec 14 Warren release said CEO
+- RESOLVED (17 Dec): Huang resigned 12 Nov and was reinstated 23 Nov 2026; the 12 Nov and 14 Dec releases were each correct for their dates. Do not revive the 'two statuses' framing; see ec/CORRECTIONS.md
 - Whether the 25% Section 232 tariff and the 25% remittance claim are the same mechanism (currently different claims)
 - Nvidia guidance / China data-center revenue; Chinese H200 response
 
@@ -105,7 +105,7 @@
 
 - **Id:** `trump-bbc-defamation`
 - **Status:** watching · **priority:** 4
-- **Trigger:** 2027-01-19 (in 32.6d) — Trump deposition in the $10bn BBC lawsuit, scheduled to begin 19 January 2027.
+- **Trigger:** 2027-01-19 (in 32.4d) — Trump deposition in the $10bn BBC lawsuit, scheduled to begin 19 January 2027.
 - **Why:** A $10bn defamation suit turns political speech into a risk-transfer problem: the broadcaster carries the residual; the president is both litigant and state actor. The Jan 19 deposition makes the power asymmetry concrete.
 - **Angle:** Not 'free speech' as a slogan: who is forced to buy insurance against a political adversary, and what does that do to the next investigation? Name the residual and the chilling effect.
 - **Case / pilot:** none

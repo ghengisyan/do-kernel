@@ -366,6 +366,20 @@ def _due(item: dict[str, Any]) -> bool:
         return True
 
 
+def _verification_ok(item: dict[str, Any]) -> bool:
+    """Whether a queue item may go live.
+
+    Items created from an attention brief carry ``verification.required = True`` until
+    someone has checked names, roles, dates and numbers against primary records and
+    recorded the source ledger with ``queue verify``. Legacy/manual items without a
+    ``verification`` block keep the old behaviour (explicit --approve still applies).
+    """
+    verification = item.get("verification")
+    if not isinstance(verification, dict) or not verification.get("required"):
+        return True
+    return verification.get("status") == "verified"
+
+
 def cmd_publish(args: argparse.Namespace, config: dict[str, Any]) -> int:
     ensure_dirs(config)
     queue = _load_queue(config)
@@ -392,6 +406,12 @@ def cmd_publish(args: argparse.Namespace, config: dict[str, Any]) -> int:
             continue
         if args.live and not _is_approved(item, args, config):
             results.append({"id": item.get("id"), "skipped": "approval required (use --approve)"})
+            continue
+        if args.live and not _verification_ok(item):
+            results.append({
+                "id": item.get("id"),
+                "skipped": "verification required: run `ec_pipeline.py queue verify --id <id> --sources <ledger>` first",
+            })
             continue
         if args.item and item.get("status") not in {"ready", "draft"} and not args.force:
             results.append({"id": item.get("id"), "skipped": f"status={item.get('status')}"})
@@ -510,7 +530,7 @@ def cmd_queue(args: argparse.Namespace, config: dict[str, Any]) -> int:
         if not args.id:
             print("--id is required for approve", file=sys.stderr)
             return 1
-        item = _queue_item(config, args.id)
+        item = next((i for i in queue.get("items", []) if i.get("id") == args.id), None)
         if not item:
             print(f"not found: {args.id}", file=sys.stderr)
             return 1
@@ -518,6 +538,27 @@ def cmd_queue(args: argparse.Namespace, config: dict[str, Any]) -> int:
         item["approved_at"] = now_iso()
         _save_queue(config, queue)
         print(f"approved {args.id}")
+        return 0
+    if args.action == "verify":
+        if not args.id:
+            print("--id is required for verify", file=sys.stderr)
+            return 1
+        if not args.sources:
+            print("--sources is required for verify (path to the source ledger or packet)", file=sys.stderr)
+            return 1
+        item = next((i for i in queue.get("items", []) if i.get("id") == args.id), None)
+        if not item:
+            print(f"not found: {args.id}", file=sys.stderr)
+            return 1
+        item["verification"] = {
+            "required": True,
+            "status": "verified",
+            "sources": args.sources,
+            "note": args.note or "",
+            "verified_at": now_iso(),
+        }
+        _save_queue(config, queue)
+        print(f"verified {args.id} against {args.sources}")
         return 0
     return 1
 
@@ -660,7 +701,7 @@ def cmd_auto(args: argparse.Namespace, config: dict[str, Any]) -> int:
         "topic": args.topic, "slug": slug, "lens_dir": str(lens_dir),
         "attention_brief": str(brief), "queue_item": str(lens_dir / "queue-item.json"),
         "added_to_queue": not args.no_queue, "item_id": item_id,
-        "next": "Review the brief and lines; run `publish --item <id> --live --approve`; run the DSH ec-research loop for the DO Kernel case before calling it an anchor.",
+        "next": "Review the brief; fact-check names, roles, dates and numbers against primary records; run `queue verify --id <id> --sources <ledger>`; then `publish --item <id> --live --approve`. Run the DSH ec-research loop for a DO Kernel case before calling it an anchor.",
     }, ensure_ascii=False, indent=2))
     return q_rc
 
@@ -747,10 +788,12 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--level", required=True, choices=["quiet", "low", "medium", "growth", "high"])
     p.set_defaults(func=cmd_amplify)
 
-    p = sub.add_parser("queue", help="list/add/approve queue items")
-    p.add_argument("action", choices=["list", "add", "approve"])
+    p = sub.add_parser("queue", help="list/add/approve/verify queue items")
+    p.add_argument("action", choices=["list", "add", "approve", "verify"])
     p.add_argument("--file", help="queue item JSON for add")
-    p.add_argument("--id", help="item id for approve")
+    p.add_argument("--id", help="item id for approve/verify")
+    p.add_argument("--sources", help="source ledger or packet used for verification (for verify)")
+    p.add_argument("--note", help="short verification note (for verify)")
     p.set_defaults(func=cmd_queue)
 
     p = sub.add_parser("sync", help="commit/push the kernel and philosophy repositories")

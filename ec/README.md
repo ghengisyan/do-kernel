@@ -12,10 +12,10 @@ final publish action manual until the gates below are met.
 | Step | Status | Where |
 |---|---|---|
 | Source watch (RSS/Atom → candidate queue) | automated | `ec/scripts/ec_pipeline.py watch` |
-| Four-lens research (DeepSeek, Google/Gemini, QQ/WeChat, Grok/X) | automated and tested | `ec_pipeline.py lenses` / `ec_lenses.py` |
-| Attention brief (hooks, X thread, Threads, Substack title/deck, Unknowns) | automated and tested | `ec_pipeline.py attention` / `ec_attention.py` |
-| Kairos editorial radar (short list, triggers, feed signals) | automated and tested | `ec_pipeline.py radar` / `ec_radar.py` |
-| One-pass research + attention + queue item | automated | `ec_pipeline.py auto` |
+| Four-lens research (DeepSeek, Google/Gemini, QQ/WeChat, Grok/X) | automated; lead-finding scan, not a controlled comparison | `ec_pipeline.py lenses` / `ec_lenses.py` |
+| Attention brief (hooks, X thread, Threads, Substack title/deck, Unknowns) | automated **seed**; not publishable and not a fact-check | `ec_pipeline.py attention` / `ec_attention.py` |
+| Kairos editorial radar (short list, triggers, feed signals) | automated | `ec_pipeline.py radar` / `ec_radar.py` |
+| One-pass research + attention + draft queue item | automated; item is `draft` with verification pending | `ec_pipeline.py auto` |
 | Case intake + research prompt | automated | `ec_pipeline.py research` |
 | Source packet, payload, report, critic | **agent-in-the-loop** | `ec/templates/story-prompt.md` + DSH skill `ec-research` (can consume the four lenses) |
 | Structural audits | automated | `ec_pipeline.py audit` (verify/coord/suite/check-report) |
@@ -56,10 +56,13 @@ The growth strategy (formats, cadence, 90-day plan, metrics, red lines) is in
 
 ## Four lens lanes
 
-The point of the four lenses is not consensus; it is to see what each internet assumes,
-what it can see, and where the accounts collide. Keep the Markdown lens files separate and
-use the **lens clash** as the story. The collector implements the lane each source actually
-needs:
+The four lenses are a **lead-finding scan**, not a poll and not a controlled comparison.
+Each lane gets a different prompt, in a different product, at a different time; the
+outputs are model summaries (Google AI Overview, 元宝's summary, Grok's X synthesis, a
+bounded DeepSeek search report), not raw evidence. Keep the lens files separate, read the
+differences as leads about what to check, and say whether a difference is one of date,
+query, coverage, or frame. A difference caused by a stale or differently worded search is
+not a "lens clash". The collector implements the lane each source actually needs:
 
 | Lens | Source | Lane / method | Output |
 |---|---|---|---|
@@ -73,6 +76,14 @@ inside the outside lane; Google, X and Grok work there. QQ works in Edge (and as
 in Firefox). Never use the Edge lane for Google/Gemini. Never treat any lens as a poll or a
 primary source; attribute claims and label Unknown. Google's AI Overview in particular
 states "reportedly" claims as fact.
+
+**A lens run is not publishable prose.** The 16 Dec pilot was published straight from the
+attention brief and treated a missing fetch as an "Unknown"; its Huang-status, date and
+"zero H200 sales" errors are recorded in [`CORRECTIONS.md`](CORRECTIONS.md). Resolve names,
+roles, dates and numbers against primary records (and use a fact's own date, not a
+summariser's), then record the source ledger before any live publish. Items generated
+from an attention brief start as `draft` with `verification.status = pending`;
+`publish --live` skips them until `queue verify --id <id> --sources <ledger>` is recorded.
 
 **Substack and Firefox:** Substack is a Firefox tab. The adapter currently expects the
 Substack tab to be a dashboard or editor; after a draft it is an editor, and the next
@@ -109,10 +120,14 @@ python ec\scripts\ec_pipeline.py auto --topic "Nvidia China chip scandal and Lut
 python ec\scripts\ec_pipeline.py attention --topic "Nvidia China chip scandal and Lutnick" `
   --lens-dir ec\var\lenses\2026-12-16-nvidia-lutnick
 
-# 5. Optional: create the queue item from the brief (review before publishing)
+# 5. Create a draft queue item from the brief (review before publishing; verification pending)
 python ec\scripts\ec_queue_from_attention.py `
   --brief ec\var\lenses\2026-12-16-nvidia-lutnick\attention-brief.md `
   --slug nvidia-lutnick --id nvidia-lutnick-2026-12-16 --add
+
+# 5b. After checking names, roles, dates and numbers against primary records, record the ledger
+python ec\scripts\ec_pipeline.py queue verify --id nvidia-lutnick-2026-12-16 `
+  --sources ec\var\lenses\<run>\sources.json
 
 # 6. Turn a candidate into an inbox case + research prompt (optionally pre-collect lenses)
 python ec\scripts\ec_pipeline.py research --candidate cand-xxxxxxxxxxxx --collect-lenses
@@ -201,11 +216,13 @@ The **attention brief** is a separate, faster layer: `ec_pipeline.py attention` 
 four lens files and writes `attention-brief.md` (Four Internets table, strongest true
 tension, ten hooks/titles, three native X receipts, an 8-post thread, Threads post, Substack
 title/deck, Unknowns, anchor, blow-up vs dishonest, next three receipts). It is generated by
-a bounded DeepSeek headless call; it is seed material, not a publish approval.
+a bounded DeepSeek headless call; it is seed material, not a publish approval and not a
+fact-check.
 
 ## Pilot — 16/17 Dec 2026
 
-The first real `FOUR INTERNETS` piece was produced end-to-end:
+The first `FOUR INTERNETS` pilot was produced end-to-end (alpha; **not** a successful
+template for publication — see the correction immediately below):
 
 - Lenses: `ec/var/lenses/2026-12-16-nvidia-lutnick/`
 - Attention brief: `attention-brief.md`; essay draft: `essay-draft.md`
@@ -223,6 +240,17 @@ partial success; and the X inline link reply did not submit via the UIA `Reply` 
 patched; the Substack lane now uses the rendered-HTML paste path; the X reply is a manual
 operator step. The pilot itself was reconciled in `ec/queue.json` after verifying each
 platform.
+
+**Correction, 17 Dec 2026.** The pilot was written directly from the attention brief by the
+same agent that ran the lenses; it had no source packet, no independent critic, and no
+fact-check. It is wrong in three substantive places and one minor one: it treats Jensen
+Huang's status as an open question (he resigned on 12 Nov 2026 and the Nvidia board
+reinstated him on 23 Nov 2026), it dates the Neal–Wyden release "two days earlier" when it
+was 12 Nov (a month before the 14 Dec Warren release), and it repeats a stale April-2026
+"zero H200 sales" claim when Nvidia reported $2.4bn of licensed Hopper data-centre sales to
+China in the quarter ended 25 Oct 2026 and said on 17 Nov it had stopped shipping. The
+correction, sources and replacement text are in [`CORRECTIONS.md`](CORRECTIONS.md). The
+published text is left as published; the public record here is corrected.
 
 ## Distribution skill (DSH skill `ec-publish`)
 

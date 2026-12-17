@@ -8,9 +8,11 @@ Collects four independent lenses for a topic:
   qq        — QQ/元宝 search in the inside-GFW Edge lane, including WeChat public accounts
   grok      — Grok's X search in the outside Firefox lane
 
-Each lens is kept separate. The point is not consensus; it is to see what each internet
-assumes, what it can see, and where the accounts collide. The collector writes Markdown plus
-raw JSON under `ec/var/lenses/<date>-<slug>/`.
+Each lens is kept separate. These lanes are a **lead-finding scan**, not a controlled
+comparison or a poll: each lane answers a different prompt in a different product at a
+different time. A difference between lanes is a thing to check against primary records,
+not a finding. The collector writes Markdown plus raw JSON under
+`ec/var/lenses/<date>-<slug>/`.
 
 Usage:
   python ec/scripts/ec_lenses.py collect --topic "Nvidia China chip scandal and Lutnick" `
@@ -231,9 +233,9 @@ def _extract_listitems(tree: str, *, min_len: int = 80, limit: int = 8) -> list[
 
 # --------------------------------------------------------------------------- DeepSeek
 
-def collect_deepseek(topic: str, outdir: Path, *, timeout: int = 240) -> dict[str, Any]:
-    outdir = Path(outdir).resolve()
-    prompt = f"""You are the DeepSeek native-search lens for EC Commentary. Use web_search and web_fetch, and keep the search bounded (at most 4 web_search calls). Research this topic for a serious, fact-checked public essay:
+def build_deepseek_prompt(topic: str) -> str:
+    today = dt.date.today().isoformat()
+    return f"""You are the DeepSeek native-search lens for EC Commentary. Today is {today}. Use web_search and web_fetch, and keep the search bounded (at most 4 web_search calls). Research this topic for a serious, fact-checked public essay:
 
 TOPIC: {topic}
 
@@ -245,12 +247,17 @@ Any transcript, filing, court document, agency release, or official statement; d
 ## Mainstream framing
 What the mainstream English-language coverage assumes; 2-3 sentences.
 ## Conflicts, gaps, and what is unknown
-2-3 bullets. Include what other lenses (Chinese internet, X, Google AI) might see differently.
+2-3 bullets. Separate a real conflict from a gap in your search. If two sources disagree about a checkable public fact (a person's current role, a date, a number), check the most recent primary record before listing it as a conflict. Do not speculate about what other lenses might say — answer only from your own searches.
 ## Three receipt lines
 Short, factual, attention-worthy lines that do not overclaim.
 ## Search receipt
-How many web_search/web_fetch calls you used; any blocked sources.
+How many web_search/web_fetch calls you used; any blocked sources. Note the date of any fact that may have changed.
 """
+
+
+def collect_deepseek(topic: str, outdir: Path, *, timeout: int = 240) -> dict[str, Any]:
+    outdir = Path(outdir).resolve()
+    prompt = build_deepseek_prompt(topic)
     result = _run_dsh(prompt, timeout=timeout)
     outdir.mkdir(parents=True, exist_ok=True)
     (outdir / "lens-deepseek.json").write_text(json.dumps({"lens": "deepseek", "topic": topic, "at": _now(), **result}, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -416,7 +423,11 @@ def collect_all(topic: str, slug: str, outdir: Optional[Path] = None, *, qq_quer
     results.append(collect_qq(topic, base, qq_query=qq_query))
     print("[lens] grok ...", file=sys.stderr)
     results.append(collect_grok(topic, base, query=grok_query))
-    (base / "lens-results.json").write_text(json.dumps({"topic": topic, "slug": slug, "at": _now(), "results": results}, ensure_ascii=False, indent=2), encoding="utf-8")
+    (base / "lens-results.json").write_text(json.dumps({
+        "topic": topic, "slug": slug, "at": _now(),
+        "note": "Lead-finding scan, not a controlled comparison: each lane had a different prompt and product at a different time.",
+        "results": results,
+    }, ensure_ascii=False, indent=2), encoding="utf-8")
     return {"topic": topic, "slug": slug, "outdir": str(base), "results": results}
 
 

@@ -150,6 +150,12 @@ Gate flags: `POINT_MISSING_NOTE`, `POINT_MISSING_THESIS`, `POINT_MISSING_SECTION
   No partial IPO window stated as fact.
 - Label verified / reported / alleged / Unknown the way the packet supports. Do not upgrade
   reported to verified. Do not treat an inquiry as a finding.
+- **Unknown means the record does not resolve it, not that the search did not.** Before
+  writing Unknown (or a "status conflict"), check the most recent primary record. Two
+  documents dated weeks apart are not a contradiction if something changed in between:
+  state the change and its date. A stale title or a stale search summary is not an open
+  question. If a fact is settled by a company filing, official notice, court document or
+  transcript, report it as fact and cite it.
 - No legitimacy score, De score, or composite verdict.
 
 Gate flags: `EVIDENCE_KERNEL_PROVES`, `EVIDENCE_GUILT_AS_FACT`, `EVIDENCE_UNKNOWN_AS_FACT`,

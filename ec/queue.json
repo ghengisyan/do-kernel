@@ -73,11 +73,19 @@
       ],
       "link": "https://ghengisyan.substack.com/p/four-internets-one-witness-no-public",
       "source": "D:\\2027Vault\\DO Kernel\\ec\\var\\lenses\\2026-12-16-nvidia-lutnick\\attention-brief.md",
-      "notes": "Pilot FOUR INTERNETS piece fully published: X 8-post thread + link reply; Threads native; Substack essay live at https://ghengisyan.substack.com/p/four-internets-one-witness-no-public. Formatted with HTML copy/paste; Substack required both Add a title and post-title fields; X reply submitted with Ctrl+Enter after paste.",
+      "notes": "Pilot FOUR INTERNETS piece fully published: X 8-post thread + link reply; Threads native; Substack essay live at https://ghengisyan.substack.com/p/four-internets-one-witness-no-public. CORRECTED 2026-12-17: three substantive factual errors; see ec/CORRECTIONS.md. The original thread/unknown text above is kept as what was published. Formatted with HTML copy/paste; Substack required both Add a title and post-title fields; X reply submitted with Ctrl+Enter after paste.",
       "unknown": [
         "**Alleged:** Current and former Commerce officials told [CBS News](https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/) that Lutnick and deputies “impeded or stalled dozens” of BIS probes into Nvidia-chip smuggling and that “cases died inside Commerce.” Missing: a public list of the cases, a BIS docket, or sworn testimony identifying the cases and dispositions. Lutnick denies it.",
         "**Alleged (partisan):** Neal and Wyden [say](https://democrats-waysandmeans.house.gov/media-center/press-releases/neal-wyden-begin-investigate-trump-administrations-scheme-take-cut) Commerce ran an arrangement in which Taiwan-made Nvidia chips would enter the U.S., incur a 25% Section 232 tariff, and then be licensed for export to China, and that Commerce suspended a smuggling probe after Nvidia outreach. Missing: the license records, suspension memo, or case file. Not independently verified here.",
         "**Unknown:** Whether Huang resigned or is current Nvidia CEO. House Ways and Means (Nov. 12) calls him “former Nvidia CEO” and says he resigned; [Warren (Dec. 14)](https://www.banking.senate.gov/newsroom/minority/ahead-of-lutnick-testimony-warren-seeks-complete-information-from-commerce-about-licenses-authorizing-the-export-of-advanced-ai-chips-to-china/) calls him “NVIDIA CEO.” Missing: verified company or personal confirmation; WeChat/X claims about his exit and Lutnick’s removal are not a record."
+      ],
+      "corrections": [
+        {
+          "at": "2026-12-17",
+          "file": "ec/CORRECTIONS.md",
+          "summary": "Huang status is resolved (resigned 12 Nov, reinstated 23 Nov 2026); the Neal-Wyden release is 12 Nov, not 'two days earlier'; the 'zero H200 sales' claim came from a stale April 2026 QQ summary (Nvidia reported $2.4bn of licensed Hopper sales to China in the quarter ended 25 Oct 2026); the four-lens comparison was not controlled.",
+          "status": "public correction recorded; live post edit pending account-owner approval"
+        }
       ],
       "anchor": "**Verified document:** Senate Banking Committee hearing notice, “Oversight of U.S. Export Controls” — Dec. 17, 2026, 9:00 a.m., Hart 216; sole witness Commerce Secretary Howard Lutnick. [banking.senate.gov](https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/)",
       "substack": {

@@ -12,13 +12,19 @@ hitting the same nerve repeatedly.
 Baseline at the pilot (16 Dec 2026): **193 followers**, 1,745 following, 2,149 posts. The
 account already has the voice and the philosophy; it lacks a repeatable format and cadence.
 
+> **Correction (17 Dec 2026).** The 16 Dec pilot was published from an attention brief
+> without a source packet or critic and contains factual errors; see
+> [`CORRECTIONS.md`](CORRECTIONS.md). The hook rules below are tightened accordingly: a lens
+> difference is a lead, not a finding.
+
 ## The format that can travel
 
 The engine is **FOUR INTERNETS**, not "a daily take."
 
-1. **FOUR INTERNETS (flagship).** One event; four lenses; a table of what each internet
-   says, assumes, and cannot see; one true tension; the missing record. 8-post X thread +
-   Substack essay + Threads distillation. This is the signature.
+1. **FOUR INTERNETS (flagship).** One event; four lenses; a table of what each lens says,
+   assumes, and cannot see; one verified tension; the missing record. 8-post X thread +
+   Substack essay + Threads distillation. This is the signature. It is a lead-finding
+   scan, not a poll: treat lens differences as leads to check, not as evidence.
 2. **THE LEDGER (daily).** One receipt, one number or contradiction, under 280 characters.
    No link in the opening post. Ends with what would change the reading.
 3. **THE MISSING BUYER (kernel series).** The DO Kernel analysis in public: who promised,
@@ -107,15 +113,17 @@ sharp and specific.
 - One number or one document per post. A specific date, a named committee, a letter number.
 - The strongest true tension, not the most outrageous allegation. If a claim is alleged,
   say so in the same sentence.
-- Use the **lens clash** as the hook: "Washington says X; Beijing's WeChat says Y; X says
-  Z." The clash is the product.
+- Use a **verified tension** as the hook. A "lens clash" is a lead, not a finding: four
+  tools given different prompts at different times will differ. Check the underlying
+  records; never publish "four internets disagree" as the finding when the disagreement is
+  the prompts, dates or coverage.
 - No fake quotes, no invented dates, no "sources say" unless the source says it, no
   "the kernel proves." No private individuals; no minors; no death content.
 - Do not merge different claims just because both have the number 25% (the pilot caught
   this: the Section 232 tariff and the sales-remittance condition are different claims).
 - "Dishonest" moves that would spread: asserting a contested allegation as fact, naming a
-  private person as the culprit, declaring a resignation that the record has not confirmed.
-  Refuse them every time.
+  private person as the culprit, treating a settled public fact as Unknown because your
+  search was thin, or presenting a stale lens item as current. Refuse them every time.
 
 ## Metrics that matter
 - Saves/bookmarks per impression; quote tweets; follows per post; profile clicks.
@@ -132,7 +140,8 @@ sharp and specific.
    `ec/var/metrics.json`; use it to choose hook types, not to chase likes.
 4. **Next:** scheduled thread posting at defined times; the X native scheduler or a
    `publish_at` queue; no engagement automation.
-5. **Next:** a "Four Internets index" generated from the queue; a public corrections log.
+5. **Started (17 Dec):** a public corrections log — [`CORRECTIONS.md`](CORRECTIONS.md).
+   **Next:** a "Four Internets index" generated from the queue.
 6. **Do not automate:** replies, DMs, follows, contests, hashtag spam, or posting on a
    sensitive death/trial/minor case.
 

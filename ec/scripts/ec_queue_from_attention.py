@@ -84,7 +84,7 @@ def main(argv: Optional[list[str]] = None) -> int:
     item: dict[str, Any] = {
         "id": item_id,
         "kind": "receipt",
-        "status": "ready",
+        "status": "draft",
         "approval": "human",
         "title": title,
         "platforms": ["x", "threads"],
@@ -92,7 +92,12 @@ def main(argv: Optional[list[str]] = None) -> int:
         "thread": parsed["x_thread"],
         "link": "",
         "source": str(brief_path),
-        "notes": "Pilot 'Four Internets' receipt from multi-lens research. X thread is native; Threads post is native. No Substack link yet; do not invent one.",
+        "notes": "Draft 'Four Internets' receipt from an attention brief (seed material, not a fact-check). Check names, roles, dates and numbers against primary records and run `ec_pipeline.py queue verify --id <id> --sources <ledger>` before publishing. No Substack link yet; do not invent one.",
+        "verification": {
+            "required": True,
+            "status": "pending",
+            "note": "Attention brief only. Resolve checkable facts against primary records and record the source ledger with `queue verify`.",
+        },
         "unknown": parsed["unknown"],
         "anchor": parsed["anchor"],
         "substack": {

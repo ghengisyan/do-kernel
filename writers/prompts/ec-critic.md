@@ -36,6 +36,12 @@ thesis for the writer.
    packet and check the label (verified/reported/alleged/Unknown). Flag any unsupported,
    mislabelled, invented, or upgraded claim. Check dates, names, numbers, and the exact
    wording of official statements. Check the legal-review passages (Huang and Shuoyao).
+   **Check for false Unknowns and date-blind conflicts:** if two sources disagree on a
+   person's current role, a date, or a number, did the writer check the most recent primary
+   record and any intervening event? A settled fact is not Unknown; two documents dated
+   weeks apart are not a contradiction if something changed between them. Flag a stale
+   summary presented as current, or a "status conflict" that a company filing, official
+   notice or transcript resolves, as blocking.
 4. **Structure:** Does the structural reading in the essay match the Lean-verified payload?
    Does the essay claim a closure, learning, selection, or outcome that the payload leaves
    open or Unknown? Does it turn a hypothesis into a fact?

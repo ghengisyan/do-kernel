@@ -90,7 +90,7 @@ TOPIC: {topic}
 FOUR-LENS RESEARCH (each lens is what one internet says; they are not equally reliable):
 {lenses_text}
 
-THE FORMAT: "FOUR INTERNETS" — the recurring EC format is to read the same event through four internets and show where they agree, where they don't, and what each one cannot see. The hook is the clash, not a consensus.
+THE FORMAT: "FOUR INTERNETS" — the recurring EC format reads one event through four lenses and shows where they agree, where they differ, and what each one cannot see. The hook is a verified tension, not a consensus — and never a manufactured clash.
 
 Write a Markdown attention brief with exactly these sections:
 
@@ -136,6 +136,10 @@ Rules:
 - Do not quote the name of any minor or private victim.
 - Do not turn a death or violent tragedy into a "content" opportunity; if the story involves one, the tone is restrained.
 - "famous" is not a reason to say something false. The format is the differentiator; the record is the moat.
+- The four lens files are dated snapshots from four different tools, each given a different query and each summarised by a model. A difference between them is a lead to check, not proof that "four internets" disagree. Say whether a difference is one of date, query, coverage, or frame.
+- Resolve checkable facts before calling them Unknown. If two sources disagree about a public fact — a person's current role, a date, a number — check the most recent primary record (company release or filing, official notice, court document, transcript) before writing "Unknown". Two documents written on different dates are not a contradiction if something happened in between. Do not build a hook on a conflict you have not tried to resolve. Use web_search / web_fetch to check any status, figure or date you intend to put in a hook or thread; if you cannot check it, label it "needs verification", not "Unknown".
+- Date-stamp facts that may have changed. An item from an older lens is background, not current fact; say so or leave it out. A stale AI summary or a WeChat headline is not a current fact.
+- This brief is seed material, not a publishable essay and not a fact-check. List the claims that still need a source check; do not present a lens synthesis as verified.
 """
 
 
