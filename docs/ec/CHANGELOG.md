@@ -21,6 +21,15 @@ here. The template (`examples/ec/_template/payload.json`) and the fixtures
 - Archived the pre-Lean Chen Jining essay, thread, brief, author note and public-report copy
   under `reports/ec-cases/chen-jining/draft-pre-lean/`; they are not publishable and are not
   inputs to the rewrite.
+- The first Lean-first Chen brief/essay (v1) was rejected by the user as an 82 KB fact dossier
+  and a summary with no point; it is archived under `draft-superseded-v1/`. The v2 brief is
+  the 29,970-byte, one-thesis Lean/philosophy-derived reading; the fresh writer produced a
+  2,269-word essay and a 10-post thread. The writing gate passed and the independent critic
+  (`reviews/ec/critic-chen-jining-lean-r4.md`) returned `PASS` with no blocking items. Human
+  legal/editorial review remains outstanding; nothing is published.
+- Recorded the two-framework lineage: the DO Kernel is the 1P contract compiler and the EC
+  Kernel is the sibling coordination-cycle compiler. Added `docs/ec/FRAMEWORK.md`,
+  `What to use EC Kernel for.md`, and the framework spine in the v2 brief.
 - No schema change: payload schema remains 0.2.
 
 ## [0.2.0] — 2026-12-17 — critic-response and positioning revision
