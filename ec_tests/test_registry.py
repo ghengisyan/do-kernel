@@ -18,15 +18,10 @@ ROOT = support.ROOT
 CHECK_SOURCES = sorted((ROOT / "ec_kernel" / "checks").glob("*.py")) + sorted((ROOT / "ec_kernel").glob("verify.py"))
 DOC_PATHS = {
     "readme": ROOT / "docs" / "ec" / "README.md",
-    "status": ROOT / "docs" / "ec" / "STATUS.md",
-    "authors": ROOT / "docs" / "ec" / "AUTHORS.md",
-    "changelog": ROOT / "docs" / "ec" / "CHANGELOG.md",
     "ec_kernel": ROOT / "references" / "ec" / "EC_KERNEL.md",
     "f_steps": ROOT / "references" / "ec" / "F_STEPS.md",
     "keywords": ROOT / "references" / "ec" / "KEYWORDS.md",
     "template_readme": ROOT / "examples" / "ec" / "_template" / "README.md",
-    "critic_review": ROOT / "reviews" / "ec" / "critic-chen-jining.md",
-    "kernel_response": ROOT / "reviews" / "ec" / "kernel-response.md",
 }
 VALID_GAP_MODULES = {
     "nested_loop",
@@ -114,24 +109,6 @@ class RegistryTests(unittest.TestCase):
             for code in entry["hard_codes"] + entry["soft_codes"]:
                 self.assertIn(code, doc, f"{code} missing from KEYWORDS.md")
 
-    def test_authors_correction(self) -> None:
-        authors = DOC_PATHS["authors"].read_text(encoding="utf-8")
-        readme = DOC_PATHS["readme"].read_text(encoding="utf-8")
-        self.assertIn("Lin Suwen", authors)
-        self.assertIn("林素问", authors)
-        self.assertIn("provisional", authors.lower())
-        self.assertIn("The kernel is a method. The essay is authored by Lin Suwen.", authors)
-        self.assertIn("Kairos Vale", authors)  # named as a separate voice
-        self.assertIn("The Plain Questions — EC Kernel Essays", authors)
-        self.assertIn("EC Commentary", authors)
-        self.assertIn("shared umbrella", authors.lower())
-        self.assertIn("Lin Suwen", readme)
-        self.assertNotIn("EC byline:** [Kairos", readme)
-        self.assertIn("The Plain Questions — EC Kernel Essays", readme)
-        self.assertIn("EC Commentary", readme)
-        self.assertIn("Kairos Vale", readme)
-        self.assertIn("female", authors.lower())
-
     def test_readme_covers_six_modules_and_alpha(self) -> None:
         readme = DOC_PATHS["readme"].read_text(encoding="utf-8")
         for term in (
@@ -157,16 +134,6 @@ class RegistryTests(unittest.TestCase):
         ):
             self.assertIn(term, readme, term)
 
-    def test_status_covers_beta_exit_and_lean_gap(self) -> None:
-        status = DOC_PATHS["status"].read_text(encoding="utf-8")
-        self.assertIn("Beta exit criteria", status)
-        self.assertIn("Lean", status)
-        self.assertIn("alpha", status.lower())
-        self.assertIn("The Plain Questions — EC Kernel Essays", status)
-        self.assertIn("EC Commentary", status)
-        self.assertIn("deferred", status.lower())
-        self.assertIn("critic", status.lower())
-
     def test_fsteps_discloses_f1_and_f6_tensions(self) -> None:
         fsteps = DOC_PATHS["f_steps"].read_text(encoding="utf-8")
         self.assertIn("f(1)", fsteps)
@@ -174,31 +141,6 @@ class RegistryTests(unittest.TestCase):
         self.assertIn("乾", fsteps)
         self.assertIn("兑", fsteps)
         self.assertIn("tension", fsteps.lower())
-
-    def test_kernel_response_covers_critic_items(self) -> None:
-        response = DOC_PATHS["kernel_response"].read_text(encoding="utf-8")
-        for term in (
-            "CoreNotLowEntropy",
-            "CASE-MS-CONTESTED",
-            "CaptureAssuranceUnsupported",
-            "IndirectOnlyEvidence",
-            "VagueFalsifier",
-            "time-of-day",
-            "reported",
-            "selectorScope",
-            "cycleStatus",
-            "claimsComplete",
-            "IntegratedTheoryAlleged",
-            "CASE-CP-NOAXIS",
-            "event model",
-            "gapClass",
-            "Lean",
-            "EC Commentary",
-            "Lin Suwen",
-            "Fixed",
-            "Deferred",
-        ):
-            self.assertIn(term, response, term)
 
     def test_ec_kernel_spec_positions_vs_do(self) -> None:
         spec = DOC_PATHS["ec_kernel"].read_text(encoding="utf-8")

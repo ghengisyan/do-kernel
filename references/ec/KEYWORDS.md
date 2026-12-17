@@ -23,8 +23,8 @@ documented mixed date/datetime rule. `CoreEntropyNotLow` (medium core) is soft;
 no longer generate contested gaps; `claimsComplete: false` always generates
 `CASE-MS-PERSPECTIVE`. Integrated theories that are alleged/low-confidence are flagged.
 `CASE-CP-NOAXIS`, `BuyerWithoutOrigin`, `distributed` residual ownership, and a wider
-language-lint negation window are added. See [CHANGELOG.md](../../docs/ec/CHANGELOG.md) and
-[kernel-response.md](../../reviews/ec/kernel-response.md).
+language-lint negation window are added. See [EC_KERNEL.md](EC_KERNEL.md) for the formal
+statement.
 
 Chinese terms follow the EC corpus (`Laozi Inspired Philosophy`), especially
 `Ontology Module/Evolutionary Cybernetics/Evolutionary Cybernetics Terms.md`,
@@ -646,7 +646,7 @@ register carries only the static gaps. Each schema issue is reported with a JSON
 ## Static gap register (27)
 
 The static gaps are carried by every result (`source: "static"`); case gaps are generated
-from the payload. See [STATUS.md](../../docs/ec/STATUS.md) and [EC_KERNEL.md](EC_KERNEL.md) §6.
+from the payload. See [EC_KERNEL.md](EC_KERNEL.md) §6.
 
 | Id | Module | One-line gap |
 |---|---|---|

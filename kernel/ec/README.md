@@ -83,5 +83,5 @@ or top-level `axiom`.
 ## Scope note
 
 The lack of Lean coverage for the remaining EC modules is recorded honestly in the static gap
-register (`KERNEL-01`) and in `docs/ec/STATUS.md`; the sibling differential against DO's
+register (`KERNEL-01`) and in `docs/ec/README.md`; the sibling differential against DO's
 De-Yi/f-mode Lean remains `KERNEL-04`.

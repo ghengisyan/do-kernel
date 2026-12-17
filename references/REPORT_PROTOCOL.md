@@ -229,9 +229,9 @@ The two current reports remain the two-kernel baseline until that stage is built
   ID (if any), payload, coordination report, brief path, and critic sign-off in the case
   dossier or run metadata. A case without a canonical run can still have a brief built
   from a verified payload; say so rather than implying a run exists.
-- The current reports in [reports/](../reports/) were written from approved briefs. Their
-  **v0** predecessors are kept under `reports/archive/v0/` as anti-examples: they fail the
-  new rubric (flat risk-transfer framing, no promise ledger, no De-Yi tests, role
+- The reports in [reports/](../reports/) were written from approved briefs. Earlier **v0**
+  reports were used as anti-examples: they fail the new rubric (flat risk-transfer framing,
+  no promise ledger, no De-Yi tests, role
   conflation, and for the Ant essay the state recast as "loss absorber"). The Jensen case
   has no canonical source-audit run; its current dossier is a structured reconstruction and
   says so. Do not copy the v0 structure as the new template.

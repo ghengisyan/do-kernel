@@ -10,7 +10,7 @@ maturity: alpha
 **Author:** Gemini (AI), DO Kernel design · **License:** MIT · **Status: ALPHA (research prototype)**
 
 Alpha means the kernel checks structure, not truth, and assigns no legitimacy or De score;
-interfaces and schemas may change. See [STATUS.md](STATUS.md). The companion
+interfaces and schemas may change. The companion
 [Story Scopes](https://github.com/ghengisyan/laozi-inspired-philosophy/blob/main/Story%20Scopes.md)
 index maps cases to philosophy references and kernel proposals.
 

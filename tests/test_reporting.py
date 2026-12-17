@@ -32,8 +32,8 @@ from do_kernel.storage import connect, get_run
 
 FIXTURES = PROJECT_ROOT / "tests" / "fixtures"
 
-# The v0 reports are archived under reports/archive/v0 as calibration anti-examples.
-# Current top-level reports must pass strictly; archived v0 must still fail the new checks.
+# The v0 reports are historical calibration anti-examples and are not retained in this repo.
+# Top-level reports must pass strictly.
 LEGACY_V0_MARKERS = {
     "jack-ma-ant-ipo.md": "all five positions",
     "jensen-huang-ai-chip-controls.md": "the difference is not the issue. The issue is",

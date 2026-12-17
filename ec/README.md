@@ -5,8 +5,7 @@ Commentary. It connects four research lenses (DeepSeek native search, Google AI 
 QQ/元宝 + WeChat, Grok/X) and the DO Kernel's case dossiers to the flagship publishing
 surfaces. Distribution mechanics are tested; research, criticism and the final publish
 decision are AI-run with an independent critic; the current alpha adapters still leave the
-final publish action manual until the gates below are met. See
-[../STATUS.md](../STATUS.md).
+final publish action manual until the gates below are met.
 
 ## What is automated (and what is not)
 
@@ -240,7 +239,7 @@ and GitHub sync. It points at the scripts in this directory.
 
 Default is a dry run. `--push` commits and pushes. The script refuses `.env`, cookies,
 tokens, `ec/var/`, `automation-proof/`, sqlite state and similar files. It also requires
-`STATUS.md` and the ALPHA banner in the kernel README. Run `ec_pipeline.py sync --push` to
+the ALPHA banner in the kernel README. Run `ec_pipeline.py sync --push` to
 regenerate the story-scope index first.
 
 ## Scheduling

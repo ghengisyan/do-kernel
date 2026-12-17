@@ -127,12 +127,12 @@ class SkillTests(unittest.TestCase):
                 self.assertIn(needle, extraction)
 
         readme = (PROJECT_ROOT / "README.md").read_text(encoding="utf-8")
-        for needle in ("coord", "report brief", "REPORT_RUBRIC.md", "v0", "build_report_brief"):
+        for needle in ("coord", "report brief", "REPORT_RUBRIC.md", "build_report_brief"):
             with self.subTest(doc="README.md", needle=needle):
                 self.assertIn(needle, readme)
 
         reports_readme = (PROJECT_ROOT / "reports" / "README.md").read_text(encoding="utf-8")
-        for needle in ("v0", "brief.md", "run-20261216-062327-d7ba", "REPORT_RUBRIC.md"):
+        for needle in ("jack-ma-ant-ipo.md", "chen-jining/essay.md", "REPORT_RUBRIC.md", "Case evidence"):
             with self.subTest(doc="reports/README.md", needle=needle):
                 self.assertIn(needle, reports_readme)
 

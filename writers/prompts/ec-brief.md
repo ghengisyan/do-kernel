@@ -50,9 +50,7 @@ The conceptual order is **the Laozi book → the ontology/philosophy module → 
 (see `CORPUS.md`). The brief uses the framework terms internally; the writer will translate
 them into public English.
 
-**The earlier EC brief** at `reports/ec-cases/<slug>/draft-pre-lean/brief.md` may be read for
-its analytical points (the five-point EC reading) but not copied as prose. Do **not** read
-`draft-pre-lean/essay.md` or `draft-pre-lean/thread.md`. They are not sources.
+Earlier drafts are not sources. Work only from the approved brief and source packet.
 
 ## Output
 

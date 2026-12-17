@@ -2,7 +2,7 @@
 
 Canonical run: `run-20261216-062327-d7ba` (learning version 2).
 
-- Full case write-up: [Kernel Applied to Jack Ma and Ant IPO Case.md](<../../Kernel Applied to Jack Ma and Ant IPO Case.md>)
+- Public report: [The 80% and the 98%](<../../reports/jack-ma-ant-ipo.md>)
 - Source packet and analysis: see the write-up
 - Artifacts in this folder: [ledger.md](<ledger.md>), [report.json](<report.json>), [payload.json](<payload.json>),
   [sources.json](<sources.json>), [meta.json](<meta.json>)

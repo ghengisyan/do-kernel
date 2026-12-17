@@ -13,10 +13,10 @@ Exactly these four files (and nothing else):
 3. `writers/lin-suwen.md` (or the writer guide at the path given);
 4. `writers/sanity-checks.md` (or the gate at the path given).
 
-Do not open the payload, `verify_result.json`, `kernel_brief.md`, `kernel_ledger.md`,
-`notes.md`, `timeline.md`, any `draft-pre-lean/` or `draft-superseded-v1/` file, any other
-case, any earlier essay, or the repository README. Do not search the repository for extra
-context. If a fact is not in the brief or the source packet, it does not go in the essay.
+Do not open the payload, `verify_result.json`, `kernel_brief.md`, `kernel_ledger.md`, any
+internal working note, any other case, any earlier essay, or the repository README. Do not
+search the repository for extra context. If a fact is not in the brief or the source packet,
+it does not go in the essay.
 
 ## What the brief is
 

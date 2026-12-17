@@ -78,7 +78,7 @@ The EC payload is authored by the analyst and checked by:
 Its output is an internal brief. The EC essays are public translations of that brief,
 written in plain English and signed by Lin Suwen. Start with
 [`docs/ec/README.md`](docs/ec/README.md), [`docs/ec/FRAMEWORK.md`](docs/ec/FRAMEWORK.md) and
-[`reports/ec-cases/chen-jining/README.md`](reports/ec-cases/chen-jining/README.md) for the
+[`reports/ec-cases/chen-jining/essay.md`](reports/ec-cases/chen-jining/essay.md) for the
 worked case.
 
 ## What this repository is for
@@ -166,7 +166,7 @@ The first command runs the Python oracle over the payload; the second runs the L
 writes the hashed result wrapper. `python -m ec_kernel brief` and `python -m ec_kernel ledger`
 render the internal brief and claim ledger. The EC schema, payload format and workflow are in
 [`docs/ec/README.md`](docs/ec/README.md); the case packet layout is in
-[`reports/ec-cases/README.md`](reports/ec-cases/README.md).
+[`reports/ec-cases/`](reports/ec-cases/).
 
 The EC essay pipeline is separate from the checks. An approved brief is handed to a fresh
 staff writer; the writer produces a note, essay and thread; [`scripts/writing_checks.py`](scripts/writing_checks.py)
@@ -208,11 +208,9 @@ DO reports:
 EC essay:
 
 - [The Plain Questions of Shanghai: Chen Jining and the Re-selection of a Growth Model](reports/ec-cases/chen-jining/essay.md)
-  — with the [case packet and record](reports/ec-cases/chen-jining/README.md).
 
-Each case under `reports/cases/` or `reports/ec-cases/` keeps its source packet, payload,
-verification result, brief and public text, so the argument can be read against its record.
-Earlier report versions are archived under [`reports/archive/v0/`](reports/archive/v0/).
+Each case under `reports/cases/` or `reports/ec-cases/` keeps its source packet, payload and
+verification result beside the public text, so the argument can be read against its record.
 
 ## Repository map
 

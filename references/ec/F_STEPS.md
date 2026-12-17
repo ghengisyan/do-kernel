@@ -69,7 +69,7 @@ the closure point. In other words:
 The kernel's checks do not try to classify f(3) sub-steps. They enforce the structural
 distinctions that matter for diagnosis: **f(1) detection/event ≠ f(4) action ≠ f(5)–f(7)
 learning**, no forward skipping, closures consistent with what was run, and no f(4)-only
-closure claiming learning. This pinning is recorded in [CHANGELOG.md](../../docs/ec/CHANGELOG.md).
+closure claiming learning. This pinning is recorded in the kernel's release notes.
 
 ### Terminology note: f(1) and f(6) also differ across the corpus
 
@@ -107,7 +107,7 @@ The tensions are disclosed rather than hidden: a reader who comes from EC Terms 
 that 乾/do is read as the onset of action and 兑/now as the structural-revision moment, not as
 the kernel's "detection" and "new axis" labels by fiat. The choice is a convention for
 diagnosis; the corpus remains the source of the modes. No claim is made that the corpus is
-internally uniform on these labels; the pin is recorded in [CHANGELOG.md](../../docs/ec/CHANGELOG.md).
+internally uniform on these labels; the pin is recorded in the kernel's release notes.
 
 ---
 

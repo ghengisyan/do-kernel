@@ -24,8 +24,8 @@ Spec: [`../../references/ec/EC_KERNEL.md`](../../../references/ec/EC_KERNEL.md) 
 f-steps: [`../../references/ec/F_STEPS.md`](../../../references/ec/F_STEPS.md) ·
 Keywords: [`../../references/ec/KEYWORDS.md`](../../../references/ec/KEYWORDS.md)
 
-The kernel is a method. The essay is authored by Lin Suwen (林素问); see
-[`../../AUTHORS.md`](../../../docs/ec/AUTHORS.md). The EC Kernel essay series is **"The Plain
+The kernel is a method. The essay is authored by Lin Suwen (林素问). The EC Kernel essay
+series is **"The Plain
 Questions — EC Kernel Essays"**; EC Commentary is the separate DO pipeline with Kairos Vale.
 
 ---

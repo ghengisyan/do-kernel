@@ -2,11 +2,11 @@
 
 **Kernel:** EC Kernel 0.2.0 (alpha)
 **Schema:** `schema/ec_payload.schema.json`, `schemaVersion: "0.2"` (0.1 payloads remain valid)
-**Status:** research prototype. Interfaces, codes, and schema may change; see [CHANGELOG.md](../../docs/ec/CHANGELOG.md).
-**Byline:** [Lin Suwen / 林素问](../../docs/ec/AUTHORS.md) (provisional; the kernel is a method, the essay is
+**Status:** research prototype. Interfaces, codes, and schema may change.
+**Byline:** Lin Suwen / 林素问 (provisional; the kernel is a method, the essay is
 authored by Lin Suwen).
 **Series:** "The Plain Questions — EC Kernel Essays" (working label). EC Commentary is the
-separate DO distribution pipeline with Kairos Vale; see [AUTHORS.md](../../docs/ec/AUTHORS.md).
+separate DO distribution pipeline with Kairos Vale.
 
 This document specifies what the kernel checks, how the payload is interpreted, what the
 result contains, and — equally important — what the kernel does not and cannot establish.
@@ -471,10 +471,8 @@ it.
 
 **Series and review.** EC Kernel essays belong to **"The Plain Questions — EC Kernel
 Essays"** (Lin Suwen's series); **EC Commentary** is the separate DO distribution pipeline
-with Kairos Vale. The independent critic review of 0.1.0 and the first case is
-[`reviews/ec/critic-chen-jining.md`](../../reviews/ec/critic-chen-jining.md); the kernel's item-by-item
-response is [`reviews/ec/kernel-response.md`](../../reviews/ec/kernel-response.md). The critic review
-is a separate artifact; the kernel itself still has no automated critic stage (`KERNEL-02`).
+with Kairos Vale. The critic review is a separate step; its artifacts are not kept in this
+public repository. The kernel itself still has no automated critic stage (`KERNEL-02`).
 
 ---
 
@@ -489,11 +487,11 @@ To add a check:
 3. Add fixtures under `ec_tests/fixtures/` (or targeted mutations in tests) for a clean and a
    failing case; keep `ec_tests/test_registry.py` green (codes in source = codes in registry;
    codes in registry ⊆ `KEYWORDS.md`).
-4. Update `CHANGELOG.md`; bump `KERNEL_VERSION` for behaviour changes and `SCHEMA_VERSION`
+4. Update the version metadata and release notes; bump `KERNEL_VERSION` for behaviour changes and `SCHEMA_VERSION`
    for payload-shape changes, with a migration note.
 
-Breaking schema changes bump `schemaVersion`; the template and fixtures are regenerated, and
-`CHANGELOG.md` records what moved. Schema 0.2 additions are backward compatible: `0.1` and
+Breaking schema changes bump `schemaVersion`; the template and fixtures are regenerated.
+Schema 0.2 additions are backward compatible: `0.1` and
 `0.2` are both accepted in `schemaVersion`; any other value is a schema error. A new case
 should use `"0.2"`.
 
@@ -501,7 +499,7 @@ should use `"0.2"`.
 
 ## 10. Known limits (summary)
 
-See [STATUS.md](../../docs/ec/STATUS.md) and the static gap register. The main limits: the kernel checks
+The static gap register lists the gaps. The main limits: the kernel checks
 the submitted structure, not the world; boundary/tempo/confidence/entropy labels are analyst
 frames and proxies; step dates are periodisation unless sourced; the event model is
 ascent-only; source authenticity and causal identification are not verified; an unrecorded

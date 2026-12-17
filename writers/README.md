@@ -25,9 +25,8 @@ research packet -> payload -> Lean EC kernel passes -> approved brief
   -> sensitive-claims/legal-risk flags recorded -> publish only on explicit instruction
 ```
 
-**No essay is drafted before the Lean EC kernel passes and the brief is approved.** The
-pre-Lean Chen Jining essay is archived under
-`reports/ec-cases/chen-jining/draft-pre-lean/` and must not be published.
+**No essay is drafted before the Lean EC kernel passes and the brief is approved.** Drafts
+and internal working briefs are not part of this public repository.
 This is an AI-run operation: there is no separate human legal/editorial reviewer. The
 reviewer's legal/editorial flags are sensitive-claims risk annotations, not a lawyer's sign-off.
 

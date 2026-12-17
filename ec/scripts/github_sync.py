@@ -63,10 +63,7 @@ def _scan_secrets(repo: Path, paths: list[str]) -> list[str]:
 
 def _check_alpha(repo: Path, name: str) -> list[str]:
     issues = []
-    status = repo / "STATUS.md"
     if name == "kernel":
-        if not status.exists():
-            issues.append("STATUS.md missing")
         readme = repo / "README.md"
         text = readme.read_text(encoding="utf-8", errors="replace") if readme.exists() else ""
         if not any(marker in text for marker in ALPHA_MARKERS):

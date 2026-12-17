@@ -21,5 +21,5 @@ Use when an approved EC brief is ready. The writer is selected by `writers/staff
    item, then record the critic's sensitive-claims/legal-risk flags (AI review, not a human
    legal opinion). No publication without explicit instruction.
 
-Never give the writer the payload, `verify_result.json`, `notes.md`, `timeline.md`,
-`draft-pre-lean/`, or another case.
+Never give the writer the payload, `verify_result.json`, internal working notes, or another
+case.

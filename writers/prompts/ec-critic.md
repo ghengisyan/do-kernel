@@ -75,9 +75,8 @@ thesis for the writer.
 
 ## Output
 
-Write the review at the path the lead names. If `reviews/ec/critic-<slug>.md` already exists
-for a pre-Lean draft, do not overwrite it; use a distinct name such as
-`reviews/ec/critic-<slug>-lean.md`. The review must include:
+Write the review at the private path the lead names. Use a distinct name for each review
+so an earlier review is never overwritten. The review must include:
 
 - **Verdict:** `PASS`, `REVISE`, or `REJECT`.
 - **Blocking items:** numbered, each with file/line (or a quoted phrase), what is wrong, and

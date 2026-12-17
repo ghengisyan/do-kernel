@@ -1,8 +1,8 @@
 # EC Kernel
 
-**EC byline:** [Lin Suwen / 林素问](AUTHORS.md) (provisional working name; not Kairos Vale, not Yan Yan)
-**Series:** **The Plain Questions — EC Kernel Essays** (working label; separate from EC Commentary — see [AUTHORS.md](AUTHORS.md))
-**Status:** **ALPHA (0.2.0, research prototype; schema 0.2; Lean core in `kernel/ec/`)** — see [STATUS.md](STATUS.md)
+**EC byline:** Lin Suwen / 林素问 (provisional working name; the public byline, not a biographical person)
+**Series:** **The Plain Questions — EC Kernel Essays** (working label; separate from EC Commentary)
+**Status:** **ALPHA (0.2.0, research prototype; schema 0.2; Lean core in `kernel/ec/`)**
 **Method:** Evolutionary Cybernetics (EC); sibling to the DO Kernel, not a replacement
 
 > **What this is.** EC Kernel checks the **coordination structure** of a submitted case
@@ -61,7 +61,7 @@ coordination finding here is not a DO violation, and a DO violation is not an EC
 **Recommended pairing.** Run a **paired DO audit of the same case** — DO coordination
 layer/Lean plus EC Kernel — so the two kernels can agree, disagree, or cover different ground
 without averaging. **The Chen Jining case currently has no DO payload.** A paired DO audit is
-the natural test of the sibling claim (see `STATUS.md`, `KERNEL-04`).
+the natural test of the sibling claim (see the static gap register, `KERNEL-04`).
 
 **Name disambiguation.** DO's verifier is `kernel/ECKernel.lean` (the DO verifier). This
 sibling is "EC Kernel" (`ec_kernel/` plus the Lean core `kernel/ec/ECChecker.lean`). They are
@@ -88,7 +88,7 @@ Two series live under the same project umbrella and must not be merged:
 The umbrella is shared; the series, method, and bylines are not. The Chen Jining case is the
 **first EC Kernel essay** and the first case in *The Plain Questions* — not the first EC
 Commentary piece. "EC Commentary" must not be used as the series label for Lin Suwen's
-essays, and no EC Kernel essay carries a Kairos Vale byline. See [AUTHORS.md](AUTHORS.md) for
+essays, and no EC Kernel essay carries a Kairos Vale byline. See `writers/lin-suwen.md` for
 the voice note (provisional name, no fake biography; the kernel is a method, the essay is
 authored by Lin Suwen).
 
@@ -429,28 +429,12 @@ errors, 0 soft warnings, 81 gaps (27 static + 54 case)**, 15 holons, 11 events, 
 
 ---
 
-## Review and critic response
+## Verification and review
 
-- [`reviews/ec/critic-chen-jining.md`](../../reviews/ec/critic-chen-jining.md) — independent critic review
-  (task-14; neither kernel nor case author) of EC Kernel 0.1.0 and the first EC Kernel case.
-- [`reviews/ec/kernel-response.md`](../../reviews/ec/kernel-response.md) — item-by-item response:
-  **fixed / deferred / rejected**, with reasons and where the change lives.
-- [`reviews/ec/critic-chen-jining-lean-r3.md`](../../reviews/ec/critic-chen-jining-lean-r3.md) —
-  the superseded review of the v1 Lean-first attempt (82 KB brief, summary-like essay).
-  Historical only; not clearance for the current case.
-- [`reviews/ec/critic-chen-jining-lean-r4.md`](../../reviews/ec/critic-chen-jining-lean-r4.md) —
-  the current independent critic and fact-check for the v2 rebuild: `PASS`, no blocking items,
-  confirmed by post-copyedit, post-style and post-publication-frame addenda. Its legal/editorial
-  flags are sensitive-claims risk annotations from an AI critic, not a human legal opinion;
-  this is an AI-run operation with no separate human legal/editorial reviewer. The review does
-  not itself publish.
-
-The critic found the kernel genuine (not DO in new clothes) while finding the *positioning*
-overstated the separation from DO and the *brand* collided with EC Commentary (Kairos Vale's
-DO pipeline). This revision (0.2.0) corrects both and addresses the kernel findings; the
-remaining items are listed as deferred in `STATUS.md` and `kernel-response.md`. The kernel
-still has no automated critic stage; the critic review is a separate artifact, and the
-kernel does not certify the essay.
+The writing gate in `scripts/writing_checks.py` and an independent AI critic/fact-check review
+the public essay. The critic is independent of the writer; its factual and sensitive-claims
+flags are annotations, not legal advice or a human sign-off. The kernel does not certify the
+essay and does not publish it. Review artifacts are not kept in this public repository.
 
 ---
 
@@ -458,7 +442,7 @@ kernel does not certify the essay.
 
 ```
 DO Kernel/ (repository root)
-├── README.md, STATUS.md, SKILL.md, MERGE-NOTE.md
+├── README.md, SKILL.md
 ├── do_kernel/                 DO Python package
 ├── ec_kernel/                 EC Python package (schema, evidence, gaps, brief, ledger, oracle)
 ├── kernel/
@@ -471,14 +455,10 @@ DO Kernel/ (repository root)
 ├── skills/                    ec-research, ec-kernel, staff-writer, ec-publish
 ├── scripts/                   writing_checks.py, ec_verify.py, prepare_writer.py
 ├── examples/ec/_template/     synthetic minimal payload + guide
-├── reports/ec-cases/          EC cases; Chen Jining v2 rebuilt (AI critic PASS)
-├── reviews/ec/                EC critic reviews (pre-Lean reviews historical)
+├── reports/ec-cases/          EC case payloads, sources, verification results and public texts
 ├── ec_tests/                  EC unittest suite + fixtures
-└── docs/ec/                   EC README, STATUS, AUTHORS, CHANGELOG, REBUILD, history bundle
+└── docs/ec/                   EC README and FRAMEWORK
 ```
-
-The pre-Lean Chen Jining essay, thread, brief, author note and public-report copy are under
-`reports/ec-cases/chen-jining/draft-pre-lean/` and must not be published.
 
 ## Alpha limits (short form)
 
@@ -504,10 +484,10 @@ The pre-Lean Chen Jining essay, thread, brief, author note and public-report cop
 - **No automatic extraction.** The payload is analyst-authored. The kernel is the gate, not
   the researcher.
 - **No automated critic stage.** `brief` is an internal deterministic brief, not a public
-  essay and not an editorial review. The independent critic review is a separate artifact
-  (`reviews/ec/critic-chen-jining.md`).
+  essay and not an editorial review. The independent critic review is a separate step; its
+  artifacts are not kept in this public repository.
 
-See [STATUS.md](STATUS.md) for the full gap list and beta exit criteria.
+The static gap register and the test suite are the authoritative list of open gaps.
 
 ---
 
