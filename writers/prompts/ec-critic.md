@@ -46,6 +46,12 @@ thesis for the writer.
    definition? At most one such term, defined once, only if necessary.
 7. **Ethics:** Guilt or motive as fact? Private-person targeting? Minors/death content?
    Fairness to the actor treated as legitimate? Does an inquiry read as a conviction?
+7a. **De and money:** the Sacred Ledger thesis is that money is a proxy for de, not de itself.
+    Are analogical financial terms ("underwrite"/"underwriter", "bill", "buyer of last resort",
+    "pay", "debt", "credit", "currency", "ledger", "price", "buy", "sell", "account", "balance", "capital",
+    "surplus", "reserve") quoted when they describe de or coordination? Is literal finance
+    unquoted? Does the essay anywhere write "de is money", "de is a currency", "the market
+    prices de", "de account", "de balance" or "de debt"? Flag conflation as blocking.
 8. **Format and thread:** One title, continuous prose, 1,800–2,400 words, no headings/lists/
    tables, thread 8–10 posts ≤280 characters, no opening link, no placeholder, labels carried
    over.

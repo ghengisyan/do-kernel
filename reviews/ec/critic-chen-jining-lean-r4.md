@@ -253,3 +253,59 @@ Unchanged since §1: brief `cdf33b293e13ebabca09d26525144d3bdc81bf37b2da38f915f8
 **Re-check:** No thesis, title or structure change. Essay 2,269 words; 16 body paragraphs; one H1 title; 34 in-packet URLs. Thread 10 posts; estimated lengths 277, 260, 244, 253, 279, 278, 278, 272, 228, 256; all ≤ 280; no opening link; `[ESSAY]` only in post 10. I re-ran `scripts/writing_checks.py` read-only: **exit 0, passed true, 0 failures, 1 review flag (`FORMAT_THREAD_PLACEHOLDER`)**; no banned terms, no CJK terms, no long sentences, no AI-cadence/antithetical/scaffold flags. The stored gate report matches (hash above; essay_words 2,269; essay_urls 34; thread_posts 10). The AI-tick audit in §7 still holds. Human legal/editorial review is still required.
 
 **Addendum verdict: PASS; blocking count 0.**
+
+---
+
+## Post-style addendum (17 December 2026) — Sacred Ledger quotation rule
+
+Re-read the revised essay against the updated `writers/sanity-checks.md` §"De and money: quote the metaphor" (SHA-256 `badbf92d9a09a99792975ec6e93b648d5f26d1952bedf768790d5c81f2b49d4e`), `writers/lin-suwen.md` (`de047c10d4c458bc68a04e4a45a39692d2d4836107824e706cac32fdc46c252b`), `writers/prompts/ec-critic.md` (`e7b4582eb13eb826349c650c328741d4d1db4f7148f566ec9e0251458d8210ca`) and the updated `scripts/writing_checks.py` (`a9651fd8f2889e1ea71ab44515cdcbeb395fbc28232e1d4e7e48fbe987b18824`). **Verdict remains PASS; blocking count 0.** No new issue.
+
+**Hashes after the style edit**
+
+- `reports/ec-cases/chen-jining/writer-run/essay.md`: `2f4a5002691d5c798323cd3ced03b11d6b37bc5a8b9d6b15a2aa5893581f402c` (supersedes the post-copyedit `a40bf1709dd6d5c2d52ec1d42ba2b81333b50ea9ca372d048a3fe11954f48e2c`).
+- `thread.md`: `52e8ec736d36350202b28c159cd32a9ac726b44b8ae488eee39de51fc0479d01` (unchanged).
+- `writing_checks.json`: `eafaf55a15d48a937c3a2adab1d3bf17ab86087f755f23f5e7c5419ee4351329` (unchanged).
+- `writer-note.md`: `d433d0da6671c767b410fa32d959c5fe347fd7f339c4c631b73d0864b093a1c4` (unchanged).
+- The brief, sources, payload, Lean wrapper and verify result are unchanged from §1.
+- The review file before this addendum hashed `4e74de867093c007d8a0c76c01567495c0a41e59cf5c8e4609ca676a7b4f0be0`; the updated review hash after appending this addendum is reported to the lead on delivery.
+
+**What changed.** Only four quotation pairs were added, around the four figurative uses of "bill" at L5, L27, L29 and L33. Removing those four pairs reproduces the previous essay SHA-256 `a40bf1709dd6d5c2d52ec1d42ba2b81333b50ea9ca372d048a3fe11954f48e2c` exactly, so no other character, fact, label or link changed. The title and thread are unchanged.
+
+**Style audit**
+
+- **"bill":** four raw occurrences in the essay, all four now double-quoted (`leaving the "bill" with...`; `The "bill" is reported...`; `The political "bill" runs longer.`; `carry a "bill" no official figure has measured.`). There is no unquoted "bill" in the essay or thread.
+- **"underwrite" / "underwriter":** zero occurrences in essay, title or thread. ("buys" appears only inside a cited URL slug. "buyer of last resort" appears twice in the essay; it is the explicitly permitted term, glossed at L23 as "the actor able to close a contradiction and let others carry the cost". It is a named role in a contradiction, not a claim that de is money or that money is de.)
+- **De-as-currency conflation:** no stand-alone "de" in the essay; no "de is money/currency", "money/currency of de", "de account/balance/debt/credit", "priced/paid in de" or similar. The gate's `DE_MONEY_PATTERNS` produce zero hits.
+- **Literal finance stays unquoted:** "RMB96m ... loan", "collateral", "listing plans", "bank collateral", "Future Industries Fund", "RMB5.3bn", "AI mother fund", "bank figures" and similar remain unquoted, which is correct. "balance sheets" (L23) is the actual balance sheets of firms and banks; "money" (L23) is the actual money around the AI complex; "account(s)" elsewhere means explanation or report; "cost" means cost or burden. None turns money into de or de into money.
+- **Nearby metaphors:** no unquoted analogical "pay", "payment", "debt", "credit", "currency", "ledger", "price", "buy", "sell", "account", "balance", "capital", "surplus" or "reserve" is used for de/coordination. The only word from that family left unquoted is the approved, glossed "buyer of last resort". "cost" (L23, L27, L29) has an actual cost/burden referent; it is not used as a definition of de.
+
+**Gate.** Re-ran the updated `scripts/writing_checks.py` read-only. **Exit 0; passed true; 0 failures; 1 review flag, `FORMAT_THREAD_PLACEHOLDER` only.** No `STYLE_DE_MONEY_CONFLATION` and no `STYLE_METAPHOR_UNQUOTED`; the stored report is byte-for-byte the same hash and its content equals the fresh run. Essay 2,269 words, 34 in-packet URLs; 10 thread posts; no heading, list, table or long-sentence failure; no AI-tick, banned-term or context failures. No thesis, structure, label or attribution change. The earlier non-blocking notes (L11 agreement, L13 "date", L31 second falsifier wording, post 5 redundancy, post 7 continuing-investigation omission, style density) remain non-blocking and unchanged. Human legal/editorial review is still outstanding.
+
+**Post-style verdict: PASS; blocking count 0.**
+
+---
+
+## Post-style addendum 2 (17 December 2026) — "buyer of last resort" quoted
+
+Re-read the revised essay against the updated `writers/sanity-checks.md` (`06fe3abc8102e4c327dc8804117467d8a421d0f2cd6c576ddbbdefbbe4fd4726`), `writers/lin-suwen.md` (`30dfbc7469df0c1ea6daa55c1bed48ca2e1fc9bbb7c90d56095c972ba424860b`), `writers/prompts/ec-critic.md` (`9ceeda011d4739e3ee715b4f7554a768cfc29c102019fb385cdf7055dd151a22`) and `scripts/writing_checks.py` (`75ceffcf5eabfb9686e91338264d03c34c52b764a8a269ec21c95f09d6c2c0f6`). The user has extended the Sacred Ledger quotation rule to "buyer of last resort". **Verdict remains PASS; blocking count 0.** No new issue.
+
+**Hashes after this edit**
+
+- `reports/ec-cases/chen-jining/writer-run/essay.md`: `a959caf86b9a21b1798eef6b673a66bb0ac6dbfdd00e06fe5f3c3e60b405ef51` (supersedes the post-style `2f4a5002691d5c798323cd3ced03b11d6b37bc5a8b9d6b15a2aa5893581f402c`).
+- `thread.md`: `52e8ec736d36350202b28c159cd32a9ac726b44b8ae488eee39de51fc0479d01` (unchanged).
+- `writer-note.md`: `d433d0da6671c767b410fa32d959c5fe347fd7f339c4c631b73d0864b093a1c4` (unchanged).
+- `writing_checks.json`: `eafaf55a15d48a937c3a2adab1d3bf17ab86087f755f23f5e7c5419ee4351329` (unchanged).
+- The brief, sources, payload, Lean wrapper and verify result are unchanged from §1.
+- The review file before this addendum hashed `4d1e5ff8aa716b41cf053a61e985c60fc2c4aeaa77f32c4ad388bea72a8aa045`; the updated review hash after appending this addendum is reported to the lead on delivery.
+
+**What changed.** Only two quotation pairs were added, around "buyer of last resort" at L23 and L31. Removing those two pairs reproduces the previous essay SHA-256 `2f4a5002691d5c798323cd3ced03b11d6b37bc5a8b9d6b15a2aa5893581f402c` exactly, so no other character, fact, label or link changed. The title and thread are unchanged.
+
+**Style audit**
+
+- **"buyer of last resort":** two raw occurrences in the essay, both now double-quoted: L23, `It acted as the "buyer of last resort", the actor able to close a contradiction and let others carry the cost.`; L31, `...would weaken the claim that the party centre is the "buyer of last resort".` No unquoted occurrence remains in the essay, title or thread (the thread has no occurrence).
+- The plain-English gloss at L23 is intact, so a framework-naive reader still sees which actor closes the contradiction and who carries the cost. This supersedes the prior addendum's note that the term could remain unquoted; the earlier statement reflected the rule then in force.
+- **"bill":** the four occurrences at L5, L27, L29 and L33 remain quoted. **"underwrite"/"underwriter":** zero occurrences. **De-as-currency:** no stand-alone "de" and no `DE_MONEY_PATTERNS` hits. **Literal finance** (loan, collateral, RMB96m, RMB5.3bn, funds, listing plans, balance sheets) remains unquoted. The gate's extended `UNQUOTED_METAPHOR_RE` now includes `buyers? of last resort`; it produces no essay or thread flag.
+
+**Gate.** Re-ran the updated `scripts/writing_checks.py` read-only. **Exit 0; passed true; 0 failures; 1 review flag, `FORMAT_THREAD_PLACEHOLDER` only.** No `STYLE_METAPHOR_UNQUOTED` and no `STYLE_DE_MONEY_CONFLATION`; the stored report's content equals the fresh run and its hash is unchanged. Essay 2,269 words, 34 in-packet URLs; 10 thread posts. No thesis, structure, label or attribution change. The earlier non-blocking notes remain non-blocking and unchanged. Human legal/editorial review is still outstanding.
+
+**Post-style addendum 2 verdict: PASS; blocking count 0.**

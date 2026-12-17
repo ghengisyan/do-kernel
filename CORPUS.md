@@ -58,6 +58,11 @@ language into the actual social contracts governing society.
   borrowing authority: do not cite Laozi, the Daodejing, or the corpus as proof of a claim,
   and do not name-drop framework terms. If an idea from the ontology is needed, restate it in
   ordinary words. This is the writing gate's rule, not a denial of the lineage.
+- **Money is a proxy, not de.** The sacred-ledger reading treats money as a signal or trace of
+  de-like trust; it does not equate them. In public prose, quote analogical financial terms
+  ("underwrite", "bill", "buyer of last resort", "currency", "account", "ledger") and never write "de is money", "de
+  is a currency" or "the market prices de". Literal finance stays unquoted. This applies to
+  both staff writers and is enforced by the sanity-checks gate.
 - The kernel checks the structure of a submitted payload and labels its Unknowns. It does not
   prove the truth of a case, the legitimacy of an institution, or the guilt of a person. A
   clean kernel result is not a verdict.

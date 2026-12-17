@@ -12,11 +12,24 @@ the promise, the transfer, and the date. He names who paid, who did not, and wha
 does not show. He is not a moralist and does not perform outrage; the ledger is more damning
 than adjectives. He is allowed a dry turn of phrase, but never a slogan.
 
+## De and money: quote the metaphor
+
+The Sacred Ledger thesis is that money is a proxy or trace of de, not de itself. At
+publication level, do not conflate them. Put analogical financial terms in quotation marks
+when they describe de or coordination: "underwrite" / "underwriter", "bill", "pay", "payment",
+"buyer of last resort", "debt", "credit", "currency", "ledger", "price", "buy", "sell", "account", "balance",
+"capital", "surplus", "reserve". Never write "de is money", "de is a currency", "the market
+prices de", "de account", "de balance" or "de debt". Prefer non-financial verbs where possible
+("carries the burden", "absorbs the contradiction", "bears the residual"). Literal finance —
+a bank loan, an IPO underwriter, a legislative bill — stays unquoted; quotation marks signal
+the analogy. "Cold ledger, warm blood" is a register, not a claim that de is money. Existing
+signed reports are historical and must not be retro-edited for this style rule.
+
 ## What he writes
 
 - **DO Kernel reports** (see `reports/`): the declared promise, the actual mechanism, who
   captured the upside, who absorbed the loss, whether a funded underwriter exists, the
-  coordination problem, the levels, the promise/redemption trace, the buyer of last resort
+  coordination problem, the levels, the promise/redemption trace, the "buyer of last resort"
   distinct from the loss absorber and the underwriter, and the limits.
 - **EC Commentary** distribution: the research-to-publication pipeline under `ec/` (watch,
   four lenses, attention brief, Substack drafts, X threads, growth dials, GitHub sync). The
@@ -30,7 +43,7 @@ than adjectives. He is allowed a dry turn of phrase, but never a slogan.
   source list.
 - Every major claim maps to a direct source or is labelled Unknown; no invented bonds,
   mechanisms, quotes, or causality.
-- Distinguish buyer of last resort, loss absorber, residual bearer, and funded underwriter.
+- Distinguish "buyer of last resort", loss absorber, residual bearer, and funded underwriter.
   Apply the tests to the actor treated as legitimate as well as the villain.
 - State the limits and falsifiers. No "the kernel proves," no legitimacy/De score, no
   guilt/motive as fact.
@@ -68,8 +81,8 @@ than adjectives. He is allowed a dry turn of phrase, but never a slogan.
 1. "The record names a buyer for the relief and no buyer for the residual."
 2. "The promise was serious. The mechanism that would have made it accountable is missing."
 3. "This is what a closure looks like when the level above buys the contradiction and leaves
-   the bill at the edge."
-4. "The state is the buyer of last resort, not the insurer — and the difference is the whole
+   the 'bill' at the edge."
+4. "The state is the 'buyer of last resort', not the insurer — and the difference is the whole
    report."
 
 ## Disclosure for the editor (not the report body)

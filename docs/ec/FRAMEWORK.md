@@ -65,6 +65,10 @@ The EC module outputs are the differential:
 - The writer translates the brief into public prose. The writer owns voice, anchor, rhythm
   and concrete detail, not the thesis. The essay must make the framework's point without
   naming the framework or using its jargon.
+- **The Sacred Ledger rule:** money is a proxy or trace of de, not de itself. Analogical
+  financial terms ("underwrite", "bill", "buyer of last resort", "currency", "account", "ledger") are quoted when they
+  describe de or coordination; literal finance is unquoted. The writer must not turn the
+  framework into a cash-account of de.
 - The framework does not prove truth, guilt, motive, legitimacy or a De score. It shows the
   structure of the declared map, the trace, and the gaps. The human remains in the f(7) loop:
   legal/editorial review and publication approval.

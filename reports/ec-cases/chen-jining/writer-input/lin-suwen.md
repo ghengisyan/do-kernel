@@ -98,6 +98,17 @@ the brief's thesis is unsupported, stop and tell the editor exactly why.
   "crucially", no "significantly", no stock AI phrases (delve, tapestry, landscape, pivotal,
   moreover, furthermore, navigate, unpack, underscores, testament, seamless, transformative).
   Prefer direct assertions and concrete details.
+- **De and money: quote the metaphor.** The Sacred Ledger thesis is that money is a proxy or
+  trace of de, not de itself. At publication level, do not conflate them. Put analogical
+  financial terms in quotation marks when they describe de or coordination: "underwrite" /
+  "underwriter", "bill", "buyer of last resort", "pay", "payment", "debt", "credit",
+  "currency", "ledger", "price", "buy", "sell", "account", "balance", "capital", "surplus",
+  "reserve". Never write "de is
+  money", "de is a currency", "the market prices de", "de account", "de balance" or "de
+  debt". Prefer non-financial verbs where possible ("carries the burden", "absorbs the
+  contradiction", "bears the residual"). Literal finance — a bank loan, an IPO underwriter, a
+  legislative bill — stays unquoted; quotation marks signal the analogy. Money may track or
+  signal de-like trust; it is not de.
 - **Time is explicit.** Use the dates in the packet. Avoid "recently," "last month," or
   relative time that will age.
 - **Unknown is a conclusion, not a hole.** Where the record is silent, write what is not

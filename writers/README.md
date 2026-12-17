@@ -42,6 +42,17 @@ it is a summary"), stock scaffolding ("the dramatic rival", "the record can answ
 set of questions", "a boundary to be named"), and stock AI phrases as failures or review
 flags. The point is a human argument, not a model summarizing a dossier.
 
+**House style for both public writers — the Sacred Ledger rule.** Money is a proxy or trace
+of de, not de itself. At publication level, do not conflate them. Quote analogical financial
+terms ("underwrite" / "underwriter", "bill", "buyer of last resort", "pay", "debt", "credit",
+"currency", "ledger", "price", "buy", "sell", "account", "balance", "capital", "surplus",
+"reserve") when they
+describe de or coordination. Never write "de is money", "de is a currency", "the market prices
+de", "de account" or "de balance". Literal finance — a bank loan, an IPO underwriter, a
+legislative bill — stays unquoted; the quotation marks signal the analogy. Prefer
+non-financial verbs ("carries the burden", "absorbs the contradiction", "bears the residual").
+See `writers/sanity-checks.md` §B and both writer guides.
+
 ## What a writer receives
 
 Exactly four things, in a fresh context:

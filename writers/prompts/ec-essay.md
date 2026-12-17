@@ -120,6 +120,11 @@ model summarizing a dossier:
 - Never cite an unpublished note, another article, or another case from memory.
 - Never use the banned framework/Laozi jargon in the public body. Restate any needed idea in
   plain English.
+- **De and money:** the Sacred Ledger thesis is that money is a proxy for de, not de itself.
+  Quote analogical financial terms ("underwrite", "bill", "buyer of last resort", "pay",
+  "debt", "credit", "currency", "ledger", "price", "buy", "sell", "account", "balance") when they describe de or
+  coordination. Never write "de is money", "de is a currency", "the market prices de", "de
+  account" or "de balance". Literal finance stays unquoted.
 - Keep the brief's legal caveats: Huang, Shuoyao, the Songjiang listing, the CSRC review, the
   WSJ account, and Chen's status (under investigation and replaced, not expelled; not formally
   removed from the Politburo).

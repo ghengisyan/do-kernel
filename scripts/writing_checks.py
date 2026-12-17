@@ -179,6 +179,27 @@ STOCK_SCAFFOLD_PATTERNS = [
     r"\bthe pattern to keep in view\b",
 ]
 
+QUOTED_SPAN_RE = re.compile(
+    r'"[^"]*"|“[^”]*”|‘[^’]*’|`[^`]*`|(?<!\w)\'[^\']{1,80}\'(?!\w)'
+)
+
+DE_MONEY_PATTERNS = [
+    (
+        r"\bde\b(?![-\w])\s+(?:is|are|was|were|becomes?|means|equals?)\s+"
+        r"(?:a\s+|an\s+|the\s+)?(?:currency|money|cash|coin|capital|credit|debt|ledger|account)\b"
+    ),
+    r"\b(?:currency|money|cash|coin)\s+of\s+de\b(?![-\w])",
+    r"\bde\b(?![-\w])[- ](?:currency|money|cash|account|balance|ledger|debt|credit|price|market)\b",
+    r"\b(?:account|balance|ledger|credit|debt|currency)\s+of\s+de\b(?![-\w])",
+    (
+        r"\b(?:priced?|prices|pricing|paid|pay|pays|paying|bought|buy|buys|selling|sold|sell|sells|"
+        r"denominated|denominate)\s+(?:in\s+|with\s+|for\s+|of\s+|to\s+)?de\b(?![-\w])"
+    ),
+    r"\bde\b(?![-\w])\s+(?:is\s+)?(?:paid|bought|sold|priced|denominated|spent|owed)\b",
+]
+
+UNQUOTED_METAPHOR_RE = re.compile(r"\b(?:underwrit\w*|bills?|buyers? of last resort)\b", re.I)
+
 STOPWORDS = set(
     """a an the and or but if then than that this these those with from into over under after before
     while when where what which who whom whose why how is are was were be been being am do does did
@@ -267,6 +288,30 @@ def strip_markdown(text: str) -> str:
     text = re.sub(r"`([^`]*)`", r"\1", text)
     text = re.sub(r"(\*\*|__|\*|_)(.*?)\1", r"\2", text)
     return text
+
+
+def strip_quoted(text: str) -> str:
+    """Remove quoted spans so analogy rules inspect the author's own unquoted prose."""
+    return QUOTED_SPAN_RE.sub(" ", text)
+
+
+def scan_de_money_style(text: str, *, where: str, report: Report) -> None:
+    unquoted = strip_quoted(text)
+    for pattern in DE_MONEY_PATTERNS:
+        for match in re.finditer(pattern, unquoted, re.I):
+            excerpt = unquoted[max(0, match.start() - 40) : match.end() + 40].replace("\n", " ")
+            report.fail(
+                "STYLE_DE_MONEY_CONFLATION",
+                f"{where} equates de with money/currency/account language",
+                excerpt.strip(),
+            )
+    for match in UNQUOTED_METAPHOR_RE.finditer(unquoted):
+        excerpt = unquoted[max(0, match.start() - 40) : match.end() + 40].replace("\n", " ")
+        report.flag(
+            "STYLE_METAPHOR_UNQUOTED",
+            f"{where} uses {match.group(0)!r} unquoted; quote it if it is an analogy, or confirm it is literal finance",
+            excerpt.strip(),
+        )
 
 
 def collect_urls(text: str) -> list[str]:
@@ -490,6 +535,8 @@ def check_essay(
     # Context hygiene: banned framework terms in title and body.
     scan_banned_terms(title_scan, where="title", report=report, allowed_terms=allowed_terms)
     scan_banned_terms(scan_text, where="essay", report=report, allowed_terms=allowed_terms)
+    scan_de_money_style(title_scan, where="title", report=report)
+    scan_de_money_style(scan_text, where="essay", report=report)
 
     # Unpublished notes / prior cases / internal files / process talk.
     for term in CONTEXT_FILE_TERMS:
@@ -616,6 +663,7 @@ def check_thread(
             report.fail("FORMAT_THREAD_LENGTH", f"thread post {idx} is ~{count} characters (limit 280 incl. t.co)", post[:140])
         scan = strip_markdown(post)
         scan_banned_terms(scan, where=f"thread-{idx}", report=report, allowed_terms=allowed_terms)
+        scan_de_money_style(scan, where=f"thread-{idx}", report=report)
         for term in CONTEXT_FILE_TERMS:
             if term.lower() in scan.lower():
                 report.fail("CONTEXT_INTERNAL_FILE", f"thread post {idx} mentions internal file/name {term!r}")

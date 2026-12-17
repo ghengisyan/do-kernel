@@ -29,13 +29,13 @@
     },
     "lin-suwen.md": {
       "source": "writers\\lin-suwen.md",
-      "sha256": "82decbe505c24f7db9dfec9b3bf5d59802217c87e6c40923149853545ecbdc64",
-      "bytes": 10353
+      "sha256": "30dfbc7469df0c1ea6daa55c1bed48ca2e1fc9bbb7c90d56095c972ba424860b",
+      "bytes": 11238
     },
     "sanity-checks.md": {
       "source": "writers\\sanity-checks.md",
-      "sha256": "1414972e132834385f52076b42071b443a34b51d1fefe5399ca6891b6548020d",
-      "bytes": 10899
+      "sha256": "06fe3abc8102e4c327dc8804117467d8a421d0f2cd6c576ddbbdefbbe4fd4726",
+      "bytes": 12386
     }
   },
   "note": "These four files are the writer's only inputs. Do not add payload, notes, earlier drafts, or other cases."

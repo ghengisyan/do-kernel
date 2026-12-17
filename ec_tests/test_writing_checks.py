@@ -251,6 +251,45 @@ class WritingCheckTests(unittest.TestCase):
         self.assertEqual(1, code)
         self.assertIn("FORMAT_SCAFFOLD", {f["code"] for f in result["failures"]})
 
+    def test_unquoted_bill_is_a_review_flag(self) -> None:
+        self.files["essay"].write_text(make_essay(extra="The bill is real."), encoding="utf-8")
+        code, result = self.run_gate()
+        self.assertEqual(0, code)
+        self.assertIn("STYLE_METAPHOR_UNQUOTED", {f["code"] for f in result["reviewFlags"]})
+
+    def test_quoted_bill_is_not_flagged(self) -> None:
+        self.files["essay"].write_text(make_essay(extra='The "bill" is real.'), encoding="utf-8")
+        code, result = self.run_gate()
+        self.assertEqual(0, code)
+        self.assertNotIn("STYLE_METAPHOR_UNQUOTED", {f["code"] for f in result["reviewFlags"]})
+
+    def test_de_money_conflation_fails(self) -> None:
+        self.files["essay"].write_text(
+            make_essay(extra="De is a currency and the market prices de."),
+            encoding="utf-8",
+        )
+        code, result = self.run_gate()
+        self.assertEqual(1, code)
+        self.assertIn("STYLE_DE_MONEY_CONFLATION", {f["code"] for f in result["failures"]})
+
+    def test_unquoted_buyer_of_last_resort_is_a_review_flag(self) -> None:
+        self.files["essay"].write_text(
+            make_essay(extra="The party centre acted as the buyer of last resort."),
+            encoding="utf-8",
+        )
+        code, result = self.run_gate()
+        self.assertEqual(0, code)
+        self.assertIn("STYLE_METAPHOR_UNQUOTED", {f["code"] for f in result["reviewFlags"]})
+
+    def test_quoted_buyer_of_last_resort_is_not_flagged(self) -> None:
+        self.files["essay"].write_text(
+            make_essay(extra='The party centre acted as the "buyer of last resort".'),
+            encoding="utf-8",
+        )
+        code, result = self.run_gate()
+        self.assertEqual(0, code)
+        self.assertNotIn("STYLE_METAPHOR_UNQUOTED", {f["code"] for f in result["reviewFlags"]})
+
 
 if __name__ == "__main__":
     unittest.main()

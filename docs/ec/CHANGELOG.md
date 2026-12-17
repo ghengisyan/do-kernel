@@ -30,6 +30,12 @@ here. The template (`examples/ec/_template/payload.json`) and the fixtures
 - Recorded the two-framework lineage: the DO Kernel is the 1P contract compiler and the EC
   Kernel is the sibling coordination-cycle compiler. Added `docs/ec/FRAMEWORK.md`,
   `What to use EC Kernel for.md`, and the framework spine in the v2 brief.
+- Added the Sacred Ledger house style to both public writer guides (`lin-suwen.md`,
+  `kairos-vale.md`), `writers/sanity-checks.md` and the gate: money is a proxy/trace of de,
+  not de itself; analogical financial terms ("underwrite", "bill", de-as-currency language)
+  are quoted, literal finance stays unquoted. The gate adds `STYLE_DE_MONEY_CONFLATION` and
+  `STYLE_METAPHOR_UNQUOTED`; the v2 essay now quotes its four figurative uses of "bill" and
+  its two uses of "buyer of last resort".
 - No schema change: payload schema remains 0.2.
 
 ## [0.2.0] — 2026-12-17 — critic-response and positioning revision

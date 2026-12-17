@@ -50,8 +50,9 @@ the kernel, not in the essay body. The reader may have never heard of Laozi or E
 untranslated, `The Duke Sees`, `EC Kernel`, `payload`, `gap register`, `schema 0.2`,
 `f-cycle`, `nested stack`, `closure` as a kernel term, `f4-only`, `learning closure`,
 `falsifier` as a table label, `de-Yi`, `holarchy`, `macro-organism`, `dyad`, `cybernetics`,
-`ontology`. "Buyer of last resort" is not forbidden, but if the piece needs it, explain it once
-in ordinary language: who can close the contradiction and who pays.
+`ontology`. "Buyer of last resort" is an analogical financial term; quote it as "buyer of last
+resort" and, if the piece needs it, explain it once in ordinary language: who can close the
+contradiction and who pays.
 
 - At most **one** Chinese or technical term in the body, defined in plain English at first
   use, and only if the piece cannot work without it. Prefer none.
@@ -64,6 +65,29 @@ in ordinary language: who can close the contradiction and who pays.
   actually explains rather than name-drops.
 
 Gate flags: `JARGON_BANNED`, `JARGON_TOO_MANY_TERMS`, `JARGON_UNEXPLAINED`.
+
+### De and money: quote the metaphor
+
+The **Sacred Ledger** thesis is that money is a proxy or trace of de, not de itself. The
+publication must not collapse the proxy into the thing.
+
+- When a financial term is used **analogically** for de or coordination, put it in quotation
+  marks: "underwrite" / "underwriter", "bill", "buyer of last resort", "pay", "payment",
+  "debt", "credit", "currency", "ledger", "price", "buy", "sell", "account", "balance",
+  "capital", "surplus", "reserve".
+- **Never** write "de is money", "de is a currency", "the market prices de", "de account",
+  "de balance" or "de debt" — quoted or unquoted — as a definition. If the analogy is needed,
+  say what is meant: money tracks or signals de-like trust; it is not de.
+- Prefer non-financial verbs where possible: "carries the burden", "absorbs the
+  contradiction", "bears the residual".
+- **Literal finance stays unquoted.** A bank loan, an IPO underwriter, a tax or legislative
+  bill, a collateral value is not an analogy; do not confuse the reader by quoting it.
+  Quotation marks are the signal that the term is being used by analogy.
+- The same caution applies to nearby financial metaphors when they could be read as literal
+  cash; quote or explain them at first use.
+
+Gate flags: `STYLE_DE_MONEY_CONFLATION` (failure), `STYLE_METAPHOR_UNQUOTED` (review flag for
+unquoted "underwrite"/"bill"; the editor decides literal finance from analogy).
 
 ## C. Point and perspective
 

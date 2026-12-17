@@ -12,7 +12,7 @@
   `PASS` applied to a brief the user rejected as a fact dossier and an essay the user rejected
   as a summary with no point. It is historical and not clearance for the current case.
 - `critic-chen-jining-lean-r4.md` — **current** independent critic/fact-check for the v2
-  rebuild. Verdict `PASS`, no blocking items, with a post-copyedit addendum confirming
+  rebuild. Verdict `PASS`, no blocking items, with post-copyedit and post-style addenda confirming
   `PASS` after the non-blocking precision/copy edits. Mandatory human legal/editorial review
   remains outstanding; the review does not authorize publication.
 

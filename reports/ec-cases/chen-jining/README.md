@@ -41,8 +41,8 @@ Laozi worldview into contemporary institutions. See [`CORPUS.md`](../../../CORPU
 - **Writing gate:** exit 0; `passed: true`; 0 failures. One review flag:
   `FORMAT_THREAD_PLACEHOLDER` (`[ESSAY]` in non-opening post 10, to be replaced only after
   publication). Essay **2,269 words**; 10 thread posts; 34 inline source URLs.
-- **Independent critic/fact-check:** **PASS**, no blocking items; post-copyedit addendum
-  confirms the verdict. Review:
+- **Independent critic/fact-check:** **PASS**, no blocking items; post-copyedit and
+  post-style addenda confirm the verdict. Review:
   [`reviews/ec/critic-chen-jining-lean-r4.md`](../../../reviews/ec/critic-chen-jining-lean-r4.md).
   Non-blocking notes remain in the review; none is a blocking factual or process finding.
 - **Human legal/editorial review:** **outstanding.** Mandatory for the Huang,
@@ -79,7 +79,7 @@ Laozi worldview into contemporary institutions. See [`CORPUS.md`](../../../CORPU
 | `writing_checks.json` | Mechanical gate report for the final text. |
 | `draft-superseded-v1/` | Rejected v1 brief/essay/thread/writer outputs. **Do not publish.** |
 | `draft-pre-lean/` | Archived pre-Lean essay, thread, brief, author note, self-review and public-report copy. **Do not publish.** |
-| `../../../reviews/ec/critic-chen-jining-lean-r4.md` | Current independent critic/fact-check, with post-copyedit addendum (PASS). |
+| `../../../reviews/ec/critic-chen-jining-lean-r4.md` | Current independent critic/fact-check, with post-copyedit and post-style addenda (PASS). |
 
 ## Hashes
 
@@ -92,10 +92,10 @@ Laozi worldview into contemporary institutions. See [`CORPUS.md`](../../../CORPU
 | `leanResultSha256` (Lean stdout) | `f254474b06390356e16537b57461adfaefd6ac94fd631e3c6403df4d8846c3f9` |
 | `verify_result.json` | `de12fde203bb6088f75415675af3f0d54807383ea8ead9377709156857941528` |
 | `writer-note.md` | `d433d0da6671c767b410fa32d959c5fe347fd7f339c4c631b73d0864b093a1c4` |
-| `essay.md` | `a40bf1709dd6d5c2d52ec1d42ba2b81333b50ea9ca372d048a3fe11954f48e2c` |
+| `essay.md` | `a959caf86b9a21b1798eef6b673a66bb0ac6dbfdd00e06fe5f3c3e60b405ef51` |
 | `thread.md` | `52e8ec736d36350202b28c159cd32a9ac726b44b8ae488eee39de51fc0479d01` |
 | `writing_checks.json` | `eafaf55a15d48a937c3a2adab1d3bf17ab86087f755f23f5e7c5419ee4351329` |
-| `reviews/ec/critic-chen-jining-lean-r4.md` | `4e74de867093c007d8a0c76c01567495c0a41e59cf5c8e4609ca676a7b4f0be0` |
+| `reviews/ec/critic-chen-jining-lean-r4.md` | `66441685921e96196b66e3850232bf3fe3a0f0fc0408bed673e72e0b39d720db` |
 
 ## The argument in one paragraph
 
@@ -134,6 +134,9 @@ plain English and no framework vocabulary.
 - That the kernel proves truth, motive, guilt or legitimacy. The Lean core checks
   `nested_loop` + `pin_mu` only; the full structural check and gap register are in the Python
   oracle.
+- That the "bill" is a literal invoice or that de is money. The essay quotes the analytical
+  financial terms ("bill", "buyer of last resort"); the Sacred Ledger rule treats money as a
+  proxy or trace of de-like trust, not de itself.
 
 ## Reproduce
 

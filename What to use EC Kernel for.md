@@ -88,6 +88,9 @@ comparison explicit while keeping the case's record, labels and limits intact.
   score.
 - It does not publish. The essay is written by the staff writer from the approved brief and
   the source packet; the human legal/editorial gate and publication approval remain.
+- It does not treat de as money. The sacred-ledger thesis is that money is a proxy or trace of
+  de, not de itself; public prose quotes the financial analogy ("underwrite", "bill", "buyer
+  of last resort", "currency", "account") and never turns de into a cash account.
 - It is not "Lean complete": `kernel/ec/ECChecker.lean` formalizes the nested-loop and
   pin-mu core; the Python oracle covers the remaining lenses and the gap register. The
   honest scope is part of the framework.
