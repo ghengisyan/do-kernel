@@ -16,3 +16,6 @@ Thumbs.db
 *.log
 ec/var/
 reports/cases/_inbox/
+out/
+*.egg-info/
+.pytest_cache/

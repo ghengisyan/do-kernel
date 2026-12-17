@@ -1,0 +1,85 @@
+# Staff writers
+
+This repository ships its writers. Every public essay names a writer from
+[`staff.json`](staff.json); that writer's guide, the writing gate, and the prompt templates are
+part of the repository. There are no ad-hoc author notes outside `writers/`.
+
+## Roster
+
+| id | Name | Series / beat | Public? | Kernel |
+|---|---|---|---|---|
+| `yan-yan` | Yan Yan | Framework architect; kernel proposals and formalism | No — internal voice only | Both |
+| `kairos-vale` | Kairos Vale | **EC Commentary** and DO Kernel public reports; "cold ledger, warm blood"; male | Yes | DO |
+| `lin-suwen` | Lin Suwen / 林素问 | **The Plain Questions — EC Kernel Essays**; institutional diagnostician; calm, clinical, exact; female | Yes | EC |
+
+The series, methods, and bylines are separate. EC Commentary is the DO Kernel distribution
+series with Kairos Vale; The Plain Questions is the EC Kernel essay series with Lin Suwen. An
+EC Kernel essay never carries a Kairos Vale byline and EC Commentary is never its series label.
+
+## The order of work
+
+```
+research packet -> payload -> Lean EC kernel passes -> approved brief
+  -> writer-note (thesis, perspective, stakes) -> essay + thread
+  -> writing_checks.py -> independent critic + fact-check
+  -> human legal/editorial review -> publish only with user approval
+```
+
+**No essay is drafted before the Lean EC kernel passes and the brief is approved.** The
+pre-Lean Chen Jining essay is archived under
+`reports/ec-cases/chen-jining/draft-pre-lean/` and must not be published.
+
+## What a writer receives
+
+Exactly four things, in a fresh context:
+
+1. the approved `brief.md` for the case;
+2. the approved `sources.json` source packet;
+3. `writers/<writer-id>.md` (this directory);
+4. `writers/sanity-checks.md` (the gate).
+
+The writer does **not** receive the research conversation, earlier essays, other cases, the
+payload, kernel code, `verify_result.json`, `kernel_brief.md`, `kernel_ledger.md`, or
+unpublished working notes. Ideas from the framework must be restated in plain English. See
+the gate's "Context-window hygiene" section.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `staff.json` | Machine-readable roster: id, byline, series, beat, register, constraints, pipeline order. |
+| `yan-yan.md` | Internal framework/architect voice and constraints. |
+| `kairos-vale.md` | DO public voice and EC Commentary register. |
+| `lin-suwen.md` | EC Kernel public voice, the only byline for The Plain Questions. |
+| `sanity-checks.md` | The writing gate: context hygiene, jargon, point and perspective, evidence and ethics, format, thread, process. |
+| `prompts/ec-brief.md` | Prompt template for turning a Lean-verified payload + source packet into the approved brief. |
+| `prompts/ec-essay.md` | Prompt template for the fresh-context staff-writer step. |
+| `prompts/ec-critic.md` | Prompt template for the independent critic and fact-check. |
+
+Repo-resident agent skills that wrap this flow live under `skills/`:
+`ec-research`, `ec-kernel`, `staff-writer`, and `ec-publish`.
+
+## Commands
+
+Run the writing gate after the writer produces `writer-note.md`, `essay.md`, and `thread.md`:
+
+```powershell
+cd "D:\2027Vault\DO Kernel"
+python scripts\writing_checks.py `
+  --writer-note reports\ec-cases\<slug>\writer-note.md `
+  --essay reports\ec-cases\<slug>\essay.md `
+  --thread reports\ec-cases\<slug>\thread.md `
+  --brief reports\ec-cases\<slug>\brief.md `
+  --sources reports\ec-cases\<slug>\sources.json `
+  --writer writers\lin-suwen.md `
+  --out reports\ec-cases\<slug>\writing_checks.json
+```
+
+Exit code `0` means no automatic gate failed; review flags still require the independent
+critic and the human editor. Exit code `1` means at least one automatic gate failed.
+
+## Provisional names
+
+Lin Suwen / 林素问, Kairos Vale, and the series label are working names. Renaming is a one-place
+change in `staff.json`, the relevant writer guide, and the case metadata; the method and the
+work do not change. Lin Suwen is a pen name, not a claimed biography.

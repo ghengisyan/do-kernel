@@ -1,0 +1,23 @@
+---
+name: staff-writer
+description: Run the repo-resident staff-writer step for an EC Kernel essay: fresh writer receives only the approved brief, source packet, writer guide, and sanity-checks gate.
+---
+
+# Staff writer
+
+Use when an approved EC brief is ready. The writer is selected by `writers/staff.json`
+(`lin-suwen` for The Plain Questions).
+
+1. Prepare a clean writer directory containing **only** copies of the approved `brief.md`,
+   the source packet `sources.json`, `writers/lin-suwen.md`, and `writers/sanity-checks.md`.
+2. Start a fresh writer context with `writers/prompts/ec-essay.md`. The writer may read only
+   those four files. No research chat, earlier essays, payload, or kernel files.
+3. Stage 1: `writer-note.md` (thesis, perspective, audience, stakes, opponent, falsifier,
+   anchor, what will not claim). Stop for approval.
+4. Stage 2: after approval, `essay.md` and `thread.md` from scratch.
+5. Run `scripts/writing_checks.py` and iterate until there are no automatic failures.
+6. An independent critic runs `writers/prompts/ec-critic.md`. Fix or reject each blocking
+   item. Then human legal/editorial review. No publication without user approval.
+
+Never give the writer the payload, `verify_result.json`, `notes.md`, `timeline.md`,
+`draft-pre-lean/`, or another case.

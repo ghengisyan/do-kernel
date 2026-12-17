@@ -14,6 +14,16 @@ interfaces and schemas may change. See [STATUS.md](STATUS.md). The companion
 [Story Scopes](https://github.com/ghengisyan/laozi-inspired-philosophy/blob/main/Story%20Scopes.md)
 index maps cases to philosophy references and kernel proposals.
 
+**Sibling EC Kernel (same repository).** The EC Kernel is a separate structural checker for
+nested asynchronous f-cycles across levels, selection, stability gradient, core–periphery,
+De-Yi and macrosystemic consensus. Its Lean 4 core is `kernel/ec/`; its Python package is
+`ec_kernel/`; its documentation is [`docs/ec/README.md`](docs/ec/README.md). The EC essay
+series *The Plain Questions — EC Kernel Essays* has a separate byline, Lin Suwen / 林素问,
+and its writers are repository-resident under [`writers/`](writers/README.md). The required
+EC order is **Lean → brief → fresh staff writer → writing gate → independent critic → human
+review**; no EC essay is drafted before the Lean kernel passes and the brief is approved.
+See `skills/` for the EC research, kernel, staff-writer and publish skills.
+
 DO Kernel is a deterministic Lean 4 verifier with a Python audit harness. It turns a
 declared document and its execution traces into a structured audit, checks that audit, and
 renders a public report from an approved **report brief**. The audit has two layers, plus a

@@ -1,0 +1,64 @@
+# Rebuild note — one repo, Lean first, staff writers baked in
+
+**17 December 2026.** The user corrected the architecture and the order of work:
+
+- DO Kernel and EC Kernel must be **one repo**.
+- The repo must come with its **staff writers baked in**.
+- The EC kernel must be built **in Lean before** the essay.
+- The required shape is **Lean → brief → human writing**.
+- The writing step needs sanity checks for context-window leakage (do not cite another
+  article just because it is in context), framework/Laozi jargon ordinary readers cannot
+  understand, and a clear point and perspective.
+
+## What changed
+
+- The EC Kernel repository was folded into the DO Kernel repository. Its history is preserved
+  in tag `ec-kernel-premerge` and in `docs/ec/ec-kernel-history.bundle`; see
+  [`MERGE-NOTE.md`](../../MERGE-NOTE.md).
+- The Lean 4 structural core lives in `kernel/ec/ECChecker.lean`. It covers the nested
+  asynchronous f-cycle core and pin-mu selection and is differentially tested against the
+  Python oracle. The other EC modules remain Python-only; there is **no "Lean complete"**
+  claim.
+- The Python package `ec_kernel/` remains the schema/evidence/gap-register/brief/ledger
+  implementation and the differential oracle. `scripts/ec_verify.py` runs the Lean core and
+  writes the hashed `lean_result.json`.
+- The staff writers are repository-resident: `writers/staff.json`, the voice guides
+  (`lin-suwen.md`, `kairos-vale.md`, `yan-yan.md`), the prompts under `writers/prompts/`, and
+  the gate `writers/sanity-checks.md`. The mechanical gate is `scripts/writing_checks.py`.
+- The pre-Lean Chen Jining essay, thread, brief, author note and public-report copy were moved
+  to [`reports/ec-cases/chen-jining/draft-pre-lean/`](../../reports/ec-cases/chen-jining/draft-pre-lean/).
+  They are not publishable and are not inputs to the rewrite.
+
+## Required order
+
+```
+research packet -> payload -> Lean EC kernel passes -> approved brief
+  -> writer-note -> essay + thread -> writing gate
+  -> independent critic + fact-check -> human legal/editorial review
+  -> publish only with user approval
+```
+
+No essay is drafted before the Lean kernel passes and the brief is approved. The brief includes
+the Lean result hash and the Python `verify_result` reference.
+
+See [`reports/ec-cases/README.md`](../../reports/ec-cases/README.md),
+[`writers/README.md`](../../writers/README.md), and
+[`writers/sanity-checks.md`](../../writers/sanity-checks.md).
+
+The conceptual order of the corpus remains **the Laozi book → the ontology/philosophy module
+→ the kernels**; see [`CORPUS.md`](../../CORPUS.md) and the companion corpus's `Author's
+Preface ReadFirst.md`. The rebuild changes the tool architecture, not that order.
+
+## Outcome (17 December 2026)
+
+- `kernel/ec/ECChecker.lean` compiles and returns clean on the template and the Chen Jining
+  payload; it covers all 68 registered `nested_loop` + `pin_mu` codes. The differential test
+  is green against the Python oracle.
+- The Chen payload is clean in Lean (`nested_loop` + `pin_mu`) and clean in the Python oracle
+  (0 hard, 0 soft; 81 gaps). `lean_result.json` and the approved `brief.md` are recorded.
+- The fresh Lin Suwen writer produced `writer-note.md`, `essay.md` (2,045 words) and
+  `thread.md` (10 posts) from the approved brief and source packet only. The mechanical gate
+  passed; the independent critic/fact-check moved from `REVISE` to `PASS` after two blocking
+  items were fixed.
+- **Mandatory human legal/editorial review remains outstanding.** Nothing was published,
+  scheduled, or pushed.

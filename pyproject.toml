@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "do-kernel"
-version = "0.1.0"
-description = "DO Kernel: Discourse Ontology audits with an LLM extraction front-end and a Lean 4 formal verifier."
+version = "0.2.0"
+description = "DO Kernel and EC Kernel: Discourse Ontology and Evolutionary Cybernetics audits with Lean 4 formal verifiers."
 readme = "README.md"
 requires-python = ">=3.10"
 authors = [{ name = "Yan Yan" }]
@@ -23,9 +23,10 @@ full = ["lxml>=4.9", "pypdf>=4"]
 
 [project.scripts]
 do-kernel = "do_kernel.cli:main"
+ec-kernel = "ec_kernel.cli:main"
 
 [tool.setuptools]
-packages = ["do_kernel"]
+packages = ["do_kernel", "ec_kernel", "ec_kernel.checks"]
 
 [project.urls]
 Homepage = "https://github.com/ghengisyan/do-kernel"

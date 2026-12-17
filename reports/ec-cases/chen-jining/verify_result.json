@@ -1,0 +1,1043 @@
+{
+  "schemaVersion": "0.2",
+  "kernel": {
+    "name": "EC Kernel",
+    "version": "0.2.0",
+    "status": "alpha"
+  },
+  "case": {
+    "id": "chen-jining-2026",
+    "title": "The Plain Questions of Shanghai: Chen Jining, the Nvidia periphery, and the 2027 selection",
+    "asOf": "2026-12-17"
+  },
+  "schemaValid": true,
+  "structuralStatus": "clean",
+  "checksRun": [
+    "nested_loop",
+    "pin_mu",
+    "stability_gradient",
+    "core_periphery",
+    "de_yi",
+    "macrosystemic_consensus",
+    "evidence"
+  ],
+  "hardErrors": [],
+  "softWarnings": [],
+  "gapRegister": [
+    {
+      "id": "NESTED-01",
+      "module": "nested_loop",
+      "type": "conceptual",
+      "status": "open",
+      "gap": "The holon boundary and level mapping are analyst frames, not discovered hierarchies.",
+      "whatWouldFill": "Comparative holon maps from other standpoints, and evidence that the chosen levels track actual coordination functions rather than convenient institutional labels.",
+      "blocks": [
+        "holon boundary validity",
+        "level attribution"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "NESTED-02",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Tempo periods are order-of-magnitude proxies; no clock or cycle count is measured.",
+      "whatWouldFill": "Measured event latencies or cycle counts per holon, with a sensitivity analysis of how the tempo ordering affects the findings.",
+      "blocks": [
+        "tempo mismatch",
+        "async lag quantification"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "NESTED-03",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "No central clock is checked structurally (declared local-tempo policy and differentiated tempos), not observed.",
+      "whatWouldFill": "Evidence about actual scheduling and synchronisation across levels: whether a shared round, calendar, or reporting deadline imposes a de facto central clock.",
+      "blocks": [
+        "central clock claim"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "NESTED-04",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "A descent to an earlier f-mode and the return are inferred from the record; the counterfactual (what if the holon had not descended) is not identified.",
+      "whatWouldFill": "A comparison or process trace that isolates what the descent changed relative to a holon that stayed in its enclosing mode.",
+      "blocks": [
+        "nesting causal claim",
+        "descent attribution"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "NESTED-05",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "An open f-cycle snapshot is recorded, not closed; the kernel cannot know whether the incomplete f(5)-f(7) steps will later complete or be abandoned.",
+      "whatWouldFill": "Follow-up records through rest or wrap, or an explicit statement that the cycle remained open at the cutoff.",
+      "blocks": [
+        "learning completion",
+        "f(7) integration claim"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "NESTED-06",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "f-step dating is asserted, not measured: mode-step dates are analyst periodisation except where a step carries evidence. The kernel checks load-bearing steps (trigger, descent, rest, wrap) and emits CASE-STEP-DATING when they are unsourced.",
+      "whatWouldFill": "Dated records for the load-bearing steps and a case.limits statement disclosing which step dates are periodisation; ideally a source for each step date.",
+      "blocks": [
+        "f-step periodisation",
+        "cycle timeline reconstruction"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "NESTED-07",
+      "module": "nested_loop",
+      "type": "conceptual",
+      "status": "open",
+      "gap": "The event model is ascent-only: 物/现象 must ascend from a lower to a higher holon, and there is no downward event kind for top-down endorsements or actions. A top-down signal coded as an upward event is a convention, not an observed ascent.",
+      "whatWouldFill": "A downward/endorsement event kind with its own semantics (or consistent modelling of top-down signals as f(4)/mode steps) and a documented convention in the case.",
+      "blocks": [
+        "event direction",
+        "top-down signal attribution"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "PINMU-01",
+      "module": "pin_mu",
+      "type": "conceptual",
+      "status": "open",
+      "gap": "Selection criteria (such as future-readiness) are not measurable ex ante; the kernel checks that a criterion is stated and evidenced, not that it is the right criterion.",
+      "whatWouldFill": "Ex ante criterion design, outcome data for selected and rejected variations, and an independent comparison set.",
+      "blocks": [
+        "criterion quality",
+        "selection correctness"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "PINMU-02",
+      "module": "pin_mu",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Rejected variations are subject to selection and recording bias; no recorded rejection is not evidence that no rejection occurred.",
+      "whatWouldFill": "An independent inventory of candidate variations and the reasons they were rejected, ideally from a standpoint outside the selector.",
+      "blocks": [
+        "rejection inference",
+        "capture inference"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "PINMU-03",
+      "module": "pin_mu",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Selector independence is inferred from the record; the kernel cannot measure capture or inversion.",
+      "whatWouldFill": "An independent measure of selector decision channels: appointment, funding, information flow, and whether a selectee can sanction the selector.",
+      "blocks": [
+        "selector capture verdict",
+        "selector inversion verdict"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "GRAD-01",
+      "module": "stability_gradient",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Entropy of the core and periphery is qualitative (low/medium/high); no entropy or mutation rate is measured.",
+      "whatWouldFill": "Measured variation rates, turnover, or information-theoretic indicators for the core and the periphery.",
+      "blocks": [
+        "stability gradient magnitude"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "GRAD-02",
+      "module": "stability_gradient",
+      "type": "normative",
+      "status": "open",
+      "gap": "The kernel checks that integration is claimed with evidence and flags pervasive suppression; it does not decide whether an integration was adaptive or good.",
+      "whatWouldFill": "An independent normative standard or outcome evaluation of the integrated variation, with counterevidence.",
+      "blocks": [
+        "integration quality",
+        "adaptation claim"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "CORE-01",
+      "module": "core_periphery",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Confidence labels are analyst-assigned; there is no calibration or inter-rater reliability.",
+      "whatWouldFill": "A coded confidence rubric with independent raters and calibration against subsequent outcomes.",
+      "blocks": [
+        "confidence gradient validity"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "CORE-02",
+      "module": "core_periphery",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Premature consensus is detected only when the payload records an open contradiction; unrecorded contradictions are invisible.",
+      "whatWouldFill": "A search procedure for contradictions that were not recorded, including counterevidence review and a check of the core against the full source packet.",
+      "blocks": [
+        "premature consensus completeness"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "CORE-03",
+      "module": "core_periphery",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Sensor calcification and over-absorption are classified from the record; unrecorded sensor loss and absorbed-but-unregistered theories are invisible.",
+      "whatWouldFill": "An independent sensor inventory, a rejected-theory audit, and a review of the boundary between absorbed and consolidated claims.",
+      "blocks": [
+        "sensor health verdict",
+        "absorption verdict"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "DEYI-01",
+      "module": "de_yi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Functional substitution requires a removal counterfactual or causal identification; the kernel checks that one is stated, not that it is true.",
+      "whatWouldFill": "A shutdown, comparison case, natural experiment, or other baseline isolating the function's contribution.",
+      "blocks": [
+        "functional-substitution verdict",
+        "causal attribution"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "DEYI-02",
+      "module": "de_yi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Upward accountability is structural, not measured; the kernel checks a dependence claim and its evidence.",
+      "whatWouldFill": "Structural dependence indicators (funding, appointment, information, exit) and a test of whether they bind when lower-rung and higher-rung interests conflict.",
+      "blocks": [
+        "accountability verdict"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "DEYI-03",
+      "module": "de_yi",
+      "type": "normative",
+      "status": "open",
+      "gap": "The kernel does not decide legitimacy; buyer and residual findings are structural diagnostics that still require interpretation and counterevidence.",
+      "whatWouldFill": "An independent normative theory (rights, voice, and legitimacy kernel) and an adversarial reading of the same record.",
+      "blocks": [
+        "legitimacy verdict",
+        "buyer legitimacy"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "MS-01",
+      "module": "macrosystemic_consensus",
+      "type": "conceptual",
+      "status": "open",
+      "gap": "The MS f2 union is checked against the payload's own agent list; unmodelled agents or systemic reactions cannot be detected.",
+      "whatWouldFill": "An independent inventory of system participants and systemic effects (causal map, stakeholder audit, or agent-based model) compared with the payload's union.",
+      "blocks": [
+        "MS f2 completeness",
+        "perspective truncation detection"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "MS-02",
+      "module": "macrosystemic_consensus",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Foreign 'why' translation is checked only for registered imports; unregistered imports are invisible.",
+      "whatWouldFill": "A review of the analysis's imported explanations against the source record and a list of concepts taken from external frameworks.",
+      "blocks": [
+        "why-import completeness"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "MS-03",
+      "module": "macrosystemic_consensus",
+      "type": "conceptual",
+      "status": "open",
+      "gap": "SISO is checked as a status ordering on reported evidence, not as a causal measurement of sovereign transfer.",
+      "whatWouldFill": "A causal design linking input sovereignty (source quality and record access) to output capacity (what the analysis can actually stand behind).",
+      "blocks": [
+        "SISO magnitude"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "EVID-01",
+      "module": "evidence",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Sources are not verified for authenticity or quote fidelity; the kernel checks references, directness labels, and status discipline only.",
+      "whatWouldFill": "Source authentication, a quote-fidelity check against the locator, and a provenance audit of the source packet.",
+      "blocks": [
+        "claim truth",
+        "evidence quality"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "EVID-02",
+      "module": "evidence",
+      "type": "conceptual",
+      "status": "open",
+      "gap": "The language lint is heuristic (negation windows and a short phrase list); it can miss paraphrase and can flag quoted language.",
+      "whatWouldFill": "A human or LLM critic pass over flagged language, plus a paraphrase audit of motive/guilt and proof claims.",
+      "blocks": [
+        "motive/guilt language completeness"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "KERNEL-01",
+      "module": "kernel",
+      "type": "reflexive",
+      "status": "open",
+      "gap": "Lean 4 formalization is partial: the nested asynchronous f-cycle core and pin-mu selection are formalized in kernel/ec/ECChecker.lean and differentially tested against the Python oracle; the stability-gradient, core-periphery, De-Yi, macrosystemic-consensus and evidence modules remain Python-only.",
+      "whatWouldFill": "Lean 4 formalizations of the remaining EC modules with the same differential coverage and a proof-carrying interface for the payload.",
+      "blocks": [
+        "formally verified full EC structure"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "KERNEL-02",
+      "module": "kernel",
+      "type": "reflexive",
+      "status": "open",
+      "gap": "No automatic extraction and no independent critic stage; the payload and brief are analyst-authored and internally reviewed only.",
+      "whatWouldFill": "An extraction protocol, an independent critic rubric, and a corrections log with a measured error rate.",
+      "blocks": [
+        "source coverage",
+        "editorial gate"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "KERNEL-03",
+      "module": "kernel",
+      "type": "institutional",
+      "status": "open",
+      "gap": "No legitimacy score, no De score, and no auto-publish are design constraints; the kernel cannot detect every way a downstream essay might overstate its result.",
+      "whatWouldFill": "An editorial gate that checks the essay against the payload, the findings, and the gap register before publication.",
+      "blocks": [
+        "downstream overclaim"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "KERNEL-04",
+      "module": "kernel",
+      "type": "reflexive",
+      "status": "open",
+      "gap": "No differential test against DO Kernel's De-Yi/f-mode semantics; EC's De-Yi and buyer checks are a reimplementation, so the sibling kernels can drift without anyone noticing. The EC Lean core does have a differential test against the EC Python oracle for the nested-loop and pin-mu modules, but that is not a comparison with DO.",
+      "whatWouldFill": "A shared fixture set and differential tests against DO's kernel/suite/deyi.lean and kernel/ECKernel.lean, plus a conflict map in the synthesis stage.",
+      "blocks": [
+        "sibling consistency",
+        "cross-kernel De-Yi comparability"
+      ],
+      "source": "static"
+    },
+    {
+      "id": "CASE-EVENT-E04",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Boundary event E04 is recorded with status='unknown': its occurrence or content is not established.",
+      "whatWouldFill": "A direct record confirming the event, or a statement that it cannot be confirmed.",
+      "blocks": [
+        "boundary event E04"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-OPEN-H00",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "H00 is at f(7) update / 艮 at the cutoff with no rest/wrap closure; this is a legitimate open-cycle snapshot.",
+      "whatWouldFill": "Later records showing H00 completing the cycle (rest with an f4_only closure, or wrap with an f5-f7 learning closure), or confirmation that it remained open.",
+      "blocks": [
+        "f-cycle closure for H00"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-OPEN-H10",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "H10 is at f(7) update / 艮 at the cutoff with no rest/wrap closure; this is a legitimate open-cycle snapshot.",
+      "whatWouldFill": "Later records showing H10 completing the cycle (rest with an f4_only closure, or wrap with an f5-f7 learning closure), or confirmation that it remained open.",
+      "blocks": [
+        "f-cycle closure for H10"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-OPEN-H20",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "H20 is at f(6) now / 兑 at the cutoff with no rest/wrap closure; this is a legitimate open-cycle snapshot.",
+      "whatWouldFill": "Later records showing H20 completing the cycle (rest with an f4_only closure, or wrap with an f5-f7 learning closure), or confirmation that it remained open.",
+      "blocks": [
+        "f-cycle closure for H20"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-OPEN-H11",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "H11 is at f(3) if / 震 at the cutoff with no rest/wrap closure; this is a legitimate open-cycle snapshot.",
+      "whatWouldFill": "Later records showing H11 completing the cycle (rest with an f4_only closure, or wrap with an f5-f7 learning closure), or confirmation that it remained open.",
+      "blocks": [
+        "f-cycle closure for H11"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-RESIDUAL-H12-CL-H12-1",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Closure CL-H12-1 of H12 records residual='unknown': whether the f(4)-only close left a residual is not established.",
+      "whatWouldFill": "A later residual scan, outcome data, or an explicit statement that no residual scan was performed for this cycle.",
+      "blocks": [
+        "f4_only closure validity for CL-H12-1"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-OPEN-H12",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "H12 is at f(6) now / 兑 at the cutoff with no rest/wrap closure; this is a legitimate open-cycle snapshot.",
+      "whatWouldFill": "Later records showing H12 completing the cycle (rest with an f4_only closure, or wrap with an f5-f7 learning closure), or confirmation that it remained open.",
+      "blocks": [
+        "f-cycle closure for H12"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-OPEN-H13",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "H13 is at f(5) what / 坎 at the cutoff with no rest/wrap closure; this is a legitimate open-cycle snapshot.",
+      "whatWouldFill": "Later records showing H13 completing the cycle (rest with an f4_only closure, or wrap with an f5-f7 learning closure), or confirmation that it remained open.",
+      "blocks": [
+        "f-cycle closure for H13"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-OPEN-H30",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "H30 is at f(7) update / 艮 at the cutoff with no rest/wrap closure; this is a legitimate open-cycle snapshot.",
+      "whatWouldFill": "Later records showing H30 completing the cycle (rest with an f4_only closure, or wrap with an f5-f7 learning closure), or confirmation that it remained open.",
+      "blocks": [
+        "f-cycle closure for H30"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-OPEN-H21",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "H21 is at f(5) what / 坎 at the cutoff with no rest/wrap closure; this is a legitimate open-cycle snapshot.",
+      "whatWouldFill": "Later records showing H21 completing the cycle (rest with an f4_only closure, or wrap with an f5-f7 learning closure), or confirmation that it remained open.",
+      "blocks": [
+        "f-cycle closure for H21"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-OPEN-H22",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "H22 is at f(6) now / 兑 at the cutoff with no rest/wrap closure; this is a legitimate open-cycle snapshot.",
+      "whatWouldFill": "Later records showing H22 completing the cycle (rest with an f4_only closure, or wrap with an f5-f7 learning closure), or confirmation that it remained open.",
+      "blocks": [
+        "f-cycle closure for H22"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-OPEN-H31",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "H31 is at f(7) update / 艮 at the cutoff with no rest/wrap closure; this is a legitimate open-cycle snapshot.",
+      "whatWouldFill": "Later records showing H31 completing the cycle (rest with an f4_only closure, or wrap with an f5-f7 learning closure), or confirmation that it remained open.",
+      "blocks": [
+        "f-cycle closure for H31"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-OPEN-H32",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "H32 is at f(5) what / 坎 at the cutoff with no rest/wrap closure; this is a legitimate open-cycle snapshot.",
+      "whatWouldFill": "Later records showing H32 completing the cycle (rest with an f4_only closure, or wrap with an f5-f7 learning closure), or confirmation that it remained open.",
+      "blocks": [
+        "f-cycle closure for H32"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-OPEN-H33",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "H33 is at f(6) now / 兑 at the cutoff with no rest/wrap closure; this is a legitimate open-cycle snapshot.",
+      "whatWouldFill": "Later records showing H33 completing the cycle (rest with an f4_only closure, or wrap with an f5-f7 learning closure), or confirmation that it remained open.",
+      "blocks": [
+        "f-cycle closure for H33"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-OPEN-H34",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "H34 is at f(5) what / 坎 at the cutoff with no rest/wrap closure; this is a legitimate open-cycle snapshot.",
+      "whatWouldFill": "Later records showing H34 completing the cycle (rest with an f4_only closure, or wrap with an f5-f7 learning closure), or confirmation that it remained open.",
+      "blocks": [
+        "f-cycle closure for H34"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-PINMU-PM7-EXTERNAL",
+      "module": "pin_mu",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Selection PM7 has an external selector (US export-control apparatus (BIS/Commerce, Senate, DOJ) — an external selector outside the Chinese core): the selector is outside the declared core and its delegation. The core's own selection criterion is not what is being checked for this relation.",
+      "whatWouldFill": "An account of how the external selector's criterion relates to the core's criterion (e.g. the external actor selecting the variation that the core then rejects), and evidence for the external decision.",
+      "blocks": [
+        "pin-mu external selection PM7"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-CP-PATH-PT2",
+      "module": "core_periphery",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Path PT2 from P4 to C4 is open: the periphery-to-core consolidation is not complete.",
+      "whatWouldFill": "Evidence that the theory was tested and consolidated into the core, or a statement that the path is blocked and why.",
+      "blocks": [
+        "path PT2"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-CP-PATH-PT3",
+      "module": "core_periphery",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Path PT3 from P8 to C4 is open: the periphery-to-core consolidation is not complete.",
+      "whatWouldFill": "Evidence that the theory was tested and consolidated into the core, or a statement that the path is blocked and why.",
+      "blocks": [
+        "path PT3"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-CP-PATH-PT4",
+      "module": "core_periphery",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Path PT4 from P4 to C4 is open: the periphery-to-core consolidation is not complete.",
+      "whatWouldFill": "Evidence that the theory was tested and consolidated into the core, or a statement that the path is blocked and why.",
+      "blocks": [
+        "path PT4"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-CP-PATH-PT5",
+      "module": "core_periphery",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Path PT5 from P6 to C4 is blocked: the periphery-to-core consolidation is not complete.",
+      "whatWouldFill": "Evidence that the theory was tested and consolidated into the core, or a statement that the path is blocked and why.",
+      "blocks": [
+        "path PT5"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-CP-PATH-PT6",
+      "module": "core_periphery",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Path PT6 from P8 to C5 is open: the periphery-to-core consolidation is not complete.",
+      "whatWouldFill": "Evidence that the theory was tested and consolidated into the core, or a statement that the path is blocked and why.",
+      "blocks": [
+        "path PT6"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-CP-CONTRADICTION-X1",
+      "module": "core_periphery",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Contradiction X1 is open at the cutoff; the tension between ['T1', 'T2'] is not resolved.",
+      "whatWouldFill": "A resolution record, a qualification that holds both claims, or a later statement of how the contradiction was carried.",
+      "blocks": [
+        "contradiction X1"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-CP-CONTRADICTION-X2",
+      "module": "core_periphery",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Contradiction X2 is open at the cutoff; the tension between ['T1', 'T3'] is not resolved.",
+      "whatWouldFill": "A resolution record, a qualification that holds both claims, or a later statement of how the contradiction was carried.",
+      "blocks": [
+        "contradiction X2"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-CP-CONTRADICTION-X3",
+      "module": "core_periphery",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Contradiction X3 is open at the cutoff; the tension between ['C2', 'T4'] is not resolved.",
+      "whatWouldFill": "A resolution record, a qualification that holds both claims, or a later statement of how the contradiction was carried.",
+      "blocks": [
+        "contradiction X3"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-DEYI-DY1-accountability_decoupling",
+      "module": "de_yi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Failure mode accountability_decoupling for DY1 is Unknown.",
+      "whatWouldFill": "Evidence for or against this failure mode at this level, or a statement of why it cannot be assessed.",
+      "blocks": [
+        "deYi:H10:accountability_decoupling"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-DEYI-DY1-nesting_inversion",
+      "module": "de_yi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Failure mode nesting_inversion for DY1 is Unknown.",
+      "whatWouldFill": "Evidence for or against this failure mode at this level, or a statement of why it cannot be assessed.",
+      "blocks": [
+        "deYi:H10:nesting_inversion"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-DEYI-DY1-RESIDUAL",
+      "module": "de_yi",
+      "type": "institutional",
+      "status": "open",
+      "gap": "The residual recorded at DY1 is distributed across multiple carriers (H33, H32, H34, H31, H11) with no single owner: IPO timing lost; collateral/loan exposure; risk aversion in private AI; Shanghai's reduced political pipeline; uncertainty over the 2027 selection rules.",
+      "whatWouldFill": "An allocation of the residual among the carriers (or a named ultimate bearer), with the mechanism by which each carries it.",
+      "blocks": [
+        "deYi:H10:residual"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-DEYI-DY2-accountability_decoupling",
+      "module": "de_yi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Failure mode accountability_decoupling for DY2 is Unknown.",
+      "whatWouldFill": "Evidence for or against this failure mode at this level, or a statement of why it cannot be assessed.",
+      "blocks": [
+        "deYi:H31:accountability_decoupling"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-DEYI-DY2-nesting_inversion",
+      "module": "de_yi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Failure mode nesting_inversion for DY2 is Unknown.",
+      "whatWouldFill": "Evidence for or against this failure mode at this level, or a statement of why it cannot be assessed.",
+      "blocks": [
+        "deYi:H31:nesting_inversion"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-DEYI-DY2-RESIDUAL",
+      "module": "de_yi",
+      "type": "institutional",
+      "status": "open",
+      "gap": "The residual recorded at DY2 is distributed across multiple carriers (H33, H32, H31) with no single owner: Suspended listings, collateral revaluation, a private-AI chill and a damaged springboard reputation.",
+      "whatWouldFill": "An allocation of the residual among the carriers (or a named ultimate bearer), with the mechanism by which each carries it.",
+      "blocks": [
+        "deYi:H31:residual"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-DEYI-DY3-upwardAccountability",
+      "module": "de_yi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Diagnostic upwardAccountability for DY3 (H33) is Unknown.",
+      "whatWouldFill": "Cap-table and contract data, post-review investment decisions, and evidence on employee/client representation.",
+      "blocks": [
+        "deYi:H33:upwardAccountability"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-DEYI-DY3-accountability_decoupling",
+      "module": "de_yi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Failure mode accountability_decoupling for DY3 is Unknown.",
+      "whatWouldFill": "Evidence for or against this failure mode at this level, or a statement of why it cannot be assessed.",
+      "blocks": [
+        "deYi:H33:accountability_decoupling"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-DEYI-DY3-nesting_inversion",
+      "module": "de_yi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Failure mode nesting_inversion for DY3 is Unknown.",
+      "whatWouldFill": "Evidence for or against this failure mode at this level, or a statement of why it cannot be assessed.",
+      "blocks": [
+        "deYi:H33:nesting_inversion"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-DEYI-DY3-calcification",
+      "module": "de_yi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Failure mode calcification for DY3 is Unknown.",
+      "whatWouldFill": "Evidence for or against this failure mode at this level, or a statement of why it cannot be assessed.",
+      "blocks": [
+        "deYi:H33:calcification"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-DEYI-DY4-accountability_decoupling",
+      "module": "de_yi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Failure mode accountability_decoupling for DY4 is Unknown.",
+      "whatWouldFill": "Evidence for or against this failure mode at this level, or a statement of why it cannot be assessed.",
+      "blocks": [
+        "deYi:H34:accountability_decoupling"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-DEYI-DY4-nesting_inversion",
+      "module": "de_yi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Failure mode nesting_inversion for DY4 is Unknown.",
+      "whatWouldFill": "Evidence for or against this failure mode at this level, or a statement of why it cannot be assessed.",
+      "blocks": [
+        "deYi:H34:nesting_inversion"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-MS-CONTESTED-MS4",
+      "module": "macrosystemic_consensus",
+      "type": "empirical",
+      "status": "open",
+      "gap": "MS claim MS4 is contested: Western reporting and analysts infer connections to the Nvidia/Megaspeed security file, the Shanghai AI growth model, succession/factional competition, or a combination; none is confirmed by officials.",
+      "whatWouldFill": "Evidence or a qualification that resolves the contest between the core and this claim.",
+      "blocks": [
+        "MS claim MS4"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-MS-CONTESTED-MS5",
+      "module": "macrosystemic_consensus",
+      "type": "empirical",
+      "status": "open",
+      "gap": "MS claim MS5 is contested: Shanghai's state-backed AI firms and funds face heightened scrutiny; StepFun and Infinigence suspended Hong Kong IPO plans; the Future Industries Fund disputes parts of the reporting.",
+      "whatWouldFill": "Evidence or a qualification that resolves the contest between the core and this claim.",
+      "blocks": [
+        "MS claim MS5"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-MS-CONTESTED-MS6",
+      "module": "macrosystemic_consensus",
+      "type": "empirical",
+      "status": "open",
+      "gap": "MS claim MS6 is contested: A GB300 NVL72 rack at the Yangtze River Delta Project was pledged as collateral for a RMB96m loan from Shanghai Innovation Bank; corporate links run to Megaspeed and Alice Huang.",
+      "whatWouldFill": "Evidence or a qualification that resolves the contest between the core and this claim.",
+      "blocks": [
+        "MS claim MS6"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-MS-PERSPECTIVE",
+      "module": "macrosystemic_consensus",
+      "type": "empirical",
+      "status": "open",
+      "gap": "claimsComplete is false: the payload does not claim that msF2Union is complete; unrecorded agent perspectives or systemic reactions may exist.",
+      "whatWouldFill": "A complete inventory of agent perspectives and systemic reactions (or a statement of what is excluded and why), with claimsComplete set to true only when the union is claimed complete.",
+      "blocks": [
+        "MS f(2) completeness"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-UNK-U01",
+      "module": "case",
+      "type": "empirical",
+      "status": "open",
+      "gap": "What conduct is alleged against Chen Jining, when did it occur, and what is the likely outcome of the inquiry?",
+      "whatWouldFill": "A CCDI case report or expulsion notice, a procuratorate indictment, or a court record.",
+      "blocks": [
+        "case"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-UNK-U02",
+      "module": "nested_loop",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Which boundary event triggered the central inquiry: the Nvidia/Megaspeed/Shuoyao file, a pre-existing audit, succession risk, or a combination?",
+      "whatWouldFill": "A CCDI case description, an official briefing, or documentary evidence of the decision; on-record sourcing.",
+      "blocks": [
+        "nested_loop"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-UNK-U03",
+      "module": "core_periphery",
+      "type": "empirical",
+      "status": "open",
+      "gap": "What is the substance of the Songjiang Gao v. Shuoyao case, and is the Nvidia rack involved?",
+      "whatWouldFill": "The court complaint, docket or judgment, lender filings and party submissions.",
+      "blocks": [
+        "core_periphery"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-UNK-U04",
+      "module": "core_periphery",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Is the CSRC reviewing Chen-linked investments, and what will happen to the StepFun and Infinigence listings and the Future Industries Fund?",
+      "whatWouldFill": "A CSRC statement or decision, exchange filings, fund disclosures, and IPO resumption or lapse.",
+      "blocks": [
+        "core_periphery"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-UNK-U05",
+      "module": "pin_mu",
+      "type": "empirical",
+      "status": "open",
+      "gap": "What was the actual selection criterion for Chen's rejection: discipline/law, loyalty or succession risk, AI/Nvidia risk, or a combination?",
+      "whatWouldFill": "The CCDI case report, the 2027 personnel outcomes, and credible on-record accounts.",
+      "blocks": [
+        "pin_mu"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-UNK-U06",
+      "module": "pin_mu",
+      "type": "institutional",
+      "status": "open",
+      "gap": "Will 'discipline and political reliability' become the dominant promotion criterion for the 1970s cohort and the 2027 PSC?",
+      "whatWouldFill": "The 21st Congress PSC and Politburo composition and 2027–28 promotion patterns.",
+      "blocks": [
+        "pin_mu"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-UNK-U07",
+      "module": "stability_gradient",
+      "type": "institutional",
+      "status": "open",
+      "gap": "Will Zhang Guoqing's dual role endure, and who becomes permanent Shanghai party secretary?",
+      "whatWouldFill": "A subsequent appointment or removal, or personnel changes at the 21st Congress or 2028 NPC.",
+      "blocks": [
+        "stability_gradient"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-UNK-U08",
+      "module": "de_yi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Do banks mark down GPU collateral, and does lending against server racks freeze?",
+      "whatWouldFill": "Bank disclosures, regulator data, insolvency or court filings, and industry credit data.",
+      "blocks": [
+        "de_yi"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-UNK-U09",
+      "module": "de_yi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Does the Shanghai AI model change under review (green channels, state-backed IPOs, collateral lending), or continue?",
+      "whatWouldFill": "Municipal and CSRC policy documents, fund investment data and IPO decisions over the next two quarters.",
+      "blocks": [
+        "de_yi"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-UNK-U10",
+      "module": "macrosystemic_consensus",
+      "type": "empirical",
+      "status": "open",
+      "gap": "What is the official explanation for the inquiry, and will it be published?",
+      "whatWouldFill": "A CCDI expulsion or prosecution report, or an official briefing.",
+      "blocks": [
+        "macrosystemic_consensus"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-UNK-U11",
+      "module": "pin_mu",
+      "type": "empirical",
+      "status": "open",
+      "gap": "What is the evidentiary status of the US allegations about Alice Huang and the Megaspeed investigation?",
+      "whatWouldFill": "US charging documents, court filings or official findings.",
+      "blocks": [
+        "pin_mu"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-UNK-U12",
+      "module": "de_yi",
+      "type": "empirical",
+      "status": "open",
+      "gap": "What is the actual effect on private AI finance and official risk-taking in Shanghai?",
+      "whatWouldFill": "Investment and registration data, interviews and IPO data over the next two quarters.",
+      "blocks": [
+        "de_yi"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-UNK-U13",
+      "module": "nested_loop",
+      "type": "reflexive",
+      "status": "open",
+      "gap": "Does this EC reading impose a coherence on the record that the record does not have?",
+      "whatWouldFill": "Independent critic review and comparison with a case where a Politburo member was removed without a discipline, security or succession nexus.",
+      "blocks": [
+        "nested_loop"
+      ],
+      "source": "case"
+    },
+    {
+      "id": "CASE-UNK-U14",
+      "module": "macrosystemic_consensus",
+      "type": "empirical",
+      "status": "open",
+      "gap": "Which reactions in the macrosystemic because-field are not captured by the nine recorded agent f(2)s — especially the CCDI's internal because-field, the centre's actual trigger and the 2027 selector's criteria?",
+      "whatWouldFill": "Internal CCDI/centre records, on-record accounts of the decision, and the 2027 selection record.",
+      "blocks": [
+        "macrosystemic_consensus"
+      ],
+      "source": "case"
+    }
+  ],
+  "counts": {
+    "schemaVersion": "0.2",
+    "kernelVersion": "0.2.0",
+    "sources": 62,
+    "holons": 15,
+    "boundaryEvents": 11,
+    "closures": 1,
+    "descents": 1,
+    "modeSteps": 108,
+    "loadBearingSteps": 16,
+    "loadBearingStepsUnsourced": 0,
+    "openCycles": 13,
+    "dormantCycles": 2,
+    "pinMu": 7,
+    "deYiLevels": 4,
+    "msClaims": 9,
+    "unknowns": 14,
+    "falsifiers": 9,
+    "hardErrors": 0,
+    "softWarnings": 0,
+    "gaps": 81,
+    "staticGaps": 27,
+    "caseGaps": 54
+  },
+  "disclaimer": "Structural check only. EC Kernel checks coordination structure and evidence discipline in the submitted payload. It does not establish truth, motive, guilt, or legitimacy, and it does not publish anything.",
+  "payload": "reports\\ec-cases\\chen-jining\\payload.json"
+}

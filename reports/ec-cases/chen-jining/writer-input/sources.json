@@ -1,0 +1,1025 @@
+{
+  "case": "chen-jining-2026",
+  "title": "The Chen Jining inquiry and the Shanghai AI periphery (Nov–Dec 2026)",
+  "compiled": "2026-12-17",
+  "timezone": "Asia/Shanghai unless marked UTC",
+  "researcher": "Lin Suwen (EC case team)",
+  "method": "Open-web research, Chinese and English, 15–17 Dec 2026; revised 17 Dec 2026 after the independent critic review. Direct URLs given. Every load-bearing claim in essay.md is tied to a source id here or labelled Unknown in notes.md. No source was obtained by private means. Where a claim rests on unnamed sources ('people familiar'), it is marked reported_unverified. Where an outlet's arithmetic or wording conflicts with the primary record, the conflict is recorded below rather than silently smoothed.",
+  "status_legend": {
+    "official": "Primary official or state-media text/readout.",
+    "legal_primary": "Primary legal/regulatory document (e.g., Federal Register).",
+    "reported": "Professional reporting; not independently verified by this team; typically relies on named or unnamed sources.",
+    "reported_unverified": "Reporting explicitly attributed to unnamed sources or to another outlet we could not read directly.",
+    "analysis": "Attributed interpretation by an analyst, scholar or outlet; not a fact claim.",
+    "alleged": "Unproven allegation by an authority or reporting outlet; no finding of guilt.",
+    "contested": "Sources disagree; both versions recorded.",
+    "background": "Context used for orientation, not treated as a load-bearing claim about the case."
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "title": "陈吉宁涉嫌严重违纪违法正接受中央纪委国家监委审查调查 (Chen Jining under CCDI/NSC review and investigation)",
+      "outlet": "Xinhua, via China Peace Net (中央政法委)",
+      "author": "Xinhua",
+      "published": "2026-11-24 19:30 CST",
+      "accessed": "2026-12-17",
+      "url": "https://chinapeace.gov.cn/chinapeace/c100007/2026-11/24/content_12864633.shtml",
+      "type": "official",
+      "status": "official",
+      "supports": "Verified announcement: Politburo member and Shanghai party secretary Chen Jining is under disciplinary review by the CCDI and supervisory investigation by the National Commission of Supervision for suspected serious violations of discipline and law. The item gives no further details.",
+      "quote": "中央政治局委员、上海市委书记陈吉宁涉嫌严重违纪违法，目前正接受中央纪委国家监委审查调查。",
+      "notes": "The CCDI's own review-and-investigation index carries the same item dated 2026-11-24: https://www.ccdi.gov.cn/scdcn/ . English-language official version: https://news.cgtn.com/news/2026-11-24/Shanghai-Party-chief-Chen-Jining-under-investigation-1SkXHrCWUvK/p.html ."
+    },
+    {
+      "id": "S02",
+      "title": "Shanghai Party chief Chen Jining under probe",
+      "outlet": "China Daily",
+      "author": "Yang Zekun",
+      "published": "2026-11-24",
+      "accessed": "2026-12-17",
+      "url": "http://ex.chinadaily.com.cn/exchange/partners/70/rss/channel/www/columns/y38633/stories/WS6b057689e4b03ebf8519e6d1.html",
+      "type": "official",
+      "status": "official",
+      "supports": "Confirms the CCDI/NSC formulation in English and gives a short career summary: Tsinghua vice-president and president, environmental protection minister, Beijing mayor, Politburo member Oct 2022, Shanghai party secretary later that month."
+    },
+    {
+      "id": "S03",
+      "title": "上海市委常委会举行扩大会议：坚决拥护党中央对陈吉宁涉嫌严重违纪违法进行审查调查的决定",
+      "outlet": "上海发布 (Shanghai Release), via Shanghai discipline commission site",
+      "author": "Shanghai Municipal Party Standing Committee readout",
+      "published": "2026-11-24 (meeting that evening)",
+      "accessed": "2026-12-17",
+      "url": "https://www.shjjjc.gov.cn/shsjjjcw/ttxw/content/b4e64e4b-6377-4cea-9e1b-a5737026d969.html",
+      "type": "official",
+      "status": "official",
+      "supports": "The same evening as the announcement, the Shanghai Municipal Party Standing Committee convened an expanded meeting to convey the central decision; attendees unanimously pledged support and endorsed continued full and strict party governance.",
+      "notes": "Mirrored by QQ News: https://news.qq.com/rain/a/20261124A0F94L00 and Sohu. This is the local re-sync event."
+    },
+    {
+      "id": "S04",
+      "title": "打好打赢攻坚战，让群众可感可及 (Shanghai meeting on rectifying misconduct and corruption around the people)",
+      "outlet": "解放日报 (Jiefang Daily), via Jiefang mobile",
+      "author": "张骏",
+      "published": "2026-11-17 (meeting 16 Nov afternoon)",
+      "accessed": "2026-12-17",
+      "url": "https://m.jfdaily.com/staticsg/res/html/journal/detail.html?code=jfrb&date=2026-11-17&id=545972&page=02",
+      "type": "official",
+      "status": "official",
+      "supports": "Chen Jining attended and spoke at a citywide anti-corruption rectification meeting; CCDI 5th supervision group head Wang Rongjun attended and spoke; Mayor Zhu Zhongming chaired; Shanghai discipline chief Chi Yaoyun reported on progress.",
+      "quote": "市委书记陈吉宁出席会议并讲话。中央纪委国家监委第五督导组组长王荣军到会指导并讲话。市委副书记、市长朱忠明主持会议。市委常委、市纪委书记、市监委主任迟耀云通报全市集中整治情况及下一步工作。",
+      "notes": "Jiefang Daily original; also reprinted at icppcc (https://www.icppcc.cn/newsDetail_1161530) and 文汇报/新民晚报 (17 Nov), which say the meeting was 'yesterday afternoon' (16 Nov). Exmoo (https://exmoo.com/article/268584.html) reports that on 23 November the Shanghai discipline commission website still carried the report; that page was not independently retrieved, so the 23 Nov detail is marked reported."
+    },
+    {
+      "id": "S05",
+      "title": "扛起政治责任 拧紧链条 担当作为 (Chen Jining chairs Shanghai Municipal Party Standing Committee meeting)",
+      "outlet": "解放日报 (Jiefang Daily), front page",
+      "author": "张骏",
+      "published": "2026-11-14 (meeting 13 Nov 2026)",
+      "accessed": "2026-12-17",
+      "url": "https://www.jfdaily.com/staticsg/res/html/journal/detail.html?code=jfrb&date=2026-11-14&id=545494&page=01",
+      "type": "official",
+      "status": "official",
+      "supports": "Chen chaired the Shanghai Municipal Party Standing Committee meeting of 13 November 2026 (reported 14 November); it conveyed Xi's instructions, studied reduction of formalism, heard a report on city services for the 9th CIIE, and deployed Shanghai's work on electing delegates to the 21st Party Congress. Eleven days before the 24 November announcement.",
+      "quote": "研究部署我市党的二十一大代表选举工作",
+      "notes": "Jiefang Daily dated 14 Nov says the meeting was 'yesterday afternoon' (13 Nov); The Paper (S57) dated 13 Nov confirms 'today (13 November) afternoon'. Replaces the earlier '14 Nov / ten days' error. The meeting was reported on 14 Nov, eleven days before the 24 Nov announcement."
+    },
+    {
+      "id": "S06",
+      "title": "上海市委主要负责同志职务调整 陈吉宁兼任上海市委书记 (Xinhua biography of Chen Jining)",
+      "outlet": "新华网",
+      "author": "Xinhua",
+      "published": "2022-10-28",
+      "accessed": "2026-12-17",
+      "url": "https://www.news.cn/2022-10/28/c_1129084681.htm",
+      "type": "official",
+      "status": "official",
+      "supports": "Official career timeline: born February 1964, Jilin Lishu; executive vice-president of Tsinghua; Tsinghua president from January 2012; Party secretary of the Ministry of Environmental Protection from January 2015; minister from February 2015; acting Beijing mayor from May 2017; Beijing mayor from January 2018; Shanghai party secretary October 2022.",
+      "quote": "陈吉宁同志1964年2月出生，吉林梨树人。曾任清华大学常务副校长，2012年1月任清华大学校长，2015年1月后任环境保护部党组书记、部长，2017年5月任北京市代市长，2018年1月任北京市市长。"
+    },
+    {
+      "id": "S07",
+      "title": "陈吉宁任北京市代市长 市委书记蔡奇作推荐说明",
+      "outlet": "人民网 / 北京日报",
+      "author": "Beijing Daily",
+      "published": "2017-05-27",
+      "accessed": "2026-12-17",
+      "url": "http://politics.people.com.cn/n1/2017/0527/c1001-29305316.html",
+      "type": "official",
+      "status": "official",
+      "supports": "Corroborates the May 2017 Beijing appointment and the environmental ministry dates (Jan 2015 party secretary; Feb 2015 minister)."
+    },
+    {
+      "id": "S08",
+      "title": "习近平在上海考察时强调 加快建成具有全球影响力的科技创新高地",
+      "outlet": "新华社 / 中央纪委国家监委网站",
+      "author": "Xinhua",
+      "published": "2025-04-29",
+      "accessed": "2026-12-17",
+      "url": "https://www.ccdi.gov.cn/toutiaon/202504/t20250429_420424_m.html",
+      "type": "official",
+      "status": "official",
+      "supports": "Xi visited Shanghai's 'Mo Su Space' (模速空间) large-model innovation community in Xuhui district on the morning of 29 April 2025, accompanied by Chen Jining and then-mayor Gong Zheng. The hub had hosted 100-plus companies.",
+      "quote": "29日上午，习近平在中共中央政治局委员、上海市委书记陈吉宁和市长龚正陪同下，来到位于徐汇区的上海“模速空间”大模型创新生态社区调研。“模速空间”是上海市打造的人工智能大模型专业孵化和加速平台，已入驻企业100余家。",
+      "notes": "Primary Xinhua copy: https://www.news.cn/politics/leaders/20250429/4e2a776df87a4821b66e4f47aef49034/c.html ."
+    },
+    {
+      "id": "S09",
+      "title": "CPC Central Committee appoints Zhang Guoqing to concurrently serve as Shanghai Party chief",
+      "outlet": "Xinhua, via english.www.gov.cn",
+      "author": "Xinhua",
+      "published": "2026-12-07 19:37 CST",
+      "accessed": "2026-12-17",
+      "url": "https://english.www.gov.cn/news/202612/07/content_WS6b169a95c6d00ca5f9a0ec90.html",
+      "type": "official",
+      "status": "official",
+      "supports": "The CPC Central Committee appointed Zhang Guoqing to concurrently serve as a member, a Standing Committee member and secretary of the CPC Shanghai Municipal Committee.",
+      "quote": "The Communist Party of China (CPC) Central Committee has decided to appoint Zhang Guoqing to concurrently serve as a member, a Standing Committee member and the secretary of the CPC Shanghai Municipal Committee."
+    },
+    {
+      "id": "S10",
+      "title": "Vice-Premier Zhang Guoqing to serve concurrently as Shanghai Party chief",
+      "outlet": "China Daily",
+      "author": "China Daily",
+      "published": "2026-12-08 00:07",
+      "accessed": "2026-12-17",
+      "url": "https://www.chinadaily.com.cn/a/202612/08/WS6b16d9a6e4b03ebf851a0caa.html",
+      "type": "official",
+      "status": "official",
+      "supports": "Confirms Zhang Guoqing is a Politburo member and Vice-Premier of the State Council and is serving concurrently as Shanghai party chief; the same report references the 24 Nov announcement."
+    },
+    {
+      "id": "S11",
+      "title": "上海市召开全市领导干部会议 石泰峰宣布中央决定 张国清讲话",
+      "outlet": "上海发布, via Shanghai Municipal Government",
+      "author": "上海发布 (Shanghai Release)",
+      "published": "2026-12-07",
+      "accessed": "2026-12-17",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261207/1a7544ed254f47a5994003ed3cee0c41.html",
+      "type": "official",
+      "status": "official",
+      "supports": "Official readout of the 7 December Shanghai citywide leading-cadres meeting: Politburo member and Organization Department head Shi Taifeng announced the central decision; Zhang Guoqing spoke; Mayor Zhu Zhongming responded. Zhang pledged support, framed the 'five centres' as the central mission, called for 'high-quality implementation' (高质量抓好落实), cited the Fifth Plenum's Decision on full and strict party governance, and said the Chen inquiry shows 'no restricted zones, full coverage, zero tolerance'. Zhu pledged 'full support and full cooperation' with Zhang's work (全力支持、全力配合张国清同志工作) and named 'high-quality development' (聚焦推动高质量发展) among the tasks.",
+      "quotes": [
+        "中共中央政治局委员、中央组织部部长石泰峰同志出席并宣布中央决定：张国清同志兼任上海市委委员、常委、书记。",
+        "加快建设“五个中心”是党中央赋予上海的重大使命，我们要把思想和干劲聚焦到高质量抓好落实",
+        "中央纪委国家监委对陈吉宁涉嫌严重违纪违法进行审查调查，再次充分体现了党中央持之以恒推进全面从严治党的坚定决心，充分彰显了我们党反腐败无禁区、全覆盖、零容忍的鲜明态度。",
+        "全力支持、全力配合张国清同志工作",
+        "聚焦推动高质量发展、深化高水平改革开放、建设现代化人民城市、统筹发展和安全等重大任务"
+      ],
+      "notes": "Official Shanghai municipal government readout (source: 上海发布). Earlier r1 linked a Sohu repost of the same readout (https://m.sohu.com/a/1111569197_161795/); the Sohu mirror and NetEase (https://www.163.com/dy/article/LDJDP302051482MP.html) carry the same text. Attribution correction: 'high-quality development' was Zhu's phrase; Zhang said 'high-quality implementation'; Zhu's 'full support and full cooperation' was with Zhang's work."
+    },
+    {
+      "id": "S12",
+      "title": "Senior CPC official urges full promotion of Party plenum's guiding principles",
+      "outlet": "Xinhua, via english.www.gov.cn",
+      "author": "Xinhua",
+      "published": "2026-11-02",
+      "accessed": "2026-12-17",
+      "url": "https://english.www.gov.cn/news/202611/02/content_WS6ae895b2c6d00ca5f9a0e0bc.html",
+      "type": "official",
+      "status": "official",
+      "supports": "The 20th CPC Central Committee's fifth plenary session met in Beijing from 26 to 29 October 2026 and adopted the Resolution on Certain Major Issues concerning Persevering with Full and Rigorous Party Self-Governance.",
+      "notes": "CPPCC English readout (https://en.cppcc.gov.cn/2026-11/05/c_1225573.htm) adds that the plenum decided the 21st National Congress will convene in Beijing in the second half of 2027. The Chinese text of the Decision (adopted 29 Oct 2026) is reproduced at http://hainanpc.gov.cn/hainanpc/838/detail/6ae7e48db1c97.html ."
+    },
+    {
+      "id": "S13",
+      "title": "张升民同志简历 (Biography of Zhang Shengmin)",
+      "outlet": "新华社, via gov.cn",
+      "author": "Xinhua",
+      "published": "2026-10-29",
+      "accessed": "2026-12-17",
+      "url": "https://www.gov.cn/yaowen/liebiao/202610/content_7084494.htm",
+      "type": "official",
+      "status": "official",
+      "supports": "Zhang Shengmin (b. August 1958) is a Politburo member, party and state CMC vice-chair, CCDI deputy secretary and Rocket Force general. His Politburo membership was announced at the Fifth Plenum (29 Oct 2026).",
+      "notes": "Used with S14 to reconcile the Politburo headcount: 24 elected in 2022, four investigated/removed (He Weidong, Zhang Youxia, Ma Xingrui, Chen Jining), one added (Zhang Shengmin) = 21 acting members per Reuters."
+    },
+    {
+      "id": "S14",
+      "title": "China's Politburo shrinks as graft crackdown spreads",
+      "outlet": "Reuters (via Yahoo News Malaysia)",
+      "author": "Liz Lee and Beijing newsroom",
+      "published": "2026-11-25 07:04 UTC",
+      "accessed": "2026-12-17",
+      "url": "https://malaysia.news.yahoo.com/chinas-politburo-shrinks-graft-crackdown-070452792.html",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Timeline of earlier Politburo cases: He Weidong (last public appearance March 2025; expelled October 2025 over serious discipline violations and suspected duty crimes involving an exceptionally large amount of money); Zhang Youxia (probe January 2026; removed from state CMC in August; expulsion announced September, including disloyalty/clique allegations); Ma Xingrui (probe announced April 2026; expelled July; indicted on bribery charges in early November); Chen Jining (November 2026). Reports the 2022 Politburo had 24 members and currently has 21 acting members after Zhang Shengmin's promotion; Chen's last public appearance was a corporate visit in Shanghai days earlier.",
+      "notes": "Alternative copies: https://www.internazionale.it/ultime-notizie-reuters/2026/11/25/china-s-politburo-shrinks-as-graft-crackdown-spreads ; https://www.usnews.com/news/world/articles/2026-11-25/chinas-politburo-shrinks-as-graft-crackdown-spreads ."
+    },
+    {
+      "id": "S15",
+      "title": "Analysis: Xi's graft probe of Shanghai rising star upends traditional path to power in China",
+      "outlet": "Reuters (via Internazionale)",
+      "author": "Mei Mei Chu and Beijing newsroom",
+      "published": "2026-11-25",
+      "accessed": "2026-12-17",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/25/analysis-xi-s-graft-probe-of-shanghai-rising-star-upends-traditional-path-to-power-in-china",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Analysts' framing: Chen was a strong contender for the Politburo Standing Committee at the 21st Congress; eight former Shanghai party chiefs were promoted to the PSC over nearly four decades; Wen-Ti Sung (Atlantic Council) says there is 'no more straight-forward pathway'; a senior Asian diplomat says Xi is 'clearing the ground'; Chen had roughly a decade in Britain; he was last seen holding separate meetings with COSCO and the Roche chairman; the brief gap between last appearance and probe is unusual; Shanghai's party leadership held a late-night meeting to pledge loyalty (Jiefang Daily front page); Xi's January 2026 line: 'No matter who they are, how high their position, or how great their contributions, anyone who engages in corruption will surely receive no leniency!'",
+      "notes": "Reported that Chen was last seen meeting COSCO and Roche; see S16/S17 for the two events. The Xi quotation is as quoted by Reuters; not independently checked against the original speech."
+    },
+    {
+      "id": "S16",
+      "title": "Downfall of Shanghai Party chief opens route to pinnacle of politics",
+      "outlet": "Reuters (via Internazionale)",
+      "author": "Beijing Newsroom",
+      "published": "2026-11-26 (datum line; 27 Nov on site)",
+      "accessed": "2026-12-17",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/27/downfall-of-shanghai-party-chief-opens-route-to-pinnacle-of-politics",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Shanghai's party secretary post as a leadership springboard: eight of the city's 10 most recent party bosses joined the PSC; Jiang Zemin and Xi Jinping became paramount leaders; Zhu Rongji and Li Qiang became premier. Only two in nearly 40 years failed to make the cut: Chen Liangyu (2006, pension-fund case, 18-year sentence) and Chen Jining. Xi took the Shanghai post in March 2007 and reached the PSC about seven months later. Mayor Zhu Zhongming (54) was appointed in September after the resignation of Gong Zheng and is now the city's highest-ranking active official. Quotes Kerry Brown (King's College London) and Daria Impiombato (MERICS).",
+      "notes": "Brown: 'It may well be that the greatest issue was that so many were talking about him being a potential heir apparent.' Also: 'I think one of the golden rules in Chinese politics, now and in the past, is never ever be in a position where you look like you might be a potential successor to the top job.' These are analyst opinions, not findings."
+    },
+    {
+      "id": "S17",
+      "title": "Nvidia scandal sends shock waves through Chinese politics as Chen Jining purged",
+      "outlet": "ABC News (Australia)",
+      "author": "Bang Xiao",
+      "published": "2026-12-09 05:00 AEST",
+      "accessed": "2026-12-17",
+      "url": "https://www.abc.net.au/news/2026-12-09/china-shanghai-chen-jining-purge-nvidia-ai-chips-megaspeed/107470104",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Core investigative framing: a civil case in Songjiang District court on 24 November; the Yangtze River Delta Project data centre about 10 km away; financing records and regulatory filings link the project to a GB300 NVL72 rack; promised RMB45bn investment across nearly 16 hectares; Shuoyao Technology owns the rack and used it as collateral for a RMB96m loan from state-backed Shanghai Innovation Bank; Shuoyao is linked through corporate records to Alice Huang and to Shanghai Longteng Intelligent Computing Data Group; Megaspeed recently blacklisted by the US; StepFun and Infinigence suspended Hong Kong IPO plans; Chen pledged green channels and a future-industries fund; Xi toured a Shanghai AI hub with Chen in 2025; Tzeng Wei-feng (NCCU) and other analysts quoted on the AI/promotion nexus and on officials 'doing less and staying safer'.",
+      "quotes": [
+        "Inside a courtroom in Shanghai's Songjiang District, a little-known civil case went to trial on November 24.",
+        "Built on a promised 45 billion yuan ($10 billion) investment across nearly 16 hectares, the project later became the centrepiece of Chen Jining's tenure as Shanghai's Communist Party secretary.",
+        "Shuoyao Technology used the unit as a guarantee for a 96 million yuan ($21.9 million) loan from state-backed Shanghai Innovation Bank."
+      ],
+      "notes": "CONFLICTS: ABC's USD conversions for the RMB45bn project ($10bn) and the RMB96m loan ($21.9m) do not match the RMB figures or other outlets (Bloomberg: $14m for RMB96m; RMB45bn is about $6.3–6.4bn). ABC also describes a 'future-industries fund worth as much as $3.3 billion', which matches Shanghai's RMB22.5bn AI mother fund rather than the RMB15bn Future Industries Fund (S32, S33, S34). ABC's own framing is analytical: it says the case 'appears' to be a commercial contract dispute but 'in reality' reflects the fallout; this is the outlet's inference, not an official link. ABC's causal language ('could be related') is analysis."
+    },
+    {
+      "id": "S18",
+      "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
+      "outlet": "Bloomberg",
+      "author": "Bloomberg News",
+      "published": "2026-11-27",
+      "accessed": "2026-12-17",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Documents submitted to Chinese regulators in November show a GB300 NVL72 rack installed at the Yangtze River Delta Project; Shanghai Shuoyao offered the hardware as collateral for a RMB96m (about $14m) loan from Shanghai Innovation Bank, per lender filings reviewed by Bloomberg.",
+      "notes": "Bloomberg is paywalled; we relied on its summary and verbatim quotes carried by Anadolu (S19) and Bloomberg's own podcast listing (https://www.bloomberg.com/news/audio/2026-11-27/stock-movers-nvda-mo-sap-podcast). The $14m conversion is the internally consistent one (RMB96m ÷ ~6.9)."
+    },
+    {
+      "id": "S19",
+      "title": "Nvidia Blackwell chips found at China data center linked to Alice Huang: Report",
+      "outlet": "Anadolu Agency",
+      "author": "Berk Kutay Gokmen",
+      "published": "2026-11-27",
+      "accessed": "2026-12-17",
+      "url": "https://f.aa.com.tr/en/science-technology/nvidia-blackwell-chips-found-at-china-data-center-linked-to-alice-huang-report/4140762",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Summary of Bloomberg's report: two Chinese companies installed advanced Nvidia Blackwell chips at a Shanghai data centre linked to Alice Huang; Shanghai Shuoyao used a GB300 NVL72 rack as collateral for a RMB96m ($14m) loan from Shanghai Innovation Bank; brief documentary indication that Blackwell chips reached a data centre associated with Huang and Singapore-based Megaspeed."
+    },
+    {
+      "id": "S20",
+      "title": "高某诉上海硕曜科技缔约过失责任纠纷案11月24日开庭 (Gao v. Shanghai Shuoyao Technology, pre-contractual liability dispute, hearing 24 November)",
+      "outlet": "网易号 (NetEase self-media), citing Shanghai court hearing announcements",
+      "author": "Unclear; court notice reproduced",
+      "published": "2026-10-21 (pre-hearing preview)",
+      "accessed": "2026-12-17",
+      "url": "https://www.163.com/dy/article/L9OCM22R05568W0A.html",
+      "type": "reported",
+      "status": "reported",
+      "supports": "A media reproduction of a Shanghai court hearing listing: an individual surnamed Gao sued Shanghai Shuoyao Technology Co., Ltd. for pre-contractual liability (缔约过失责任纠纷); hearing listed for 9:30 on 24 November 2026 in the Fifth Courtroom, Chedun Tribunal, Shanghai Songjiang District People's Court; judge surnamed Hao. Case number reported as (2026)沪0117民初29895号.",
+      "notes": "A hearing listing reproduced by media, not the court's original notice; a second reproduction is S54. The original notice was not retrieved. The listing does not mention Nvidia, Megaspeed or Chen. The hearing's occurrence and any wider link are Unknown; the wider link is ABC's inference (S17)."
+    },
+    {
+      "id": "S21",
+      "title": "英伟达Blackwell芯片现身上海关联数据中心 (Nvidia Blackwell chips appear at Shanghai-linked data centre)",
+      "outlet": "中财网 (CFi.CN)",
+      "author": "CFi",
+      "published": "2026-11-27 20:41",
+      "accessed": "2026-12-17",
+      "url": "https://vipwt1.cfi.cn/p20261127001999.html",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Chinese-language report of the same filings: Shanghai Shuoyao pledged a GB300 NVL72 rack for a RMB96m loan from Shanghai Innovation Bank (上海创新银行); chips appeared at the Yangtze River Delta Project data centre."
+    },
+    {
+      "id": "S22",
+      "title": "Nvidia Blackwell found at Shanghai data center, linked to Megaspeed",
+      "outlet": "Digital Today (Korea)",
+      "author": "Digital Today",
+      "published": "2026-12-01 10:54",
+      "accessed": "2026-12-17",
+      "url": "https://www.digitaltoday.co.kr/en/view/133046/nvidia-blackwell-found-at-shanghai-data-center-linked-to-megaspeed",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Corroborates the collateral loan and links to Megaspeed; also mentions Shanghai Kechuang Bank (a different English rendering of the lender's name) and GB200 racks. Useful as a second outlet, but its rendering of the bank's name conflicts with Chinese and Bloomberg usage; the Chinese name is 上海创新银行 (Shanghai Innovation Bank)."
+    },
+    {
+      "id": "S23",
+      "title": "Additions to the Entity List (91 FR 76148; Docket No. 261123-0006)",
+      "outlet": "US Department of Commerce, Bureau of Industry and Security, via thefederalregister.org",
+      "author": "BIS",
+      "published": "2026-11-25 (effective 2026-11-23)",
+      "accessed": "2026-12-17",
+      "url": "https://thefederalregister.org/documents/2026-23999/additions-to-the-entity-list",
+      "type": "legal_primary",
+      "status": "legal_primary",
+      "supports": "BIS added seven entities in Malaysia, Singapore and Thailand to the Entity List, effective 23 November 2026, because of the significant risk of involvement in diversion of advanced computing commodities to unauthorized end uses or end users, with a presumption of denial for all items subject to the EAR. Added entities include Megaspeed International Pte. Ltd. and Apex Enterprise Solutions (Singapore) Private Limited, plus MSFusion, PT Megaspeed International, Speedmatrix, Swiftdata and Megaspeed (Thailand).",
+      "quotes": [
+        "These additions are being made because of the significant risk of these entities being or becoming involved in the diversion of advanced computing commodities to unauthorized end uses or end users.",
+        "This rule is effective November 23, 2026."
+      ],
+      "notes": "Canonical link: https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list . Temporal significance: the US blacklisting took effect the day before the CCDI announcement and the Songjiang hearing. No official document links the BIS action to Chen's inquiry."
+    },
+    {
+      "id": "S24",
+      "title": "Shanghai AI Executives Summoned; Xi's Frustration Reportedly Helped Topple Party Chief Chen Jining",
+      "outlet": "TechTimes, summarising a Wall Street Journal report",
+      "author": "TechTimes staff",
+      "published": "2026-12-14",
+      "accessed": "2026-12-17",
+      "url": "https://www.techtimes.com/articles/332529/20261214/shanghai-ai-executives-summoned-xis-frustration-reportedly-helped-topple-party-chief-chen-jining.htm",
+      "type": "reported_unverified",
+      "status": "reported_unverified",
+      "supports": "Reports that the Wall Street Journal, citing people familiar, said Xi Jinping's unhappiness with how Shanghai's AI industry was developing helped bring down Chen Jining, and that Shanghai AI executives were summoned. Explicitly notes that Xinhua gave no details and 'no official has linked it to Shanghai's AI push.'",
+      "notes": "We could not read the WSJ original. Treat the 'Xi frustration' causation as reported_unverified and contested; the absence of an official link is verified by S01. Cross-reference: TechOrange (S25) says WSJ reported Chen's handling of Shanghai's AI industry was among the reasons, with the full reasons unclear."
+    },
+    {
+      "id": "S25",
+      "title": "中國 2 家 AI 新創傳暫停上市、上海市委書記遭調查：地方國資扶植 AI 的政商風險浮現",
+      "outlet": "TechOrange (科技報橘)",
+      "author": "TechOrange",
+      "published": "2026-12-14",
+      "accessed": "2026-12-17",
+      "url": "https://techorange.com/2026/12/14/shanghai-ai-model-chen-jining-probe/",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Chinese-language synthesis of Reuters and WSJ: StepFun and Infinigence, backed by Shanghai state capital, suspended Hong Kong IPO plans; the CSRC is reviewing tech investments linked to Chen including the $2.2bn Shanghai Future Industries Fund, which is almost entirely municipal money and had approved RMB5.3bn ($790m) of investments by end-April; the fund said some information 'does not match the actual situation' without elaborating; WSJ said Chen's handling of Shanghai's AI industry was one reason for the investigation, though full reasons remain unclear.",
+      "quotes": [
+        "據知情人士透露，中國證監會也正在檢視與陳吉寧有關的科技投資，包括規模 22 億美元的上海未來產業基金的投資。這檔基金幾乎全由上海市政府出資，截至 4 月底已核准 53 億人民幣（約 7.9 億美元）的投資；基金回應時表示，部分資訊「與實際情況不符」，但未進一步說明。"
+      ],
+      "notes": "Consistent with S32 (RMB15bn fund ≈ $2.2bn) and with Reuters' original (S33). The fund's denial is an important caveat."
+    },
+    {
+      "id": "S26",
+      "title": "Reuters exclusive: StepFun and Infinigence halt Hong Kong IPO plans after Shanghai party chief's downfall",
+      "outlet": "Dealroom (summarising Reuters, 4 December)",
+      "author": "Dealroom editorial",
+      "published": "2026-12-04",
+      "accessed": "2026-12-17",
+      "url": "https://dealroom.co/news/179103-stepfun-and-infinigence-halt-hong-kong-ipo-plans-after-shanghai-party-ch/",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Reuters reported on 4 December, citing two people with knowledge of the matter, that StepFun (AI model developer) and Infinigence (AI computing provider) halted Hong Kong listing plans shortly after the 24 November announcement. StepFun's investors include Qiming Venture Partners and Tencent.",
+      "notes": "Original Reuters copy carried by 881903 (https://www.881903.com/news/finance/2662829/) and Zonebourse (https://www.zonebourse.com/actualite-bourse/les-entreprises-chinoises-da-intelligence-artificielle-suspendent-leurs-projets-da-introduction-en-ce7851d2d880fe2d). 881903 notes both were supported by Shanghai State-owned Capital Investment (上海国投). On-n.cc/東網: https://hk.on.cc/hk/bkn/cnt/news/20261205/bkn-20261205090335327-1205_00822_001.html ."
+    },
+    {
+      "id": "S27",
+      "title": "The Politics of Discipline Will Define China's 2027 'Campaign' Season",
+      "outlet": "Carnegie Endowment for International Peace (Carnegie China)",
+      "author": "Damien Ma",
+      "published": "2026-12-02",
+      "accessed": "2026-12-17",
+      "url": "https://carnegieendowment.org/china/posts/2026/12/the-politics-of-discipline-will-define-chinas-2027-campaign-season",
+      "type": "analysis",
+      "status": "analysis",
+      "supports": "Analytic frame: the Fifth Plenum opened China's 'campaign season' before the 21st Congress (H2 2027); party discipline is central to governance and leadership selection; the Politburo has 'rapidly shrunk by 25 percent, losing two technocrat leaders and two PLA generals'; discipline serves to normalise anti-corruption and to vet personnel; 40% of Central Committee alternate members recently promoted to full membership belong to the 1970s cohort; five of seven CMC seats remain vacant; the former Chongqing mayor Huang Qifan is also under investigation.",
+      "notes": "Full text retrieved on 17 Dec 2026 via the r.jina.ai reader (https://r.jina.ai/https://carnegieendowment.org/china/posts/2026/12/the-politics-of-discipline-will-define-chinas-2027-campaign-season); an AlphaMaven summary (https://alpha-maven.com/story/allocators/the-politics-of-discipline-will-define-chinas-2027-campaign-season-carnegie-endowment-for-international-peace) corroborates the key figures. Exact text verified: 'four Politburo members who have been removed in about a year (the other three were Ma Xingrui, Zhang Youxia, and He Weidong)'; 'shrunk by 25 percent, losing two technocrat leaders and two PLA generals'; '40 percent of whom belong to the 1970s cohort'; 'five of seven seats on the Central Military Commission ... remain to be filled'; 'the PBSC ... has remained fully intact'. The '25 percent' is Carnegie's characterisation (four of 24 elected members), not a literal subtraction; see conflicts/headcount. Ma's thesis is analysis, not a finding about Chen's guilt or motive."
+    },
+    {
+      "id": "S28",
+      "title": "陳吉寧落馬衝擊中共高層布局 國關中心解析二十一大前景",
+      "outlet": "National Chengchi University (NCCU) International Relations Research Center",
+      "author": "NCCU IIR",
+      "published": "2026-12-01 (roundtable 30 Nov)",
+      "accessed": "2026-12-17",
+      "url": "https://www.nccu.edu.tw/p/406-1000-24659,r131.php?Lang=zh-tw",
+      "type": "analysis",
+      "status": "analysis",
+      "supports": "Taiwanese scholars' analysis: 24 members of the 20th Politburo; personnel changes now touch six (He Weidong, Zhang Youxia, Ma Xingrui, Chen Jining, plus the Li Ganjie–Shi Taifeng swap); Chen's last public activity was five days before the announcement, similar to Zhang Youxia and unlike Ma Xingrui; Chen had ten years of overseas experience and reached the Politburo seven years after leaving Tsinghua; analysts' competing hypotheses include '功高震主', factional competition among Xi's own people, and entanglement in Tsinghua-network cases; Wang Xinhong notes the 'Tsinghua system' network around Chen Xi and Chen Jining, but also that more Peking University alumni were promoted during Chen Xi's organization tenure; the 2006 Chen Liangyu precedent and Han Zheng's acting role; analysts also raise AI-chip procurement channels and risk-aversion among officials.",
+      "notes": "This is the best single source for the plurality of Chinese-language analytical frames (including factional readings). It is analysis by outside scholars, not evidence of motive. The roundtable explicitly disagrees about causes; the record does not settle them."
+    },
+    {
+      "id": "S29",
+      "title": "陳吉寧被調查：「清華系」失勢、「上海跳板」失靈與政治局委員落馬創紀錄",
+      "outlet": "BBC News 中文",
+      "author": "BBC Chinese",
+      "published": "2026-11-25",
+      "accessed": "2026-12-17",
+      "url": "https://www.bbc.com/zhongwen/articles/ck7v27vn9659o/simp",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Frames the story as 'Tsinghua system' decline, the failure of the Shanghai springboard, and a record number of Politburo members falling. Says Chen (b. Feb 1964, Jilin Lishu) was seen as a possible PSC entrant and even premier successor; fourth Politburo member under investigation in the 20th Central Committee; previous three (He Weidong, Zhang Youxia, Ma Xingrui) were investigated and then expelled; last public reporting before the announcement was a meeting with Roche chairman Severin Schwan on 18 November (six days before).",
+      "notes": "The companion BBC piece (https://www.bbc.com/zhongwen/articles/c83vgd1l5erlo/simp) uses the 'rising star's unexpected fall' frame and says he was seen as a possible premier successor. BBC's claim that Chen was last publicly seen on 18 Nov conflicts with S16/S30/S31/S36 (COSCO visit on 19 Nov). BBC's 'June 2017' Beijing transfer and '2015 Tsinghua' details should be checked against S06/S07; those official bios put the acting-mayor appointment on 27 May 2017 and the Tsinghua presidency from Jan 2012."
+    },
+    {
+      "id": "S30",
+      "title": "Key Chinese Communist Party figure placed under corruption probe as Xi's purge escalates",
+      "outlet": "CNN",
+      "author": "CNN",
+      "published": "2026-11-24",
+      "accessed": "2026-12-17",
+      "url": "https://edition.cnn.com/2026/11/24/china/china-chen-jining-investigated-purge-intl-hnk",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Chen, 62, under investigation for suspected serious violations of discipline; last public appearance appears to have been 19 November, inspecting the headquarters of a Chinese shipping conglomerate; Shanghai government platforms quickly took down posts mentioning Chen.",
+      "notes": "CNN's page was not fully retrievable in this session; the facts above were verified via the search index and cross-checked with S31 and S36. CNN's headline uses 'purge'; that framing is what the essay treats as a lens, not a finding."
+    },
+    {
+      "id": "S31",
+      "title": "陈吉宁涉嫌严重违纪违法被查 (Ta Kung Pao report)",
+      "outlet": "大公报 (Ta Kung Pao)",
+      "author": "Ta Kung Pao",
+      "published": "2026-11-25 05:31",
+      "accessed": "2026-12-17",
+      "url": "https://www.takungpao.cn/news/2026/11/01M87QHCX3YF728ESZE5XWC7T2.html",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Cites Jiefang Daily: Chen's last publicly reported official activity was a 19 November inspection of COSCO Shipping Group, where he viewed a digital dashboard and applications built on AI around cargo, ships and people.",
+      "quote": "陈吉宁于11月19日调研中国远洋海运集团有限公司，通过数字化大屏察看企业依托人工智能技术，围绕“货”“船”“人”打造的应用平台运营情况……这是他的公务活动最后一次被公开报道。"
+    },
+    {
+      "id": "S32",
+      "title": "上海未来产业基金规模已从100亿元扩募至150亿元 (Shanghai Future Industries Fund expanded from RMB10bn to RMB15bn)",
+      "outlet": "上海证券报·中国证券网, via Sina Finance",
+      "author": "邓贞",
+      "published": "2026-02-05 (report dated 4 Feb)",
+      "accessed": "2026-12-17",
+      "url": "https://finance.sina.com.cn/roll/2026-02-05/doc-inhkuimi2926267.shtml",
+      "type": "official",
+      "status": "official",
+      "supports": "Shanghai's Future Industries Fund, managed under Shanghai Guotou, was expanded from RMB10bn to RMB15bn in early 2026 (per the 2025 Shanghai Science and Technology Progress Report).",
+      "notes": "The RMB15bn figure is consistent with Reuters' '$2.2 billion' and with the fund's 15+3-year term. It does not support ABC's '$3.3 billion future-industries fund' (S17); see S33."
+    },
+    {
+      "id": "S33",
+      "title": "上海国投先导产业母基金领投壁仞科技 (Shanghai AI industry mother fund investment)",
+      "outlet": "新华财经 (Xinhua Finance)",
+      "author": "Xinhua Finance",
+      "published": "2025-03-12",
+      "accessed": "2026-12-17",
+      "url": "https://m.cnfin.com/wx/share?url=//m.cnfin.com/gs-lb//zixun/20250312/4198725_1.html",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Shanghai's three leading-industry mother funds (integrated circuits, biomedicine, AI) were launched on 22 July 2024 with a combined scale of roughly RMB89bn; the AI mother fund is RMB22.5bn, managed by Shanghai Guotou's Xiandao unit and focused on AI chips, software, autonomous driving and robotics.",
+      "notes": "Other corroboration: Shanghai Lingang announcement (http://static.cninfo.com.cn/finalpage/2024-07-06/1220540596.PDF) gives RMB22.501bn for the AI mother fund; Toutiao summary (https://www.toutiao.com/article/7674215074818425359/) gives RMB45.001bn IC / RMB22.501bn biomedicine / RMB22.501bn AI, total RMB90.003bn. This is the figure that explains the '$3.3 billion Shanghai AI fund' in some coverage; it is a different vehicle from the Future Industries Fund."
+    },
+    {
+      "id": "S34",
+      "title": "上海未来启点社区 (Shanghai Future Qidian community)",
+      "outlet": "上海发布 / WeChat",
+      "author": "Shanghai municipal",
+      "published": "n.d. (retrieved 2026-12-17)",
+      "accessed": "2026-12-17",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkwMTQxNzM2OA==&mid=2247511061&idx=1&sn=03b4dce01392d35934050b8c8e4a72dc",
+      "type": "official",
+      "status": "official",
+      "supports": "The Future Qidian community was launched in July 2025 by the Shanghai Future Industries Fund under Shanghai Guotou; the fund's scale is RMB15bn and its life is 15+3 years. Li Qiang visited in 2026; the report lists Chen Jining among city leaders.",
+      "notes": "Useful for the nested structure: party centre → Shanghai municipal committee → Shanghai Guotou → Future Industries Fund / AI mother fund → portfolio companies."
+    },
+    {
+      "id": "S35",
+      "title": "Vice-Premier Zhang Guoqing to replace ousted Shanghai party chief",
+      "outlet": "South China Morning Post",
+      "author": "SCMP",
+      "published": "2026-12-08",
+      "accessed": "2026-12-17",
+      "url": "https://www.scmp.com/news/china/politics/article/3377155/vice-premier-zhang-guoqing-replace-ousted-shanghai-party-chief",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Zhang Guoqing's profile: born in Henan; rose through China North Industries Group (Norinco) to general manager in 2008; Middle East operations including Tehran; entered regional politics in 2013; mayor of Chongqing, then Tianjin; Liaoning party secretary in 2020.",
+      "notes": "Paywalled; profile details cross-checked with S37 and S38."
+    },
+    {
+      "id": "S36",
+      "title": "How Zhang Guoqing's dual Shanghai role buys Beijing time before 2027",
+      "outlet": "South China Morning Post",
+      "author": "SCMP",
+      "published": "2026-12-08",
+      "accessed": "2026-12-17",
+      "url": "https://www.scmp.com/news/china/politics/article/3377262/how-chinese-vice-premier-zhang-guoqings-dual-shanghai-role-buys-beijing-time-2027",
+      "type": "analysis",
+      "status": "analysis",
+      "supports": "Zhang, a former defence executive with three regional leadership stints, keeps his Vice-Premiership and Politburo seat while taking Shanghai; in Tianjin he led state-asset revitalisation and raised municipal SOE profit remittances to the central government to 23 per cent; analysts read the dual role as buying Beijing time before the 21st Congress.",
+      "notes": "Paywalled; details carried by a Lingkee daily summary (https://dailynews.lingkee.com/news.php?id=67943) and search index. The 'third-ranked vice-premier' and 'retains posts' claims come from SCMP as reproduced there. Lianhe Zaobao's English perspective (https://www.zaobao.com.sg/en/news/china/perspective-why-china-parachuted-vice-premier-zhang-guoqing-shanghai) makes the same 'buys time / tests ability to steady the economy' point."
+    },
+    {
+      "id": "S37",
+      "title": "中国副总理张国清兼任上海市委书记 学者：为换届前求稳",
+      "outlet": "联合早报 (Lianhe Zaobao)",
+      "author": "Zaobao",
+      "published": "2026-12-08 00:04",
+      "accessed": "2026-12-17",
+      "url": "https://www.zaobao.com.sg/news/china/story20261208-10119355",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Analysts read Zhang's appointment as stabilisation before the 21st Congress; one analyst warns that officials may become risk-averse, especially in government-backed AI investment; 'administrative stability has been restored, but Shanghai still needs time to recover, especially the private AI sector in deep freeze.'",
+      "notes": "Analyst views (including a scholar identified as Li Qi); not official statements."
+    },
+    {
+      "id": "S38",
+      "title": "张国清兼任上海市委书记（附简历） (Zhang Guoqing biography)",
+      "outlet": "中国城市报, via NetEase",
+      "author": "China City News",
+      "published": "2026-12-07/08",
+      "accessed": "2026-12-17",
+      "url": "https://m.163.com/dy/article/LDLRHHME0530RTB0.html",
+      "type": "official",
+      "status": "official",
+      "supports": "Official-style résumé: Norinco party secretary and general manager; Chongqing deputy party secretary; Chongqing mayor from January 2017; Tianjin mayor; Liaoning party secretary; Politburo member October 2022; Vice-Premier March 2023."
+    },
+    {
+      "id": "S39",
+      "title": "Zhu Zhongming elected mayor of Shanghai",
+      "outlet": "Shanghai municipal government (English)",
+      "author": "Shanghai Municipal People's Congress",
+      "published": "2026-09-30",
+      "accessed": "2026-12-17",
+      "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260930/5f605976a129408386b19e6d5656562f.html",
+      "type": "official",
+      "status": "official",
+      "supports": "Zhu Zhongming elected mayor of Shanghai on 30 September 2026 at the fifth session of the 16th Shanghai Municipal People's Congress; born April 1972; master's in public administration.",
+      "notes": "Official profile: https://cdn.shanghai.gov.cn/zhuzhongming/index.html . Reuters (S16) says he succeeded Gong Zheng, who resigned, and is now the city's highest-ranking active official."
+    },
+    {
+      "id": "S40",
+      "title": "Shanghai Party chief Chen Jining under investigation (CGTN)",
+      "outlet": "CGTN",
+      "author": "CGTN",
+      "published": "2026-11-24 20:16",
+      "accessed": "2026-12-17",
+      "url": "https://news.cgtn.com/news/2026-11-24/Shanghai-Party-chief-Chen-Jining-under-investigation-1SkXHrCWUvK/p.html",
+      "type": "official",
+      "status": "official",
+      "supports": "English-language state-media confirmation of the announcement."
+    },
+    {
+      "id": "S41",
+      "title": "Who is Alice Huang, Chinese exec accused of spying on Nvidia CEO?",
+      "outlet": "AFP (via AFP News)",
+      "author": "AFP",
+      "published": "n.d. (November 2026)",
+      "accessed": "2026-12-17",
+      "url": "https://us.afpnews.com/article/?who-is-alice-huang-chinese-exec-accused-of-spying-on-nvidia-ceo,D6VF8WE",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Public details are sparse about Huang Le ('Alice Huang'), a Hong Kong resident and former top figure at Singapore-based Megaspeed International, a firm that rents computing power.",
+      "notes": "Used only for identification; see S42–S44 for the contested legal status."
+    },
+    {
+      "id": "S42",
+      "title": "Megaspeed says Alice Huang left in 2025 as it conducts internal probe over Nvidia fallout",
+      "outlet": "Los Angeles Times",
+      "author": "LA Times",
+      "published": "2026-11-15",
+      "accessed": "2026-12-17",
+      "url": "https://www.latimes.com/world-nation/story/2026-11-15/megaspeed-says-alice-huang-left-in-2025-company-probes-nvidia-fallout",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Megaspeed says Huang left in 2025; authorities identified her as then-CEO, chairperson and a key controller; an earlier NYT report suggested US officials believed she was a Chinese spy recruited to influence Nvidia; President Trump was asked whether she was a spy.",
+      "notes": "Allegation, not a finding. See S43 (no charges) and S44 (Singapore insufficient evidence on a separate matter)."
+    },
+    {
+      "id": "S43",
+      "title": "US Justice Department investigating Alice Huang over possible foreign agent links: Report",
+      "outlet": "Anadolu Agency",
+      "author": "Anadolu",
+      "published": "2026-12-07",
+      "accessed": "2026-12-17",
+      "url": "https://www.aa.com.tr/en/americas/us-justice-department-investigating-alice-huang-over-possible-foreign-agent-links-report/4150128",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Anadolu, citing a CBS News report (6 Dec), says the US Justice Department is investigating Huang over possible offences related to acting as an agent of a foreign government; the FBI is examining whether she violated US foreign-agent laws; the scope is unclear; 'Huang has not been charged with any crime'.",
+      "notes": "Canonical aa.com.tr URL (r1 used a broken/non-canonical mirror). The report summarises CBS News, which itself cites unnamed sources; treat as reported_unverified. The 'not charged' line is important for fair labelling. Separate from Singapore's inquiry (S58)."
+    },
+    {
+      "id": "S44",
+      "title": "Singapore cites 'insufficient evidence' against Megaspeed executive in US-China spy allegations",
+      "outlet": "Anadolu Agency",
+      "author": "Anadolu",
+      "published": "2026-11-12",
+      "accessed": "2026-12-17",
+      "url": "https://www.aa.com.tr/en/asia-pacific/singapore-cites-insufficient-evidence-against-megaspeed-executive-in-us-china-spy-allegations/4123302",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Anadolu on Singapore's MHA statement: 'insufficient evidence' to establish that Huang committed offences related to possible inaccurate declarations for which Megaspeed was being investigated; Huang is a Hong Kong resident; then-CEO, chairperson and one of the key controllers.",
+      "notes": "Canonical aa.com.tr URL (r1 used a broken/non-canonical mirror). The primary MHA release is S58, which also records the adverse finding (knowingly inaccurate information, stern warning, barred from re-entry) and says Singapore did not investigate Huang for espionage. The Singapore inquiry is separate from the reported US foreign-agent probe (S43)."
+    },
+    {
+      "id": "S45",
+      "title": "The Woman in the Middle of Nvidia's Spy Scandal",
+      "outlet": "The New York Times",
+      "author": "NYT",
+      "published": "2026-11-10",
+      "accessed": "2026-12-17",
+      "url": "https://www.nytimes.com/2026/11/10/technology/alice-huang-megaspeed-nvidia-jensen-huang.html",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Background: Huang Le ('Alice Huang'), backed by wealthy investors in Shanghai, restructured a company that would buy billions of dollars in Nvidia chips; Megaspeed became a destination for Nvidia technology; she had connections in Shanghai finance.",
+      "notes": "Paywalled; used only for background on the Shanghai–Megaspeed–Nvidia corporate/financial link. Private-life material is excluded from the essay and packet titles; only the corporate/financial and alleged-link material is used."
+    },
+    {
+      "id": "S46",
+      "title": "陈吉宁出任上海市委书记 (2022 appointment readout)",
+      "outlet": "新华社",
+      "author": "Xinhua",
+      "published": "2022-10-28",
+      "accessed": "2026-12-17",
+      "url": "https://www.news.cn/2022-10/28/c_1129084681.htm",
+      "type": "official",
+      "status": "official",
+      "supports": "Same as S06; listed separately only to note that the Shanghai appointment and Politburo membership came in the same week (October 2022)."
+    },
+    {
+      "id": "S47",
+      "title": "USTR bars chip export relief as Trump and Xi debate tariff suspension",
+      "outlet": "East Asia Brief",
+      "author": "East Asia Brief",
+      "published": "2026-12-14",
+      "accessed": "2026-12-17",
+      "url": "https://eastasiabrief.com/trade-policy/ustr-bars-chip-export-relief-trump-xi-debate-tariff-2309",
+      "type": "reported",
+      "status": "reported",
+      "supports": "USTR confirmed on 14 December that Washington would not weaken semiconductor export controls to secure an extension of the bilateral tariff truce with China; export licences are required for advanced computing chips routed through Singapore, Malaysia, Indonesia, Thailand and Brazil; bilateral duty exemptions were due to expire on 10 January.",
+      "notes": "Trade-policy trade outlet, not a primary document; we did not locate the USTR text itself. Use as context with attribution. Reuters reported (16 Dec) that the truce's extension remained uncertain; President Trump said he was open to AI safeguards if China agreed (https://malaysia.news.yahoo.com/trump-tells-reuters-xi-discussed-212408749.html)."
+    },
+    {
+      "id": "S48",
+      "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+      "outlet": "Reuters (via Yahoo News)",
+      "author": "Reuters",
+      "published": "2026-12-16",
+      "accessed": "2026-12-17",
+      "url": "https://malaysia.news.yahoo.com/trump-tells-reuters-xi-discussed-212408749.html",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Trump told Reuters he was open to imposing safeguards on AI models if Xi agreed, and gave no indication the two sides were closer to extending a trade truce before its 10 January expiry.",
+      "notes": "Context only; not a claim about the Chen case."
+    },
+    {
+      "id": "S49",
+      "title": "Nvidia CEO says company's responsibility is to 'comply fully' with US policy",
+      "outlet": "CGTN / Xinhua",
+      "author": "Xinhua",
+      "published": "2026-12-04 (hearing 3 Dec)",
+      "accessed": "2026-12-17",
+      "url": "https://news.cgtn.com/news/2026-12-04/Nvidia-CEO-stresses-company-s-full-compliance-with-US-policy-1SAQZbSVPFe/p.html",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Jensen Huang told the US Senate Banking Committee on Thursday (3 Dec) that Nvidia would continue investigating chip-diversion allegations involving Singapore-based Megaspeed and cooperate with government inquiries; 'It is my belief that NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China.'",
+      "notes": "Hearing date: 3 December 2026 (Thursday); Xinhua/CGTN report dated 4 Dec. See also BBC (S50)."
+    },
+    {
+      "id": "S50",
+      "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
+      "outlet": "BBC News",
+      "author": "BBC",
+      "published": "2026-12-04",
+      "accessed": "2026-12-17",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+      "type": "reported",
+      "status": "reported",
+      "supports": "At the Senate hearing, Huang was asked whether Megaspeed transferred chips to companies in China and replied that Nvidia's investigation found no evidence the claims were true; US authorities have been investigating Megaspeed since 2024 over suspicions it helped ship advanced chips to China.",
+      "notes": "Used only for the external-loop f2 (Nvidia/Megaspeed compliance). The private-life allegations are excluded from the essay."
+    },
+    {
+      "id": "S51",
+      "title": "本屆第四名政治局委員落馬 上海市委書記陳吉寧受查",
+      "outlet": "澳門力報 (Exmoo)",
+      "author": "Exmoo",
+      "published": "2026-11-25",
+      "accessed": "2026-12-17",
+      "url": "https://exmoo.com/article/268584.html",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Reports that on 23 November, before the announcement, the Shanghai discipline commission website published news that Chen had recently attended and spoken at a meeting on rectifying misconduct and corruption around the people; that Mayor Zhu Zhongming and CCDI 5th supervision group head Wang Rongjun also attended; and that Shanghai's public reports still used Chen's party secretary title until the announcement.",
+      "notes": "The meeting itself is official (S04). The 23 Nov 'still on the website' detail is reported by Exmoo and was not independently retrieved; treat as reported."
+    },
+    {
+      "id": "S52",
+      "title": "从旧部落马到陈希退场 “清华系”接连失势出事",
+      "outlet": "星洲日报 (Sin Chew Daily)",
+      "author": "Sin Chew",
+      "published": "2026-11-25",
+      "accessed": "2026-12-17",
+      "url": "https://www.sinchew.com.my/news/20261125/international/8118425",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Reports that Li Ganjie (a Tsinghua graduate) succeeded Chen Xi as Organization Department head in April 2023 and was swapped with Shi Taifeng in April 2025, becoming United Front Work Department head; describes the swap as widely read as a sign of Li's career cooling and of 'de-Chen-Xi-ification' of the Organization Department.",
+      "notes": "Used only for the April 2025 swap date and the Tsinghua-network frame. The swap is also noted by NCCU (S28)."
+    },
+    {
+      "id": "S53",
+      "title": "外媒：輝達先進晶片安裝在與黃樂有關聯的中國資料中心 這家台廠被點名",
+      "outlet": "中時新聞網 (Want Rich / China Times)",
+      "author": "China Times",
+      "published": "2026-11-28",
+      "accessed": "2026-12-17",
+      "url": "https://wantrich.chinatimes.com/news/20261128900093-420501",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Reports that Shanghai Shuoyao, which bought the GB300 rack and used it as collateral, operates at the data centre linked to Huang Le and overlaps significantly with '超速国际' (Megaspeed/Hyperspeed); the company had not responded for a year but in a rare public statement confirmed it is one of Megaspeed's service providers and said the relationship was 'limited to ordinary commercial cooperation'. Also names Gigabyte as the rack supplier.",
+      "notes": "Used for the Shuoyao statement (fairness/verification). The statement is Shuoyao's own account; it does not establish or disprove the wider allegations. See also Wikipedia's '珑腾智算' entry and Zaobao's 28 Nov report (https://www.zaobao.com.sg/news/china/story20261128-10071285), which carry the same statement."
+    },
+    {
+      "id": "S54",
+      "title": "高某诉上海硕曜科技缔约过失责任纠纷案11月24日开庭将推动企业规范缔约风控",
+      "outlet": "新浪财经·锐眼工作室, via Sohu",
+      "author": "Sina Finance",
+      "published": "2026-10-21",
+      "accessed": "2026-12-17",
+      "url": "https://www.sohu.com/a/1090435890_122014422",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Reproduces the Shanghai court hearing announcement: Gao v. Shanghai Shuoyao Technology, pre-contractual liability dispute, 09:30 on 24 November 2026, Fifth Courtroom, Chedun Tribunal, Songjiang District People's Court; judge surnamed Hao; the Chedun Tribunal is the承办 court.",
+      "notes": "A second independent reproduction of the docket details (also S20). A commercial database entry (水滴信用, https://m.shuidi.cn/company-6631ea403c9813ae4280b6c40d04d501.html) gives the case number (2026)沪0117民初29895号 and the hearing date; that database was not treated as a primary court record."
+    },
+    {
+      "id": "S55",
+      "title": "上海科创银行 (Shanghai Innovation Bank) — Corporate Social Responsibility Report 2025",
+      "outlet": "上海科创银行有限公司 / Shanghai Innovation Bank",
+      "author": "Shanghai Innovation Bank",
+      "published": "2025 (retrieved 2026-12-17)",
+      "accessed": "2026-12-17",
+      "url": "https://www.ssib-bank.com/cn/assets/pdf/aboutUs/Corporate_Social_Responsibility_Report_2025.pdf",
+      "type": "official",
+      "status": "official",
+      "supports": "Confirms the bank's Chinese name 上海科创银行 and English name Shanghai Innovation Bank; it is a Shanghai-headquartered bank focused on science and technology innovation, founded in 2012, and renamed in October 2024.",
+      "notes": "Resolves the naming conflict: Chinese media also render the name 上海创新银行 (CFi) and English media use 'Shanghai Kechuang Bank' (Digital Today); the bank's own English name is Shanghai Innovation Bank, Chinese name 上海科创银行."
+    },
+    {
+      "id": "S56",
+      "title": "Zaobao report: Nvidia GB300 rack at a Shanghai-linked data centre; Shuoyao collateral loan (Chinese-language corroboration)",
+      "outlet": "联合早报 (Lianhe Zaobao)",
+      "author": "Zaobao",
+      "published": "2026-11-28",
+      "accessed": "2026-12-17",
+      "url": "https://www.zaobao.com.sg/news/china/story20261128-10071285",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Corroborates the Bloomberg report in Chinese: a GB300 NVL72 rack at the Yangtze River Delta Project, and Shanghai Shuoyao's RMB96m (S$18.61m) loan from Shanghai Innovation Bank using the hardware as collateral.",
+      "notes": "Independent Chinese-language corroboration of S18/S19; bank named as 上海科创银行. The original headline contained a private-life reference; it is neutralised here for packet hygiene and is not repeated in the essay."
+    },
+    {
+      "id": "S57",
+      "title": "上海市委常委会传达习近平总书记重要指示精神，研究整治形式主义为基层减负工作等",
+      "outlet": "澎湃新闻 (The Paper), reproduced by 163.com",
+      "author": "澎湃讯",
+      "published": "2026-11-13",
+      "accessed": "2026-12-17",
+      "url": "https://m.163.com/dy/article_v5/LBL7NMOG0514R9P4.html",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Shanghai Municipal Party Standing Committee met on the afternoon of 13 November 2026; Chen Jining chaired; it conveyed Xi's instructions, studied reduction of formalism, heard a report on the 9th CIIE, and (per the Party Central Committee's deployment) deployed work on electing delegates to the 21st Party Congress.",
+      "quote": "上海市委常委会今天（11月13日）下午举行会议……会议根据党中央部署，研究部署我市党的二十一大代表选举工作。",
+      "notes": "Establishes the absolute date of the meeting; Jiefang Daily (S05), dated 14 Nov, says 'yesterday afternoon'. 13 Nov → 24 Nov is eleven days. Corrects r1's '14 November / ten days'. Original m.thepaper.cn URL returned 404 on 17 Dec 2026; this 163.com reproduction was retrieved and matches the quoted text."
+    },
+    {
+      "id": "S58",
+      "title": "Singapore's Investigations into Alice Huang (Huang Le) and Megaspeed International Pte Ltd",
+      "outlet": "Singapore Ministry of Home Affairs",
+      "author": "MHA",
+      "published": "2026-11-12",
+      "accessed": "2026-12-17",
+      "url": "https://www.mha.gov.sg/media-room/newsroom/singapore-investigations-into-alice-huang-huang-le-and-megaspeed-international-pte-ltd/",
+      "type": "official",
+      "status": "official",
+      "supports": "MHA/SPF: in February 2026, Singapore concluded there was insufficient evidence to establish that Huang committed offences relating to possible inaccurate declarations; however, SPF assessed that Huang knowingly provided inaccurate information to police to downplay her role in Megaspeed, and she was issued a stern warning and barred from re-entering Singapore; Huang is a Hong Kong resident; MHA says she was not investigated for espionage; investigations into Megaspeed and six others are ongoing.",
+      "quote": "However, SPF assessed that Huang had provided information which she knew to be inaccurate to SPF in the course of investigations, to downplay her role in Megaspeed. She was issued a stern warning and barred from re-entering the country.",
+      "notes": "Primary official source. Essential for fairness: the adverse finding must be carried alongside 'insufficient evidence' on the declarations offences. Singapore's inquiry is separate from the reported US foreign-agent probe (S43); MHA explicitly says Huang 'was not investigated for espionage'."
+    },
+    {
+      "id": "S59",
+      "title": "Megaspeed rejects claims over supply chain, says Alice Huang no longer with firm",
+      "outlet": "South China Morning Post",
+      "author": "Iris Deng and Howard Liu",
+      "published": "2026-11-15/16 (retrieved 17 Dec)",
+      "accessed": "2026-12-17",
+      "url": "https://www.scmp.com/tech/article/3374493/megaspeed-rejects-claims-over-supply-chain-distances-itself-alice-huang",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Megaspeed rejected reported claims about its supply-chain practices and distanced itself from former CEO Alice Huang, saying she left the company on 30 August 2025 and no longer has any role.",
+      "notes": "Company denial included for symmetry with Nvidia's, Shuoyao's and the fund's denials. Paywalled; search-index summary plus other outlets (Asiae/AP) corroborate the statement. Not an adjudication."
+    },
+    {
+      "id": "S60",
+      "title": "Profile: Alice Huang, Megaspeed and the Nvidia scrutiny (RCI/CBC)",
+      "outlet": "Radio Canada International / CBC",
+      "author": "RCI",
+      "published": "2026-11 (retrieved 17 Dec)",
+      "accessed": "2026-12-17",
+      "url": "https://ici.radio-canada.ca/rci/en/news/2299735/who-is-alice-huang-alleged-chinese-spy-businesswoman-involved-with-nvidia-ceo",
+      "type": "reported",
+      "status": "reported",
+      "supports": "Huang became Megaspeed's controlling shareholder in March 2023, according to C4ADS, which reviewed corporate records; Megaspeed was incorporated in Singapore in 2015 as 7Road International; Huang had held senior roles at a Shanghai investment firm.",
+      "notes": "Supports 'former executive and controlling shareholder' rather than 'founder'. The original headline referenced an allegation and a private relationship; neutralised here for packet hygiene. ABC's 'founder' label is a loose descriptor; the corporate record is acquisition/renaming."
+    },
+    {
+      "id": "S61",
+      "title": "Federal Reserve H.10 Foreign Exchange Rates — China / yuan (November 2026)",
+      "outlet": "Board of Governors of the Federal Reserve System",
+      "author": "Federal Reserve",
+      "published": "2026-11 (weekly release)",
+      "accessed": "2026-12-17",
+      "url": "https://www.federalreserve.gov/releases/h10/current/",
+      "type": "dataset",
+      "status": "official",
+      "supports": "CNY/USD around 6.65–6.68 in early November 2026 (e.g., 6.6480 on 2 Nov, 6.6760 on 6 Nov); RMB45bn is about $6.7–6.8bn at these rates. Used for the 'about $6.7bn' conversion.",
+      "notes": "The critic reports the Fed G.5 November 2026 average as 6.6669 CNY/USD; both imply about $6.75bn for RMB45bn. The historical Songjiang announcement's $6.35bn is a dated earlier conversion, not a November 2026 rate."
+    },
+    {
+      "id": "S62",
+      "title": "陈吉宁被任命为环境保护部部长(图/简历)",
+      "outlet": "人民网 (People's Daily Online)",
+      "author": "People's Daily",
+      "published": "2015-02-27",
+      "accessed": "2026-12-17",
+      "url": "http://politics.people.com.cn/big5/n/2015/0227/c70731-26607812.html",
+      "type": "official",
+      "status": "official",
+      "supports": "Official-style biography: 1988.10–1989.07 doctoral study at Brunel; 1989.07–1992.11 PhD in environmental systems analysis at Imperial College London; 1992.12–1994.12 postdoc at Imperial; 1994.12–1998.03 assistant researcher; 1998.04 began work.",
+      "notes": "Corroborated by CNR/China Economic Net (https://m.cnr.cn/news/20150227/t20150227_517826015.html). Used to correct the r1 timeline row '1988–1993 (PhD 1993)' to 1988–1998 (PhD 1992; postdoc/research to 1998)."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "C1",
+      "issue": "USD conversion of the RMB96m collateral loan",
+      "versions": [
+        "RMB96m ≈ $14m (Bloomberg, S18/S19)",
+        "RMB96m ≈ $21.9m (ABC, S17)"
+      ],
+      "resolution": "Use RMB96m (about $14m). ABC's conversion is arithmetically inconsistent with the RMB figure and every other outlet."
+    },
+    {
+      "id": "C2",
+      "issue": "USD conversion of the Yangtze River Delta Project's promised investment",
+      "versions": [
+        "RMB45bn (ABC headline figure; S17)",
+        "ABC parenthetical '$10 billion' (wrong)",
+        "RMB45bn ≈ $6.7–6.8bn at November 2026 rates (Fed H.10 ~6.65–6.68; G.5 6.6669 per critic; S61)",
+        "historical Songjiang announcement: about $6.35bn — a dated earlier conversion, not a Nov 2026 rate"
+      ],
+      "resolution": "Use 'RMB45bn (about $6.7bn)' at end-2026 rates. ABC's '$10 billion' is wrong; $6.3–6.4bn is only valid as a dated historical conversion (if cited), not as a 2026 conversion. The r1 text wrongly called $6.3–6.4bn 'at 2026 rates'."
+    },
+    {
+      "id": "C3",
+      "issue": "Size and identity of the 'Shanghai AI fund'",
+      "versions": [
+        "Future Industries Fund: RMB15bn, about $2.1–2.2bn, expanded from RMB10bn in early 2026; under CSRC review per Reuters (S25, S32, S34)",
+        "AI mother fund: RMB22.5bn, about $3.3bn, launched July 2024 (S33)",
+        "ABC: 'future-industries fund worth as much as $3.3 billion' (S17)"
+      ],
+      "resolution": "Treat them as two vehicles. The $3.3bn figure corresponds to the AI mother fund; the Reuters scrutiny and CSRC review concern the Future Industries Fund (RMB15bn / $2.2bn). ABC appears to have conflated the two. The Future Industries Fund also disputed parts of the Reuters report (S25)."
+    },
+    {
+      "id": "C4",
+      "issue": "Chen's last public appearance before the announcement",
+      "versions": [
+        "18 Nov: meeting with Roche chairman Severin Schwan (BBC, S29)",
+        "19 Nov: inspection of COSCO Shipping headquarters (Reuters, CNN, Ta Kung Pao, Clarin; S15/S16/S30/S31)"
+      ],
+      "resolution": "Both events occurred. The last publicly reported 'official activity' was the COSCO inspection on 19 November; the Roche meeting was 18 November. Say 'his last public official activity was reported on 19 November', not 'his last public appearance was 18 November'."
+    },
+    {
+      "id": "C5",
+      "issue": "Chen's move to Beijing",
+      "versions": [
+        "May 2017 acting mayor (Xinhua, People's Daily; S06/S07)",
+        "June 2017 (BBC, S29)"
+      ],
+      "resolution": "Use May 2017 (appointed 27 May 2017)."
+    },
+    {
+      "id": "C6",
+      "issue": "Whether Zhang Guoqing left the Vice-Premiership",
+      "versions": [
+        "'Concurrently' / dual role: retains Vice-Premiership and Politburo seat (Xinhua S09, SCMP S36, Lingkee summary)",
+        "Some coverage describes him simply as 'Vice-Premier' without saying whether he keeps the post"
+      ],
+      "resolution": "State that he serves concurrently and retains his Vice-Premiership (per SCMP's report of the dual role)."
+    },
+    {
+      "id": "C7",
+      "issue": "Politburo headcount and the '25 percent' figure",
+      "versions": [
+        "Reuters: 24 members elected in 2022; four (He, Zhang, Ma, Chen) investigated/removed; Zhang Shengmin added October 2026; 21 acting members (S14)",
+        "Carnegie: 'shrunk by 25 percent, losing two technocrat leaders and two PLA generals' (S27)",
+        "NCCU: personnel changes touch six of 24, counting the Li Ganjie–Shi Taifeng swap (S28)"
+      ],
+      "resolution": "Use the auditable count: four of 24 elected members removed or under investigation; 21 acting members after one addition; plus one role swap. Carnegie's '25 percent' is a rhetorical/structural characterisation, not a literal 24-member subtraction; attribute it rather than repeat it as arithmetic."
+    },
+    {
+      "id": "C8",
+      "issue": "Why Chen was investigated",
+      "versions": [
+        "Official: 'suspected serious violations of discipline and law', no details (S01)",
+        "WSJ via secondary summaries: Xi's frustration with Shanghai's AI build-out / Chen's handling of AI was among the reasons; no official link (S24, S25)",
+        "Taiwanese scholars: multiple hypotheses — threat/over-prominence, factional competition, Tsinghua-network entanglement, AI-chip procurement (S28)",
+        "Western analysts: succession risk, discipline campaign, factional politics (S15, S16, S27)"
+      ],
+      "resolution": "No finding. The record does not establish cause. The essay treats these as competing f2 because-fields and explicitly labels motive Unknown."
+    },
+    {
+      "id": "C9",
+      "issue": "Whether the 24 November Songjiang civil case is part of the Nvidia/Megaspeed story",
+      "versions": [
+        "Court listing: ordinary civil suit (pre-contractual liability) by an individual against Shanghai Shuoyao Technology (S20)",
+        "ABC: the case 'appears' to be a commercial contract dispute but 'in reality' reflects the shake-up; same-day timing and corporate links (S17)"
+      ],
+      "resolution": "Report the docket as a civil dispute; report the corporate link (Shuoyao held the Nvidia rack used as loan collateral; S18/S19) as documented in regulatory filings; label the wider connection as inference by ABC, not an official finding."
+    },
+    {
+      "id": "C10",
+      "issue": "Alice Huang's legal status",
+      "versions": [
+        "US officials alleged (via NYT) she was a Chinese intelligence asset (S42, S45)",
+        "DOJ investigating possible foreign-agent links; not charged with any crime (S43)",
+        "Singapore MHA: insufficient evidence on possible inaccurate declarations (S44)",
+        "Megaspeed: Huang left in 2025 (S42)"
+      ],
+      "resolution": "Carry all four: allegation, investigation without charge, Singapore's insufficiency finding on a separate matter, and her departure. Do not state or imply guilt. The essay mentions her only insofar as the corporate chain is documented, and notes she has not been charged."
+    },
+    {
+      "id": "C11",
+      "issue": "WSJ 'Xi frustration' reporting",
+      "versions": [
+        "WSJ reported Xi's unhappiness with Shanghai's AI development helped topple Chen (S24, S25)",
+        "No official has linked the inquiry to AI (S01; S24 notes this)"
+      ],
+      "resolution": "Attribute to WSJ with 'reported' and 'not confirmed by officials'; note the fund's denial of parts of the related Reuters report (C3/C12)."
+    },
+    {
+      "id": "C12",
+      "issue": "The Future Industries Fund's response to Reuters",
+      "versions": [
+        "Reuters: CSRC reviewing Chen-linked tech investments, including the fund; RMB5.3bn approved by end-April (S25, S26)",
+        "Fund: some information 'does not match the actual situation' (S25)"
+      ],
+      "resolution": "Carry the denial. The review itself is reported by Reuters via unnamed sources and should be labelled reported, with the fund's denial noted."
+    },
+    {
+      "id": "C13",
+      "issue": "Bank name in English and Chinese",
+      "versions": [
+        "Shanghai Innovation Bank (Bloomberg, S18; Zaobao, S56)",
+        "上海科创银行 (bank's own Chinese name, S55; Zaobao, S56; Digital Today's 'Shanghai Kechuang Bank', S22)",
+        "上海创新银行 (CFi, S21)"
+      ],
+      "resolution": "Use 'Shanghai Innovation Bank' (the bank's own English name; Chinese 上海科创银行). The CFi rendering 上海创新银行 is a variant/error; Digital Today's 'Shanghai Kechuang Bank' is a romanisation of the Chinese name."
+    },
+    {
+      "id": "C14",
+      "issue": "Alice Huang: 'founder' label, Singapore adverse finding, US probe, Megaspeed denial",
+      "versions": [
+        "ABC describes Huang as Megaspeed's 'founder' and former executive (S17).",
+        "C4ADS via RCI/CBC: Megaspeed was incorporated in Singapore in 2015 as 7Road International; Huang became controlling shareholder in March 2023 (S60); she was then-CEO, chairperson and a key controller (S44, S58).",
+        "Singapore MHA: insufficient evidence for declaration offences, but SPF assessed she knowingly provided inaccurate information, issued a stern warning and barred her from re-entry; MHA says she was not investigated for espionage (S58).",
+        "US DOJ/FBI foreign-agent investigation reported by CBS/Anadolu; not charged (S43).",
+        "Megaspeed denies reported supply-chain claims and says Huang left on 30 Aug 2025 (S59); Shuoyao says its Megaspeed relationship is ordinary commercial cooperation (S53)."
+      ],
+      "resolution": "Use 'former executive and controlling shareholder', not 'founder'. Carry the MHA adverse finding alongside 'insufficient evidence'; note Singapore's espionage distinction; state not charged; include Megaspeed's denial; exclude private-life material (scrubbed from S56/S60 titles)."
+    },
+    {
+      "id": "C15",
+      "issue": "Date of Chen's standing-committee meeting on 21st Congress delegates",
+      "versions": [
+        "Jiefang Daily dateline 14 Nov says the meeting was 'yesterday afternoon' (S05)",
+        "The Paper, dated 13 Nov, says 'today (13 November) afternoon' (S57); Shanghai Fabu per the critic says 11月13日",
+        "r1 wrote 'On 14 November' and 'ten days before his removal'"
+      ],
+      "resolution": "The meeting was 13 November 2026, reported 14 November. 13 Nov → 24 Nov is eleven days. Corrected in essay, timeline, notes, payload (P9, H11/H31 f(1)), sources S05 and brief."
+    },
+    {
+      "id": "C16",
+      "issue": "Chen's status: 'removed' vs under investigation and replaced",
+      "versions": [
+        "He Weidong (Oct 2025), Zhang Youxia (Sep 2026) and Ma Xingrui (Jul 2026) were expelled; Chen is the fourth Politburo member investigated since 2025 (S14).",
+        "Chen is under CCDI/NSC investigation and was replaced as Shanghai party secretary on 7 Dec; no expulsion or formal removal from the Politburo has been announced (S01, S09, S11).",
+        "r1 compressed this to 'removed ... Chen was the fourth' and used 'removal' unqualified."
+      ],
+      "resolution": "Say 'Chen's was the fourth such inquiry since 2025'; he is under investigation and was replaced as Shanghai party secretary; he has not been expelled or formally removed from the Politburo. 'Removal' is used only for the Shanghai post."
+    }
+  ],
+  "falsifiers": [
+    "A CCDI case report that describes Chen's alleged violations as wholly personal and unrelated to Shanghai's AI or data-centre build-out, with a timeline predating 2024–25, would weaken the 'peripheral phenomenon triggered central review' reading.",
+    "Evidence that the 24 November Songjiang case had no connection to Shuoyao's Nvidia rack, Megaspeed or Chen's office (e.g., a judgment showing an ordinary consumer or supplier dispute) would weaken the 'civil case as sensor' link.",
+    "Evidence that the BIS Entity List action (23 Nov) was unrelated to the Shanghai rack or to Megaspeed's China business would weaken the 'external shock' sequence.",
+    "Prompt resumption of the StepFun and Infinigence Hong Kong listings, or a CSRC statement that no Chen-linked review exists, would weaken the 'residual / freeze' reading.",
+    "A sustained increase in Shanghai's AI fund deployment and private AI financing in Q1–Q2 2027 would weaken the 'do less, stay safer' prediction.",
+    "A quick permanent replacement for Zhang Guoqing (e.g., a new Shanghai party secretary before the 21st Congress) would weaken the 'dual role buys time' reading.",
+    "A published 21st Congress leadership line-up that includes Chen or restores his network would falsify the 'selected-then-rejected variation' and 'f7 not yet complete' framing.",
+    "A documented denial or rebuttal of the WSJ 'Xi frustration' reporting, or official publication of the inquiry's grounds, would reorder the plausibility of the competing f2 because-fields."
+  ],
+  "unknowns_register": [
+    "The specific conduct alleged against Chen; date, amount and nature of any violation.",
+    "Whether, and how, the inquiry is connected to the Nvidia/Megaspeed files, the Shuoyao collateral loan, or Shanghai's AI funds.",
+    "Who initiated the inquiry and when; whether Xi's reported frustration (WSJ) was causal.",
+    "The outcome: whether Chen will be expelled from the party, removed from the Politburo, prosecuted, or cleared.",
+    "The contents of the Songjiang civil case and whether it involves the Nvidia rack.",
+    "The CSRC's actual review status and the future of StepFun/Infinigence listings.",
+    "The effect of the inquiry on Shanghai AI investment, bank lending against server collateral, and private AI financing.",
+    "Whether Zhang Guoqing's dual role ends before the 21st Congress, and who becomes permanent Shanghai party secretary.",
+    "The 21st Congress date and the full PSC/Politburo line-up; whether the 'seven up, eight down' norm still binds.",
+    "The evidentiary basis for US allegations about Alice Huang; the outcome of any US investigation."
+  ],
+  "revision": "r2 — revised 17 Dec 2026 after the independent critic review (EC Kernel/reviews/critic-chen-jining.md): R1–R12."
+}

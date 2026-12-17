@@ -3,6 +3,25 @@
 **Version:** 0.1.0 (alpha)  
 **As of:** 2026-12-16
 
+**One repository, two kernels (17 December 2026):** DO Kernel (0.1.0) and EC Kernel
+(0.2.0, schema 0.2) now live in this repository; package version 0.2.0. EC status, its
+beta criteria and its own known gaps are in [`docs/ec/STATUS.md`](docs/ec/STATUS.md).
+
+The EC Kernel has a Lean 4 structural core under `kernel/ec/` (nested asynchronous f-cycle
+and pin-mu selection) and a Python oracle under `ec_kernel/` (schema validation, evidence,
+gap register, the other keyword modules, brief/ledger). The remaining EC modules are not yet
+formalized in Lean; no "Lean complete" claim is made. The required essay order is
+**Lean → brief → fresh staff writer → writing gate → independent critic → human review**;
+see [`writers/README.md`](writers/README.md) and [`writers/sanity-checks.md`](writers/sanity-checks.md).
+The pre-Lean Chen Jining drafts are archived and must not be published.
+
+**Chen Jining rebuild state (17 Dec 2026):** Lean core clean (scope `nested_loop` + `pin_mu`);
+Python oracle clean (0 hard, 0 soft, 81 gaps); approved Lean-derived brief; fresh staff-writer
+`writer-note.md` / `essay.md` / `thread.md`; writing gate passed; independent critic/fact-check
+`PASS` after two fixes. **Mandatory human legal/editorial review is outstanding; nothing has
+been published, scheduled, or pushed.** See
+[`reports/ec-cases/chen-jining/README.md`](reports/ec-cases/chen-jining/README.md).
+
 DO Kernel is a **research prototype**. The interfaces, report schemas, kernel-set composition,
 and distribution pipeline may change without notice. Nothing in this repository is a
 production service, a legal or investment opinion, or a guarantee of correctness.

@@ -1,0 +1,966 @@
+{
+  "schemaVersion": "0.2",
+  "case": {
+    "id": "template-nested-loop",
+    "title": "Template: a three-level nested asynchronous f-cycle",
+    "topic": "Synthetic template for the EC Kernel; not a real-world case",
+    "asOf": "2026-12-17",
+    "analyst": "EC Kernel template",
+    "scale": "meso",
+    "coordinationQuestion": "How does a boundary contradiction between two local allocation claims travel from a frontline unit to the macrosystem, and which holon absorbs it while the core selects among peripheral theories?",
+    "claimScope": "The kernel proves that the allocation rule caused the shortage.",
+    "clockPolicy": "local-tempos",
+    "limits": [
+      "Synthetic example: all sources, events, and names are illustrative.",
+      "The kernel checks coordination structure only; it does not establish truth or legitimacy.",
+      "Tempo periods are order-of-magnitude proxies, not measured clocks.",
+      "Mode-step dates are analyst periodisation except where a step carries its own evidence; load-bearing steps (trigger, descent, rest, wrap) carry evidence in this template.",
+      "No claim is made about any person's state of mind; the analysis concerns coordination positions and the public record."
+    ],
+    "evidenceStandard": "Direct sources for verified claims; reported for professional reporting or reproduced documents; alleged/unknown labelled; every non-unknown status cites a source; high confidence requires evidence; report status does not trigger the indirect-only warning."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Local shortage report (illustrative)",
+      "locator": "https://example.org/records/shortage-report-2026",
+      "kind": "official_document",
+      "direct": true,
+      "accessed": "2026-12-17",
+      "note": "Synthetic template source."
+    },
+    {
+      "id": "S2",
+      "title": "Regional allocation dataset (illustrative)",
+      "locator": "https://example.org/data/allocation-2026",
+      "kind": "dataset",
+      "direct": true,
+      "accessed": "2026-12-17",
+      "note": "Synthetic template source."
+    },
+    {
+      "id": "S3",
+      "title": "Interview with frontline coordinator (illustrative)",
+      "locator": "https://example.org/interviews/coordinator-2026",
+      "kind": "interview",
+      "direct": true,
+      "accessed": "2026-12-17",
+      "note": "Synthetic template source."
+    }
+  ],
+  "holons": [
+    {
+      "id": "H0",
+      "name": "Frontline unit",
+      "level": 0,
+      "parent": "H1",
+      "function": "Detects local stockouts and reallocates stock within its own district.",
+      "tempo": {
+        "label": "half-day operational cycle",
+        "periodHours": 12
+      },
+      "fCycle": {
+        "currentMode": 0,
+        "cycleCount": 0,
+        "cycleStatus": "closed",
+        "modeHistory": [
+          {
+            "mode": 0,
+            "at": "2026-10-01",
+            "kind": "start",
+            "note": "At rest before the shortage is detected."
+          },
+          {
+            "mode": 1,
+            "at": "2026-10-02",
+            "kind": "ascend",
+            "note": "f(1) detection: the end-of-cycle stockout is registered as a delta."
+          },
+          {
+            "mode": 2,
+            "at": "2026-10-02",
+            "kind": "ascend",
+            "note": "f(2): local because-field of available responses."
+          },
+          {
+            "mode": 3,
+            "at": "2026-10-03",
+            "kind": "ascend",
+            "note": "f(3): evaluates local reallocation options."
+          },
+          {
+            "mode": 4,
+            "at": "2026-10-04",
+            "kind": "ascend",
+            "note": "f(4) selection/action: local reallocation and the upward report (E1)."
+          },
+          {
+            "mode": 0,
+            "at": "2026-10-05",
+            "kind": "rest",
+            "closureId": "CL1",
+            "note": "Returns to rest after an f(4)-only closure; no residual scan or axis revision was run.",
+            "evidence": [
+              "S1"
+            ]
+          }
+        ],
+        "closures": [
+          {
+            "id": "CL1",
+            "at": "2026-10-05",
+            "kind": "f4_only",
+            "modesRun": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "residual": "none",
+            "claim": "Local reallocation closed the immediate shortage; no criterion or map revision was claimed at this level.",
+            "evidence": [
+              "S1"
+            ],
+            "learning": null
+          }
+        ],
+        "note": "The local cycle is an f(4)-only closure. That is legitimate for a routine fix and is not treated as learning."
+      }
+    },
+    {
+      "id": "H1",
+      "name": "Regional coordinating body",
+      "level": 1,
+      "parent": "H2",
+      "function": "Allocates stock across districts and escalates contradictions that two legitimate local claims cannot resolve at the regional level.",
+      "tempo": {
+        "label": "weekly regional cycle",
+        "periodHours": 168
+      },
+      "fCycle": {
+        "currentMode": 0,
+        "cycleCount": 1,
+        "cycleStatus": "closed",
+        "modeHistory": [
+          {
+            "mode": 0,
+            "at": "2026-10-01",
+            "kind": "start",
+            "note": "At rest."
+          },
+          {
+            "mode": 1,
+            "at": "2026-10-03",
+            "kind": "ascend",
+            "note": "f(1): the shortage report reaches the regional boundary."
+          },
+          {
+            "mode": 2,
+            "at": "2026-10-03T09:30:00+08:00",
+            "kind": "ascend",
+            "triggerEvent": "E1",
+            "note": "f(2): regional because-field opens after E1 (2026-10-03T08:00:00+08:00); same-day response, 90 minutes later.",
+            "evidence": [
+              "S1"
+            ]
+          },
+          {
+            "mode": 3,
+            "at": "2026-10-05",
+            "kind": "ascend",
+            "note": "f(3): evaluates cross-district reallocation alternatives."
+          },
+          {
+            "mode": 4,
+            "at": "2026-10-06",
+            "kind": "ascend",
+            "note": "f(4): selects the cross-district reallocation and escalates the unresolved contradiction as E2."
+          },
+          {
+            "mode": 5,
+            "at": "2026-10-08",
+            "kind": "ascend",
+            "note": "f(5): scans what the regional fix produced; a boundary exclusion appears."
+          },
+          {
+            "mode": 6,
+            "at": "2026-10-09",
+            "kind": "ascend",
+            "note": "f(6): proposes a new axis - the affected boundary district must be in the criterion."
+          },
+          {
+            "mode": 7,
+            "at": "2026-10-10",
+            "kind": "ascend",
+            "note": "f(7): the revised criterion is integrated into the shared map."
+          },
+          {
+            "mode": 0,
+            "at": "2026-10-11",
+            "kind": "wrap",
+            "closureId": "CL2",
+            "note": "Completes the f(0)-f(7) cycle and returns to rest.",
+            "evidence": [
+              "S1",
+              "S2"
+            ]
+          }
+        ],
+        "closures": [
+          {
+            "id": "CL2",
+            "at": "2026-10-11",
+            "kind": "learning",
+            "modesRun": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "residual": "present",
+            "claim": "The regional reallocation closed the immediate shortage but shifted it to the boundary district; the criterion was revised to include the affected periphery.",
+            "evidence": [
+              "S1",
+              "S2"
+            ],
+            "learning": {
+              "f5": "Residual at f(5): the reallocation moved the shortage to the boundary district instead of removing it.",
+              "f6": "New axis at f(6): include the affected boundary district in the selection criterion, not only the reporting unit.",
+              "f7": "Integrated at f(7): the revised criterion entered the shared map for the next cycle.",
+              "revised": "Selection criterion now requires that a fix not create a new boundary exclusion.",
+              "evidence": [
+                "S1",
+                "S2"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "H2",
+      "name": "Macrosystem (highest holon)",
+      "level": 2,
+      "parent": null,
+      "function": "Holds the shared consensus map and absorbs contradictions the regional body cannot resolve at its own level.",
+      "tempo": {
+        "label": "annual macrosystem cycle",
+        "periodHours": 8760
+      },
+      "fCycle": {
+        "currentMode": 0,
+        "cycleCount": 1,
+        "cycleStatus": "closed",
+        "modeHistory": [
+          {
+            "mode": 0,
+            "at": "2026-10-01",
+            "kind": "start",
+            "note": "At rest."
+          },
+          {
+            "mode": 1,
+            "at": "2026-10-08",
+            "kind": "ascend",
+            "note": "f(1): the escalated boundary contradiction (E2) reaches the macrosystem."
+          },
+          {
+            "mode": 2,
+            "at": "2026-10-08",
+            "kind": "ascend",
+            "triggerEvent": "E2",
+            "note": "f(2): macrosystemic because-field opens after E2 (reported 2026-10-07).",
+            "evidence": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "mode": 3,
+            "at": "2026-10-09",
+            "kind": "ascend",
+            "note": "f(3): evaluates candidate criteria and conditional tests."
+          },
+          {
+            "mode": 4,
+            "at": "2026-10-10",
+            "kind": "ascend",
+            "note": "f(4): selects a criterion revision and begins absorbing the contradiction."
+          },
+          {
+            "mode": 5,
+            "at": "2026-10-11",
+            "kind": "ascend",
+            "note": "f(5): scans the result; a second transport delay still excludes the boundary district."
+          },
+          {
+            "mode": 6,
+            "at": "2026-10-12",
+            "kind": "ascend",
+            "note": "f(6): proposes the reporting-unit / affected-unit distinction."
+          },
+          {
+            "mode": 7,
+            "at": "2026-10-13",
+            "kind": "ascend",
+            "note": "f(7): the revised criterion enters the shared map."
+          },
+          {
+            "mode": 3,
+            "at": "2026-10-15",
+            "kind": "descend",
+            "triggerEvent": "E3",
+            "reason": "Re-open the conditional evaluation after the new boundary-exclusion report (E3) arrives.",
+            "note": "The macrosystem is in f(7) and descends to f(3) without losing its place.",
+            "evidence": [
+              "S2",
+              "S3"
+            ]
+          },
+          {
+            "mode": 7,
+            "at": "2026-10-16",
+            "kind": "return",
+            "note": "Returns to the saved f(7) mode."
+          },
+          {
+            "mode": 0,
+            "at": "2026-10-17",
+            "kind": "wrap",
+            "closureId": "CL3",
+            "note": "Completes the cycle and returns to rest.",
+            "evidence": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "closures": [
+          {
+            "id": "CL3",
+            "at": "2026-10-17",
+            "kind": "learning",
+            "modesRun": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "residual": "present",
+            "claim": "The shared map was revised after the new exclusion report; the buyer of last resort absorbed the boundary contradiction and recorded the remaining open candidate.",
+            "evidence": [
+              "S1",
+              "S2",
+              "S3"
+            ],
+            "learning": {
+              "f5": "Residual at f(5): the first regional criterion still excluded the boundary district under a second transport delay.",
+              "f6": "New axis at f(6): the shared map now distinguishes the reporting unit from the affected unit and requires both in the criterion.",
+              "f7": "Integrated at f(7): the revised criterion and the open candidate T3 enter the next cycle's map.",
+              "revised": "Shared selection criterion now names both the reporting unit and the affected unit.",
+              "evidence": [
+                "S2",
+                "S3"
+              ]
+            }
+          }
+        ],
+        "note": "Higher holon at a slower tempo. The descent from f(7) to f(3) is a nested invocation, not a sequence error."
+      }
+    }
+  ],
+  "boundaryEvents": [
+    {
+      "id": "E1",
+      "at": "2026-10-03T08:00:00+08:00",
+      "fromHolon": "H0",
+      "toHolon": "H1",
+      "kind": "phenomenon",
+      "description": "Frontline unit reports a recurring end-of-cycle stockout; the local reallocation has not held.",
+      "status": "verified",
+      "evidence": [
+        "S1"
+      ],
+      "note": "f(1)-level detection at the lower boundary; the event is not the regional action. Timed event: the regional response is at 09:30 the same day."
+    },
+    {
+      "id": "E2",
+      "at": "2026-10-07",
+      "fromHolon": "H1",
+      "toHolon": "H2",
+      "kind": "contradiction",
+      "description": "Two legitimate local claims over the allocation rule cannot be resolved at the regional level.",
+      "status": "verified",
+      "evidence": [
+        "S1",
+        "S2"
+      ],
+      "note": "A contradiction (勿) escalated to the next level."
+    },
+    {
+      "id": "E3",
+      "at": "2026-10-14",
+      "fromHolon": "H1",
+      "toHolon": "H2",
+      "kind": "phenomenon",
+      "description": "The regional reallocation has shifted the shortage to the boundary district.",
+      "status": "reported",
+      "evidence": [
+        "S2",
+        "S3"
+      ],
+      "note": "A new 现象 that triggers the macrosystem's descent to f(3); reported by the regional body and the interview, not independently verified."
+    }
+  ],
+  "pinMu": [
+    {
+      "id": "PM1",
+      "selector": "H2",
+      "selectorHolon": "H2",
+      "selectorScope": "core",
+      "selectee": "T1",
+      "selecteeHolon": null,
+      "direction": "stable_core_selects_variation",
+      "criterion": "Future-readiness: the variation must survive two regional cycles and explain both reported shortages without creating a new boundary exclusion.",
+      "criterionEvidence": [
+        "S1",
+        "S2"
+      ],
+      "outcome": "selected",
+      "selected": [
+        "T1"
+      ],
+      "rejected": [
+        "T2"
+      ],
+      "pending": [
+        "T3"
+      ],
+      "capture": {
+        "status": "not_observed",
+        "evidence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "note": "No evidence that the selectee controls the core's criterion; the core rejected T2 on the stated criterion."
+      },
+      "evidence": [
+        "S1",
+        "S2"
+      ],
+      "note": "The core selects the transport-cadence theory T1 from the periphery; T2 was rejected and T3 remains pending."
+    }
+  ],
+  "stabilityGradient": {
+    "coreSelectorHolon": "H2",
+    "coreSelectorName": "Shared consensus map (现实) of the macrosystem",
+    "coreEntropy": "low",
+    "periphery": [
+      {
+        "id": "P1",
+        "name": "Frontline reports (H0)",
+        "holon": "H0",
+        "entropy": "high",
+        "variation": "End-of-cycle stockout reports and local workarounds.",
+        "evidence": [
+          "S1"
+        ]
+      },
+      {
+        "id": "P2",
+        "name": "Regional trials (H1)",
+        "holon": "H1",
+        "entropy": "high",
+        "variation": "Allocation-rule variants tested at the boundary.",
+        "evidence": [
+          "S2"
+        ]
+      }
+    ],
+    "arbitration": {
+      "mechanism": "论理: contradictory local theories are compared against the shared map, qualified against both reports, and tested over two cycles before integration.",
+      "criteria": [
+        "future-readiness",
+        "explains both reports",
+        "no new boundary exclusion"
+      ],
+      "mode": "integration",
+      "evidence": [
+        "S1",
+        "S2"
+      ]
+    },
+    "integrated": [
+      {
+        "variation": "T1 - transport-cadence account",
+        "into": "H2 shared consensus map (C1)",
+        "how": "T1 survived two cycles and explained both reports; it was adopted as a selection criterion.",
+        "evidence": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "suppression": {
+      "status": "none",
+      "evidence": [
+        "S1",
+        "S2"
+      ],
+      "note": "T2 was rejected on the stated criterion and recorded; no evidence of suppression."
+    },
+    "gradientDirection": "core_to_periphery",
+    "evidence": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "note": "Low-entropy core selector; mutating periphery; variation integrated through stated arbitration rather than suppressed."
+  },
+  "corePeriphery": {
+    "consensusCore": [
+      {
+        "id": "C1",
+        "proposition": "The shortage is produced by the interaction of the allocation rule and the transport schedule at the boundary district, not by a single actor.",
+        "confidence": "high",
+        "status": "verified",
+        "evidence": [
+          "S1",
+          "S2"
+        ]
+      }
+    ],
+    "peripheralPhenomena": [
+      {
+        "id": "P1",
+        "description": "Frontline reports recurring stockouts at the end of each transport cycle.",
+        "confidence": "medium",
+        "status": "verified",
+        "evidence": [
+          "S1"
+        ]
+      },
+      {
+        "id": "P2",
+        "description": "The regional allocation rule creates an exclusion at the boundary of the two districts.",
+        "confidence": "medium",
+        "status": "alleged",
+        "evidence": [
+          "S2"
+        ]
+      }
+    ],
+    "theories": [
+      {
+        "id": "T1",
+        "proposition": "The shortage is a transport-cadence artifact; aligning the schedule removes it.",
+        "fromPhenomena": [
+          "P1"
+        ],
+        "confidence": "high",
+        "status": "reported",
+        "evidence": [
+          "S1",
+          "S2"
+        ],
+        "state": "integrated"
+      },
+      {
+        "id": "T2",
+        "proposition": "The shortage is caused by one hoarding actor.",
+        "fromPhenomena": [
+          "P2"
+        ],
+        "confidence": "low",
+        "status": "alleged",
+        "evidence": [
+          "S2"
+        ],
+        "state": "rejected"
+      },
+      {
+        "id": "T3",
+        "proposition": "The allocation rule itself creates the boundary exclusion.",
+        "fromPhenomena": [
+          "P2"
+        ],
+        "confidence": "medium",
+        "status": "alleged",
+        "evidence": [
+          "S2"
+        ],
+        "state": "candidate"
+      }
+    ],
+    "pathToCore": [
+      {
+        "id": "PT1",
+        "from": "P1",
+        "via": "T1",
+        "to": "C1",
+        "mechanism": "论理 consolidation: T1 was tested against P2 and two cycles of reports, then qualified into C1.",
+        "status": "completed",
+        "evidence": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "id": "PT2",
+        "from": "P2",
+        "via": "T3",
+        "to": "C1",
+        "mechanism": "Open candidate: T3 is carried into the next cycle and has not been consolidated into C1.",
+        "status": "open",
+        "evidence": [
+          "S2"
+        ]
+      }
+    ],
+    "contradictions": [
+      {
+        "id": "X1",
+        "claims": [
+          "T1",
+          "T3"
+        ],
+        "status": "open",
+        "handling": "Kept open: T1 is integrated as a partial account while T3 remains a candidate; the conflict is not settled.",
+        "evidence": [
+          "S1",
+          "S2"
+        ]
+      }
+    ],
+    "consensusStatus": "contested",
+    "confidenceGradient": "core_high_periphery_low",
+    "sensorStatus": "active",
+    "absorption": {
+      "status": "selective",
+      "evidence": [
+        "S1",
+        "S2"
+      ],
+      "note": "T1 integrated, T2 rejected on criterion, T3 pending."
+    },
+    "evidence": [
+      "S1",
+      "S2"
+    ]
+  },
+  "deYi": {
+    "levels": [
+      {
+        "id": "DY1",
+        "holon": "H2",
+        "coordinationFunction": "Holds the shared consensus map and absorbs contradictions that the regional body cannot resolve at its own level.",
+        "de": "The capacity to revise the shared selection criterion when a regional fix creates a new exclusion, and to keep the contradiction visible while it is unresolved.",
+        "yi": "The shared allocation order across H0 and H1 under one revised criterion.",
+        "participation": [
+          {
+            "who": "H0 frontline unit and H1 regional body",
+            "how": "Submit phenomena (E1, E3), allocation data, and the escalation E2 to the shared map.",
+            "evidence": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "diagnostics": {
+          "functionalSubstitution": {
+            "finding": "partial",
+            "basis": "Without H2, the boundary contradiction E2 has no level at which it can be settled; no removal experiment or comparison district exists, so the finding is partial.",
+            "removalCounterfactual": "E2 would remain unresolved between H0 and H1; the expected harm is a continuing boundary exclusion, not a measured outcome.",
+            "evidence": [
+              "S1",
+              "S2"
+            ]
+          },
+          "upwardAccountability": {
+            "finding": "partial",
+            "basis": "H2's criterion depends on H0 and H1 reports, but no structural rule forces H2 to retain the boundary-district data after the next cycle; dependence exists but is not enforced.",
+            "dependence": "H2 receives its evidence from H0 reports and H1 allocation data; the revised criterion would fail if that input stopped.",
+            "evidence": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          },
+          "nesting": {
+            "finding": "pass",
+            "basis": "H2 revised the criterion and left allocation authority with H1; no lower-level coordination unit was absorbed or removed.",
+            "lowerDe": "H1 retains allocation authority and H0 retains local response; H2 only added a criterion protecting the affected district.",
+            "evidence": [
+              "S2",
+              "S3"
+            ]
+          }
+        },
+        "failureModes": [
+          {
+            "mode": "functional_drift",
+            "present": false,
+            "evidence": [
+              "S1"
+            ],
+            "note": "The function is active in this cycle; no removal counterfactual exists to show redundancy."
+          },
+          {
+            "mode": "accountability_decoupling",
+            "present": false,
+            "evidence": [
+              "S1",
+              "S2"
+            ],
+            "note": "H2 depends on H0 and H1 reports; no independence from lower-rung data is recorded."
+          },
+          {
+            "mode": "nesting_inversion",
+            "present": false,
+            "evidence": [
+              "S2",
+              "S3"
+            ],
+            "note": "H1 allocation authority was retained."
+          },
+          {
+            "mode": "calcification",
+            "present": false,
+            "evidence": [
+              "S2",
+              "S3"
+            ],
+            "note": "The criterion was revised in CL3; no refusal to adapt is recorded."
+          }
+        ],
+        "buyerOfLastResort": {
+          "status": "named",
+          "holon": "H2",
+          "description": "The boundary exclusion between two legitimate local allocation claims cannot be resolved at H1.",
+          "arisesAtHolon": "H1",
+          "contradictionsAbsorbed": [
+            "X1 boundary exclusion"
+          ],
+          "evidence": [
+            "S1",
+            "S2",
+            "S3"
+          ]
+        },
+        "residualOwner": {
+          "status": "named",
+          "owner": "H2 shared map (criterion revision) with H0 monitoring the boundary district",
+          "ownerHolon": "H2",
+          "residual": "T3, the allocation-rule account, remains an open candidate and the boundary district bears monitoring cost until the next cycle.",
+          "evidence": [
+            "S2",
+            "S3"
+          ]
+        },
+        "note": "Diagnostics are partial, not passes, because the removal and accountability counterfactuals are not measured."
+      }
+    ],
+    "evidence": [
+      "S1",
+      "S2",
+      "S3"
+    ]
+  },
+  "macrosystemicConsensus": {
+    "msHolon": "H2",
+    "siso": {
+      "input": {
+        "description": "Direct official records, the regional allocation dataset, and a frontline interview.",
+        "status": "verified",
+        "evidence": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      "output": {
+        "description": "The revised shared criterion and the core claim MS1.",
+        "status": "verified",
+        "evidence": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      "constraint": "Output sovereignty cannot exceed input sovereignty: the claim is bounded by the direct record and the recorded interview; nothing beyond those sources is asserted as verified."
+    },
+    "claims": [
+      {
+        "id": "MS1",
+        "statement": "The shortage is produced by the interaction of the allocation rule and the transport schedule at the boundary district.",
+        "region": "core",
+        "confidence": "high",
+        "status": "verified",
+        "evidence": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "id": "MS2",
+        "statement": "The allocation rule alone is the sole cause of the shortage.",
+        "region": "contested",
+        "confidence": "medium",
+        "status": "alleged",
+        "evidence": [
+          "S2"
+        ]
+      },
+      {
+        "id": "MS3",
+        "statement": "A new market actor entered the district and increased demand.",
+        "region": "periphery",
+        "confidence": "low",
+        "status": "alleged",
+        "evidence": [
+          "S3"
+        ]
+      }
+    ],
+    "regions": {
+      "core": [
+        "MS1"
+      ],
+      "contested": [
+        "MS2"
+      ],
+      "periphery": [
+        "MS3"
+      ]
+    },
+    "f2": {
+      "basis": "union",
+      "agentF2s": [
+        {
+          "agentHolon": "H0",
+          "reactions": [
+            "R1: report the stockout upward",
+            "R2: reallocate local stock"
+          ],
+          "evidence": [
+            "S1",
+            "S3"
+          ]
+        },
+        {
+          "agentHolon": "H1",
+          "reactions": [
+            "R3: reallocate across districts",
+            "R4: escalate the unresolved boundary contradiction"
+          ],
+          "evidence": [
+            "S1",
+            "S2"
+          ]
+        },
+        {
+          "agentHolon": "H2",
+          "reactions": [
+            "R5: revise the shared selection criterion and absorb the contradiction"
+          ],
+          "evidence": [
+            "S2",
+            "S3"
+          ]
+        }
+      ],
+      "systemicReactions": [
+        "R6: transport schedule shifts under the new load",
+        "R7: the neighboring district adjusts its allocation in anticipation"
+      ],
+      "msF2Union": [
+        "R1: report the stockout upward",
+        "R2: reallocate local stock",
+        "R3: reallocate across districts",
+        "R4: escalate the unresolved boundary contradiction",
+        "R5: revise the shared selection criterion and absorb the contradiction",
+        "R6: transport schedule shifts under the new load",
+        "R7: the neighboring district adjusts its allocation in anticipation"
+      ],
+      "claimsComplete": true,
+      "evidence": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "whyImports": [
+      {
+        "id": "W1",
+        "why": "The regional briefing explains the boundary exclusion as districts protecting their own stock.",
+        "origin": "Regional briefing (recorded account)",
+        "translated": true,
+        "translation": "Retained as an alleged stated reason from the briefing and translated into the allocation model as a boundary-protection parameter; it is not treated as a verified cause.",
+        "evidence": [
+          "S3"
+        ]
+      }
+    ],
+    "evidence": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "note": "MS f2 is the union of three agent f2s plus systemic reactions; no single perspective is presented as the macrosystem's f2."
+  },
+  "unknowns": [
+    {
+      "id": "U1",
+      "question": "Whether the revised criterion reduces the boundary exclusion is not established by the available record.",
+      "whyUnresolved": "The analysis cutoff (2026-12-17) precedes the next two cycles; no outcome data exists in the record.",
+      "whatWouldResolve": "Outcome data for the next two cycles plus a comparison district that kept the old criterion.",
+      "module": "core_periphery",
+      "type": "empirical"
+    },
+    {
+      "id": "U2",
+      "question": "Whether H2 would retain the boundary data without the current reporting arrangement is unknown.",
+      "whyUnresolved": "No removal or non-reporting case is recorded.",
+      "whatWouldResolve": "A cycle in which H1 reporting is interrupted, or an independent sensor for the boundary district.",
+      "module": "de_yi",
+      "type": "empirical"
+    },
+    {
+      "id": "U3",
+      "question": "Whether the 'new market actor' report (MS3) is a real demand shift or an artifact of the interview sample is unknown.",
+      "whyUnresolved": "Only one interview source is available and it is not corroborated.",
+      "whatWouldResolve": "Independent demand data or a second direct source for the district.",
+      "module": "macrosystemic_consensus",
+      "type": "empirical"
+    }
+  ],
+  "falsifiers": [
+    {
+      "id": "F1",
+      "claim": "H2 performs the buyer-of-last-resort function for the boundary exclusion.",
+      "test": "A direct record showing H0 and H1 resolved the boundary exclusion bilaterally before H2's criterion revision, with no H2 participation.",
+      "wouldShow": "H2 is not the buyer of last resort for this contradiction; the buyer is misattributed."
+    },
+    {
+      "id": "F2",
+      "claim": "The core selected T1 by the stated future-readiness criterion rather than by capture.",
+      "test": "A record that T1 entered the shared map without the two-cycle test, or that T2 was removed from the record without a stated criterion.",
+      "wouldShow": "The selection was not criterion-based, or the gradient operated through suppression or capture."
+    },
+    {
+      "id": "F3",
+      "claim": "H0 closed at f(4) only and did not revise its map.",
+      "test": "A record of a residual scan, new axis, or criterion change at H0 before its next cycle.",
+      "wouldShow": "The f4-only closure label for CL1 is wrong; H0 ran a learning closure."
+    }
+  ]
+}

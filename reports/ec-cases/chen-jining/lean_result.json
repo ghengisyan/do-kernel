@@ -1,0 +1,23 @@
+{
+  "tool": "scripts/ec_verify.py",
+  "kernel": "EC Kernel (Lean core)",
+  "kernelFile": "kernel/ec/ECChecker.lean",
+  "payload": "reports\\ec-cases\\chen-jining\\payload.json",
+  "payloadSha256": "976155248988adbea9e62aa37fa67b6011ea8cf38860915eeb6c0a44c6a5ef42",
+  "leanResultSha256": "f254474b06390356e16537b57461adfaefd6ac94fd631e3c6403df4d8846c3f9",
+  "leanResult": {
+    "kernel": "EC Kernel (Lean core)",
+    "version": "0.2.0",
+    "scope": [
+      "nested_loop",
+      "pin_mu"
+    ],
+    "schemaVersion": "0.2",
+    "findings": [],
+    "counts": {
+      "hardErrors": 0,
+      "softWarnings": 0
+    },
+    "structuralStatus": "clean"
+  }
+}

@@ -1,0 +1,14 @@
+# Text artifacts stay LF so recorded SHA-256 hashes remain stable across checkouts.
+* text=auto eol=lf
+
+# Binary artifacts.
+*.bundle binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.pptx binary
+*.sqlite3 binary

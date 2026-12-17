@@ -1,0 +1,1171 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ghengisyan/ec-kernel/schema/ec_payload.schema.json",
+  "title": "EC Kernel payload (alpha 0.2)",
+  "description": "A case payload for the EC Kernel. The kernel checks coordination structure and evidence discipline in the submitted payload. It does not establish truth, motive, guilt, or legitimacy. Status vocabulary: verified (checked against a direct source), reported (supported by professional reporting or a reproduced document; not a retrieved primary record), alleged (asserted by a party), unknown. See references/EC_KERNEL.md and references/F_STEPS.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "case",
+    "sources",
+    "holons",
+    "boundaryEvents",
+    "pinMu",
+    "stabilityGradient",
+    "corePeriphery",
+    "deYi",
+    "macrosystemicConsensus",
+    "unknowns",
+    "falsifiers"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "enum": ["0.1", "0.2"],
+      "description": "Payload schema version. 0.2 is current (EC Kernel 0.2.0); 0.1 payloads remain valid because all 0.2 additions are optional fields or enum values. Breaking changes bump this value and are recorded in CHANGELOG.md."
+    },
+    "case": { "$ref": "#/$defs/case" },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Direct and secondary sources cited by evidence IDs.",
+      "items": { "$ref": "#/$defs/source" }
+    },
+    "holons": {
+      "type": "array",
+      "minItems": 1,
+      "description": "The holons in the analysis, one root (the macrosystem) and nested children. Each holon carries its local tempo and nested f-cycle.",
+      "items": { "$ref": "#/$defs/holon" }
+    },
+    "boundaryEvents": {
+      "type": "array",
+      "minItems": 1,
+      "description": "物 / 现象: perturbations detected at a lower holon and ascending to a higher holon. Events are not actions and not learning.",
+      "items": { "$ref": "#/$defs/boundaryEvent" }
+    },
+    "pinMu": {
+      "type": "array",
+      "minItems": 1,
+      "description": "牝牡 selections: selector (stable core), selectee (variation), criterion, outcome, capture/inversion.",
+      "items": { "$ref": "#/$defs/pinMu" }
+    },
+    "stabilityGradient": { "$ref": "#/$defs/stabilityGradient" },
+    "corePeriphery": { "$ref": "#/$defs/corePeriphery" },
+    "deYi": { "$ref": "#/$defs/deYi" },
+    "macrosystemicConsensus": { "$ref": "#/$defs/macrosystemicConsensus" },
+    "unknowns": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Case-specific Unknowns. Each becomes an open item in the gap register.",
+      "items": { "$ref": "#/$defs/unknown" }
+    },
+    "falsifiers": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Concrete observations that would falsify the analysis's claims. Vague promises of future research do not count.",
+      "items": { "$ref": "#/$defs/falsifier" }
+    }
+  },
+  "$defs": {
+    "evidenceList": {
+      "type": "array",
+      "description": "Source IDs (e.g. S1) from the sources list. Use an empty list plus status=unknown rather than an 'Unknown' token.",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "case": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "topic",
+        "asOf",
+        "analyst",
+        "scale",
+        "coordinationQuestion",
+        "claimScope",
+        "clockPolicy",
+        "limits"
+      ],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "title": { "type": "string", "minLength": 1 },
+        "topic": { "type": "string", "minLength": 1 },
+        "asOf": {
+          "type": "string",
+          "minLength": 8,
+          "description": "ISO date or datetime (YYYY-MM-DD or YYYY-MM-DDTHH:MM:SS+00:00) of the analysis cutoff. Time convention: date-only strings denote the calendar day; offset-aware datetimes are normalised to UTC. Comparisons use instants when both sides carry a time, and calendar dates when either side is date-only (so a date-only response on the same day as a timed event is same-day, not 'before')."
+        },
+        "analyst": { "type": "string", "minLength": 1 },
+        "scale": {
+          "type": "string",
+          "enum": ["micro", "meso", "macro", "cross-scale"]
+        },
+        "coordinationQuestion": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The coordination problem this case diagnoses. Not a verdict and not a guilt question."
+        },
+        "claimScope": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What this pass claims and what it deliberately does not claim."
+        },
+        "clockPolicy": {
+          "type": "string",
+          "enum": ["local-tempos", "central-clock", "mixed"],
+          "description": "EC requires local tempos and no central clock. Any value other than local-tempos is a hard finding."
+        },
+        "limits": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "evidenceStandard": { "type": "string", "minLength": 1 }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "locator", "kind", "direct"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "title": { "type": "string", "minLength": 1 },
+        "locator": { "type": "string", "minLength": 1 },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "official_document",
+            "court_record",
+            "filing",
+            "speech",
+            "interview",
+            "report",
+            "dataset",
+            "news",
+            "analysis",
+            "other"
+          ]
+        },
+        "direct": {
+          "type": "boolean",
+          "description": "true for a primary/direct source; false for a secondary report or analysis."
+        },
+        "accessed": { "type": "string", "minLength": 8 },
+        "note": { "type": "string" }
+      }
+    },
+    "tempo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "periodHours"],
+      "properties": {
+        "label": { "type": "string", "minLength": 1 },
+        "periodHours": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Typical cycle period in hours; an order-of-magnitude proxy, not a measured clock."
+        },
+        "note": { "type": "string" }
+      }
+    },
+    "holon": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "level", "parent", "function", "tempo", "fCycle"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "level": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "0 = lowest level in this analysis; the root (the macrosystem) is the highest. A child's level must be lower than its parent's level; levels normally decrease by 1 per rung (e.g. root level 2, its child 1, its grandchild 0). level is analysis-local: it does not import the EC Terms Self/Dyad/.../State numbering."
+        },
+        "parent": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "Parent holon id; null only for the unique root (the macrosystem)."
+        },
+        "function": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What this holon does that its constituents cannot do for themselves."
+        },
+        "tempo": { "$ref": "#/$defs/tempo" },
+        "fCycle": { "$ref": "#/$defs/fCycle" },
+        "note": { "type": "string" }
+      }
+    },
+    "fCycle": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["currentMode", "modeHistory", "closures"],
+      "properties": {
+        "currentMode": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 7,
+          "description": "The mode at the analysis cutoff. Must equal the last mode in modeHistory. A mode in 1..7 without a matching closure is a legitimate open snapshot, not an error."
+        },
+        "cycleCount": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Optional. If present, must equal the number of wrap transitions (completed f(0)-f(7) cycles)."
+        },
+        "cycleStatus": {
+          "type": "string",
+          "enum": ["open", "dormant", "closed"],
+          "description": "Optional status of the current f-cycle at the cutoff. open (default for a mid-cycle snapshot): the cycle is live and may close; its open snapshot becomes a case gap. dormant: an observer/standing holon with no expected closure at this horizon; no open-cycle gap. closed: the holon is at rest (mode 0, empty descent stack); a mid-cycle snapshot declared closed is a hard CycleStatusMismatch. cycleStatus describes the current f-cycle only."
+        },
+        "modeHistory": {
+          "type": "array",
+          "minItems": 1,
+          "description": "Ordered mode steps. The first step must be kind=start. Nesting is modelled as a stack: descend pushes the enclosing mode, return or re-ascending to it pops the stack.",
+          "items": { "$ref": "#/$defs/modeStep" }
+        },
+        "closures": {
+          "type": "array",
+          "description": "Cycle closures recorded for this holon. Every closure must be linked from a rest or wrap step, and every rest/wrap must link a closure.",
+          "items": { "$ref": "#/$defs/closure" }
+        },
+        "note": { "type": "string" }
+      }
+    },
+    "modeStep": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode", "at", "kind"],
+      "properties": {
+        "mode": { "type": "integer", "minimum": 0, "maximum": 7 },
+        "at": {
+          "type": "string",
+          "minLength": 8,
+          "description": "ISO date or datetime. Date-only values denote the calendar day; datetimes are compared as UTC instants. See case.asOf for the mixed date/datetime rule."
+        },
+        "kind": {
+          "type": "string",
+          "enum": ["start", "ascend", "descend", "return", "rest", "wrap"],
+          "description": "start: first state. ascend: mode+1 (or re-ascending inside a descent). descend: enter an earlier mode (must cite triggerEvent or reason). return: jump back to the saved enclosing mode. rest: close an f4-only cycle at f(4) and return to f(0). wrap: complete an f(7) learning cycle and return to f(0)."
+        },
+        "triggerEvent": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "Boundary event id cited by this step. A step may not precede the event it cites."
+        },
+        "reason": { "type": "string" },
+        "closureId": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "Required on rest and wrap; must reference a closure of the same holon."
+        },
+        "note": { "type": "string" },
+        "evidence": {
+          "$ref": "#/$defs/evidenceList",
+          "description": "Evidence for this step's date/trigger. Load-bearing steps (triggerEvent present, or kind descend/rest/wrap) without evidence generate case gap CASE-STEP-DATING: mode-step dates are analyst periodisation except where sourced."
+        }
+      }
+    },
+    "closure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "at", "kind", "modesRun", "residual", "claim", "evidence"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "at": {
+          "type": "string",
+          "minLength": 8,
+          "description": "ISO date or datetime of the event. Date-only values denote the calendar day; datetimes are compared as UTC instants. See case.asOf."
+        },
+        "kind": {
+          "type": "string",
+          "enum": ["f4_only", "learning"],
+          "description": "f4_only: the cycle closed at f(4) without f(5)-f(7). learning: f(5) residual, f(6) new axis, f(7) integration were run."
+        },
+        "modesRun": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "integer", "minimum": 0, "maximum": 7 },
+          "description": "Modes run in this cycle. f4_only must include 4 and exclude 5-7; learning must include 4,5,6,7. Every listed mode must have been visited in the linked cycle."
+        },
+        "residual": {
+          "type": "string",
+          "enum": ["none", "present", "unknown"],
+          "description": "f(5) residual status. An f4_only closure may not have residual=present."
+        },
+        "claim": { "type": "string", "minLength": 1 },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "learning": {
+          "oneOf": [
+            { "type": "null" },
+            { "$ref": "#/$defs/learning" }
+          ],
+          "description": "Required for kind=learning, null or omitted for kind=f4_only."
+        }
+      }
+    },
+    "learning": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["f5", "f6", "f7", "revised", "evidence"],
+      "properties": {
+        "f5": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What residual / contradiction was detected at f(5) (what / vulnerability scan)."
+        },
+        "f6": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What new axis, category, or structural revision was proposed at f(6) (now / self-reflection)."
+        },
+        "f7": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What was integrated into the shared map or state space at f(7) (update)."
+        },
+        "revised": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The concrete model/axis/criterion that changed."
+        },
+        "evidence": { "$ref": "#/$defs/evidenceList" }
+      }
+    },
+    "boundaryEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "at", "fromHolon", "toHolon", "kind", "description", "status", "evidence"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "at": { "type": "string", "minLength": 8 },
+        "fromHolon": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "Lower holon where the perturbation was detected. null means an external/environmental event."
+        },
+        "toHolon": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Higher holon to which the 现象 ascends. Must be a strict ancestor of fromHolon when fromHolon is not null."
+        },
+        "kind": {
+          "type": "string",
+          "enum": ["phenomenon", "contradiction", "signal", "externality", "other"]
+        },
+        "description": { "type": "string", "minLength": 1 },
+        "status": {
+          "type": "string",
+          "enum": ["verified", "reported", "alleged", "unknown"],
+          "description": "verified: checked against a direct source; reported: supported by professional reporting or a reproduced document (not a retrieved primary record); alleged: asserted by a party; unknown: not established."
+        },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "note": { "type": "string" }
+      }
+    },
+    "pinMu": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "selector",
+        "selectee",
+        "direction",
+        "outcome",
+        "selected",
+        "rejected",
+        "pending",
+        "capture",
+        "evidence"
+      ],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "selector": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "The 牝 / stable core selector: a holon id or a named selector (e.g. 现实, a shared map, a selection board). Null/blank is a hard finding. If the selector is external to the declared core and its delegation, set selectorScope='external'."
+        },
+        "selectorHolon": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "Optional holon id when the selector is (or sits at) a holon. Checked against the holon tree and the declared stability-gradient core. May be null for a named selector or an external selector (pair with selectorScope)."
+        },
+        "selectorScope": {
+          "type": "string",
+          "enum": ["core", "delegated", "external"],
+          "description": "Optional scope of the selector relative to the declared stability-gradient core. core: the selector is the core (selectorHolon, if given, must equal it). delegated: a descendant of the core. external: neither the core nor a descendant (e.g. a foreign regulator or a market selector); may have selectorHolon null; produces case gap CASE-PINMU-<id>-EXTERNAL rather than SelectorOutsideDeclaredCore. If selectorHolon is absent and selectorScope is absent, a soft SelectorScopeUnspecified is raised."
+        },
+        "selectee": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The 牡 / variation being selected: a theory id, a person, a rule, a unit, etc."
+        },
+        "selecteeHolon": {
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "direction": {
+          "type": "string",
+          "enum": ["stable_core_selects_variation", "variation_selects_core", "unknown"],
+          "description": "Direction of selection. variation_selects_core is a selector inversion (soft finding), not an error by itself."
+        },
+        "criterion": {
+          "type": "string",
+          "description": "The criterion by which the selector judged the variation. Required and non-blank for any selection outcome; absence is a hard finding."
+        },
+        "criterionEvidence": { "$ref": "#/$defs/evidenceList" },
+        "outcome": {
+          "type": "string",
+          "enum": ["selected", "rejected", "pending", "mixed", "unknown"]
+        },
+        "selected": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "rejected": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "pending": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "capture": { "$ref": "#/$defs/capture" },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "note": { "type": "string" }
+      }
+    },
+    "capture": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "evidence"],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["not_observed", "observed", "unknown"],
+          "description": "Whether selector capture (the selectee selecting/controlling the selector) is observed."
+        },
+        "basis": {
+          "type": "string",
+          "description": "For status=not_observed: what was checked for capture (channels, appointments, funding, information flows). A non-blank basis or note is required as the assurance; empty evidence alone does not satisfy it."
+        },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "note": { "type": "string" }
+      }
+    },
+    "stabilityGradient": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "coreSelectorHolon",
+        "coreSelectorName",
+        "coreEntropy",
+        "periphery",
+        "arbitration",
+        "integrated",
+        "suppression",
+        "gradientDirection",
+        "evidence"
+      ],
+      "properties": {
+        "coreSelectorHolon": { "type": "string", "minLength": 1 },
+        "coreSelectorName": { "type": "string", "minLength": 1 },
+        "coreEntropy": {
+          "type": "string",
+          "enum": ["low", "medium", "high", "unknown"]
+        },
+        "periphery": {
+          "type": "array",
+          "minItems": 1,
+          "description": "Mutating peripheral sources of variation (牡).",
+          "items": { "$ref": "#/$defs/peripheryItem" }
+        },
+        "arbitration": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["mechanism", "criteria", "mode", "evidence"],
+          "properties": {
+            "mechanism": {
+              "type": "string",
+              "minLength": 1,
+              "description": "How the core arbitrages 央化 the difference between itself and the periphery."
+            },
+            "criteria": {
+              "type": "array",
+              "minItems": 1,
+              "items": { "type": "string", "minLength": 1 }
+            },
+            "mode": {
+              "type": "string",
+              "enum": ["integration", "suppression", "mixed", "unknown"]
+            },
+            "evidence": { "$ref": "#/$defs/evidenceList" }
+          }
+        },
+        "integrated": {
+          "type": "array",
+          "description": "Variations actually integrated into the core. Integration claims without entries are a hard finding.",
+          "items": { "$ref": "#/$defs/integratedItem" }
+        },
+        "suppression": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status", "evidence"],
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": ["none", "some", "pervasive", "unknown"]
+            },
+            "evidence": { "$ref": "#/$defs/evidenceList" },
+            "note": { "type": "string" }
+          }
+        },
+        "gradientDirection": {
+          "type": "string",
+          "enum": ["core_to_periphery", "inverted", "flat", "unknown"],
+          "description": "core_to_periphery is the normal stability gradient; inverted and flat are case findings (soft warnings)."
+        },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "note": { "type": "string" }
+      }
+    },
+    "peripheryItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "entropy", "variation", "evidence"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "holon": {
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "entropy": {
+          "type": "string",
+          "enum": ["low", "medium", "high", "unknown"]
+        },
+        "variation": { "type": "string", "minLength": 1 },
+        "evidence": { "$ref": "#/$defs/evidenceList" }
+      }
+    },
+    "integratedItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["variation", "into", "how", "evidence"],
+      "properties": {
+        "variation": { "type": "string", "minLength": 1 },
+        "into": { "type": "string", "minLength": 1 },
+        "how": { "type": "string", "minLength": 1 },
+        "evidence": { "$ref": "#/$defs/evidenceList" }
+      }
+    },
+    "corePeriphery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "consensusCore",
+        "peripheralPhenomena",
+        "theories",
+        "pathToCore",
+        "contradictions",
+        "consensusStatus",
+        "confidenceGradient",
+        "sensorStatus",
+        "absorption",
+        "evidence"
+      ],
+      "properties": {
+        "consensusCore": {
+          "type": "array",
+          "description": "现实: high-confidence propositions of the consensus core. May be empty only if consensusStatus records why; absence generates a warning/gap.",
+          "items": { "$ref": "#/$defs/coreItem" }
+        },
+        "peripheralPhenomena": {
+          "type": "array",
+          "description": "现象: emerging, low-confidence data from multiple sources.",
+          "items": { "$ref": "#/$defs/phenomenonItem" }
+        },
+        "theories": {
+          "type": "array",
+          "description": "理论: propositions based on peripheral phenomena, candidates for integration into 现实.",
+          "items": { "$ref": "#/$defs/theoryItem" }
+        },
+        "pathToCore": {
+          "type": "array",
+          "description": "论理: paths by which a phenomenon and theory travel to the consensus core.",
+          "items": { "$ref": "#/$defs/pathItem" }
+        },
+        "contradictions": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/peripheryContradiction" }
+        },
+        "consensusStatus": {
+          "type": "string",
+          "enum": ["settled", "contested", "premature", "unknown"],
+          "description": "settled while an open contradiction is recorded is a hard PrematureConsensus finding."
+        },
+        "confidenceGradient": {
+          "type": "string",
+          "enum": ["core_high_periphery_low", "inverted", "flat", "unknown"]
+        },
+        "sensorStatus": {
+          "type": "string",
+          "enum": ["active", "calcified", "unknown"]
+        },
+        "absorption": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status", "evidence"],
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": ["selective", "over_absorbing", "unknown"]
+            },
+            "evidence": { "$ref": "#/$defs/evidenceList" },
+            "note": { "type": "string" }
+          }
+        },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "note": { "type": "string" }
+      }
+    },
+    "coreItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "proposition", "confidence", "status", "evidence"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "proposition": { "type": "string", "minLength": 1 },
+        "confidence": { "type": "string", "enum": ["high", "medium", "low"] },
+        "status": { "type": "string", "enum": ["verified", "reported", "alleged", "unknown"] },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "note": { "type": "string" }
+      }
+    },
+    "phenomenonItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "description", "status", "evidence"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "description": { "type": "string", "minLength": 1 },
+        "confidence": { "type": "string", "enum": ["high", "medium", "low"] },
+        "status": { "type": "string", "enum": ["verified", "reported", "alleged", "unknown"] },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "note": { "type": "string" }
+      }
+    },
+    "theoryItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "proposition",
+        "fromPhenomena",
+        "confidence",
+        "status",
+        "evidence",
+        "state"
+      ],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "proposition": { "type": "string", "minLength": 1 },
+        "fromPhenomena": {
+          "type": "array",
+          "description": "Phenomenon ids that ground this theory. Must be non-empty; the semantic check reports TheoryWithoutPhenomenon for an empty list.",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "confidence": { "type": "string", "enum": ["high", "medium", "low"] },
+        "status": { "type": "string", "enum": ["verified", "reported", "alleged", "unknown"] },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "state": {
+          "type": "string",
+          "enum": ["candidate", "contested", "integrated", "rejected", "unknown"],
+          "description": "integrated means the theory has entered the core via a completed pathToCore. An integrated theory whose status is alleged/unknown raises the soft IntegratedTheoryAlleged; low confidence raises WeakIntegratedTheory."
+        },
+        "note": { "type": "string" }
+      }
+    },
+    "pathItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "from", "to", "mechanism", "status", "evidence"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "from": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Phenomenon id where the path starts. When via is given, from should be in the theory's fromPhenomena; otherwise a soft PathPhenomenonNotInTheory warns."
+        },
+        "via": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "Theory id consolidated along the path (论理)."
+        },
+        "to": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Consensus-core id where the path ends."
+        },
+        "mechanism": { "type": "string", "minLength": 1 },
+        "status": { "type": "string", "enum": ["open", "completed", "blocked", "unknown"] },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "note": { "type": "string" }
+      }
+    },
+    "peripheryContradiction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "claims", "status", "handling", "evidence"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "claims": {
+          "type": "array",
+          "minItems": 2,
+          "items": { "type": "string", "minLength": 1 },
+          "description": "IDs of the core items, phenomena, or theories in tension."
+        },
+        "status": { "type": "string", "enum": ["open", "resolved", "deferred", "unknown"] },
+        "handling": {
+          "type": "string",
+          "minLength": 1,
+          "description": "How the contradiction is held: kept open, qualified, deferred, or resolved."
+        },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "note": { "type": "string" }
+      }
+    },
+    "deYi": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["levels"],
+      "properties": {
+        "levels": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/deYiLevel" }
+        },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "note": { "type": "string" }
+      }
+    },
+    "deYiLevel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "holon",
+        "coordinationFunction",
+        "de",
+        "yi",
+        "participation",
+        "diagnostics",
+        "failureModes",
+        "buyerOfLastResort",
+        "residualOwner"
+      ],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "holon": { "type": "string", "minLength": 1 },
+        "coordinationFunction": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The function this level performs that lower levels cannot perform."
+        },
+        "de": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The functional quality that makes coordination coalesce at this level (not a moral virtue)."
+        },
+        "yi": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The coordinated whole / unity (一) that results."
+        },
+        "participation": {
+          "type": "array",
+          "minItems": 1,
+          "description": "How lower holons participate in the loop, and the evidence for it.",
+          "items": { "$ref": "#/$defs/participation" }
+        },
+        "diagnostics": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["functionalSubstitution", "upwardAccountability", "nesting"],
+          "properties": {
+            "functionalSubstitution": { "$ref": "#/$defs/diagnostic" },
+            "upwardAccountability": { "$ref": "#/$defs/diagnostic" },
+            "nesting": { "$ref": "#/$defs/diagnostic" }
+          }
+        },
+        "failureModes": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 4,
+          "description": "All four failure modes must be assessed (present true/false/unknown).",
+          "items": { "$ref": "#/$defs/failureMode" }
+        },
+        "buyerOfLastResort": { "$ref": "#/$defs/buyer" },
+        "residualOwner": { "$ref": "#/$defs/residualOwner" },
+        "note": { "type": "string" }
+      }
+    },
+    "participation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["who", "how", "evidence"],
+      "properties": {
+        "who": { "type": "string", "minLength": 1 },
+        "how": { "type": "string", "minLength": 1 },
+        "evidence": { "$ref": "#/$defs/evidenceList" }
+      }
+    },
+    "diagnostic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["finding", "evidence"],
+      "properties": {
+        "finding": {
+          "type": "string",
+          "enum": ["pass", "partial", "fail", "unknown"]
+        },
+        "basis": {
+          "type": "string",
+          "description": "Why the finding is what it is. Required for any non-unknown finding."
+        },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "removalCounterfactual": {
+          "type": "string",
+          "description": "Functional substitution only: what would happen if this level were removed. Required for any non-unknown finding."
+        },
+        "dependence": {
+          "type": "string",
+          "description": "Upward accountability only: how the coordinating body depends on the lower rungs. Required for any non-unknown finding."
+        },
+        "lowerDe": {
+          "type": "string",
+          "description": "Nesting only: whether lower-level De is enabled or suppressed. Required for any non-unknown finding."
+        },
+        "whatWouldResolve": {
+          "type": "string",
+          "description": "For unknown findings: what evidence would resolve the diagnostic. Becomes a case gap."
+        }
+      }
+    },
+    "failureMode": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode", "present", "evidence"],
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "functional_drift",
+            "accountability_decoupling",
+            "nesting_inversion",
+            "calcification"
+          ]
+        },
+        "present": {
+          "type": ["boolean", "string"],
+          "enum": [true, false, "unknown"]
+        },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "note": { "type": "string" }
+      }
+    },
+    "buyer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "description", "evidence"],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["named", "absent", "unknown"],
+          "description": "named: a holon buys the named contradiction. absent: no buyer of last resort is identified in the record (soft finding + gap). unknown: cannot determine (gap)."
+        },
+        "holon": {
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The contradiction that cannot be resolved at the level where it arises."
+        },
+        "arisesAtHolon": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "Holon where the contradiction arises. When both are present, the buyer must be that holon or an ancestor."
+        },
+        "contradictionsAbsorbed": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "note": { "type": "string" }
+      }
+    },
+    "residualOwner": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "residual", "evidence"],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["named", "distributed", "unowned", "unknown"],
+          "description": "named: a single residual owner (or ownerHolon) is identified. distributed: the residual is carried by multiple carriers (list them in owner and/or ownerHolons); a case gap records that no single owner carries it. unowned: the residual is recorded as carried by no one (soft finding + gap). unknown: gap."
+        },
+        "owner": { "type": "string" },
+        "ownerHolon": {
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "ownerHolons": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "description": "For status=distributed: the holons carrying the residual. Each must resolve to a declared holon. For named, use ownerHolon instead."
+        },
+        "residual": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The cost, loss, or unrealized risk that remains after the loop."
+        },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "note": { "type": "string" }
+      }
+    },
+    "macrosystemicConsensus": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["msHolon", "siso", "claims", "regions", "f2", "whyImports", "evidence"],
+      "properties": {
+        "msHolon": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The macrosystem holon (the highest, unique root)."
+        },
+        "siso": { "$ref": "#/$defs/siso" },
+        "claims": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/msClaim" },
+          "description": "Macrosystemic consensus claims, each classified core, contested, or periphery."
+        },
+        "regions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["core", "contested", "periphery"],
+          "properties": {
+            "core": {
+              "type": "array",
+              "items": { "type": "string", "minLength": 1 }
+            },
+            "contested": {
+              "type": "array",
+              "items": { "type": "string", "minLength": 1 }
+            },
+            "periphery": {
+              "type": "array",
+              "items": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "f2": { "$ref": "#/$defs/msF2" },
+        "whyImports": {
+          "type": "array",
+          "description": "Foreign 'why' explanations imported into the case. Every import must be translated and evidenced. May be empty.",
+          "items": { "$ref": "#/$defs/whyImport" }
+        },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "note": { "type": "string" }
+      }
+    },
+    "siso": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["input", "output"],
+      "properties": {
+        "input": { "$ref": "#/$defs/sisoSide" },
+        "output": { "$ref": "#/$defs/sisoSide" },
+        "constraint": {
+          "type": "string",
+          "description": "Optional statement of the SISO constraint: output sovereignty cannot exceed input sovereignty."
+        }
+      }
+    },
+    "sisoSide": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["description", "status", "evidence"],
+      "properties": {
+        "description": { "type": "string", "minLength": 1 },
+        "status": { "type": "string", "enum": ["verified", "reported", "alleged", "unknown"] },
+        "evidence": { "$ref": "#/$defs/evidenceList" }
+      }
+    },
+    "msClaim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "statement", "region", "confidence", "status", "evidence"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "statement": { "type": "string", "minLength": 1 },
+        "region": {
+          "type": "string",
+          "enum": ["core", "contested", "periphery"],
+          "description": "core: high-confidence consensus; contested: open contest (alleged/unknown claims generate a CASE-MS-CONTESTED gap; verified/reported claims record an interpretive contest and do not); periphery: low-confidence emerging claims."
+        },
+        "confidence": {
+          "type": "string",
+          "enum": ["high", "medium", "low"]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["verified", "reported", "alleged", "unknown"]
+        },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "note": { "type": "string" }
+      }
+    },
+    "msF2": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "basis",
+        "agentF2s",
+        "systemicReactions",
+        "msF2Union",
+        "claimsComplete",
+        "evidence"
+      ],
+      "properties": {
+        "basis": {
+          "type": "string",
+          "enum": ["union", "ms_native"],
+          "description": "union: MS f2 is the union of agent f2s plus systemic reactions (at least two distinct agents). ms_native: generated directly from a causal model, which must be named and evidenced."
+        },
+        "agentF2s": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/agentF2" }
+        },
+        "systemicReactions": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "msF2Union": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "claimsComplete": {
+          "type": "boolean",
+          "description": "Whether the payload claims msF2Union is complete. If true and reactions are missing, hard IncompleteMsF2. If false, a case gap CASE-MS-PERSPECTIVE is always emitted (PerspectiveTruncation warning as well when reactions are missing)."
+        },
+        "causalModel": {
+          "type": "string",
+          "description": "Required when basis=ms_native."
+        },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "note": { "type": "string" }
+      }
+    },
+    "agentF2": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["agentHolon", "reactions", "evidence"],
+      "properties": {
+        "agentHolon": { "type": "string", "minLength": 1 },
+        "reactions": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "note": { "type": "string" }
+      }
+    },
+    "whyImport": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "why", "origin", "translated", "evidence"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "why": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The imported explanation of why something happened."
+        },
+        "origin": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Where the explanation comes from (an actor's account, another theory, a foreign framework)."
+        },
+        "translated": {
+          "type": "boolean",
+          "description": "Whether the foreign why was translated into this case's coordination terms. false is a hard finding."
+        },
+        "translation": {
+          "type": "string",
+          "description": "The translated content. Required when translated=true."
+        },
+        "evidence": { "$ref": "#/$defs/evidenceList" },
+        "note": { "type": "string" }
+      }
+    },
+    "unknown": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "question", "whyUnresolved", "whatWouldResolve", "module"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "question": { "type": "string", "minLength": 1 },
+        "whyUnresolved": { "type": "string", "minLength": 1 },
+        "whatWouldResolve": { "type": "string", "minLength": 1 },
+        "module": {
+          "type": "string",
+          "enum": [
+            "nested_loop",
+            "pin_mu",
+            "stability_gradient",
+            "core_periphery",
+            "de_yi",
+            "macrosystemic_consensus",
+            "evidence",
+            "case"
+          ]
+        },
+        "type": {
+          "type": "string",
+          "enum": ["empirical", "conceptual", "normative", "institutional", "reflexive"],
+          "description": "Gap type in the register. Defaults to empirical when omitted."
+        },
+        "note": { "type": "string" }
+      }
+    },
+    "falsifier": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "claim", "test", "wouldShow"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "claim": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The case claim this falsifier tests."
+        },
+        "test": {
+          "type": "string",
+          "minLength": 1,
+          "description": "A concrete observation or record that would falsify the claim. Vague 'more research' is flagged."
+        },
+        "wouldShow": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What the observation would show about the claim."
+        },
+        "note": { "type": "string" }
+      }
+    }
+  }
+}

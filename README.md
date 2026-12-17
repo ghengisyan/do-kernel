@@ -1,13 +1,56 @@
-# DO Kernel
+# DO Kernel + EC Kernel
 
-**Author:** Yan Yan  
+**Authors:** Yan Yan (DO Kernel) · EC Kernel byline: Lin Suwen / 林素问  
 **License:** MIT
 
-> **Status: ALPHA (0.1.0, research prototype).** The kernel checks structure, not truth; it
-> assigns no legitimacy score and no De score. Interfaces, schemas and the distribution
-> pipeline may change without notice. See [STATUS.md](STATUS.md) for what alpha means and the
-> informal beta exit criteria. The `ec/` automation pipeline is an even earlier
-> agent-in-the-loop alpha.
+> **Status: ALPHA (research prototype).** DO Kernel 0.1.0; EC Kernel 0.2.0 (schema 0.2); one
+> repository (package version 0.2.0). The kernels check structure, not truth; they assign no
+> legitimacy score and no De score. Interfaces, schemas and the distribution pipeline may
+> change without notice. See [STATUS.md](STATUS.md) for what alpha means and the informal
+> beta exit criteria. The `ec/` automation pipeline is an even earlier agent-in-the-loop
+> alpha.
+
+## One repository, two kernels
+
+| | DO Kernel | EC Kernel |
+|---|---|---|
+| Object | discourse contract: claims, promises, risk transfer, funding, buyer of last resort | nested asynchronous f-cycles across levels, selection, stability gradient, core–periphery, De-Yi, macrosystemic consensus |
+| Lean | `kernel/ECKernel.lean` and `kernel/suite/` | `kernel/ec/` — Lean 4 core for the nested asynchronous f-cycle and pin-mu selection |
+| Python | `do_kernel/` | `ec_kernel/` — schema validation, evidence/gaps, brief/ledger, and differential oracle |
+| Public voice | Kairos Vale (DO reports / EC Commentary) | Lin Suwen / 林素问 (*The Plain Questions — EC Kernel Essays*) |
+| Docs | this README, `SKILL.md`, `references/` | [`docs/ec/README.md`](docs/ec/README.md), `references/ec/` |
+| Tests | `tests/` | `ec_tests/` |
+| Case dossiers | `reports/cases/` | `reports/ec-cases/` |
+
+**Required order for an EC essay:** research packet → payload → **Lean EC kernel passes** →
+approved brief → fresh staff writer (`writer-note.md`, then `essay.md` + `thread.md`) →
+`scripts/writing_checks.py` → independent critic + fact-check → human legal/editorial review
+→ publish only with user approval. **No essay is drafted before the Lean kernel passes and
+the brief is approved.**
+
+**Staff writers are repository-resident.** [`writers/staff.json`](writers/staff.json) is the
+machine-readable roster; `writers/lin-suwen.md`, `writers/kairos-vale.md`, and
+`writers/yan-yan.md` are the voice guides; [`writers/sanity-checks.md`](writers/sanity-checks.md)
+is the gate that blocks context-window leakage, framework jargon in public prose, and
+thesis-less writing. The writer receives only the approved brief, the approved source packet,
+their writer guide, and the gate. No research chat, payload, prior essays, or other cases.
+
+**Where this sits in the corpus.** The conceptual order is **the Laozi book → the ontology /
+philosophy module → the kernels**. The companion
+[Laozi Inspired Philosophy](https://github.com/ghengisyan/laozi-inspired-philosophy) starts with
+[`Author's Preface ReadFirst.md`](https://github.com/ghengisyan/laozi-inspired-philosophy/blob/main/Author%27s%20Preface%20ReadFirst.md)
+and the Laozi Silkscroll reading; the kernels are tools made from that seed, not the source of
+the philosophy. See [`CORPUS.md`](CORPUS.md) for the local paths and the consequences for the
+writing gate. The public essays use plain English and do not borrow the corpus as authority.
+
+The pre-Lean Chen Jining essay and thread are archived under
+[`reports/ec-cases/chen-jining/draft-pre-lean/`](reports/ec-cases/chen-jining/draft-pre-lean/)
+and **must not be published**. The merge history and source commits are recorded in
+[`MERGE-NOTE.md`](MERGE-NOTE.md).
+
+---
+
+## DO Kernel
 
 An implementation of the Discourse Ontology (DO) "1P contract" pipeline described in
 the notes in this folder, built to run on real documents and to improve from user
@@ -81,6 +124,12 @@ There are two ways to use it:
 
 The kernel can be invoked and chained by whatever agent harness is running; it does not
 schedule itself. Both paths use the same Lean verifier.
+
+**EC workflow skills.** The repository also ships repo-resident agent skills for the EC
+pipeline under `skills/`: `ec-research` (research packet), `ec-kernel` (Lean + Python
+verification and brief), `staff-writer` (fresh-context writer step and gate), and `ec-publish`
+(post-gate publication only). See [`writers/README.md`](writers/README.md) for the writer
+protocol and [`reports/ec-cases/README.md`](reports/ec-cases/README.md) for the case layout.
 
 ## Kernel suite (pilot)
 
@@ -210,7 +259,8 @@ gates are met; the repository status is **alpha**; see [STATUS.md](STATUS.md).
 
 - Python 3.10+ (tested on Python 3.12, Windows).
 - Lean 4.37.0 via elan and `lean` on `PATH`. The app can also auto-detect a sibling
-  `.lean/elan` toolchain. See [kernel/README.md](kernel/README.md).
+  `.lean/elan` toolchain. See [kernel/README.md](kernel/README.md). The EC Lean core under
+  `kernel/ec/` uses the same toolchain.
 - Optional: `lxml` for better HTML extraction and `pypdf` for PDF input. Without `lxml`,
   the HTML parser falls back to stdlib.
 - An OpenAI-compatible LLM endpoint for live extraction and public report writing:
@@ -599,6 +649,18 @@ public-report validation (including audit-leakage and antithetical-template chec
 report-brief assembly, the brief-driven writer prompt, and end-to-end pipeline runs with a
 scripted LLM.
 
+The EC suite (schema, evidence, gap register, six keyword modules, brief/ledger, writing
+gate, staff-writer roster, and the Lean/Python differential test) is separate and uses the
+merged tree:
+
+```powershell
+python -m unittest discover -s ec_tests -v
+```
+
+The writing gate is `scripts/writing_checks.py`; see
+[`writers/sanity-checks.md`](writers/sanity-checks.md). The Lean EC result is produced by
+`scripts/ec_verify.py` and recorded in `reports/ec-cases/<slug>/lean_result.json`.
+
 The Lean kernel has its own acceptance script:
 
 ```powershell
@@ -614,12 +676,25 @@ do-kernel/
 ├── do_kernel/            Python package (CLI, pipeline, storage, learning, web)
 ├── kernel/               self-contained Lean 4 verifier + samples + contract gate
 │   └── suite/            pilot multi-kernel suite: manifest, schemas, four Lean kernels, samples
+│   └── ec/               EC Kernel Lean 4 structural core (nested asynchronous f-cycle + pin-mu)
+├── ec_kernel/            EC Kernel Python package (schema, evidence, gaps, brief, ledger, oracle)
+├── schema/               EC payload JSON Schema 0.2
+├── writers/              repo-resident staff writers: roster, voice guides, prompts, sanity-checks gate
+├── skills/               repo-resident EC workflow skills (research, kernel, staff-writer, publish)
+├── scripts/              writing_checks.py, ec_verify.py, prepare_writer.py
 ├── ec/                   alpha research-to-publication pipeline: watch, queue, CUA publisher, GitHub sync, skills
 ├── examples/             synthetic quick-start example and the worked Ant run snapshot
+│   └── ec/               EC template payload and guide
 ├── reports/              public reports; reports/cases/<slug>/ holds briefs, dossiers, and suite outputs; reports/archive/v0/ holds the superseded first reports
+│   └── ec-cases/         EC Kernel cases; pre-Lean Chen Jining drafts are under draft-pre-lean/
+├── reviews/              pre-Lean EC critic reviews; current EC reviews use writers/prompts/ec-critic.md
 ├── reports/story-scopes.json  aggregated story scopes for the philosophy corpus
 ├── references/           extraction, coordination, kernel suite, report, philosophy, register, rubric
+│   └── ec/               EC Kernel spec, f-step semantics, six keyword modules
 ├── tests/                standard-library unittest suite and fixtures
+├── ec_tests/             EC Kernel tests, fixtures, writer roster and writing-gate tests
+├── docs/ec/              EC Kernel README, STATUS, AUTHORS, CHANGELOG, merge history
+├── MERGE-NOTE.md         how the EC repository was folded into this repository
 ├── LICENSE               MIT
 ├── .env.example          provider configuration template
 └── README.md

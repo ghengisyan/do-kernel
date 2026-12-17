@@ -1,0 +1,232 @@
+{
+  "nested_response_before_event": {
+    "schemaValid": true,
+    "hardCodes": [
+      "ResponsePrecedesEvent"
+    ],
+    "softCodes": [],
+    "gapIds": []
+  },
+  "nested_forward_skip": {
+    "schemaValid": true,
+    "hardCodes": [
+      "InvalidAscend"
+    ],
+    "softCodes": [],
+    "gapIds": [
+      "CASE-OPEN-H0"
+    ]
+  },
+  "nested_f4_only_with_residual": {
+    "schemaValid": true,
+    "hardCodes": [
+      "F4OnlyClosureWithResidual"
+    ],
+    "softCodes": [
+      "UnresolvedResidual"
+    ],
+    "gapIds": [
+      "CASE-RESIDUAL-H0"
+    ]
+  },
+  "nested_descent_unclosed_wrap": {
+    "schemaValid": true,
+    "hardCodes": [
+      "InvalidWrap",
+      "UnclosedDescent"
+    ],
+    "softCodes": [],
+    "gapIds": []
+  },
+  "nested_open_snapshot_clean": {
+    "schemaValid": true,
+    "hardCodes": [],
+    "softCodes": [],
+    "gapIds": [
+      "CASE-OPEN-H2",
+      "CASE-NODESCENT"
+    ]
+  },
+  "nested_dormant_cycle": {
+    "schemaValid": true,
+    "hardCodes": [],
+    "softCodes": [],
+    "gapIds": [
+      "CASE-NODESCENT"
+    ]
+  },
+  "nested_step_dating_unsourced": {
+    "schemaValid": true,
+    "hardCodes": [],
+    "softCodes": [],
+    "gapIds": [
+      "CASE-STEP-DATING"
+    ]
+  },
+  "pinmu_no_selector": {
+    "schemaValid": true,
+    "hardCodes": [
+      "NoSelector"
+    ],
+    "softCodes": [],
+    "gapIds": []
+  },
+  "pinmu_selection_without_criterion": {
+    "schemaValid": true,
+    "hardCodes": [
+      "SelectionWithoutCriterion"
+    ],
+    "softCodes": [],
+    "gapIds": []
+  },
+  "pinmu_inversion": {
+    "schemaValid": true,
+    "hardCodes": [],
+    "softCodes": [
+      "SelectorInversion"
+    ],
+    "gapIds": []
+  },
+  "pinmu_external_selector": {
+    "schemaValid": true,
+    "hardCodes": [],
+    "softCodes": [],
+    "gapIds": [
+      "CASE-PINMU-PM1-EXTERNAL"
+    ]
+  },
+  "gradient_core_merely_suppresses": {
+    "schemaValid": true,
+    "hardCodes": [],
+    "softCodes": [
+      "CoreMerelySuppresses"
+    ],
+    "gapIds": [
+      "CASE-GRAD-SUPPRESSION"
+    ]
+  },
+  "core_premature_consensus": {
+    "schemaValid": true,
+    "hardCodes": [
+      "PrematureConsensus"
+    ],
+    "softCodes": [],
+    "gapIds": []
+  },
+  "core_calcified_sensor": {
+    "schemaValid": true,
+    "hardCodes": [],
+    "softCodes": [
+      "CalcifiedSensor"
+    ],
+    "gapIds": [
+      "CASE-CP-CALCIFIED"
+    ]
+  },
+  "core_integrated_alleged": {
+    "schemaValid": true,
+    "hardCodes": [],
+    "softCodes": [
+      "IntegratedTheoryAlleged"
+    ],
+    "gapIds": [
+      "CASE-CP-INTEGRATED-ALLEGED-T1"
+    ]
+  },
+  "gradient_core_medium_entropy": {
+    "schemaValid": true,
+    "hardCodes": [],
+    "softCodes": [
+      "CoreEntropyNotLow"
+    ],
+    "gapIds": []
+  },
+  "deyi_unowned_residual": {
+    "schemaValid": true,
+    "hardCodes": [],
+    "softCodes": [
+      "UnownedResidual"
+    ],
+    "gapIds": [
+      "CASE-DEYI-DY1-RESIDUAL"
+    ]
+  },
+  "deyi_distributed_residual": {
+    "schemaValid": true,
+    "hardCodes": [],
+    "softCodes": [],
+    "gapIds": [
+      "CASE-DEYI-DY1-RESIDUAL"
+    ]
+  },
+  "deyi_failure_contradiction": {
+    "schemaValid": true,
+    "hardCodes": [
+      "FailureModeContradictsDiagnostic"
+    ],
+    "softCodes": [],
+    "gapIds": []
+  },
+  "ms_single_perspective": {
+    "schemaValid": true,
+    "hardCodes": [
+      "SinglePerspectiveAsMsF2"
+    ],
+    "softCodes": [],
+    "gapIds": []
+  },
+  "ms_incomplete_union": {
+    "schemaValid": true,
+    "hardCodes": [
+      "IncompleteMsF2"
+    ],
+    "softCodes": [],
+    "gapIds": []
+  },
+  "ms_claims_complete_false": {
+    "schemaValid": true,
+    "hardCodes": [],
+    "softCodes": [],
+    "gapIds": [
+      "CASE-MS-PERSPECTIVE"
+    ]
+  },
+  "ms_contested_verified": {
+    "schemaValid": true,
+    "hardCodes": [],
+    "softCodes": [],
+    "gapIds": []
+  },
+  "ms_untranslated_why": {
+    "schemaValid": true,
+    "hardCodes": [
+      "UntranslatedForeignWhy"
+    ],
+    "softCodes": [],
+    "gapIds": []
+  },
+  "evidence_kernel_proves": {
+    "schemaValid": true,
+    "hardCodes": [
+      "KernelProvesPhrase"
+    ],
+    "softCodes": [],
+    "gapIds": []
+  },
+  "evidence_verified_no_evidence": {
+    "schemaValid": true,
+    "hardCodes": [
+      "VerifiedWithoutEvidence"
+    ],
+    "softCodes": [],
+    "gapIds": []
+  },
+  "evidence_reported_no_evidence": {
+    "schemaValid": true,
+    "hardCodes": [
+      "ReportedWithoutEvidence"
+    ],
+    "softCodes": [],
+    "gapIds": []
+  }
+}
