@@ -2,7 +2,7 @@
   "version": 1,
   "persona": "Kairos",
   "editorial_question": "Who bears the residual when the promise fails?",
-  "updated_at": "2026-12-17T06:12:47+08:00",
+  "updated_at": "2026-12-17T08:30:11+08:00",
   "policy": {
     "max_active": 6,
     "one_hot": true,
@@ -111,7 +111,7 @@
           "fetched_at": "2026-12-17T06:12:28+08:00"
         }
       ],
-      "last_checked": "2026-12-17T06:12:47+08:00",
+      "last_checked": "2026-12-17T08:30:11+08:00",
       "required_any": [
         "lutnick",
         "nvidia",
@@ -170,7 +170,7 @@
       "kill": "A credible permanent funding source or a clear bond-market endorsement closes the temporal mismatch. Do not recycle the same case without a new event.",
       "next_action": "Wait for a dated trigger; then refresh the four lenses and compare the official funding path with the market pricing.",
       "signals": [],
-      "last_checked": "2026-12-17T06:12:47+08:00",
+      "last_checked": "2026-12-17T08:30:11+08:00",
       "required_any": [
         "japan",
         "jgb",
@@ -230,7 +230,7 @@
       "kill": "A funded underwriting mechanism with loss data closes the 'missing issuer' reading; a pure think-piece without a new instrument is not a second case.",
       "next_action": "Monitor for a concrete instrument or incident; then test whether representation exists before the rule.",
       "signals": [],
-      "last_checked": "2026-12-17T06:12:47+08:00",
+      "last_checked": "2026-12-17T08:30:11+08:00",
       "required_any": [
         "ai liability",
         "ai insurance",
@@ -301,9 +301,20 @@
             "trump"
           ],
           "fetched_at": "2026-12-16T20:48:34+08:00"
+        },
+        {
+          "candidate_id": "cand-61f399e23649",
+          "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 00:10:30 GMT",
+          "matched": [
+            "bbc"
+          ],
+          "fetched_at": "2026-12-17T08:30:03+08:00"
         }
       ],
-      "last_checked": "2026-12-17T06:12:47+08:00",
+      "last_checked": "2026-12-17T08:30:11+08:00",
       "required_any": [
         "bbc",
         "defamation",
@@ -371,7 +382,7 @@
           "fetched_at": "2026-12-16T20:48:37+08:00"
         }
       ],
-      "last_checked": "2026-12-17T06:12:47+08:00",
+      "last_checked": "2026-12-17T08:30:11+08:00",
       "required_any": [
         "alaska",
         "阿拉斯加"
@@ -436,7 +447,7 @@
           "fetched_at": "2026-12-16T20:48:33+08:00"
         }
       ],
-      "last_checked": "2026-12-17T06:12:47+08:00",
+      "last_checked": "2026-12-17T08:30:11+08:00",
       "required_any": [
         "data breach",
         "cyber breach",

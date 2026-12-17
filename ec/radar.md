@@ -2,7 +2,7 @@
 
 **Persona:** Kairos (working name; rename in `ec/radar.json`)  
 **Editorial question:** Who bears the residual when the promise fails?  
-**Updated:** 2026-12-17T06:12:47+08:00  
+**Updated:** 2026-12-17T08:30:11+08:00  
 **Rule:** No piece without a verified two-sided contradiction. A trigger is a reason to look, not a quota.
 
 **Short list:** 6 active topics (cap 6); one hot. Triggers are reasons to look, not quotas. The radar is refreshed by the daily `watch` sweep.
@@ -12,7 +12,7 @@
 | HOT | [Nvidia / Lutnick: one witness, no public case list](#nvidia-lutnick) | DUE within 24h | 3 |
 | WATCHING | [Japan: visible relief now, missing buyer later](#japan-fiscal-gamble) | Waiting on the FY2027 budget / next BOJ decision / a long-end JGB auction that f | 0 |
 | WATCHING | [AI tail risk: the state makes rules, not underwriting](#ai-tail-risk) | Waiting on a concrete backstop/insurance proposal or a loss event that makes the | 0 |
-| WATCHING | [Trump vs the BBC: who pays for speech risk?](#trump-bbc-defamation) | in 32.7d | 1 |
+| WATCHING | [Trump vs the BBC: who pays for speech risk?](#trump-bbc-defamation) | in 32.6d | 2 |
 | WATCHING | [Alaska schools at $80k a student: who buys the residual?](#alaska-telecom) | Waiting on the carrier response, regulator action, or a second district with com | 1 |
 | WATCHING | [The Range, Wilko, Homebase: who absorbs the data breach?](#customer-data-breaches) | Waiting on ICO/regulator action, a shared-vendor disclosure, or a class action/c | 1 |
 
@@ -105,7 +105,7 @@
 
 - **Id:** `trump-bbc-defamation`
 - **Status:** watching · **priority:** 4
-- **Trigger:** 2027-01-19 (in 32.7d) — Trump deposition in the $10bn BBC lawsuit, scheduled to begin 19 January 2027.
+- **Trigger:** 2027-01-19 (in 32.6d) — Trump deposition in the $10bn BBC lawsuit, scheduled to begin 19 January 2027.
 - **Why:** A $10bn defamation suit turns political speech into a risk-transfer problem: the broadcaster carries the residual; the president is both litigant and state actor. The Jan 19 deposition makes the power asymmetry concrete.
 - **Angle:** Not 'free speech' as a slogan: who is forced to buy insurance against a political adversary, and what does that do to the next investigation? Name the residual and the chilling effect.
 - **Case / pilot:** none
@@ -125,6 +125,7 @@
 
 **Recent signals:**
 - [Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January](https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition) — The Guardian Business — matched: 10bn, bbc, defamation, deposition, lawsuit, trump
+- [My £83 a year pension forecast was a shock - it's never too late to start saving](https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss) — BBC Business — matched: bbc
 
 **Sources:** [The Guardian: Trump agrees to deposition](https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition)
 
