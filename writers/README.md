@@ -96,11 +96,11 @@ Repo-resident agent skills that wrap this flow live under `skills/`:
 ## Commands
 
 Internal working artifacts live outside this repository, in the sibling private workspace
-(`..\DO Kernel-private` by default; `DO_KERNEL_PRIVATE` overrides it). Briefs, writer-input
-bundles, `writer-note.md`, essay/thread drafts, gate reports and reviews belong there. The
-public repo keeps only publishable artifacts, such as a finished case's `essay.md`,
-`thread.md`, `sources.json`, `payload.json`, `verify_result.json` and `lean_result.json`.
-The public-tree guard and hooks block internal paths; see `CONTRIBUTING.md`.
+`..\DO Kernel-private`. Briefs, writer-input bundles, `writer-note.md`, essay/thread drafts,
+gate reports and reviews belong there. The public repo keeps only publishable artifacts,
+such as a finished case's `essay.md`, `thread.md`, `sources.json`, `payload.json`,
+`verify_result.json` and `lean_result.json`. The public-tree guard and hooks block internal
+paths; see `CONTRIBUTING.md`.
 
 Run the writing gate after the writer produces `writer-note.md`, `essay.md`, and `thread.md`:
 
