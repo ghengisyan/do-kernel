@@ -22,6 +22,19 @@
 | Tests | `tests/` | `ec_tests/` |
 | Case dossiers | `reports/cases/` | `reports/ec-cases/` |
 
+**Two frameworks, one source.** The DO Kernel is the **1P contract compiler**: declared
+rhetoric versus execution traces, forced through Lean into a welfare/risk ledger (stripped
+units, unmarked quadrant shifts, unfunded liabilities, the funded underwriter, the sunset
+trigger). The EC Kernel is the **coordination-cycle compiler**: nested asynchronous f-cycles,
+the selector and criterion, the stability gradient, the core–periphery map, the buyer of last
+resort and the residual, and the macrosystemic because-field as union or truncation. Both
+are translations of the original Laozi worldview into contemporary institutions; see
+[`CORPUS.md`](CORPUS.md) and the DO design notes `What to use DO kernel for.md`,
+`Kernel Sample version 2.md`, `kernel code part 2.md`, and `Kernel Part 3.md`. The EC
+counterpart to those design notes is [`What to use EC Kernel for.md`](<What to use EC Kernel for.md>). The Lean core
+currently checks `nested_loop` and `pin_mu`; the Python oracle covers the remaining EC modules
+and the gap register.
+
 **Required order for an EC essay:** research packet → payload → **Lean EC kernel passes** →
 approved brief → fresh staff writer (`writer-note.md`, then `essay.md` + `thread.md`) →
 `scripts/writing_checks.py` → independent critic + fact-check → human legal/editorial review
@@ -45,7 +58,10 @@ writing gate. The public essays use plain English and do not borrow the corpus a
 
 The pre-Lean Chen Jining essay and thread are archived under
 [`reports/ec-cases/chen-jining/draft-pre-lean/`](reports/ec-cases/chen-jining/draft-pre-lean/)
-and **must not be published**. The merge history and source commits are recorded in
+and **must not be published**. The first Lean-first attempt (v1) was rejected by the user as a
+fact-dossier brief and a summary-like essay with AI writing ticks; it is archived under
+[`reports/ec-cases/chen-jining/draft-superseded-v1/`](reports/ec-cases/chen-jining/draft-superseded-v1/)
+and is not current. The merge history and source commits are recorded in
 [`MERGE-NOTE.md`](MERGE-NOTE.md).
 
 ---

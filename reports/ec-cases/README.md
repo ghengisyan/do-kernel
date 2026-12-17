@@ -34,6 +34,7 @@ research packet -> payload -> Lean EC kernel passes
 | `essay.md`, `thread.md` | The public artifacts after the writer has passed the gate and the critic. Never published without the human gates. |
 | `writing_checks.json` | The mechanical writing-gate report. |
 | `draft-pre-lean/` | Archived pre-Lean drafts. **DO NOT PUBLISH.** |
+| `draft-superseded-v1/` | An iteration rejected by the editor/user (case-specific). **DO NOT PUBLISH.** |
 
 Reviews live under `reviews/ec/` (shared across EC cases). Pre-Lean reviews are historical;
 the current critic review for a case is named `reviews/ec/critic-<slug>.md`.

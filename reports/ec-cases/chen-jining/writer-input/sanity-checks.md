@@ -80,12 +80,20 @@ Before drafting, the writer writes `writer-note.md`. Required sections, all non-
 | **Anchor scene** | One concrete detail or receipt the essay opens from or returns to. |
 | **What I will not claim** | No guilt, no motive, no unverified link. |
 
-The critic rejects: no clear thesis; a "both sides" summary with no claim; framework exposition
-as the point; a topic with no stakes; a thesis contradicted by its own evidence; a thesis that
-is only a question; no anchor; no falsifier.
+**The brief carries one approved thesis.** The brief must contain exactly one one-sentence
+thesis and must not offer a menu of optional readings. The writer-note must restate that
+thesis in the writer's own plain words; the essay must carry it through the middle. If the
+writer thinks the thesis is wrong, the writer must flag that to the editor rather than silently
+choose another one.
+
+The critic rejects: no clear thesis; a thesis that drifts from the approved brief; a "both
+sides" summary with no claim; framework exposition as the point; a topic with no stakes; a
+thesis contradicted by its own evidence; a thesis that is only a question; no anchor; no
+falsifier; an essay that reads as a chronology or fact summary rather than an argument.
 
 Gate flags: `POINT_MISSING_NOTE`, `POINT_MISSING_THESIS`, `POINT_MISSING_SECTION`,
-`POINT_THESIS_NOT_ONE_SENTENCE`, `POINT_NO_PERSPECTIVE`, `POINT_NO_FALSIFIER`.
+`POINT_THESIS_NOT_ONE_SENTENCE`, `POINT_NO_PERSPECTIVE`, `POINT_NO_FALSIFIER`,
+`POINT_THESIS_DRIFT`, `BRIEF_MULTIPLE_THESES`.
 
 ## D. Evidence and ethics
 
@@ -106,7 +114,7 @@ Gate flags: `EVIDENCE_KERNEL_PROVES`, `EVIDENCE_GUILT_AS_FACT`, `EVIDENCE_UNKNOW
 
 - One title, continuous prose, one essay. No headings inside the body, no bullet lists, no
   tables, no separate source list, no footnotes, no internal IDs, no status footer.
-- 1,800–2,600 words (body, excluding the title; markdown link URLs are not counted).
+- 1,800–2,400 words (body, excluding the title; markdown link URLs are not counted).
 - No generic AI cadence, no fake intimacy, no purple prose, no listicle, no stacked rhetorical
   questions, no real ending missing.
 - Thread: 8–10 posts, each ≤280 characters including any t.co link, no link in the opening,
@@ -117,6 +125,32 @@ Gate flags: `EVIDENCE_KERNEL_PROVES`, `EVIDENCE_GUILT_AS_FACT`, `EVIDENCE_UNKNOW
 Gate flags: `FORMAT_TITLE`, `FORMAT_HEADINGS`, `FORMAT_LISTS`, `FORMAT_LENGTH`,
 `FORMAT_THREAD_COUNT`, `FORMAT_THREAD_LENGTH`, `FORMAT_THREAD_OPENING_LINK`,
 `FORMAT_THREAD_PLACEHOLDER`, `FORMAT_PROCESS_TALK`.
+
+### AI writing ticks (hard failures where marked)
+
+The essay must read like an argument written by a person, not a model summarizing a dossier.
+The following are failures or review flags:
+
+- **Antithetical templates (failure):** "not X but Y", "This is not a verdict; it is a
+  summary", "It is not A. It is B.", "the question is not X; the question is Y", "was never
+  the problem. The problem was".
+- **Stock scaffolding (failure/review):** "The dramatic rival…", "The quieter rival…", "The
+  quieter temptation…", "That readout contains the episode in miniature", "The overlap of
+  dates is why…", "The record can answer a narrower set of questions", the repeated
+  "It can say… It cannot say…" frame, "This is a claim about…, not a verdict", "not proof of",
+  "a boundary to be named", "not a riddle to be solved with a favourite motive".
+- **Over-hedging (review):** repeating "this is not a finding of guilt", "not proof of",
+  "Unknown" or "the record does not" in every paragraph. Label the key claims once, then
+  argue.
+- **Stock AI phrases (review/failure at the critic):** "at its core", "ultimately", "crucially",
+  "significantly", "more than just", "not just", "in conclusion", "delve", "tapestry",
+  "landscape", "pivotal", "moreover", "furthermore", "navigate", "unpack", "underscores",
+  "testament", "seamless", "transformative", "it is worth noting", "it is important to note".
+
+The writer should state the positive claim directly, use concrete dates, names, amounts and
+verbs, vary sentence length, and end paragraphs by advancing the argument. The gate flags
+these patterns; the critic judges whether the prose still reads like a summary or a list of
+disclaimers.
 
 ## F. Gates after the mechanical check
 

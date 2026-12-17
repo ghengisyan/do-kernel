@@ -1,0 +1,42 @@
+{
+  "case": "reports\\ec-cases\\chen-jining",
+  "writer": "lin-suwen",
+  "series": [
+    "The Plain Questions — EC Kernel Essays"
+  ],
+  "order": [
+    "research-packet",
+    "payload",
+    "lean-verification",
+    "brief",
+    "writer-note",
+    "essay-and-thread",
+    "writing-gate",
+    "independent-critic-and-fact-check",
+    "human-legal-editorial-review",
+    "publish-with-approval"
+  ],
+  "files": {
+    "brief.md": {
+      "source": "reports\\ec-cases\\chen-jining\\brief.md",
+      "sha256": "a855b1e9e4fcafb0894a1f5d21faa101c364444e0443f72d3317da09ccfefedb",
+      "bytes": 82431
+    },
+    "sources.json": {
+      "source": "reports\\ec-cases\\chen-jining\\sources.json",
+      "sha256": "ceaa4fd5e35af5918a9536d5ab915b81ebc32b7f0784da3095c2c7292cfae53c",
+      "bytes": 83792
+    },
+    "lin-suwen.md": {
+      "source": "writers\\lin-suwen.md",
+      "sha256": "a42d4763ffb845f4d4e9beedafec698f183be3e3f5f0d2bf8974819f7a1ccaf7",
+      "bytes": 8363
+    },
+    "sanity-checks.md": {
+      "source": "writers\\sanity-checks.md",
+      "sha256": "b51b02e52cd18e77beb3c9394c4062156e3e5177634e7917864ea429840fefc5",
+      "bytes": 8640
+    }
+  },
+  "note": "These four files are the writer's only inputs. Do not add payload, notes, earlier drafts, or other cases."
+}

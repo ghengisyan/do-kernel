@@ -94,6 +94,7 @@ No guilt, no motive, no unverified link between the inquiry and the chip case.
 def make_brief(extra: str = "") -> str:
     return (
         "# Brief — test case\n\n"
+        "**One-sentence thesis:** The centre removed a local growth model to re-synchronise it with a central discipline loop.\n\n"
         "## The question\nWhat happened?\n\n"
         "## Approved cross-links\n\n"
         f"{extra}\n"
@@ -215,6 +216,40 @@ class WritingCheckTests(unittest.TestCase):
         code, result = self.run_gate()
         self.assertEqual(1, code)
         self.assertIn("BRIEF_NOT_APPROVED", {f["code"] for f in result["failures"]})
+
+    def test_option_menu_brief_fails(self) -> None:
+        brief = make_brief() + "\n## Possible points and perspectives\n\n### Option 1 — test\nAnother thesis.\n"
+        self.files["brief"].write_text(brief, encoding="utf-8")
+        code, result = self.run_gate()
+        self.assertEqual(1, code)
+        self.assertIn("BRIEF_MULTIPLE_THESES", {f["code"] for f in result["failures"]})
+
+    def test_thesis_drift_fails(self) -> None:
+        self.files["note"].write_text(
+            make_note(thesis="Pandas consume bamboo during seasonal migrations."),
+            encoding="utf-8",
+        )
+        code, result = self.run_gate()
+        self.assertEqual(1, code)
+        self.assertIn("POINT_THESIS_DRIFT", {f["code"] for f in result["failures"]})
+
+    def test_antithetical_template_fails(self) -> None:
+        self.files["essay"].write_text(
+            make_essay(extra="This is not a verdict; it is a summary of the public record."),
+            encoding="utf-8",
+        )
+        code, result = self.run_gate()
+        self.assertEqual(1, code)
+        self.assertIn("FORMAT_ANTITHETICAL", {f["code"] for f in result["failures"]})
+
+    def test_stock_scaffold_fails(self) -> None:
+        self.files["essay"].write_text(
+            make_essay(extra="The dramatic rival fills that silence with an AI scandal."),
+            encoding="utf-8",
+        )
+        code, result = self.run_gate()
+        self.assertEqual(1, code)
+        self.assertIn("FORMAT_SCAFFOLD", {f["code"] for f in result["failures"]})
 
 
 if __name__ == "__main__":

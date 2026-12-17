@@ -1,8 +1,10 @@
-# Chen Jining case — EC Kernel rebuild
+# Chen Jining case — EC Kernel rebuild (v2)
 
 **Case id:** `chen-jining-2026` · **As of:** 17 December 2026 · **Byline:** Lin Suwen / 林素问 ·
-**Series:** *The Plain Questions — EC Kernel Essays* · **Status:** rebuilt, reviewer-passed,
-awaiting mandatory human legal/editorial review. **Not published.**
+**Series:** *The Plain Questions — EC Kernel Essays* · **Status:** v2 rebuilt; Lean and Python
+clean; approved Lean/philosophy-derived brief; fresh staff writer; writing gate passed;
+independent critic **PASS**; **mandatory human legal/editorial review outstanding**.
+**Not published.**
 
 This is the first EC Kernel case, rebuilt under the corrected order:
 
@@ -13,11 +15,13 @@ research packet -> payload -> Lean EC kernel passes -> approved brief
   -> publish only with user approval
 ```
 
-The pre-Lean essay, thread, brief, author note, self-review and public-report copy are under
-[`draft-pre-lean/`](draft-pre-lean/) and **must not be published**. They were not inputs to
-this rebuild.
+The case is the EC framework's reading of the November 2026 inquiry into Chen Jining and the
+7 December replacement by Zhang Guoqing. The DO Kernel is the sibling **1P contract compiler**;
+the EC Kernel is the **coordination-cycle compiler**. Both are translations of the original
+Laozi worldview into contemporary institutions. See [`CORPUS.md`](../../../CORPUS.md) and
+[`docs/ec/FRAMEWORK.md`](../../../docs/ec/FRAMEWORK.md).
 
-## Current state
+## Current state (v2)
 
 - **Payload:** schema 0.2; 62 sources, 15 holons, 11 boundary events, 1 closure, 1 descent,
   108 mode steps (16 load-bearing, 0 unsourced), 7 pin-mu, 4 De-Yi levels, 9 MS claims,
@@ -26,23 +30,34 @@ this rebuild.
   0 soft findings). The Lean core does not cover the other EC modules; it emits no gap
   register.
 - **Python oracle:** clean; 0 hard errors, 0 soft warnings; 81 gaps (27 static + 54 case);
-  13 open + 2 dormant cycles.
-- **Brief:** approved Lean-derived brief; includes the Lean result hash, the Python
-  verification reference, source labels, legal flags, and three optional readings. The
-  writer chose the first.
-- **Writer:** fresh Lin Suwen context received only the four files in [`writer-input/`](writer-input/).
-  The writer-note is approved; the essay and thread were written from the brief and source
-  packet only.
+  13 open + 2 dormant cycles; one `f4_only` closure (CL-H12-1).
+- **Brief:** the 29,970-byte v2 brief: one thesis, one central finding, the Lean-verified
+  structure, the philosophy spine, the DO/EC two-framework lineage, and a “what the kernel
+  forces the case to show” section with five emergent questions. It replaces the 82 KB v1
+  fact dossier.
+- **Writer:** a fresh DeepSeek subagent (`deepseek-official/deepseek-flash`) received only
+  the four files in [`writer-input/`](writer-input/). The writer-note restates the brief's
+  thesis; the essay and thread are written from the brief and source packet only.
 - **Writing gate:** exit 0; `passed: true`; 0 failures. One review flag:
   `FORMAT_THREAD_PLACEHOLDER` (`[ESSAY]` in non-opening post 10, to be replaced only after
-  publication). Essay 2,045 words; 10 thread posts; 28 inline source URLs.
-- **Independent critic/fact-check:** `PASS` after a post-revision addendum addressing two
-  blocking factual/evidence-label items. See
-  [`reviews/ec/critic-chen-jining-lean-r3.md`](../../../reviews/ec/critic-chen-jining-lean-r3.md).
-  Its earlier `REVISE` verdict and post-revision hashes are preserved there.
-- **Human legal/editorial review:** **outstanding.** Mandatory for the Huang and Shuoyao
-  passages, and for the WSJ "Xi frustration" material and final copy. The critic does not
+  publication). Essay **2,269 words**; 10 thread posts; 34 inline source URLs.
+- **Independent critic/fact-check:** **PASS**, no blocking items; post-copyedit addendum
+  confirms the verdict. Review:
+  [`reviews/ec/critic-chen-jining-lean-r4.md`](../../../reviews/ec/critic-chen-jining-lean-r4.md).
+  Non-blocking notes remain in the review; none is a blocking factual or process finding.
+- **Human legal/editorial review:** **outstanding.** Mandatory for the Huang,
+  Shuoyao/Songjiang, WSJ, CSRC/fund and BIS passages and for final copy. The critic does not
   grant this sign-off, and nothing here authorizes publication.
+
+### Superseded versions
+
+- **v1** (the first Lean-first attempt) was rejected by the user: its brief was an 82 KB fact
+  dossier with three optional readings, and its essay read like a summary with no point and
+  AI writing ticks. It is archived under
+  [`draft-superseded-v1/`](draft-superseded-v1/) and its critic PASS is historical
+  (`reviews/ec/critic-chen-jining-lean-r3.md`). **Not current; not publishable.**
+- **Pre-Lean drafts** (essay, thread, brief, author note, self-review, public-report copy) are
+  under [`draft-pre-lean/`](draft-pre-lean/). **Not publishable.**
 
 ## Files
 
@@ -57,17 +72,14 @@ this rebuild.
 | `lean_result.json` | Hashed Lean-core result wrapper: `nested_loop` + `pin_mu`, clean. |
 | `kernel_brief.md`, `kernel_ledger.md` | Python-generated internal brief and claim ledger. |
 | `kernel-feedback.md` | What using the kernel taught the case team; schema/check gaps. |
-| `brief.md` | Approved Lean-derived brief; the writer's only case input. |
-| `writer-input-manifest.json` | Manifest of the four writer inputs; `writer-input/` contains exactly `brief.md`, `sources.json`, `lin-suwen.md`, `sanity-checks.md`. |
+| `brief.md` | v2 approved Lean/philosophy-derived brief; the writer's only case input. |
+| `writer-input-manifest.json` | Manifest of the four writer inputs. `writer-input/` contains exactly `brief.md`, `sources.json`, `lin-suwen.md`, `sanity-checks.md`. |
 | `writer-run/` | The writer's reviewed working copies (`writer-note.md`, `essay.md`, `thread.md`, `writing_checks.json`). The critic's hashes refer to these paths. |
 | `writer-note.md`, `essay.md`, `thread.md` | Final copies promoted from `writer-run/`; identical bytes and hashes. |
 | `writing_checks.json` | Mechanical gate report for the final text. |
-| `draft-pre-lean/` | Archived pre-Lean essay, thread, brief, author note, self-review and public-report copy. **DO NOT PUBLISH.** |
-| `../../../reviews/ec/critic-chen-jining-lean-r3.md` | Independent critic/fact-check, with post-revision addendum (PASS). |
-
-Reviews live under `reviews/ec/`. The pre-Lean `critic-chen-jining.md`, `critic-re-review.md`,
-`kernel-response.md` and `lead-response.md` are historical; they are not clearance for the
-rebuilt text.
+| `draft-superseded-v1/` | Rejected v1 brief/essay/thread/writer outputs. **Do not publish.** |
+| `draft-pre-lean/` | Archived pre-Lean essay, thread, brief, author note, self-review and public-report copy. **Do not publish.** |
+| `../../../reviews/ec/critic-chen-jining-lean-r4.md` | Current independent critic/fact-check, with post-copyedit addendum (PASS). |
 
 ## Hashes
 
@@ -75,33 +87,31 @@ rebuilt text.
 |---|---|
 | `payload.json` | `976155248988adbea9e62aa37fa67b6011ea8cf38860915eeb6c0a44c6a5ef42` |
 | `sources.json` | `ceaa4fd5e35af5918a9536d5ab915b81ebc32b7f0784da3095c2c7292cfae53c` |
-| `brief.md` | `a855b1e9e4fcafb0894a1f5d21faa101c364444e0443f72d3317da09ccfefedb` |
+| `brief.md` | `cdf33b293e13ebabca09d26525144d3bdc81bf37b2da38f915f8d3373d6b4ab2` |
 | `lean_result.json` (wrapper) | `ca130cfdb0a51e347d9518745ea76b76298613270835baeecb32914df2030e73` |
 | `leanResultSha256` (Lean stdout) | `f254474b06390356e16537b57461adfaefd6ac94fd631e3c6403df4d8846c3f9` |
 | `verify_result.json` | `de12fde203bb6088f75415675af3f0d54807383ea8ead9377709156857941528` |
-| `writer-note.md` | `147df1de2cc639b14d7183cb93c05d76b38cc9c6f8ebc34055c833a7cf26f4c2` |
-| `essay.md` | `e2f193f6e0a59ad9c49d2b466d24632c81820fbae82d70e9068d069219574153` |
-| `thread.md` | `877b9c2145130e414be46aa5c6e9f1c86066773300dc8093ba503c2669c051d7` |
-| `writing_checks.json` | `ef5e56218233b62071f11df53a310b0112baa2ef044ce40a836aae6ee89e13b3` |
+| `writer-note.md` | `d433d0da6671c767b410fa32d959c5fe347fd7f339c4c631b73d0864b093a1c4` |
+| `essay.md` | `a40bf1709dd6d5c2d52ec1d42ba2b81333b50ea9ca372d048a3fe11954f48e2c` |
+| `thread.md` | `52e8ec736d36350202b28c159cd32a9ac726b44b8ae488eee39de51fc0479d01` |
+| `writing_checks.json` | `eafaf55a15d48a937c3a2adab1d3bf17ab86087f755f23f5e7c5419ee4351329` |
+| `reviews/ec/critic-chen-jining-lean-r4.md` | `4e74de867093c007d8a0c76c01567495c0a41e59cf5c8e4609ca676a7b4f0be0` |
 
 ## The argument in one paragraph
 
-On 7 December 2026 the party centre replaced Chen Jining as Shanghai party secretary and, in
-the same official readout, restated the city's "five centres" growth mission and its
-discipline language. The record therefore shows what the centre did — replaced the person,
-kept the stated mission, left the reported costs to firms, banks, the city and the 2027
-horizon, and published no reason for the inquiry — but not why it acted. The dramatic rival
-converts a suggestive sequence (the BIS blacklist, the Songjiang hearing listing, the
-reported rack and collateral, the fund review, the IPO halts, the WSJ frustration account)
-into a confirmed AI scandal; the quieter temptation treats official silence as a complete
-explanation or treats the replacement as proof that the growth model was discarded. Neither
-is established by the record. The essay holds those limits: Chen is under investigation and
-was replaced as party secretary, not expelled or formally removed from the Politburo; no
-official has linked the inquiry to AI, Nvidia, the succession or any reported incident; the
-crucial links and outcomes are Unknown.
+The party centre is re-selecting Shanghai's growth model, not losing control: it is rejecting
+Chen Jining, the variation it chose, against a discipline criterion, while retaining the
+stated growth mission and leaving the bill with the firms, banks and the 2027 political field
+— a pattern the record shows but does not explain. The party centre is the buyer of last
+resort for the growth–discipline contradiction: it closes the personnel question, keeps the
+mission, leaves the cause unpublished, and distributes the residual across the Shanghai AI
+complex, banks and funds, the city's political pipeline and the 2027 field. The because-field
+is plural; single-cause stories — the Nvidia scandal, a factional purge, Xi's whim, official
+silence as a complete explanation — are perspective truncations. The record establishes the
+action, not the motive.
 
-The structural reading behind that argument is in the approved `brief.md`; the essay itself
-uses plain English and no framework vocabulary.
+The structural reading behind that argument is in the approved `brief.md`; the essay uses
+plain English and no framework vocabulary.
 
 ## What this case does not claim
 
@@ -141,9 +151,8 @@ The Lean toolchain is at `D:\2027Vault\.lean`; set `ELAN_HOME=D:\2027Vault\.lean
 
 ## Release checklist (before any publication)
 
-- Human legal/editorial review of every Huang and Shuoyao passage, and of the WSJ "Xi
-  frustration" material, the reported CSRC/IPO/collateral material, and final
-  headline/standfirst/social copy. The critic's addendum is not that review.
+- Human legal/editorial review of every Huang, Shuoyao/Songjiang, WSJ, CSRC/fund and BIS
+  passage, and of final headline/standfirst/social copy. The critic's PASS is not that review.
 - Confirm the legal and factual status has not changed after the 17 December 2026 cutoff.
 - Replace `[ESSAY]` in thread post 10 with the published URL only after the essay is
   published; recheck the 280-character limit and re-run the gate.

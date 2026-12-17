@@ -48,6 +48,11 @@ See [`reports/ec-cases/README.md`](../../reports/ec-cases/README.md),
 The conceptual order of the corpus remains **the Laozi book → the ontology/philosophy module
 → the kernels**; see [`CORPUS.md`](../../CORPUS.md) and the companion corpus's `Author's
 Preface ReadFirst.md`. The rebuild changes the tool architecture, not that order.
+The DO Kernel is the 1P contract compiler designed in `What to use DO kernel for.md`,
+`Kernel Sample version 2.md`, `kernel code part 2.md` and `Kernel Part 3.md`; the EC Kernel is
+the sibling coordination-cycle compiler. Both are translations of the Laozi worldview into
+contemporary institutions. See [`What to use EC Kernel for.md`](<../../What to use EC Kernel for.md>)
+and [`docs/ec/FRAMEWORK.md`](FRAMEWORK.md).
 
 ## Outcome (17 December 2026)
 
@@ -55,10 +60,14 @@ Preface ReadFirst.md`. The rebuild changes the tool architecture, not that order
   payload; it covers all 68 registered `nested_loop` + `pin_mu` codes. The differential test
   is green against the Python oracle.
 - The Chen payload is clean in Lean (`nested_loop` + `pin_mu`) and clean in the Python oracle
-  (0 hard, 0 soft; 81 gaps). `lean_result.json` and the approved `brief.md` are recorded.
-- The fresh Lin Suwen writer produced `writer-note.md`, `essay.md` (2,045 words) and
-  `thread.md` (10 posts) from the approved brief and source packet only. The mechanical gate
-  passed; the independent critic/fact-check moved from `REVISE` to `PASS` after two blocking
-  items were fixed.
+  (0 hard, 0 soft; 81 gaps). `lean_result.json` is recorded.
+- The first Lean-first brief and essay (v1) were rejected by the user as an 82 KB fact
+  dossier and a summary with no point. They are archived under
+  `reports/ec-cases/chen-jining/draft-superseded-v1/` and are not current.
+- The v2 brief is the 29,970-byte, one-thesis Lean/philosophy-derived reading. The fresh Lin
+  Suwen writer produced `writer-note.md`, `essay.md` (2,269 words) and `thread.md` (10 posts)
+  from the approved brief and source packet only. The mechanical gate passed (one expected
+  `[ESSAY]` placeholder flag); the independent critic/fact-check is `PASS` with no blocking
+  items, confirmed after copy edits.
 - **Mandatory human legal/editorial review remains outstanding.** Nothing was published,
   scheduled, or pushed.

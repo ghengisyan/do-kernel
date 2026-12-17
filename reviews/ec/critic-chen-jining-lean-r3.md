@@ -1,5 +1,10 @@
 # Independent critic and fact-check — Chen Jining, Lean rebuild r3
 
+> **SUPERSEDED 17 December 2026.** This review covers the first Lean-first attempt (v1),
+> whose brief was rejected by the user as an 82 KB fact dossier and whose essay was rejected as
+> a summary with no point. It is retained as history and is **not clearance** for the current
+> case. The current review is `reviews/ec/critic-chen-jining-lean-r4.md`.
+
 **Review date:** 17 December 2026  
 **Scope:** `writer-run` essay, thread and writer-note; approved brief and source packet; payload, Python verification and Lean result. I did not read the pre-Lean drafts, pre-Lean reviews, or another case.
 

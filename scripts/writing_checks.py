@@ -120,15 +120,73 @@ PRIOR_CASES = [
 AI_CADENCE = [
     r"\bdelv(?:e|ing|ed)\b",
     r"\btapestry\b",
-    r"\bin today'?s\b",
+    r"\blandscape\b",
+    r"\bpivotal\b",
     r"\bit is worth noting\b",
+    r"\bit is important to note\b",
     r"\bin conclusion\b",
+    r"\bat its core\b",
+    r"\bthe bottom line\b",
+    r"\bnot just\b",
+    r"\bmore than just\b",
+    r"\bnavigat(?:e|ing|ed)\b",
+    r"\bunpack(?:s|ing|ed)?\b",
+    r"\bunderscor(?:e|es|ing|ed)\b",
+    r"\btestament\b",
+    r"\brobust\b",
+    r"\bseamless\b",
+    r"\btransformative\b",
+    r"\bin today'?s\b",
+    r"\brealm\b",
+    r"\bprofound\b",
+    r"\bunprecedented\b",
+    r"\bnotably\b",
+    r"\bultimately\b",
+    r"\bcrucially\b",
+    r"\bsignificantly\b",
+    r"\bin summary\b",
+    r"\bthis (?:essay|report)\b",
+    r"\bas we have seen\b",
     r"\blet us\b",
+    r"\bit is clear that\b",
+    r"\barguably\b",
     r"\bmoreover\b",
     r"\bfurthermore\b",
     r"\ba testament to\b",
     r"\bnavigate the (?:complex|landscape)\b",
 ]
+
+ANTITHETICAL_PATTERNS = [
+    r"\bnot\s+(?:a|an|the)\s+[^.;!?]{1,80}?\bbut\s+(?:a|an|the|to)\b",
+    r"\b(?:it|this|that)\s+is\s+not\s+[^.;!?]{1,80}?;\s*(?:it|this|that)\s+is\b",
+    r"\b(?:it|this|that)\s+is\s+not\s+[^.;!?]{1,80}?\.\s*(?:It|This|That)\s+is\b",
+    (
+        r"\b(?:is|was|are|were)(?:n't|\s+(?:never|not))\s+(?:the\s+)?"
+        r"(problem|question|issue)\b[^.!?;:]{0,80}[.!?;:]\s*(?:the\s+)?\1\s+(?:is|was|lies)\b"
+    ),
+    r"\b(?:the\s+)?question\s+is\s+not\b",
+]
+
+STOCK_SCAFFOLD_PATTERNS = [
+    r"\bthe dramatic rival\b",
+    r"\bthe quieter (?:rival|temptation)\b",
+    r"\bcontains the episode in miniature\b",
+    r"\bthe overlap of dates is why\b",
+    r"\bthe record can answer a narrower set of questions\b",
+    r"\ba boundary to be named\b",
+    r"\bnot a riddle to be solved\b",
+    r"\bthis is a claim about\b",
+    r"\bthe pattern to keep in view\b",
+]
+
+STOPWORDS = set(
+    """a an the and or but if then than that this these those with from into over under after before
+    while when where what which who whom whose why how is are was were be been being am do does did
+    done have has had will would shall should can could may might must not no nor only also just
+    about above across against along among around at by for in of off on out per since through to
+    toward up upon via as it its they them their there here we our you your he him his she her
+    because so such other some any each every more most less many much few own same""".split()
+)
 
 REQUIRED_NOTE_SECTIONS: list[tuple[str, str]] = [
     ("thesis", "POINT_MISSING_THESIS"),
@@ -285,6 +343,56 @@ def is_negated(text: str, start: int, window: int = 80) -> bool:
     )
 
 
+def content_words(text: str) -> set[str]:
+    words = re.findall(r"[a-z0-9][a-z0-9'\-]*", strip_markdown(text).lower())
+    return {w for w in words if len(w) >= 4 and w not in STOPWORDS}
+
+
+def extract_brief_thesis(brief: str) -> str:
+    for line in brief.splitlines():
+        match = re.search(r"one-sentence thesis[^\n]{0,30}?(?:[:：]|—|–|-)\s*(.+)$", line, re.I)
+        if match:
+            return match.group(1).strip().strip("*").strip()
+    return ""
+
+
+def check_brief_thesis(brief: str, note: str, report: Report) -> None:
+    if re.search(r"\bOption\s+1\b", brief, re.I) or re.search(
+        r"Possible points and perspectives|candidate one-sentence theses", brief, re.I
+    ):
+        report.fail(
+            "BRIEF_MULTIPLE_THESES",
+            "brief offers a menu of readings/options; it must carry one approved thesis",
+        )
+    brief_thesis = extract_brief_thesis(brief)
+    if not brief_thesis:
+        report.fail(
+            "BRIEF_NO_SINGLE_THESIS",
+            "brief has no extractable 'one-sentence thesis' line",
+        )
+        return
+    note_sections = split_note_sections(note)
+    note_thesis = (find_note_section(note_sections, "thesis") or "").strip()
+    brief_words = content_words(brief_thesis)
+    note_words = content_words(note_thesis)
+    common = brief_words & note_words
+    report.checks["brief_thesis_words"] = sorted(brief_words)
+    report.checks["note_thesis_words"] = sorted(note_words)
+    report.checks["thesis_overlap"] = sorted(common)
+    if note_words and len(common) < 2:
+        report.fail(
+            "POINT_THESIS_DRIFT",
+            "writer-note thesis does not restate the approved brief thesis",
+        )
+    elif note_words:
+        union = brief_words | note_words
+        if union and (len(common) / len(union)) < 0.12:
+            report.flag(
+                "POINT_THESIS_DRIFT",
+                "writer-note thesis shares few substantive terms with the approved brief thesis; verify it is the same claim",
+            )
+
+
 def parse_thread(text: str) -> list[str]:
     items: list[str] = []
     current: list[str] | None = None
@@ -376,8 +484,8 @@ def check_essay(
     # Word count of body, excluding the title and markdown link targets.
     words = re.findall(r"[A-Za-z0-9][A-Za-z0-9'’\-]*", scan_text)
     report.checks["essay_words"] = len(words)
-    if not (1800 <= len(words) <= 2600):
-        report.fail("FORMAT_LENGTH", f"essay body is {len(words)} words; require 1,800–2,600")
+    if not (1800 <= len(words) <= 2400):
+        report.fail("FORMAT_LENGTH", f"essay body is {len(words)} words; require 1,800–2,400")
 
     # Context hygiene: banned framework terms in title and body.
     scan_banned_terms(title_scan, where="title", report=report, allowed_terms=allowed_terms)
@@ -468,6 +576,22 @@ def check_essay(
     for pattern in AI_CADENCE:
         if re.search(pattern, scan_text, re.I):
             report.flag("FORMAT_AI_CADENCE", f"essay uses a generic AI phrase matching {pattern!r}")
+    for pattern in ANTITHETICAL_PATTERNS:
+        for match in re.finditer(pattern, scan_text, re.I):
+            excerpt = scan_text[max(0, match.start() - 40) : match.end() + 40].replace("\n", " ")
+            report.fail(
+                "FORMAT_ANTITHETICAL",
+                f"essay uses an antithetical template matching {pattern!r}",
+                excerpt.strip(),
+            )
+    for pattern in STOCK_SCAFFOLD_PATTERNS:
+        for match in re.finditer(pattern, scan_text, re.I):
+            excerpt = scan_text[max(0, match.start() - 40) : match.end() + 40].replace("\n", " ")
+            report.fail(
+                "FORMAT_SCAFFOLD",
+                f"essay uses stock essay scaffolding matching {pattern!r}",
+                excerpt.strip(),
+            )
     sentences = re.split(r"(?<=[.!?])\s+", scan_text)
     long_sentences = [s for s in sentences if len(s.split()) > 55]
     report.checks["essay_long_sentences"] = len(long_sentences)
@@ -588,6 +712,7 @@ def main(argv: list[str] | None = None) -> int:
     allowed_urls_extra = {u.strip() for u in args.allow_url}
 
     check_writer_note(note, report)
+    check_brief_thesis(brief, note, report)
     check_essay(essay, brief, sources, report, allowed_terms, allowed_urls_extra)
     check_thread(thread, report, allowed_terms)
 

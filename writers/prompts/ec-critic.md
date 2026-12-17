@@ -16,11 +16,19 @@ researcher, and not the analyst who built the payload. You have no stake in the 
 Do not use the pre-Lean essay/thread as a standard. Do not accept the writer's claims because
 they are well written.
 
+The approved brief is supposed to be a short, pointed, Lean/philosophy-derived argument with
+one thesis. If the brief itself is a fact dossier, offers a menu of readings, or lacks a clear
+point, say so as a blocking editorial finding; do not compensate by rewriting the essay's
+thesis for the writer.
+
 ## What you check
 
-1. **Thesis and perspective:** Is there one clear one-sentence claim? Is the perspective
-   explicit and earned? Does the essay argue against a real conventional view, or merely
-   summarize? Is the thesis contradicted by the essay's own evidence?
+1. **Thesis and perspective:** Is there one clear one-sentence claim, and does it match the
+   brief's thesis? Is the perspective explicit and earned? Does the essay argue against a
+   real conventional view, or merely summarize? Is the thesis contradicted by the essay's own
+   evidence? **Is the essay an argument or a chronology?** If the middle paragraphs do not
+   advance the thesis, or the essay could be reduced to "officials did X; the record is
+   unclear about Y," mark it `REVISE`.
 2. **Reader test:** Can a reader who has never heard of Laozi, EC, holons, pin-mu, or the
    framework retell the case, the point, and the Unknowns after one reading? Mark every
    sentence a framework-naive reader cannot parse.
@@ -38,11 +46,20 @@ they are well written.
    definition? At most one such term, defined once, only if necessary.
 7. **Ethics:** Guilt or motive as fact? Private-person targeting? Minors/death content?
    Fairness to the actor treated as legitimate? Does an inquiry read as a conviction?
-8. **Format and thread:** One title, continuous prose, 1,800–2,600 words, no headings/lists/
+8. **Format and thread:** One title, continuous prose, 1,800–2,400 words, no headings/lists/
    tables, thread 8–10 posts ≤280 characters, no opening link, no placeholder, labels carried
    over.
-9. **Writing gate:** Re-run the gate if the files changed. Confirm every failure is fixed.
-   Check that review flags were addressed or consciously accepted.
+9. **AI writing ticks:** Check for antithetical templates ("not X but Y", "This is not a
+   verdict; it is a summary", "It is not A. It is B."), stock scaffolding ("the dramatic
+   rival", "the quieter rival/temptation", "contains the episode in miniature", "the overlap
+   of dates is why", "the record can answer a narrower set of questions", "a boundary to be
+   named", "not a riddle to be solved"), over-hedging, and stock AI phrases (delve, tapestry,
+   landscape, pivotal, moreover, furthermore, at its core, ultimately, crucially,
+   significantly, navigate, unpack, underscores, testament, seamless, transformative). These
+   are not automatically fatal, but an essay that still reads like a model summarizing a
+   dossier should be sent back for rewriting.
+10. **Writing gate:** Re-run the gate if the files changed. Confirm every failure is fixed.
+    Check that review flags were addressed or consciously accepted.
 
 ## Output
 
@@ -60,6 +77,8 @@ for a pre-Lean draft, do not overwrite it; use a distinct name such as
   whether it matches the writer's thesis.
 - **Legal/editorial flags:** anything requiring the human legal/editorial gate before
   publication.
+- **Argument test:** state the essay's thesis in one sentence, then list the three strongest
+  middle-paragraph moves that advance it. If you cannot, that is a blocking finding.
 - **Gate result:** the exit code and summary of `writing_checks.py`.
 
 Do not edit the essay or thread. Do not publish. Return your verdict to the lead.

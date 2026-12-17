@@ -8,15 +8,18 @@
   correction. Do not treat it as current approval.
 - `kernel-response.md` — the kernel's item-by-item response to the r1 review.
 - `lead-response.md` — the pre-Lean P1–P4 fixes record.
-- `critic-chen-jining-lean-r3.md` — **current** independent critic and fact-check for the
-  Lean-first rebuild. Initial verdict `REVISE` (two blocking factual/evidence-label items);
-  post-revision addendum verdict `PASS`, no blocking items. Mandatory human legal/editorial
-  review of the Huang/Shuoyao passages (and final copy) remains outstanding. This review does
-  not authorize publication.
+- `critic-chen-jining-lean-r3.md` — **superseded** review of the v1 Lean-first attempt. Its
+  `PASS` applied to a brief the user rejected as a fact dossier and an essay the user rejected
+  as a summary with no point. It is historical and not clearance for the current case.
+- `critic-chen-jining-lean-r4.md` — **current** independent critic/fact-check for the v2
+  rebuild. Verdict `PASS`, no blocking items, with a post-copyedit addendum confirming
+  `PASS` after the non-blocking precision/copy edits. Mandatory human legal/editorial review
+  remains outstanding; the review does not authorize publication.
 
 New reviews use `writers/prompts/ec-critic.md` and are written as `critic-<slug>.md`. A
 current critic review must name the exact files and hashes it reviewed, check the approved
 brief and source packet, and return `PASS`, `REVISE`, or `REJECT`. It never publishes.
 
-For the Chen Jining rebuild, the pre-Lean file names are kept, so the current review uses the
-distinct name `critic-chen-jining-lean-r3.md`. Never overwrite the historical pre-Lean review.
+For the Chen Jining rebuild, the pre-Lean file names are kept, so each iteration uses a
+distinct name. The current review is `critic-chen-jining-lean-r4.md`. Never overwrite a
+historical review.

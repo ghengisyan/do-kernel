@@ -15,6 +15,21 @@
 > not write the essay, and it does not publish anything. The kernel is a method; the essay
 > is authored by Lin Suwen.
 
+**Where this sits.** The DO Kernel is the **1P contract compiler**: it forces declared rhetoric
+and execution traces into a welfare/risk ledger (stripped units, unmarked quadrant shifts,
+unfunded liabilities, the funded underwriter, the sunset trigger). The EC Kernel is the
+**coordination-cycle compiler**: it forces a case to show its nested asynchronous f-cycles,
+its selector and criterion, its stability gradient (integration versus mere suppression), its
+core–periphery map, its buyer of last resort and residual bearers, and whether its
+macrosystemic because-field is a union or a perspective truncation. Both are translations of
+the original Laozi worldview into contemporary institutions. See
+[CORPUS.md](../../CORPUS.md), [FRAMEWORK.md](FRAMEWORK.md), and the DO design notes in the
+repository root. The EC counterpart is
+[`What to use EC Kernel for.md`](<../../What to use EC Kernel for.md>). The EC kernel is
+not a neutral scorecard; it makes its normative stance explicit and keeps the human in the
+f(7) loop. (The Lean core currently checks `nested_loop` and `pin_mu`; the Python oracle
+covers the remaining modules and the gap register.)
+
 ---
 
 ## Why a second kernel: what DO already covers, and what EC adds
@@ -421,9 +436,12 @@ errors, 0 soft warnings, 81 gaps (27 static + 54 case)**, 15 holons, 11 events, 
 - [`reviews/ec/kernel-response.md`](../../reviews/ec/kernel-response.md) — item-by-item response:
   **fixed / deferred / rejected**, with reasons and where the change lives.
 - [`reviews/ec/critic-chen-jining-lean-r3.md`](../../reviews/ec/critic-chen-jining-lean-r3.md) —
-  the current independent critic and fact-check for the Lean-first Chen Jining rebuild; initial
-  `REVISE` (two blocking items), post-revision addendum `PASS`. Mandatory human
-  legal/editorial review remains outstanding; the review does not authorize publication.
+  the superseded review of the v1 Lean-first attempt (82 KB brief, summary-like essay).
+  Historical only; not clearance for the current case.
+- [`reviews/ec/critic-chen-jining-lean-r4.md`](../../reviews/ec/critic-chen-jining-lean-r4.md) —
+  the current independent critic and fact-check for the v2 rebuild: `PASS`, no blocking items,
+  confirmed by a post-copyedit addendum. Mandatory human legal/editorial review remains
+  outstanding; the review does not authorize publication.
 
 The critic found the kernel genuine (not DO in new clothes) while finding the *positioning*
 overstated the separation from DO and the *brand* collided with EC Commentary (Kairos Vale's
@@ -451,7 +469,7 @@ DO Kernel/ (repository root)
 ├── skills/                    ec-research, ec-kernel, staff-writer, ec-publish
 ├── scripts/                   writing_checks.py, ec_verify.py, prepare_writer.py
 ├── examples/ec/_template/     synthetic minimal payload + guide
-├── reports/ec-cases/          EC cases; Chen Jining rebuild in progress
+├── reports/ec-cases/          EC cases; Chen Jining v2 rebuilt (human review pending)
 ├── reviews/ec/                EC critic reviews (pre-Lean reviews historical)
 ├── ec_tests/                  EC unittest suite + fixtures
 └── docs/ec/                   EC README, STATUS, AUTHORS, CHANGELOG, REBUILD, history bundle

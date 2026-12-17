@@ -1,0 +1,12 @@
+# Thread — What the Centre Kept
+
+1. On 7 Dec 2026, Shanghai's official readout recorded a new party secretary and, in the same meeting, restated the city's "five centres" mission. Chen Jining was replaced. The growth mission stayed. No public account says what the inquiry is for.
+2. The centre can change who runs Shanghai without renaming the goal. It can also leave the reason for an inquiry unpublished. That is the pattern to keep in view: a person displaced, a mission retained, a public explanation missing.
+3. Verified official: Xinhua announced at 19:30 on 24 Nov that Chen was under investigation for "suspected serious violations of discipline and law", with no details. Shanghai's standing committee pledged support that evening. On 7 Dec the Central Committee appointed Zhang Guoqing.
+4. Zhang kept his Vice-Premiership and Politburo seat, the South China Morning Post reported. Its analysts read the dual role as buying time before the 2027 congress. At the cadres meeting he paired "high-quality implementation" with strict party governance.
+5. The dramatic story says an AI scandal brought Chen down. Reports of chip exposure, a fund review and halted IPOs are reported claims, not findings of wrongdoing. No official has linked the inquiry to AI.
+6. The reported securities review and IPO halts were not confirmed by a regulator; the Future Industries Fund disputed part of the report. What Chen is alleged to have done, and the inquiry's outcome, are Unknown.
+7. The quieter temptation is to say the official phrase settles the matter, or that Chen's replacement means his AI programme is being scrapped. Both moves mistake the record. The words give no particulars. The replacement readout kept the mission and the discipline language.
+8. Who bears the cost? These are reported exposures and warnings, not findings of wrongdoing. Pressure sits with firms, a fund and a bank. Analysts warn of risk aversion in private AI and a less predictable 2027 leadership path.
+9. What can the record answer? The inquiry, the support pledge, the replacement and the retained mission are documented. Why Chen was investigated, what the reported chip and fund matters have to do with it, and the outcome all remain Unknown.
+10. What would settle it: a case report with conduct, dates and amounts; court, bank and fund disclosures; the 2027 leadership line-up. Until then the centre has shown what it did, not why. That blank is a boundary, not a motive. [ESSAY]

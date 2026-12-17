@@ -33,10 +33,16 @@ You do not receive the research conversation, the payload, kernel code, `verify_
 notes. Do not ask for them. If a fact is not in the brief or the source packet, it does not
 belong in the essay. If an idea from the method is needed, restate it in plain English.
 
+**The brief is the approved argument.** It contains one thesis and the reasoning that
+supports it. You are the writer, not the thesis inventor: you own voice, opening scene,
+structure, concrete detail and public translation. Restate the brief's thesis in your own
+plain words in `writer-note.md`; do not substitute a safer or different point. If you think
+the brief's thesis is unsupported, stop and tell the editor exactly why.
+
 ## Required process
 
 1. **Write `writer-note.md` first** and stop. It must state:
-   - **Thesis** — one sentence, the claim the essay will defend;
+   - **Thesis** — one sentence, the claim the essay will defend, restating the brief's thesis;
    - **Perspective** — who is speaking, from where, and why this writer is the one to say it;
    - **Audience** — the smart reader who finds the subject opaque;
    - **Stakes** — what the reader should think or do differently, and who bears the cost;
@@ -53,11 +59,15 @@ belong in the essay. If an idea from the method is needed, restate it in plain E
 ## The essay
 
 - **Form:** one title plus continuous prose. No section headings, bullet lists, tables,
-  footnotes, internal IDs, or status footers. 1,800–2,600 words. A real ending, not a summary
+  footnotes, internal IDs, or status footers. 1,800–2,400 words. A real ending, not a summary
   or a slogan.
-- **Thesis first, not framework first.** The opening must make the reader want the answer.
-  State the argument; do not summarize the case neutrally and do not write a "both sides"
-  piece with no claim.
+- **Argue, don't summarize.** The brief gives you a point. The essay must carry it through
+  the middle: show what the centre did, why the selector/criterion reading explains both the
+  replacement and the retained mission, and who carries the bill. Select 15–25 load-bearing
+  facts; do not walk through every event. A chronology is not a point. If the essay can be
+  reduced to "officials did X; the record is unclear about Y," rewrite it.
+- **Thesis first.** The opening must make the reader want the answer. State the argument;
+  do not summarize the case neutrally and do not write a "both sides" piece with no claim.
 - **Show the evidence.** Link every load-bearing factual claim inline to a URL in
   `sources.json` (or an explicitly approved cross-link in the brief). Use the label the
   packet supports: verified, reported, alleged, or Unknown. Never upgrade a reported or
@@ -77,6 +87,17 @@ belong in the essay. If an idea from the method is needed, restate it in plain E
   cadence, no "let us delve," no rhetorical questions stacked as paragraphs, no em-dash
   mannerisms, no preaching, no "purge" as a description unless you are explicitly quoting the
   record, and no official euphemism as an explanation.
+- **No AI ticks.** No antithetical templates ("not X but Y", "This is not a verdict; it is a
+  summary", "It is not A. It is B.", "the question is not X; the question is Y", "was never
+  the problem. The problem was"). No "dramatic rival / quieter rival / quieter temptation"
+  scaffolding. No "that readout contains the episode in miniature", "the record can answer a
+  narrower set of questions", "this is a claim about…, not a verdict", "a boundary to be
+  named", "not a riddle to be solved with a favourite motive". Do not repeat "this is not a
+  finding of guilt" or "not proof of" in every paragraph; label the key claims once and then
+  argue. No tricolon padding, no "more than just", no "at its core", no "ultimately", no
+  "crucially", no "significantly", no stock AI phrases (delve, tapestry, landscape, pivotal,
+  moreover, furthermore, navigate, unpack, underscores, testament, seamless, transformative).
+  Prefer direct assertions and concrete details.
 - **Time is explicit.** Use the dates in the packet. Avoid "recently," "last month," or
   relative time that will age.
 - **Unknown is a conclusion, not a hole.** Where the record is silent, write what is not
@@ -106,6 +127,8 @@ belong in the essay. If an idea from the method is needed, restate it in plain E
 ## Do
 
 - open on a concrete detail;
+- argue the brief's thesis through the middle; let the reader see the selector, the
+  criterion, the retained mission and the cost-bearer;
 - keep time explicit;
 - distinguish report from inference, and verified from reported, alleged, or Unknown;
 - gloss a Chinese term once in plain English, if the piece truly needs one (prefer none);

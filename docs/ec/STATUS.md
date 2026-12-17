@@ -41,14 +41,16 @@ disagree, or cover different ground without averaging. The Chen Jining case curr
 the sibling claim. Disambiguation: DO's verifier is `kernel/ECKernel.lean`; this
 sibling is "EC Kernel" (the `ec_kernel` package).
 
-**Chen Jining rebuild (17 December 2026).** The Lean-first rebuild produced a clean Lean
-core result (`nested_loop` + `pin_mu` scope), a clean Python oracle result (81 gaps), an
-approved Lean-derived brief, a fresh-context Lin Suwen writer-note/essay/thread, a green
-writing gate, and an independent critic/fact-check that moved from `REVISE` to `PASS` after
-two fixes. Mandatory human legal/editorial review (Huang/Shuoyao and final copy) remains
+**Chen Jining rebuild (17 December 2026, v2).** The first Lean-first attempt (v1) was rejected
+by the user as a fact-dossier brief and a summary-like essay with AI ticks; it is archived
+under `draft-superseded-v1/`. The v2 rebuild produced a clean Lean result (`nested_loop` +
+`pin_mu` scope), a clean Python oracle result (81 gaps), a 30 KB one-thesis Lean/philosophy
+brief, a fresh-context Lin Suwen writer-note/essay/thread (2,269 words), a green writing gate,
+and an independent critic/fact-check `PASS` with no blocking items (post-copyedit addendum
+confirms). Mandatory human legal/editorial review (Huang/Shuoyao and final copy) remains
 outstanding; **nothing has been published**. See
 [`reports/ec-cases/chen-jining/README.md`](../../reports/ec-cases/chen-jining/README.md) and
-[`reviews/ec/critic-chen-jining-lean-r3.md`](../../reviews/ec/critic-chen-jining-lean-r3.md).
+[`reviews/ec/critic-chen-jining-lean-r4.md`](../../reviews/ec/critic-chen-jining-lean-r4.md).
 
 ## What the kernel does
 

@@ -29,6 +29,19 @@ research packet -> payload -> Lean EC kernel passes -> approved brief
 pre-Lean Chen Jining essay is archived under
 `reports/ec-cases/chen-jining/draft-pre-lean/` and must not be published.
 
+**The brief is the argument; the writer is the translator.** A brief must be short and
+pointed: one thesis, one central finding, the Lean-verified structure and the philosophy
+spine, the buyer/residual analysis, and the writer instructions. It is not a fact dossier and
+not a menu of optional readings. It gives the writer the point; the writer owns the voice, the
+anchor scene, the paragraph rhythm, and the public translation. The writer-note must restate
+the brief's thesis; the essay must carry it through the middle. If the writer thinks the
+thesis is wrong, the writer flags it to the editor rather than substituting another.
+
+The writing gate also treats antithetical templates ("not X but Y", "This is not a verdict;
+it is a summary"), stock scaffolding ("the dramatic rival", "the record can answer a narrower
+set of questions", "a boundary to be named"), and stock AI phrases as failures or review
+flags. The point is a human argument, not a model summarizing a dossier.
+
 ## What a writer receives
 
 Exactly four things, in a fresh context:

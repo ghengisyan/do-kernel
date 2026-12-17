@@ -15,11 +15,14 @@ formalized in Lean; no "Lean complete" claim is made. The required essay order i
 see [`writers/README.md`](writers/README.md) and [`writers/sanity-checks.md`](writers/sanity-checks.md).
 The pre-Lean Chen Jining drafts are archived and must not be published.
 
-**Chen Jining rebuild state (17 Dec 2026):** Lean core clean (scope `nested_loop` + `pin_mu`);
-Python oracle clean (0 hard, 0 soft, 81 gaps); approved Lean-derived brief; fresh staff-writer
-`writer-note.md` / `essay.md` / `thread.md`; writing gate passed; independent critic/fact-check
-`PASS` after two fixes. **Mandatory human legal/editorial review is outstanding; nothing has
-been published, scheduled, or pushed.** See
+**Chen Jining rebuild state (17 Dec 2026, v2):** the first Lean-first attempt (v1) was rejected
+by the user as a fact-dossier brief and a summary-like essay with AI ticks and is archived
+under `reports/ec-cases/chen-jining/draft-superseded-v1/`. The v2 rebuild has a clean Lean core
+(scope `nested_loop` + `pin_mu`), a clean Python oracle (0 hard, 0 soft, 81 gaps), a 30 KB
+one-thesis Lean/philosophy-derived brief, a fresh staff-writer `writer-note.md` /
+`essay.md` / `thread.md` (2,269 words), a passing writing gate, and an independent
+critic/fact-check `PASS` (confirmed by post-copyedit addendum). **Mandatory human
+legal/editorial review is outstanding; nothing has been published, scheduled, or pushed.** See
 [`reports/ec-cases/chen-jining/README.md`](reports/ec-cases/chen-jining/README.md).
 
 DO Kernel is a **research prototype**. The interfaces, report schemas, kernel-set composition,
