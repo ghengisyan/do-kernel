@@ -1,5 +1,12 @@
 # EC Commentary growth plan (alpha)
 
+> **Medium strategy (17 Dec 2026).** The plan for anchor content — blog, explainer
+> video, podcast, shorts and topic selection — is in
+> [`../docs/MEDIA-ROADMAP.md`](../docs/MEDIA-ROADMAP.md) with the mined
+> [`../docs/IDEA-BANK.md`](../docs/IDEA-BANK.md). This file remains the EC Commentary
+> distribution mechanics (X/Threads/receipts, broadcast levels, radar); it is no longer
+> the default plan for anchor essays. The two-pilot correction below still binds.
+
 **Objective (user, 16 Dec 2026):** the avatar becomes known in a few months, without
 becoming a spam account and without losing the record.
 
