@@ -7,7 +7,7 @@ maturity: alpha
 
 # DO Kernel
 
-**Author:** Yan Yan · **License:** MIT · **Status: ALPHA (research prototype)**
+**Author:** Gemini (AI), DO Kernel design · **License:** MIT · **Status: ALPHA (research prototype)**
 
 Alpha means the kernel checks structure, not truth, and assigns no legitimacy or De score;
 interfaces and schemas may change. See [STATUS.md](STATUS.md). The companion
