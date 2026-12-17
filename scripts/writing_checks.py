@@ -496,6 +496,77 @@ def scan_banned_terms(
     report.checks[f"{where}_banned_terms"] = found
 
 
+def writer_display_name(writer_path: Path) -> str:
+    return writer_path.stem.replace("-", " ").replace("_", " ").title()
+
+
+def split_publication_frame(text: str) -> tuple[str, list[str], str, str, bool]:
+    """Split title / byline / body / disclosure footer.
+
+    Returns (title, body_lines, byline, footer, has_separator). The required frame is:
+    title line, blank line, byline line, body paragraphs, a horizontal rule line ``---``,
+    then the disclosure footer paragraph.
+    """
+    lines = text.splitlines()
+    first = next((i for i, line in enumerate(lines) if line.strip()), None)
+    if first is None:
+        return "", [], "", "", False
+    title = lines[first].strip()
+    byline_idx = first + 1
+    while byline_idx < len(lines) and not lines[byline_idx].strip():
+        byline_idx += 1
+    if byline_idx >= len(lines):
+        return title, [], "", "", False
+    byline = lines[byline_idx].strip()
+    sep: int | None = None
+    for i in range(byline_idx + 1, len(lines)):
+        if re.match(r"^\s*---\s*$", lines[i]):
+            sep = i
+    if sep is not None:
+        body_lines = lines[byline_idx + 1 : sep]
+        footer = "\n".join(lines[sep + 1 :]).strip()
+        return title, body_lines, byline, footer, True
+    return title, lines[byline_idx + 1 :], byline, "", False
+
+
+def check_publication_frame(
+    byline: str,
+    footer: str,
+    has_separator: bool,
+    writer_name: str,
+    report: Report,
+    *,
+    where: str,
+) -> None:
+    byline_clean = strip_markdown(byline).strip()
+    if not re.match(rf"^By\s+{re.escape(writer_name)}\b", byline_clean, re.I):
+        report.fail(
+            "FORMAT_BYLINE_MISSING",
+            f"{where} must begin with the byline 'By {writer_name}' after the title",
+            byline_clean[:120],
+        )
+    low = footer.lower()
+    missing: list[str] = []
+    if not has_separator:
+        missing.append("horizontal rule before footer")
+    if "fictional" not in low:
+        missing.append("fictional pen name")
+    if "ai can make mistakes" not in low:
+        missing.append("'AI can make mistakes'")
+    if "not a human" not in low or ("ai system" not in low and "ai author" not in low):
+        missing.append("AI author is not a human")
+    if "github.com/ghengisyan/do-kernel" not in low:
+        missing.append("GitHub repo link")
+    if "anyone can generate" not in low:
+        missing.append("'anyone can generate'")
+    if missing:
+        report.fail(
+            "FORMAT_DISCLOSURE_MISSING",
+            f"{where} disclosure footer is missing: {', '.join(missing)}",
+            footer[:180],
+        )
+
+
 def check_essay(
     essay: str,
     brief: str,
@@ -503,6 +574,7 @@ def check_essay(
     report: Report,
     allowed_terms: set[str],
     allowed_urls_extra: set[str],
+    writer_name: str,
 ) -> None:
     lines = essay.splitlines()
     first_nonempty = next((i for i, line in enumerate(lines) if line.strip()), None)
@@ -512,13 +584,14 @@ def check_essay(
     title = lines[first_nonempty].strip()
     if not title.startswith("# ") or title.startswith("## "):
         report.fail("FORMAT_TITLE", "the essay must start with one H1 title line (`# ...`)", title)
-    body_lines = lines[first_nonempty + 1 :]
+    _, body_lines, byline, footer, has_separator = split_publication_frame(essay)
+    check_publication_frame(byline, footer, has_separator, writer_name, report, where="essay")
     body = "\n".join(body_lines)
     scan_text = strip_markdown(body)
     title_scan = strip_markdown(title)
 
     # Format: no further headings, lists, or tables in the body.
-    for idx, line in enumerate(body_lines, start=first_nonempty + 2):
+    for idx, line in enumerate(body_lines, start=1):
         if re.match(r"^\s{0,3}#{1,6}\s+", line):
             report.fail("FORMAT_HEADINGS", f"essay body has a heading at line {idx}", line.strip()[:120])
         if re.match(r"^\s*(?:[-*+]|\d+[.)])\s+", line):
@@ -580,7 +653,7 @@ def check_essay(
 
     # URLs: allowlist = sources.json URLs + brief URLs + explicit extra.
     allowed_urls = collect_urls_from_json(sources) | set(collect_urls(brief)) | allowed_urls_extra
-    essay_urls = collect_urls(essay)
+    essay_urls = collect_urls(body)
     report.checks["essay_urls"] = len(essay_urls)
     if not essay_urls:
         report.fail("EVIDENCE_NO_LINKS", "essay has no inline source links")
@@ -647,9 +720,13 @@ def check_essay(
 
 
 def check_thread(
-    thread: str, report: Report, allowed_terms: set[str]
+    thread: str, report: Report, allowed_terms: set[str], writer_name: str
 ) -> None:
-    posts = parse_thread(thread)
+    title, post_lines, byline, footer, has_separator = split_publication_frame(thread)
+    if not title.startswith("# Thread"):
+        report.fail("FORMAT_TITLE", "thread must start with a `# Thread — <title>` line", title[:120])
+    check_publication_frame(byline, footer, has_separator, writer_name, report, where="thread")
+    posts = parse_thread("\n".join(post_lines))
     report.checks["thread_posts"] = len(posts)
     if not (8 <= len(posts) <= 10):
         report.fail("FORMAT_THREAD_COUNT", f"thread has {len(posts)} posts; require 8–10")
@@ -761,8 +838,9 @@ def main(argv: list[str] | None = None) -> int:
 
     check_writer_note(note, report)
     check_brief_thesis(brief, note, report)
-    check_essay(essay, brief, sources, report, allowed_terms, allowed_urls_extra)
-    check_thread(thread, report, allowed_terms)
+    writer_name = writer_display_name(paths["writer"])
+    check_essay(essay, brief, sources, report, allowed_terms, allowed_urls_extra, writer_name)
+    check_thread(thread, report, allowed_terms, writer_name)
 
     result = report.to_json()
     if args.out:

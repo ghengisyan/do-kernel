@@ -89,6 +89,26 @@ publication must not collapse the proxy into the thing.
 Gate flags: `STYLE_DE_MONEY_CONFLATION` (failure), `STYLE_METAPHOR_UNQUOTED` (review flag for
 unquoted "underwrite"/"bill"; the editor decides literal finance from analogy).
 
+### Publication frame: byline, fictional AI author, repo link
+
+Every public piece — including the thread file and DO reports — carries the same frame.
+
+- After the title, the byline line: `By Lin Suwen (林素问)` for *The Plain Questions* pieces, or
+  `By Kairos Vale` for DO reports / EC Commentary.
+- End with a horizontal rule (`---` on its own line, preceded by a blank line) and the exact
+  disclosure footer as one italic paragraph. Lin Suwen's footer:
+  `*Lin Suwen (林素问) is a fictional pen name; the piece was written by an AI system, not a human. AI can make mistakes — verify claims against the linked sources. The framework, case packets, and writing pipeline are open source at [ghengisyan/do-kernel](https://github.com/ghengisyan/do-kernel); anyone can generate this kind of analysis.*`
+  Kairos Vale's footer is the same with `Kairos Vale` in place of `Lin Suwen (林素问)`.
+- For a thread file, put the byline after the title and the footer after the numbered posts.
+- The byline and footer sit outside the body: they are not counted in the essay word count or
+  the thread post character limits, and they are not scanned for banned jargon or source
+  allowlisting. Do not omit, shorten or paraphrase the fictional-pen-name disclosure, the
+  "AI can make mistakes" line, the "anyone can generate" claim or the GitHub link.
+- Never claim a human wrote the piece. Do not turn the disclosure into a claim that the
+  analysis is infallible; the footer says the opposite.
+
+Gate flags: `FORMAT_BYLINE_MISSING`, `FORMAT_DISCLOSURE_MISSING`.
+
 ## C. Point and perspective
 
 Before drafting, the writer writes `writer-note.md`. Required sections, all non-empty:

@@ -21,6 +21,16 @@ import writing_checks  # noqa: E402
 
 URLS = [f"https://example.org/source-{i}" for i in range(1, 7)]
 
+BYLINE = "By Lin Suwen (林素问)"
+
+FOOTER = (
+    "*Lin Suwen (林素问) is a fictional pen name; the piece was written by an AI system, "
+    "not a human. AI can make mistakes — verify claims against the linked sources. "
+    "The framework, case packets, and writing pipeline are open source at "
+    "[ghengisyan/do-kernel](https://github.com/ghengisyan/do-kernel); anyone can generate "
+    "this kind of analysis.*"
+)
+
 
 def make_essay(word_count: int = 2000, extra: str = "") -> str:
     sentence = (
@@ -28,6 +38,7 @@ def make_essay(word_count: int = 2000, extra: str = "") -> str:
     )
     base = (
         "# The Test Case\n\n"
+        f"{BYLINE}\n\n"
         "The public record names a decision, a date, and a gap. "
         f"The [first source]({URLS[0]}) is verified; the [second]({URLS[1]}) is reported. "
         "The reader should leave knowing which part is established and which part is Unknown.\n\n"
@@ -41,7 +52,7 @@ def make_essay(word_count: int = 2000, extra: str = "") -> str:
             i += 1
     if extra:
         paragraphs.append(extra)
-    return base + "\n\n".join(paragraphs) + "\n"
+    return base + "\n\n".join(paragraphs) + "\n\n---\n\n" + FOOTER + "\n"
 
 
 def make_thread(n: int = 8) -> str:
@@ -55,11 +66,12 @@ def make_thread(n: int = 8) -> str:
         "What would change this reading is a direct record of the mechanism.",
         "Read the full essay: [ESSAY]",
     ]
-    lines = ["# Thread", ""]
+    lines = ["# Thread", "", BYLINE, ""]
     for idx, post in enumerate(posts[:n], start=1):
         lines.append(f"{idx}. {post}")
         lines.append("")
-    return "\n".join(lines)
+    lines.extend(["---", "", FOOTER])
+    return "\n".join(lines) + "\n"
 
 
 def make_note(thesis: str = "The centre removed a local growth model to re-synchronise it with a central discipline loop.") -> str:
@@ -147,6 +159,20 @@ class WritingCheckTests(unittest.TestCase):
         self.assertEqual(0, code, result["failures"])
         self.assertTrue(result["passed"])
         self.assertGreaterEqual(result["checks"]["essay_words"], 1800)
+
+    def test_missing_byline_fails(self) -> None:
+        text = make_essay().replace(BYLINE + "\n\n", "", 1)
+        self.files["essay"].write_text(text, encoding="utf-8")
+        code, result = self.run_gate()
+        self.assertEqual(1, code)
+        self.assertIn("FORMAT_BYLINE_MISSING", {f["code"] for f in result["failures"]})
+
+    def test_missing_disclosure_fails(self) -> None:
+        text = make_essay().replace("\n---\n\n" + FOOTER, "", 1)
+        self.files["essay"].write_text(text, encoding="utf-8")
+        code, result = self.run_gate()
+        self.assertEqual(1, code)
+        self.assertIn("FORMAT_DISCLOSURE_MISSING", {f["code"] for f in result["failures"]})
 
     def test_banned_jargon_fails(self) -> None:
         self.files["essay"].write_text(make_essay(extra="The holon and the f(4) closure."), encoding="utf-8")

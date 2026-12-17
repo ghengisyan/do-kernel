@@ -440,7 +440,7 @@ errors, 0 soft warnings, 81 gaps (27 static + 54 case)**, 15 holons, 11 events, 
   Historical only; not clearance for the current case.
 - [`reviews/ec/critic-chen-jining-lean-r4.md`](../../reviews/ec/critic-chen-jining-lean-r4.md) —
   the current independent critic and fact-check for the v2 rebuild: `PASS`, no blocking items,
-  confirmed by post-copyedit and post-style addenda. Mandatory human legal/editorial review remains
+  confirmed by post-copyedit, post-style and post-publication-frame addenda. Mandatory human legal/editorial review remains
   outstanding; the review does not authorize publication.
 
 The critic found the kernel genuine (not DO in new clothes) while finding the *positioning*

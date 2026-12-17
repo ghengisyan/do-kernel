@@ -41,6 +41,15 @@ signed reports are historical and must not be retro-edited for this style rule.
 - One title plus continuous paragraphs; 900–1,600 words for a simple case, up to about 1,900
   for a complex one. Inline direct source links; no headings, lists, tables, or separate
   source list.
+- **Publication frame (required).** After the title, put the byline line `By Kairos Vale`.
+  End with a horizontal rule (`---` on its own line, preceded by a blank line) and this exact
+  disclosure footer as one italic paragraph:
+  `*Kairos Vale is a fictional pen name; the piece was written by an AI system, not a human. AI can make mistakes — verify claims against the linked sources. The framework, case packets, and writing pipeline are open source at [ghengisyan/do-kernel](https://github.com/ghengisyan/do-kernel); anyone can generate this kind of analysis.*`
+  For an EC Commentary thread file, put the same byline after the title and the same footer
+  after the numbered posts. The byline and footer are publication furniture, not part of the
+  argument; do not abbreviate the fictional-pen-name disclosure, “AI can make mistakes,” or
+  the GitHub link. Never claim a human wrote the piece. Existing signed reports remain
+  historical and are not retro-edited.
 - Every major claim maps to a direct source or is labelled Unknown; no invented bonds,
   mechanisms, quotes, or causality.
 - Distinguish "buyer of last resort", loss absorber, residual bearer, and funded underwriter.

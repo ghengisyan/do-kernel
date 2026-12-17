@@ -55,6 +55,12 @@ thesis for the writer.
 8. **Format and thread:** One title, continuous prose, 1,800–2,400 words, no headings/lists/
    tables, thread 8–10 posts ≤280 characters, no opening link, no placeholder, labels carried
    over.
+8a. **Publication frame:** After the title, the byline line `By Lin Suwen (林素问)`; at the
+    end, a horizontal rule followed by the exact italic disclosure footer naming Lin Suwen as
+    a fictional pen name, an AI system (not a human), the sentence "AI can make mistakes",
+    the GitHub link https://github.com/ghengisyan/do-kernel, and the claim anyone can
+    generate this kind of analysis. The thread file needs the same byline after the title and
+    footer after the numbered posts. Missing or truncated frame is blocking.
 9. **AI writing ticks:** Check for antithetical templates ("not X but Y", "This is not a
    verdict; it is a summary", "It is not A. It is B."), stock scaffolding ("the dramatic
    rival", "the quieter rival/temptation", "contains the episode in miniature", "the overlap

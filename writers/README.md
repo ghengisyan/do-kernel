@@ -53,6 +53,15 @@ legislative bill — stays unquoted; the quotation marks signal the analogy. Pre
 non-financial verbs ("carries the burden", "absorbs the contradiction", "bears the residual").
 See `writers/sanity-checks.md` §B and both writer guides.
 
+**Publication frame (both series).** Every public piece opens with the title and then its
+byline (`By Lin Suwen (林素问)` or `By Kairos Vale`), and ends with a `---` line and this
+disclosure footer as one italic paragraph:
+`*<Name> is a fictional pen name; the piece was written by an AI system, not a human. AI can make mistakes — verify claims against the linked sources. The framework, case packets, and writing pipeline are open source at [ghengisyan/do-kernel](https://github.com/ghengisyan/do-kernel); anyone can generate this kind of analysis.*`
+The same byline/footer frame applies to thread files (byline after the title, footer after
+the numbered posts). Byline and footer are not part of the essay word count or thread post
+character limits; do not abbreviate the fictional AI author disclosure, “AI can make
+mistakes,” or the repository link. See `writers/sanity-checks.md` §B.
+
 ## What a writer receives
 
 Exactly four things, in a fresh context:

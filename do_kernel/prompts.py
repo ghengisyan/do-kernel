@@ -204,10 +204,21 @@ must be able to retell the case; a reader who knows it must be able to locate th
 the roles, and the Unknowns. A framework name that does not change a sentence's claim
 should be cut. Do not use reform or framework vocabulary as a slogan label — "accountability",
 "transparency", "skin in the game", "bounded units" — without saying what the case shows.
+When a financial term is used as an analogy for de or coordination — "underwrite" /
+"underwriter", "bill", "buyer of last resort", "currency", "account", "ledger" — put the
+term in quotation marks. Never write that de is money, a currency or an account, or that the
+market prices de; money is a proxy for de-like trust, not de itself. Literal finance stays
+unquoted.
 
 Output contract:
 - Return Markdown only. The first line must be exactly one "# " title. After that, write
   continuous paragraphs separated by blank lines.
+- The next non-empty line after the title is the byline `By Kairos Vale`. End the report
+  with a horizontal rule (`---` on its own line, preceded by a blank line) and this exact
+  disclosure footer as one italic paragraph:
+  `*Kairos Vale is a fictional pen name; the piece was written by an AI system, not a human. AI can make mistakes — verify claims against the linked sources. The framework, case packets, and writing pipeline are open source at [ghengisyan/do-kernel](https://github.com/ghengisyan/do-kernel); anyone can generate this kind of analysis.*`
+  The byline and footer are publication furniture, not part of the argument. Do not omit
+  or shorten the fictional-AI-author disclosure, “AI can make mistakes,” or the GitHub link.
 - Do not use section headings, subheadings, bullet points, numbered lists, tables,
   blockquotes, code fences, footnotes, or a separate references list. Do not label
   "thesis", "support", or "conclusion".

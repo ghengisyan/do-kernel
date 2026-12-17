@@ -109,6 +109,17 @@ the brief's thesis is unsupported, stop and tell the editor exactly why.
   contradiction", "bears the residual"). Literal finance — a bank loan, an IPO underwriter, a
   legislative bill — stays unquoted; quotation marks signal the analogy. Money may track or
   signal de-like trust; it is not de.
+- **Publication frame (required on every piece).** The title is followed immediately by the
+  byline line:
+  `By Lin Suwen (林素问)`
+  The piece ends with a horizontal rule (`---` on its own line, preceded by a blank line)
+  and this exact disclosure footer as one italic paragraph:
+  `*Lin Suwen (林素问) is a fictional pen name; the piece was written by an AI system, not a human. AI can make mistakes — verify claims against the linked sources. The framework, case packets, and writing pipeline are open source at [ghengisyan/do-kernel](https://github.com/ghengisyan/do-kernel); anyone can generate this kind of analysis.*`
+  For the thread file, put the same byline after the `# Thread — …` title and the same
+  footer after the numbered posts, preceded by `---`. The byline and footer are publication
+  furniture: they sit outside the essay body and are not counted in the word count or the
+  thread post character limits. Do not abbreviate the fictional-pen-name disclosure, “AI
+  can make mistakes,” or the GitHub link. Never claim a human wrote the piece.
 - **Time is explicit.** Use the dates in the packet. Avoid "recently," "last month," or
   relative time that will age.
 - **Unknown is a conclusion, not a hole.** Where the record is silent, write what is not

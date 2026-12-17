@@ -91,6 +91,10 @@ comparison explicit while keeping the case's record, labels and limits intact.
 - It does not treat de as money. The sacred-ledger thesis is that money is a proxy or trace of
   de, not de itself; public prose quotes the financial analogy ("underwrite", "bill", "buyer
   of last resort", "currency", "account") and never turns de into a cash account.
+- It does not hide who wrote it. Every piece carries the byline, then ends with a disclosure
+  that the byline is a fictional pen name for an AI author (not a human), that AI can make
+  mistakes, and that the framework, case packets and writing pipeline are open source at
+  https://github.com/ghengisyan/do-kernel for anyone to generate this kind of analysis.
 - It is not "Lean complete": `kernel/ec/ECChecker.lean` formalizes the nested-loop and
   pin-mu core; the Python oracle covers the remaining lenses and the gap register. The
   honest scope is part of the framework.

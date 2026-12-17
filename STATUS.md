@@ -21,7 +21,7 @@ under `reports/ec-cases/chen-jining/draft-superseded-v1/`. The v2 rebuild has a 
 (scope `nested_loop` + `pin_mu`), a clean Python oracle (0 hard, 0 soft, 81 gaps), a 30 KB
 one-thesis Lean/philosophy-derived brief, a fresh staff-writer `writer-note.md` /
 `essay.md` / `thread.md` (2,269 words), a passing writing gate, and an independent
-critic/fact-check `PASS` (confirmed by post-copyedit and post-style addenda). **Mandatory human
+critic/fact-check `PASS` (confirmed by post-copyedit, post-style and post-publication-frame addenda). **Mandatory human
 legal/editorial review is outstanding; nothing has been published, scheduled, or pushed.** See
 [`reports/ec-cases/chen-jining/README.md`](reports/ec-cases/chen-jining/README.md).
 

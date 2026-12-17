@@ -6,6 +6,14 @@
     "sacredLedger": "Money is a proxy or trace of de, not de itself. At publication level do not conflate them. Quote analogical financial terms ('underwrite', 'underwriter', 'bill', 'buyer of last resort', 'pay', 'debt', 'credit', 'currency', 'ledger', 'price', 'buy', 'sell', 'account', 'balance', 'capital', 'surplus', 'reserve') when they describe de or coordination. Never write 'de is money', 'de is a currency', 'the market prices de', 'de account' or 'de balance'. Literal finance stays unquoted; quotation marks signal the analogy.",
     "appliesTo": ["kairos-vale", "lin-suwen"]
   },
+  "publicationFrame": {
+    "byline": {
+      "lin-suwen": "By Lin Suwen (林素问)",
+      "kairos-vale": "By Kairos Vale"
+    },
+    "footer": "*<Name> is a fictional pen name; the piece was written by an AI system, not a human. AI can make mistakes — verify claims against the linked sources. The framework, case packets, and writing pipeline are open source at [ghengisyan/do-kernel](https://github.com/ghengisyan/do-kernel); anyone can generate this kind of analysis.*",
+    "rule": "Title, then the byline line, body, a horizontal rule (--- on its own line), then the italic footer as the final paragraph. Thread files: byline after the # Thread title, footer after the numbered posts. The frame is outside the body word count and thread post character limits. Do not shorten the fictional-AI disclosure, 'AI can make mistakes', or the repository link."
+  },
   "writers": [
     {
       "id": "yan-yan",

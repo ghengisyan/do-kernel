@@ -125,6 +125,14 @@ model summarizing a dossier:
   "debt", "credit", "currency", "ledger", "price", "buy", "sell", "account", "balance") when they describe de or
   coordination. Never write "de is money", "de is a currency", "the market prices de", "de
   account" or "de balance". Literal finance stays unquoted.
+- **Publication frame (required on every piece).** After the title, put the byline line
+  `By Lin Suwen (林素问)`. End the essay with a horizontal rule (`---` on its own line,
+  preceded by a blank line) and the exact disclosure footer from the guide / sanity checks:
+  `*Lin Suwen (林素问) is a fictional pen name; the piece was written by an AI system, not a human. AI can make mistakes — verify claims against the linked sources. The framework, case packets, and writing pipeline are open source at [ghengisyan/do-kernel](https://github.com/ghengisyan/do-kernel); anyone can generate this kind of analysis.*`
+  For the thread file, put the same byline after the `# Thread — …` title and the same
+  footer after the numbered posts. The byline and footer are outside the body word count
+  and thread post character counts. Do not omit or shorten the fictional AI author
+  disclosure, “AI can make mistakes,” or the GitHub link.
 - Keep the brief's legal caveats: Huang, Shuoyao, the Songjiang listing, the CSRC review, the
   WSJ account, and Chen's status (under investigation and replaced, not expelled; not formally
   removed from the Politburo).

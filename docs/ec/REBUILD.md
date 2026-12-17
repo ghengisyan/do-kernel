@@ -68,6 +68,6 @@ and [`docs/ec/FRAMEWORK.md`](FRAMEWORK.md).
   Suwen writer produced `writer-note.md`, `essay.md` (2,269 words) and `thread.md` (10 posts)
   from the approved brief and source packet only. The mechanical gate passed (one expected
   `[ESSAY]` placeholder flag); the independent critic/fact-check is `PASS` with no blocking
-  items, confirmed after copy edits and the Sacred Ledger style pass.
+  items, confirmed after copy edits, the Sacred Ledger style pass and the publication-frame check.
 - **Mandatory human legal/editorial review remains outstanding.** Nothing was published,
   scheduled, or pushed.

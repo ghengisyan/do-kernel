@@ -46,7 +46,7 @@ by the user as a fact-dossier brief and a summary-like essay with AI ticks; it i
 under `draft-superseded-v1/`. The v2 rebuild produced a clean Lean result (`nested_loop` +
 `pin_mu` scope), a clean Python oracle result (81 gaps), a 30 KB one-thesis Lean/philosophy
 brief, a fresh-context Lin Suwen writer-note/essay/thread (2,269 words), a green writing gate,
-and an independent critic/fact-check `PASS` with no blocking items (post-copyedit and post-style addenda
+and an independent critic/fact-check `PASS` with no blocking items (post-copyedit, post-style and post-publication-frame addenda
 confirms). Mandatory human legal/editorial review (Huang/Shuoyao and final copy) remains
 outstanding; **nothing has been published**. See
 [`reports/ec-cases/chen-jining/README.md`](../../reports/ec-cases/chen-jining/README.md) and

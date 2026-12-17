@@ -309,3 +309,29 @@ Re-read the revised essay against the updated `writers/sanity-checks.md` (`06fe3
 **Gate.** Re-ran the updated `scripts/writing_checks.py` read-only. **Exit 0; passed true; 0 failures; 1 review flag, `FORMAT_THREAD_PLACEHOLDER` only.** No `STYLE_METAPHOR_UNQUOTED` and no `STYLE_DE_MONEY_CONFLATION`; the stored report's content equals the fresh run and its hash is unchanged. Essay 2,269 words, 34 in-packet URLs; 10 thread posts. No thesis, structure, label or attribution change. The earlier non-blocking notes remain non-blocking and unchanged. Human legal/editorial review is still outstanding.
 
 **Post-style addendum 2 verdict: PASS; blocking count 0.**
+
+---
+
+## Post-publication-frame addendum (17 December 2026)
+
+Re-read both writer files and the updated gate against `writers/sanity-checks.md` (`0d23f90c64f546b9ef580701d1c5d69faf5851b9208b3b4bd26078b06897a1ea`), `writers/lin-suwen.md` (`cfd110ee8e8f1707f814d97b5c9689feb658fa040e42ac6a646f14ae155c9038`), `writers/prompts/ec-critic.md` (`3230d6be47b138809221975cc1a3d95083d90d9e8ce41c72bf90d8946454fb96`) and `scripts/writing_checks.py` (`6a09336a0da7ba4b7a5f3ff77c38a376013a1d8b9dbf957eef0614f741ff8507`). **Verdict remains PASS; blocking count 0.** No new issue.
+
+**Hashes after the frame edit**
+
+- `reports/ec-cases/chen-jining/writer-run/essay.md`: `b08de9176a128d4762d6d86310000c30d7cb7e20e0ae28ca3264eae97677dc1f` (supersedes the post-style `a959caf86b9a21b1798eef6b673a66bb0ac6dbfdd00e06fe5f3c3e60b405ef51`).
+- `reports/ec-cases/chen-jining/writer-run/thread.md`: `14d8210b9d87a6fc7ced0197aa7a626146f054e242723a22d4310dd2b583d9df` (supersedes the post-style `52e8ec736d36350202b28c159cd32a9ac726b44b8ae488eee39de51fc0479d01`).
+- `writer-note.md`: `d433d0da6671c767b410fa32d959c5fe347fd7f339c4c631b73d0864b093a1c4` (unchanged).
+- `writing_checks.json`: `eafaf55a15d48a937c3a2adab1d3bf17ab86087f755f23f5e7c5419ee4351329` (unchanged).
+- Brief, sources, payload, Lean wrapper and verify result are unchanged from §1.
+- The review file before this addendum hashed `66441685921e96196b66e3850232bf3fe3a0f0fc0408bed673e72e0b39d720db`; the updated review hash after appending this addendum is reported to the lead on delivery.
+
+**Frame verified in both files**
+
+- **Essay:** line 1 is the existing H1 title; line 2 is exactly `By Lin Suwen (林素问)`; the body runs from line 4 to line 34; a blank line and a single `---` on its own line (line 36) precede a blank line and the one-paragraph italic footer (line 38).
+- **Thread:** line 1 is the existing `# Thread — ...` title; line 2 is the same byline; the ten numbered posts remain lines 4–13; a blank line and `---` (line 15) precede the identical italic footer (line 17).
+- In both files the footer matches the required italic paragraph **character for character** (336 characters), including: `Lin Suwen (林素问) is a fictional pen name`; `the piece was written by an AI system, not a human`; `AI can make mistakes — verify claims against the linked sources`; the open-source statement with `[ghengisyan/do-kernel](https://github.com/ghengisyan/do-kernel)`; and `anyone can generate this kind of analysis.` It is not shortened or paraphrased.
+- **Body unchanged:** removing the inserted byline line and the `---` + footer block from each file reproduces the previous hashes exactly — essay `a959caf8...` and thread `52e8ec73...`. No body, title, thesis, labels, quotations, post text or attribution changed. The four quoted `"bill"` uses and both quoted `"buyer of last resort"` uses are intact.
+
+**Gate.** Re-ran the updated `scripts/writing_checks.py` read-only. **Exit 0; passed true; 0 failures; 1 review flag, `FORMAT_THREAD_PLACEHOLDER` only.** No `FORMAT_BYLINE_MISSING`, no `FORMAT_DISCLOSURE_MISSING`, no style, jargon, evidence or context failures. `split_publication_frame` now puts the byline and footer outside the body: word count remains 2,269; thread posts remain 10; `essay_urls` remains 34 (body only). The required GitHub link lives only in the footer, which is publication furniture and is correctly excluded from the body URL allowlist and post limits. Earlier statements that no framework/process language or out-of-packet URL appears apply to the essay body and posts; the new user-required frame itself carries the disclosure and repo link and is excluded by the updated guide and gate. The stored gate report's content equals the fresh run and its hash is unchanged. The earlier non-blocking notes remain unchanged. Human legal/editorial review is still outstanding; the `[ESSAY]` placeholder remains to be replaced only after publication.
+
+**Post-publication-frame verdict: PASS; blocking count 0.**

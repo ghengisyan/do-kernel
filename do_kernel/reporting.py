@@ -363,7 +363,7 @@ def _user_prompt(
             "the system prompt. This is a legacy working document with no approved report "
             "brief: do not invent coordination analysis it does not contain."
         )
-    parts = [opening, "", "Requirements reminder: one title line, then continuous paragraphs only; use inline links to direct sources; no section labels, lists, tables, or internal tool/audit vocabulary; thesis, support, and conclusion in the natural flow; write as a careful human essayist. Do not turn Unknown into failure, do not invent a bond or mechanism, and do not assert universal negatives the material does not support."]
+    parts = [opening, "", "Requirements reminder: one title line, then the byline line 'By Kairos Vale', then continuous paragraphs only; use inline links to direct sources; no section labels, lists, tables, or internal tool/audit vocabulary; thesis, support, and conclusion in the natural flow; write as a careful human essayist. End with a horizontal rule and the exact Kairos Vale fictional-AI-author disclosure footer from the system prompt (including 'AI can make mistakes' and the GitHub repo link). Do not turn Unknown into failure, do not invent a bond or mechanism, and do not assert universal negatives the material does not support."]
     if title_hint:
         parts.append(f"\nUse this title if it works: {title_hint}")
     if source_links:

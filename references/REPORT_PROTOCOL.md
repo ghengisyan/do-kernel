@@ -84,7 +84,14 @@ remain available for host orchestration.
 ## Output contract
 
 - Return Markdown only. The first line is exactly one `# ` title. After that, write
-  continuous paragraphs separated by blank lines.
+  the byline line `By Kairos Vale`, then continuous paragraphs separated by blank lines.
+- End with a horizontal rule (`---` on its own line, preceded by a blank line) and this
+  italic disclosure footer as the final paragraph: `*Kairos Vale is a fictional pen name; the piece was written by an AI system, not a human. AI can make mistakes — verify claims against the linked sources. The framework, case packets, and writing pipeline are open source at [ghengisyan/do-kernel](https://github.com/ghengisyan/do-kernel); anyone can generate this kind of analysis.*`
+  Do not omit or shorten the fictional-AI-author disclosure, “AI can make mistakes,” or the
+  GitHub link.
+- Quote analogical financial terms ("underwrite", "bill", "buyer of last resort", "currency",
+  "account", "ledger") when they describe de or coordination; never write that de is money,
+  a currency or an account. Literal finance stays unquoted.
 - No section headings, subheadings, bullet points, numbered lists, tables, blockquotes,
   code fences, footnotes, or separate references list. Do not label "thesis", "support",
   or "conclusion".

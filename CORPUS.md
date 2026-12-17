@@ -63,6 +63,11 @@ language into the actual social contracts governing society.
   ("underwrite", "bill", "buyer of last resort", "currency", "account", "ledger") and never write "de is money", "de
   is a currency" or "the market prices de". Literal finance stays unquoted. This applies to
   both staff writers and is enforced by the sanity-checks gate.
+- **Publication frame.** Every public piece opens with its byline (`By Lin Suwen (林素问)` or
+  `By Kairos Vale`) and ends with a disclosure footer: the pen name is fictional, the piece
+  was written by an AI system (not a human), AI can make mistakes, and the framework, cases,
+  and writing pipeline are open source at https://github.com/ghengisyan/do-kernel so anyone
+  can generate this kind of analysis. The byline and footer sit outside the body word count.
 - The kernel checks the structure of a submitted payload and labels its Unknowns. It does not
   prove the truth of a case, the legitimacy of an institution, or the guilt of a person. A
   clean kernel result is not a verdict.

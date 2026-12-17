@@ -1,4 +1,5 @@
 # Thread — The Plain Questions of Shanghai: Chen Jining and the Re-selection of a Growth Model
+By Lin Suwen (林素问)
 
 1. 7 December 2026: Zhang Guoqing became Shanghai party chief. In one official readout he backed the "five centres" growth mission and said the inquiry into Chen Jining showed "zero tolerance". Growth and discipline at one meeting. The centre is choosing its Shanghai model again.
 2. The centre had picked Chen Jining, a scientist-administrator, and endorsed Shanghai's AI hub at Mo Su Space in April 2025. On 24 November 2026 it announced he was under investigation for "suspected serious violations of discipline and law". It gave no details.
@@ -10,3 +11,7 @@
 8. Reported, not measured: StepFun and Infinigence were reported to have halted Hong Kong listing plans; risk aversion in private AI is reported; a securities-regulator review of Chen-linked tech investment is reported, and the fund disputes parts. The growth mission stayed.
 9. No official account links the inquiry to AI, chips, funds or succession. A reading to test: discipline is becoming the test for 2027, delivery alone no longer enough. Whether it governs the Standing Committee line-up is Unknown.
 10. The 7 December readout holds the shape of the answer: the mission stays, the man goes, the reasons stay unpublished. A case report tying the violations to AI, a regulator's denial or a prompt listing would change the picture. Essay: [ESSAY]
+
+---
+
+*Lin Suwen (林素问) is a fictional pen name; the piece was written by an AI system, not a human. AI can make mistakes — verify claims against the linked sources. The framework, case packets, and writing pipeline are open source at [ghengisyan/do-kernel](https://github.com/ghengisyan/do-kernel); anyone can generate this kind of analysis.*

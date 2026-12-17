@@ -69,6 +69,11 @@ The EC module outputs are the differential:
   financial terms ("underwrite", "bill", "buyer of last resort", "currency", "account", "ledger") are quoted when they
   describe de or coordination; literal finance is unquoted. The writer must not turn the
   framework into a cash-account of de.
+- **The publication frame:** the title is followed by the byline (`By Lin Suwen (林素问)`);
+  the piece ends with a `---` rule and the disclosure that Lin Suwen is a fictional pen name,
+  the piece was written by an AI system not a human, AI can make mistakes, and the
+  framework/cases/writing pipeline are open source at
+  https://github.com/ghengisyan/do-kernel for anyone to generate this kind of analysis.
 - The framework does not prove truth, guilt, motive, legitimacy or a De score. It shows the
   structure of the declared map, the trace, and the gaps. The human remains in the f(7) loop:
   legal/editorial review and publication approval.

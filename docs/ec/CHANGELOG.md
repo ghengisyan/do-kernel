@@ -36,6 +36,13 @@ here. The template (`examples/ec/_template/payload.json`) and the fixtures
   are quoted, literal finance stays unquoted. The gate adds `STYLE_DE_MONEY_CONFLATION` and
   `STYLE_METAPHOR_UNQUOTED`; the v2 essay now quotes its four figurative uses of "bill" and
   its two uses of "buyer of last resort".
+- Added the required publication frame: every public piece opens with its byline and ends
+  with `---` and the fictional-AI-author disclosure ("AI can make mistakes" plus the
+  https://github.com/ghengisyan/do-kernel link and "anyone can generate this kind of
+  analysis"). The EC gate adds `FORMAT_BYLINE_MISSING` and `FORMAT_DISCLOSURE_MISSING`; both
+  writer guides, the sanity checks, the EC prompts, the Kairos report prompt/protocol and the
+  v2 essay/thread files carry the frame. Byline and footer are outside the body word count
+  and thread post character limits.
 - No schema change: payload schema remains 0.2.
 
 ## [0.2.0] — 2026-12-17 — critic-response and positioning revision
