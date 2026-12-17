@@ -1,0 +1,6 @@
+#!/bin/sh
+# Block internal working files from entering the public tree.
+python scripts/public_tree_guard.py --staged || {
+  echo "Commit blocked: move working artifacts to ../DO Kernel-private (outside Git)." >&2
+  exit 1
+}

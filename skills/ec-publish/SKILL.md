@@ -18,6 +18,8 @@ Use only after an EC Kernel essay has passed:
 Publication mechanics live in the DO Kernel distribution pipeline under `ec/` (see
 `ec/README.md`, `ec/GROWTH.md`, and the EC Commentary commands). The EC Kernel essay series
 *The Plain Questions* is separate from EC Commentary and carries Lin Suwen's byline.
+Drafts, writer inputs, gate reports and critic reviews stay in the private workspace; only
+the publishable essay, thread, public evidence and code belong in this repository.
 
 - Replace `[ESSAY]` only after the essay URL exists.
 - Do not auto-post, auto-schedule, or store credentials in the repo.

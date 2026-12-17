@@ -13,24 +13,24 @@ contemporary institutions. This brief is the EC framework's reading, not a fact 
 
 ## Read first
 
-**Exemplars for shape and density** (read their first 120 lines; do not copy their prose):
-
-- `reports/cases/ant/brief.md`
-- `reports/cases/jensen/brief.md`
-- `reports/cases/japan-fiscal-gamble/brief.md`
+**Exemplars for shape and density** are internal working briefs in the sibling private
+workspace. If the lead supplies paths there, read them for shape; do not copy their prose.
 
 They are analytical briefs: a one-sentence thesis, the kernel/philosophy analysis, the
 contradictions and the buyer of last resort, the writer instructions, and only then the
 evidence. They are not encyclopedias of every fact in the packet.
 
-**This case's inputs:**
+**This case's public evidence** (inside this repository):
 
 - `reports/ec-cases/<slug>/payload.json` (schema 0.2; Lean-checked)
 - `reports/ec-cases/<slug>/sources.json` (the approved source packet)
-- `reports/ec-cases/<slug>/timeline.md` and `notes.md` (research packet)
 - `reports/ec-cases/<slug>/verify_result.json` (Python schema/evidence/gap result)
 - `reports/ec-cases/<slug>/lean_result.json` (Lean core result and hashes)
-- `reports/ec-cases/<slug>/kernel-feedback.md` (known limits, if present)
+
+**This case's private input** (the sibling private workspace, never the public repo):
+
+- `<private>\reports\ec-cases\<slug>\timeline.md` and `notes.md` (research packet)
+- `<private>\reports\ec-cases\<slug>\kernel-feedback.md` (known limits, if present)
 
 **The philosophy corpus** (the brief must show it is derived from this, not just from the
 fact table):
@@ -54,7 +54,8 @@ Earlier drafts are not sources. Work only from the approved brief and source pac
 
 ## Output
 
-Write `reports/ec-cases/<slug>/brief.md`.
+Write the brief to the private workspace path `<private>\reports\ec-cases\<slug>\brief.md`.
+It is an internal working document and must not be added to the public repository.
 
 **Length and shape.** Target **1,800–3,000 words of analysis** plus a compact load-bearing
 source table. No full 62-source dump; the writer already has `sources.json`. No three-way

@@ -98,6 +98,19 @@ It is not a news feed, a source of verdicts, or an automated publisher. The repo
 are there to be checked. The kernels check structure and evidence discipline, not truth,
 guilt, motive or legitimacy, and they assign no De or legitimacy score.
 
+### Public/private boundary
+
+This is the curated public tree. Working material — research notes, timelines, draft
+briefs, writer inputs and runs, gate reports, critic reviews and internal status docs —
+stays in the sibling private workspace (`../DO Kernel-private` on this machine), outside
+Git. Only publishable artifacts belong here: code, reference docs, public reports/essays,
+and the source packets, payloads and verification results that support them.
+
+The guard in [`scripts/public_tree_guard.py`](scripts/public_tree_guard.py) checks staged
+paths, the tracked tree and unpushed commits. Enable the local hooks with
+`git config core.hooksPath .githooks`; run `python scripts/public_tree_guard.py --tracked`
+for an audit.
+
 ## How to use it
 
 ### Requirements

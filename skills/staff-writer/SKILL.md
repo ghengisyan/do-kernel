@@ -8,8 +8,11 @@ description: Run the repo-resident staff-writer step for an EC Kernel essay: fre
 Use when an approved EC brief is ready. The writer is selected by `writers/staff.json`
 (`lin-suwen` for The Plain Questions).
 
-1. Prepare a clean writer directory containing **only** copies of the approved `brief.md`,
-   the source packet `sources.json`, `writers/lin-suwen.md`, and `writers/sanity-checks.md`.
+1. In the sibling private workspace (`..\DO Kernel-private`), prepare a clean writer
+   directory containing **only** copies of the approved `brief.md`, the source packet
+   `sources.json`, `writers/lin-suwen.md`, and `writers/sanity-checks.md`. The brief, writer
+   note, drafts and gate output stay private; only passed, publishable files are copied to
+   the public repo.
 2. Start a fresh writer context with `writers/prompts/ec-essay.md`. The writer may read only
    those four files. No research chat, earlier essays, payload, or kernel files.
 3. Stage 1: `writer-note.md` (thesis restating the brief's thesis, perspective, audience,

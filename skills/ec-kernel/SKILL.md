@@ -16,7 +16,8 @@ Use when verifying an EC payload or changing the EC kernel.
 - **Differential test:** `ec_tests/test_lean_kernel.py` runs the same fixtures through the
   Lean checker and the Python oracle and compares the shared code set.
 - **Brief:** after Lean passes, follow `writers/prompts/ec-brief.md`; include the Lean result
-  hash and the Python `verify_result` reference. Do not draft the essay in this step.
+  hash and the Python `verify_result` reference. Write it in the private workspace, not this
+  repo. Do not draft the essay in this step.
 - **Gaps:** update the static gap register honestly; do not claim "Lean complete" beyond the
   formalized scope.
 

@@ -1,0 +1,6 @@
+#!/bin/sh
+# Block a push whose unpushed commits contain internal working files.
+python scripts/public_tree_guard.py --unpushed || {
+  echo "Push blocked: unpushed commits contain working artifacts; move them to ../DO Kernel-private and amend/rebase before pushing." >&2
+  exit 1
+}

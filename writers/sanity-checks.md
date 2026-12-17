@@ -213,17 +213,21 @@ disclaimers.
 ## Running the mechanical gate
 
 ```powershell
-cd "D:\2027Vault\DO Kernel"
+$private = "..\DO Kernel-private"
 python scripts\writing_checks.py `
-  --writer-note reports\ec-cases\<slug>\writer-note.md `
-  --essay reports\ec-cases\<slug>\essay.md `
-  --thread reports\ec-cases\<slug>\thread.md `
-  --brief reports\ec-cases\<slug>\brief.md `
+  --writer-note "$private\reports\ec-cases\<slug>\writer-note.md" `
+  --essay "$private\reports\ec-cases\<slug>\essay.md" `
+  --thread "$private\reports\ec-cases\<slug>\thread.md" `
+  --brief "$private\reports\ec-cases\<slug>\brief.md" `
   --sources reports\ec-cases\<slug>\sources.json `
   --writer writers\lin-suwen.md `
-  --out reports\ec-cases\<slug>\writing_checks.json
+  --out "$private\reports\ec-cases\<slug>\writing_checks.json"
 ```
 
 The script writes a JSON report with `passed`, `failures`, `reviewFlags`, and per-check
 details. Exit `0` = no automatic failure; exit `1` = at least one failure. Review flags are
 not passes: the critic/editor still decides.
+
+The writer-note, brief, essay/thread drafts and gate report live in the sibling private
+workspace (`..\DO Kernel-private`), not in this repo. Only checked, publishable artifacts
+are copied here.

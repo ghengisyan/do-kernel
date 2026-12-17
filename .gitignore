@@ -19,3 +19,11 @@ reports/cases/_inbox/
 out/
 *.egg-info/
 .pytest_cache/
+
+# Internal working material belongs in ../DO Kernel-private, outside this repo.
+.private/
+private/
+_internal/
+reports/**/writer-run/
+reports/**/writer-input/
+reports/**/draft-*/

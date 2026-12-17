@@ -15,6 +15,26 @@ a focused branch, and open a PR against `main`; direct write access is reserved 
 author, who retains final review and merge. For substantial changes, open an issue first so
 the design can be agreed before a large patch.
 
+## Public tree and private working files
+
+This repository is the curated public tree. Internal working material — research notes,
+timelines, draft briefs, writer inputs and runs, gate reports, critic reviews, old drafts and
+internal status docs — stays in a sibling private workspace outside Git
+(`../DO Kernel-private` on the maintainer's machine). Only publishable artifacts belong in
+the repository: code, reference docs, public reports and essays, and the source packets,
+payloads and verification results that support them.
+
+The guard [`scripts/public_tree_guard.py`](scripts/public_tree_guard.py) blocks known internal
+paths from the staged set, the tracked tree and unpushed commits. Local hooks are in
+`.githooks/`; enable them with:
+
+```powershell
+git config core.hooksPath .githooks
+```
+
+Run `python scripts/public_tree_guard.py --tracked` for a full audit. If you add a new
+working-artifact pattern, add it to the guard and its tests.
+
 ## Before you start
 
 - Python 3.10+.
@@ -66,9 +86,10 @@ to make a PR pass without explaining why it was wrong.
 - **Gaps are research objects.** A new kernel must declare what it cannot decide and what
   would fill each gap. Do not present a structural pass as ethical clearance.
 - **Evidence and provenance.** A public report must derive from a verified payload and an
-  approved report brief, with the source map and case notes kept with it. If you change a
-  case, update its payload, coordination layer, brief, notes, and saved audit results
-  together. Do not silently rewrite analysis in prose.
+  approved report brief, with the source map and verification results kept with it; the
+  brief and working notes stay in the private workspace. If you change a case, update its
+  payload, coordination layer, brief, notes, and saved audit results together. Do not
+  silently rewrite analysis in prose.
 - **Public-report register.** One title, continuous paragraphs, inline direct links to
   sources, no section headings, lists, tables, internal IDs, or tool jargon. Passing
   `check-report` is necessary, not sufficient; apply

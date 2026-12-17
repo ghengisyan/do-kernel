@@ -95,18 +95,25 @@ Repo-resident agent skills that wrap this flow live under `skills/`:
 
 ## Commands
 
+Internal working artifacts live outside this repository, in the sibling private workspace
+(`..\DO Kernel-private` by default; `DO_KERNEL_PRIVATE` overrides it). Briefs, writer-input
+bundles, `writer-note.md`, essay/thread drafts, gate reports and reviews belong there. The
+public repo keeps only publishable artifacts, such as a finished case's `essay.md`,
+`thread.md`, `sources.json`, `payload.json`, `verify_result.json` and `lean_result.json`.
+The public-tree guard and hooks block internal paths; see `CONTRIBUTING.md`.
+
 Run the writing gate after the writer produces `writer-note.md`, `essay.md`, and `thread.md`:
 
 ```powershell
-cd "D:\2027Vault\DO Kernel"
+$private = "..\DO Kernel-private"
 python scripts\writing_checks.py `
-  --writer-note reports\ec-cases\<slug>\writer-note.md `
-  --essay reports\ec-cases\<slug>\essay.md `
-  --thread reports\ec-cases\<slug>\thread.md `
-  --brief reports\ec-cases\<slug>\brief.md `
+  --writer-note "$private\reports\ec-cases\<slug>\writer-note.md" `
+  --essay "$private\reports\ec-cases\<slug>\essay.md" `
+  --thread "$private\reports\ec-cases\<slug>\thread.md" `
+  --brief "$private\reports\ec-cases\<slug>\brief.md" `
   --sources reports\ec-cases\<slug>\sources.json `
   --writer writers\lin-suwen.md `
-  --out reports\ec-cases\<slug>\writing_checks.json
+  --out "$private\reports\ec-cases\<slug>\writing_checks.json"
 ```
 
 Exit code `0` means no automatic gate failed; review flags still require the independent

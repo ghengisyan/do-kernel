@@ -5,6 +5,11 @@
 **Status:** **ALPHA (0.2.0, research prototype; schema 0.2; Lean core in `kernel/ec/`)**
 **Method:** Evolutionary Cybernetics (EC); sibling to the DO Kernel, not a replacement
 
+Internal briefs, notes, timelines, writer inputs/runs, gate reports and critic reviews live
+in the sibling private workspace (`../DO Kernel-private`), outside Git. This repository
+keeps the public evidence and publishable outputs; `scripts/public_tree_guard.py` blocks
+known internal paths.
+
 > **What this is.** EC Kernel checks the **coordination structure** of a submitted case
 > payload: nested asynchronous f(0)–f(7) cycles across holons, pin-mu (牝牡) selection,
 > the stability gradient (央化), core–periphery consolidation, the De-Yi loop (德一), and
@@ -383,9 +388,10 @@ valid. For the Chen payload as revised:
    essay says "no single formal owner"; it produces a case gap (not a warning). The current
    payload uses `distributed` for DY1/DY2 and `named` for DY3/DY4. Named residuals need
    `arisesAtHolon` (or they get soft `BuyerWithoutOrigin`).
-8. Re-run `verify` and refresh `verify_result.json`, `kernel_brief.md`, `kernel_ledger.md`,
-   and hashes; record the chosen labels in `kernel-feedback.md`. Do not edit `ec_kernel/` or
-   `schema/`; report friction in `reports/ec-cases/chen-jining/kernel-feedback.md`.
+8. Re-run `verify` and refresh the public `verify_result.json` and hashes; the internal
+   `kernel_brief.md`, `kernel_ledger.md` and `kernel-feedback.md` are written in the private
+   workspace. Do not edit `ec_kernel/` or `schema/`; report friction in
+   `../DO Kernel-private/reports/ec-cases/chen-jining/kernel-feedback.md`.
 
 **Current Chen result (fresh run on 0.2.0, schema 0.2):** schema-valid, **clean — 0 hard
 errors, 0 soft warnings, 81 gaps (27 static + 54 case)**, 15 holons, 11 events, 1 closure,
