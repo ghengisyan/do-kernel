@@ -2,18 +2,20 @@
 
 **Read first:** the companion corpus
 [Laozi Inspired Philosophy](<../Laozi Inspired Philosophy/README.md>), starting with
-[`Author's Preface ReadFirst.md`](<../Laozi Inspired Philosophy/Author's Preface ReadFirst.md>).
+[`Author's Preface ReadFirst.md`](<../Laozi Inspired Philosophy/yans own writing/Author's Preface ReadFirst.md>).
 
 The conceptual order is:
 
 1. **The Laozi book / the reading of Laozi** — Yan Yan's translation of the Laozi Silkscroll
    (starting with De), which is the seed of the whole project: see
-   [`laozi.md`](<../Laozi Inspired Philosophy/laozi.md>).
+   [`laozi.md`](<../Laozi Inspired Philosophy/yans own writing/laozi.md>).
 2. **The philosophy / ontology module** — the definitions, the Evolutionary Cybernetics
    sequence, Function Space, f-step semantics, De-Yi, pin-mu, the stability gradient, the
    macro-organism and buyer of last resort. Start with
-   [`Ontology Module/Readme.md`](<../Laozi Inspired Philosophy/Ontology Module/Readme.md>)
-   and [`Evolutionary Cybernetics Terms.md`](<../Laozi Inspired Philosophy/Ontology Module/Evolutionary Cybernetics/Evolutionary Cybernetics Terms.md>).
+   [`yans own writing/Readme.md`](<../Laozi Inspired Philosophy/yans own writing/Readme.md>)
+   and [`Evolutionary Cybernetics Terms.md`](<../Laozi Inspired Philosophy/yans own writing/Evolutionary Cybernetics Terms.md>).
+   The corpus now separates **yans own writing**, **AI agumented Yans writing**, and
+   **Pure AI writing** (the AAW, Evolutionary Cybernetics and Semantic Inheritance sequences).
 3. **The kernels** — DO Kernel and EC Kernel. They make the philosophy *do something*: two
    frameworks through which the original Laozi worldview reaches contemporary institutions.
    They are tools made from the seed, not the source of the philosophy and not an authority

@@ -35,15 +35,15 @@ evidence. They are not encyclopedias of every fact in the packet.
 **The philosophy corpus** (the brief must show it is derived from this, not just from the
 fact table):
 
-- `../Laozi Inspired Philosophy/Ontology Module/What the Duke Sees.md` — f1 detection is
+- `../Laozi Inspired Philosophy/AI agumented Yans writing/What the Duke Sees.md` — f1 detection is
   perspective-invariant; f2 (the because-field) is where perspective enters; the MS f2 is the
   union of agent f2s plus systemic effects; perspective truncation is f2-incompleteness.
-- `../Laozi Inspired Philosophy/Ontology Module/党的领导：买方之终极.md` — the party as buyer
+- `../Laozi Inspired Philosophy/AI agumented Yans writing/党的领导：买方之终极.md` — the party as buyer
   of last resort; its failure modes; the self-audit paradox when the auditor is the audited.
-- `../Laozi Inspired Philosophy/fsteps clarified.md` and
-  `../Laozi Inspired Philosophy/Ontology Module/Function Space.md` — the f-cycle semantics and
+- `../Laozi Inspired Philosophy/yans own writing/fsteps clarified.md` and
+  `../Laozi Inspired Philosophy/AI agumented Yans writing/Function Space.md` — the f-cycle semantics and
   the kernel's pin.
-- `../Laozi Inspired Philosophy/Ontology Module/Evolutionary Cybernetics/Evolutionary Cybernetics Terms.md`
+- `../Laozi Inspired Philosophy/yans own writing/Evolutionary Cybernetics Terms.md`
   — De-Yi diagnostics, failure modes, MS consensus, nested asynchronous coordination.
 
 The conceptual order is **the Laozi book → the ontology/philosophy module → the kernels**

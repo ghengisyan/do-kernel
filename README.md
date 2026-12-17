@@ -232,8 +232,7 @@ verification result beside the public text, so the argument can be read against 
 | `do_kernel/`, `kernel/` | DO Kernel Python package and Lean 4 verifier; the optional kernel suite is under `kernel/suite/`. |
 | `ec_kernel/`, `kernel/ec/` | EC Kernel Python oracle and Lean 4 structural core. |
 | `references/`, `docs/ec/` | DO protocols and philosophy register; EC specification, framework and history. |
-| `docs/MEDIA-ROADMAP.md`, `docs/IDEA-BANK.md` | Media strategy: audience bets, format portfolio, selection scorecard, 8-week experiment plan and the mined idea bank. |
-| `docs/EXPERIMENT-LOG.md`, `docs/templates/` | Experiment record and the one-page media-packet template. |
+| `../2027 Content Roadmap/` (local workspace) | Definitive media strategy, Reader Entries plan, mined idea bank, experiment log and consultant soul — outside this repo. |
 | `writers/`, `skills/` | Staff-writer roster, voice guides, prompts, sanity checks and agent workflows. |
 | `reports/`, `reports/ec-cases/` | Case dossiers, briefs, verification results and public texts. |
 | `tests/`, `ec_tests/` | Test suites and fixtures. |

@@ -27,8 +27,8 @@ language-lint negation window are added. See [EC_KERNEL.md](EC_KERNEL.md) for th
 statement.
 
 Chinese terms follow the EC corpus (`Laozi Inspired Philosophy`), especially
-`Ontology Module/Evolutionary Cybernetics/Evolutionary Cybernetics Terms.md`,
-`Function Space.md`, `What the Duke Sees.md`, and `党的领导：买方之终极.md`.
+`yans own writing/Evolutionary Cybernetics Terms.md`,
+`AI agumented Yans writing/Function Space.md`, `What the Duke Sees.md`, and `党的领导：买方之终极.md`.
 
 ---
 

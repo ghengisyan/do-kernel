@@ -1,9 +1,10 @@
 # EC Commentary growth plan (alpha)
 
-> **Medium strategy (17 Dec 2026).** The plan for anchor content — blog, explainer
-> video, podcast, shorts and topic selection — is in
-> [`../docs/MEDIA-ROADMAP.md`](../docs/MEDIA-ROADMAP.md) with the mined
-> [`../docs/IDEA-BANK.md`](../docs/IDEA-BANK.md). This file remains the EC Commentary
+> **Medium strategy (17 Dec 2026).** The definitive folder for content experiments is
+> `../../2027 Content Roadmap/`: strategy 1 is the EC Encyclopedia Reader Entries, and
+> [`02-MEDIA-ROADMAP.md`](../../2027%20Content%20Roadmap/02-MEDIA-ROADMAP.md) has the
+> blog/explainer/podcast plan with the mined
+> [`03-IDEA-BANK.md`](../../2027%20Content%20Roadmap/03-IDEA-BANK.md). This file remains the EC Commentary
 > distribution mechanics (X/Threads/receipts, broadcast levels, radar); it is no longer
 > the default plan for anchor essays. The two-pilot correction below still binds.
 
