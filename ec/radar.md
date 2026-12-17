@@ -45,7 +45,7 @@
 - [Will the Nvidia scandal help rival chip makers?](https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss) — BBC Business — matched: nvidia
 - [Over $200m worth of stolen Nvidia chips found in two trucks in California](https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california) — The Guardian Business — matched: nvidia
 
-**Sources:** [Senate Banking hearing notice](https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/) · [Pilot FOUR INTERNETS](https://ghengisyan.substack.com/p/four-internets-one-witness-no-public) · [CBS News](https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/) · [BBC: key questions](https://www.bbc.co.uk/news/articles/cm742kd8j9qyo) · [BBC: rival chip makers](https://www.bbc.co.uk/news/articles/cr8682j969d2o)
+**Sources:** [Senate Banking hearing notice](https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/) · [Pilot correction (withdrawn/deleted 17 Dec; not a source)](https://github.com/ghengisyan/do-kernel/blob/main/ec/CORRECTIONS.md) · [CBS News](https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/) · [BBC: key questions](https://www.bbc.co.uk/news/articles/cm742kd8j9qyo) · [BBC: rival chip makers](https://www.bbc.co.uk/news/articles/cr8682j969d2o)
 
 ## Japan: visible relief now, missing buyer later
 

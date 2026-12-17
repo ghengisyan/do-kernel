@@ -53,7 +53,7 @@
     {
       "id": "nvidia-lutnick-2026-12-16",
       "kind": "receipt",
-      "status": "published",
+      "status": "withdrawn",
       "approval": "human",
       "title": "Four Internets, One Witness, No Public Case List",
       "platforms": [
@@ -71,9 +71,9 @@
         "Unknown: whether “stalled” means dropped, delayed, or referred; which cases are meant; and whether Huang is “former” or current Nvidia CEO. Two official releases disagree. There is no public list of those cases, no sworn testimony yet, and no complete license record.",
         "One hearing, one witness, dozens of allegedly stalled cases, and a 25% tariff alleged only in a partisan letter. Next receipt: the Dec. 17 transcript, then the records request that should follow. The ledger keeps score."
       ],
-      "link": "https://ghengisyan.substack.com/p/four-internets-one-witness-no-public",
+      "link": "",
       "source": "D:\\2027Vault\\DO Kernel\\ec\\var\\lenses\\2026-12-16-nvidia-lutnick\\attention-brief.md",
-      "notes": "Pilot FOUR INTERNETS piece fully published: X 8-post thread + link reply; Threads native; Substack essay live at https://ghengisyan.substack.com/p/four-internets-one-witness-no-public. CORRECTED 2026-12-17: three substantive factual errors; see ec/CORRECTIONS.md. The original thread/unknown text above is kept as what was published. Formatted with HTML copy/paste; Substack required both Add a title and post-title fields; X reply submitted with Ctrl+Enter after paste.",
+      "notes": "WITHDRAWN 2026-12-17: the account owner deleted the Substack post, X 8-post thread, Threads post and X link reply after the audit. CORRECTED 2026-12-17: three substantive factual errors; see ec/CORRECTIONS.md. The original thread/unknown text above is kept as what was published. Originally published 16 Dec 2026 21:43 CST (X thread + link reply, Threads native, Substack essay); formatted with HTML copy/paste; Substack required both Add a title and post-title fields; X reply submitted with Ctrl+Enter after paste.",
       "unknown": [
         "**Alleged:** Current and former Commerce officials told [CBS News](https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/) that Lutnick and deputies “impeded or stalled dozens” of BIS probes into Nvidia-chip smuggling and that “cases died inside Commerce.” Missing: a public list of the cases, a BIS docket, or sworn testimony identifying the cases and dispositions. Lutnick denies it.",
         "**Alleged (partisan):** Neal and Wyden [say](https://democrats-waysandmeans.house.gov/media-center/press-releases/neal-wyden-begin-investigate-trump-administrations-scheme-take-cut) Commerce ran an arrangement in which Taiwan-made Nvidia chips would enter the U.S., incur a 25% Section 232 tariff, and then be licensed for export to China, and that Commerce suspended a smuggling probe after Nvidia outreach. Missing: the license records, suspension memo, or case file. Not independently verified here.",
@@ -84,7 +84,7 @@
           "at": "2026-12-17",
           "file": "ec/CORRECTIONS.md",
           "summary": "Huang status is resolved (resigned 12 Nov, reinstated 23 Nov 2026); the Neal-Wyden release is 12 Nov, not 'two days earlier'; the 'zero H200 sales' claim came from a stale April 2026 QQ summary (Nvidia reported $2.4bn of licensed Hopper sales to China in the quarter ended 25 Oct 2026); the four-lens comparison was not controlled.",
-          "status": "public correction recorded; live post edit pending account-owner approval"
+          "status": "withdrawn by account owner 2026-12-17; posts deleted; see CORRECTIONS.md"
         }
       ],
       "anchor": "**Verified document:** Senate Banking Committee hearing notice, “Oversight of U.S. Export Controls” — Dec. 17, 2026, 9:00 a.m., Hart 216; sole witness Commerce Secretary Howard Lutnick. [banking.senate.gov](https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/)",
@@ -95,13 +95,24 @@
         "body_path": "ec/var/lenses/2026-12-16-nvidia-lutnick/essay-draft.md",
         "draft_id": "229591946",
         "draft_url": "https://ghengisyan.substack.com/publish/post/229591946",
-        "status": "published",
+        "status": "deleted",
+        "deleted_at": "2026-12-17",
         "url": "https://ghengisyan.substack.com/p/four-internets-one-witness-no-public",
         "published_at": "2026-12-16T21:46:12+08:00",
         "published_to": "everyone (email + app)"
       },
       "created_at": "2026-12-16T21:28:44+08:00",
       "published_at": "2026-12-16T21:31:24+08:00",
+      "withdrawn_at": "2026-12-17",
+      "withdrawn": {
+        "by": "account owner",
+        "reason": "Deleted after audit found factual errors: Huang status, Neal-Wyden date, stale 'zero H200 sales' claim.",
+        "urls": [
+          "https://ghengisyan.substack.com/p/four-internets-one-witness-no-public",
+          "https://x.com/Ghengisyan/status/2133192864830292244"
+        ],
+        "note": "Substack post, X thread, Threads post and X link reply deleted. See ec/CORRECTIONS.md."
+      },
       "published": [
         {
           "platform": "x",

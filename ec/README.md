@@ -78,7 +78,8 @@ primary source; attribute claims and label Unknown. Google's AI Overview in part
 states "reportedly" claims as fact.
 
 **A lens run is not publishable prose.** The 16 Dec pilot was published straight from the
-attention brief and treated a missing fetch as an "Unknown"; its Huang-status, date and
+attention brief and treated a missing fetch as an "Unknown" (it was withdrawn and deleted
+by the account owner on 17 Dec); its Huang-status, date and
 "zero H200 sales" errors are recorded in [`CORRECTIONS.md`](CORRECTIONS.md). Resolve names,
 roles, dates and numbers against primary records (and use a fact's own date, not a
 summariser's), then record the source ledger before any live publish. Items generated
@@ -226,11 +227,11 @@ template for publication — see the correction immediately below):
 
 - Lenses: `ec/var/lenses/2026-12-16-nvidia-lutnick/`
 - Attention brief: `attention-brief.md`; essay draft: `essay-draft.md`
-- Queue item: `nvidia-lutnick-2026-12-16` (published)
-- X: 8-post thread live on `@Ghengisyan`; link reply posted to the thread; Threads: native
-  post live on `@nyaany`
-- Substack: published at 21:43 CST — `https://ghengisyan.substack.com/p/four-internets-one-witness-no-public`
-  (`Four Internets, One Witness, No Public Case List`); email + app delivery to everyone.
+- Queue item: `nvidia-lutnick-2026-12-16` (published 16 Dec; **withdrawn 17 Dec**)
+- X: 8-post thread on `@Ghengisyan`; link reply posted to the thread; Threads: native
+  post on `@nyaany` — **all deleted by the account owner on 17 Dec 2026**
+- Substack: published 16 Dec at 21:43 CST, email + app delivery to everyone — **deleted by
+  the account owner on 17 Dec 2026** (`Four Internets, One Witness, No Public Case List`)
 
 The run surfaced five real alpha issues, now documented: the X thread verifier initially
 reported false because the UIA tree contained hidden tabs; the Substack title selector
@@ -250,7 +251,8 @@ was 12 Nov (a month before the 14 Dec Warren release), and it repeats a stale Ap
 "zero H200 sales" claim when Nvidia reported $2.4bn of licensed Hopper data-centre sales to
 China in the quarter ended 25 Oct 2026 and said on 17 Nov it had stopped shipping. The
 correction, sources and replacement text are in [`CORRECTIONS.md`](CORRECTIONS.md). The
-published text is left as published; the public record here is corrected.
+account owner deleted the Substack post, X thread, Threads post and X link reply on 17 Dec
+2026; the queue item is marked `withdrawn`.
 
 ## Distribution skill (DSH skill `ec-publish`)
 

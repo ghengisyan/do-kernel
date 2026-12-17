@@ -1,18 +1,18 @@
 # Corrections — EC Commentary
 
 This is the public corrections record for EC Commentary. A correction is logged, not hidden.
-Original published text stays as published until the account owner approves an edit; this
-file is the corrected record.
+Where a piece was published and later withdrawn, the record says so; this file is the
+corrected record.
 
 ## 2026-12-17 — Pilot essay: "Four Internets, One Witness, No Public Case List"
 
 **Published:** 16 Dec 2026, 21:43 CST · [Substack](https://ghengisyan.substack.com/p/four-internets-one-witness-no-public) · X 8-post thread, first post [2133192864830292244](https://x.com/Ghengisyan/status/2133192864830292244) · Threads (@nyaany)
 
-**Status:** three substantive factual errors, one minor date error, and one overclaimed
-comparison. The errors came from publishing the alpha attention brief directly as an essay:
-no source packet, no independent critic, no fact-check. The live Substack post and X thread
-still carry the original text; a correction note to the post and thread is proposed below
-and is pending the account owner's approval.
+**Status:** **withdrawn/deleted by the account owner on 17 Dec 2026.** The Substack essay,
+X thread, Threads post and X link reply were deleted after this audit. The piece had three
+substantive factual errors, one minor date error, and one overclaimed comparison. The
+errors came from publishing the alpha attention brief directly as an essay: no source
+packet, no independent critic, no fact-check.
 
 ### 1. Jensen Huang's status is not an open question
 
@@ -96,11 +96,12 @@ clash" is not itself a finding.
 - The false "Huang's status" watch item in `ec/radar.json` / `radar.md` is replaced with the
   resolved timeline.
 - `ec/queue.json` carries this correction against the published item; the original text is
-  kept as what was published.
+  kept as what was published, and the item is marked `withdrawn` (owner deleted the posts on
+  17 Dec 2026).
 - `ec/README.md` and `ec/GROWTH.md` no longer treat the pilot as a model to repeat or "the
   lens clash" as the product.
 
-### Proposed correction note for the live Substack post (not yet posted)
+### Correction note recorded with the withdrawal (posts deleted; kept here for the record)
 
 > **Correction, 17 Dec 2026.** This essay was written from an alpha four-lens attention
 > brief without a source packet or independent fact-check. Three statements are wrong.
@@ -114,6 +115,6 @@ clash" is not itself a finding.
 > a controlled comparison. The corrected record and sources are in
 > [ec/CORRECTIONS.md](https://github.com/ghengisyan/do-kernel/blob/main/ec/CORRECTIONS.md).
 
-For the X thread: a reply under post 7 (or under the first post) carrying the same three
-corrections is the minimum; deleting and reposting the thread is the clean alternative,
-with the thread number changed.
+The account owner deleted the X thread and the Substack essay on 17 Dec 2026. No further
+correction reply is pending. If any copy or quote of the deleted piece circulates, this
+note and `ec/CORRECTIONS.md` are the correction.

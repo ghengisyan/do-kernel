@@ -53,8 +53,8 @@
           "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
         },
         {
-          "label": "Pilot FOUR INTERNETS",
-          "url": "https://ghengisyan.substack.com/p/four-internets-one-witness-no-public"
+          "label": "Pilot correction (withdrawn/deleted 17 Dec; not a source)",
+          "url": "https://github.com/ghengisyan/do-kernel/blob/main/ec/CORRECTIONS.md"
         },
         {
           "label": "CBS News",
@@ -70,7 +70,8 @@
         }
       ],
       "pilot": "nvidia-lutnick-2026-12-16",
-      "pilot_url": "https://ghengisyan.substack.com/p/four-internets-one-witness-no-public",
+      "pilot_url": "",
+      "pilot_status": "withdrawn 2026-12-17; deleted by account owner; see ec/CORRECTIONS.md",
       "case": null,
       "kill": "If the hearing produces no new record and Commerce produces the case list/license records with no contradiction, the follow-up dies. One witness alone is not a second piece.",
       "next_action": "After the hearing: run the four lenses on the transcript + statements; write a receipts thread only if there is a new two-sided contradiction; otherwise post one short receipt and move on.",
