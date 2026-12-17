@@ -78,7 +78,7 @@ signed reports are historical and must not be retro-edited for this style rule.
 
 ## Sample lines (register only)
 
-1. "The record names a buyer for the relief and no buyer for the residual."
+1. "The record names a 'buyer of last resort' for the relief and none for the residual."
 2. "The promise was serious. The mechanism that would have made it accountable is missing."
 3. "This is what a closure looks like when the level above buys the contradiction and leaves
    the 'bill' at the edge."
