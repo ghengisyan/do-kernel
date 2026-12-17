@@ -34,12 +34,14 @@
 ```
 research packet -> payload -> Lean EC kernel passes -> approved brief
   -> writer-note -> essay + thread -> writing gate
-  -> independent critic + fact-check -> human legal/editorial review
-  -> publish only with user approval
+  -> independent AI critic + fact-check -> sensitive-claims/legal-risk flags recorded
+  -> publish only on explicit instruction
 ```
 
 No essay is drafted before the Lean kernel passes and the brief is approved. The brief includes
 the Lean result hash and the Python `verify_result` reference.
+This is an AI-run operation: there is no separate human legal/editorial reviewer. The critic's
+legal/editorial flags are sensitive-claims risk annotations, not a lawyer's sign-off.
 
 See [`reports/ec-cases/README.md`](../../reports/ec-cases/README.md),
 [`writers/README.md`](../../writers/README.md), and
@@ -69,5 +71,7 @@ and [`docs/ec/FRAMEWORK.md`](FRAMEWORK.md).
   from the approved brief and source packet only. The mechanical gate passed (one expected
   `[ESSAY]` placeholder flag); the independent critic/fact-check is `PASS` with no blocking
   items, confirmed after copy edits, the Sacred Ledger style pass and the publication-frame check.
-- **Mandatory human legal/editorial review remains outstanding.** Nothing was published,
-  scheduled, or pushed.
+- **Review model:** the independent critic/fact-check is AI, and its legal/editorial flags are
+  sensitive-claims risk annotations, not a human legal opinion. There is no separate human
+  legal/editorial reviewer. The repository is public and has been pushed; the essay has not
+  been posted to any publication channel or scheduled.

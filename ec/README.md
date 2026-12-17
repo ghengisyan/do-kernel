@@ -4,7 +4,8 @@ This directory is the **alpha, agent-in-the-loop** research-to-publication layer
 Commentary. It connects four research lenses (DeepSeek native search, Google AI Overview,
 QQ/元宝 + WeChat, Grok/X) and the DO Kernel's case dossiers to the flagship publishing
 surfaces. Distribution mechanics are tested; research, criticism and the final publish
-decision remain human-supervised until the gates below are met. See
+decision are AI-run with an independent critic; the current alpha adapters still leave the
+final publish action manual until the gates below are met. See
 [../STATUS.md](../STATUS.md).
 
 ## What is automated (and what is not)
@@ -146,7 +147,7 @@ state. It never deletes; test cleanup is manual.
 
 **Substack caveat:** the alpha adapter creates an article draft with a plain title and body.
 It does **not** preserve Markdown formatting/inline links, and it does not press Publish or
-send email. Treat the draft as a staging surface; the human editor formats and publishes.
+send email. Treat the draft as a staging surface; publication is a separate action.
 The pilot (`229591946`) exposed that Substack's editor has **two title fields** — the
 newsletter `Add a title...` and the `post-title` edit — and both must be set before
 `Continue` accepts the post. It also showed that raw Markdown pastes as literal text; the
@@ -227,7 +228,7 @@ platform.
 ## Distribution skill (DSH skill `ec-publish`)
 
 The `ec-publish` skill carries the publishing rules: native receipts, no link in the opening
-post at low, no engagement automation, human approval, Substack draft only, CUA preflight,
+post at low, no engagement automation, explicit publication instruction, Substack draft only, CUA preflight,
 and GitHub sync. It points at the scripts in this directory.
 
 ## GitHub sync
@@ -307,8 +308,8 @@ owns the decision.
 4. At least two independent authors publishing under their own names with review.
 5. A queue/run log with no accidental reposts and no unapproved live posts.
 
-Until then: **distribution is tested; autonomy is not.** The human editor presses the
-publish button and owns the correction.
+Until then: **distribution is tested; autonomy is not.** The final publish action is manual;
+the account owner controls publication and corrections.
 
 ## Security and ethics
 

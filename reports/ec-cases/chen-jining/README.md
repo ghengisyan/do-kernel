@@ -3,16 +3,17 @@
 **Case id:** `chen-jining-2026` · **As of:** 17 December 2026 · **Byline:** Lin Suwen / 林素问 ·
 **Series:** *The Plain Questions — EC Kernel Essays* · **Status:** v2 rebuilt; Lean and Python
 clean; approved Lean/philosophy-derived brief; fresh staff writer; writing gate passed;
-independent critic **PASS**; **mandatory human legal/editorial review outstanding**.
-**Not published.**
+independent AI critic/fact-check **PASS**; sensitive-claims/legal-risk flags recorded as AI
+annotations, not a human legal opinion. **Repository public and pushed; essay/thread not
+posted to any publication channel.**
 
 This is the first EC Kernel case, rebuilt under the corrected order:
 
 ```
 research packet -> payload -> Lean EC kernel passes -> approved brief
   -> fresh staff writer (writer-note, essay, thread) -> writing gate
-  -> independent critic + fact-check -> human legal/editorial review
-  -> publish only with user approval
+  -> independent AI critic + fact-check -> sensitive-claims/legal-risk flags recorded
+  -> publish only on explicit instruction
 ```
 
 The case is the EC framework's reading of the November 2026 inquiry into Chen Jining and the
@@ -49,9 +50,14 @@ Laozi worldview into contemporary institutions. See [`CORPUS.md`](../../../CORPU
   and post-publication-frame addenda confirm the verdict. Review:
   [`reviews/ec/critic-chen-jining-lean-r4.md`](../../../reviews/ec/critic-chen-jining-lean-r4.md).
   Non-blocking notes remain in the review; none is a blocking factual or process finding.
-- **Human legal/editorial review:** **outstanding.** Mandatory for the Huang,
-  Shuoyao/Songjiang, WSJ, CSRC/fund and BIS passages and for final copy. The critic does not
-  grant this sign-off, and nothing here authorizes publication.
+- **Review model:** the independent critic/fact-check is AI. Its legal/editorial flags are
+  sensitive-claims risk annotations, not a lawyer's or human editor's sign-off; this is an
+  AI-run operation with no separate human legal/editorial reviewer. The repository is public
+  and pushed; the essay has not been posted to any publication channel.
+- **Legacy wording:** the frozen approved brief, its writer-input copy, the writer-note and
+  the earlier review text retain the pre-correction phrase "human legal/editorial review."
+  That phrase is superseded by the review model above; it is not a pending human gate. The
+  critic review now ends with a process note saying so.
 
 ### Superseded versions
 
@@ -99,7 +105,7 @@ Laozi worldview into contemporary institutions. See [`CORPUS.md`](../../../CORPU
 | `essay.md` | `b08de9176a128d4762d6d86310000c30d7cb7e20e0ae28ca3264eae97677dc1f` |
 | `thread.md` | `14d8210b9d87a6fc7ced0197aa7a626146f054e242723a22d4310dd2b583d9df` |
 | `writing_checks.json` | `eafaf55a15d48a937c3a2adab1d3bf17ab86087f755f23f5e7c5419ee4351329` |
-| `reviews/ec/critic-chen-jining-lean-r4.md` | `c5e6f58134b9827e1a976d5b021001993d713c2006d260137bdc242d71af5f91` |
+| `reviews/ec/critic-chen-jining-lean-r4.md` | `0f4e5171767402b5c8cc64b47b856a17485708bc2ab6842e24f183f43004f708` |
 
 ## The argument in one paragraph
 
@@ -158,12 +164,13 @@ The Lean toolchain is at `D:\2027Vault\.lean`; set `ELAN_HOME=D:\2027Vault\.lean
 
 ## Release checklist (before any publication)
 
-- Human legal/editorial review of every Huang, Shuoyao/Songjiang, WSJ, CSRC/fund and BIS
-  passage, and of final headline/standfirst/social copy. The critic's PASS is not that review.
+- Re-read every Huang, Shuoyao/Songjiang, WSJ, CSRC/fund and BIS passage and final
+  headline/standfirst/social copy; record any sensitive-claims/legal-risk flags. These are
+  AI risk annotations, not legal advice or a human legal opinion.
 - Confirm the legal and factual status has not changed after the 17 December 2026 cutoff.
 - Replace `[ESSAY]` in thread post 10 with the published URL only after the essay is
   published; recheck the 280-character limit and re-run the gate.
-- Publish only with the user's explicit approval; no auto-post, no auto-schedule, no push.
+- Publish only on explicit instruction; no auto-post, no auto-schedule.
 - Record the published URLs and any corrections.
 
 *Lin Suwen is a pen name. The EC Kernel checks the structure and evidence discipline of the

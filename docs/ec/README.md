@@ -440,8 +440,10 @@ errors, 0 soft warnings, 81 gaps (27 static + 54 case)**, 15 holons, 11 events, 
   Historical only; not clearance for the current case.
 - [`reviews/ec/critic-chen-jining-lean-r4.md`](../../reviews/ec/critic-chen-jining-lean-r4.md) —
   the current independent critic and fact-check for the v2 rebuild: `PASS`, no blocking items,
-  confirmed by post-copyedit, post-style and post-publication-frame addenda. Mandatory human legal/editorial review remains
-  outstanding; the review does not authorize publication.
+  confirmed by post-copyedit, post-style and post-publication-frame addenda. Its legal/editorial
+  flags are sensitive-claims risk annotations from an AI critic, not a human legal opinion;
+  this is an AI-run operation with no separate human legal/editorial reviewer. The review does
+  not itself publish.
 
 The critic found the kernel genuine (not DO in new clothes) while finding the *positioning*
 overstated the separation from DO and the *brand* collided with EC Commentary (Kairos Vale's
@@ -469,7 +471,7 @@ DO Kernel/ (repository root)
 ├── skills/                    ec-research, ec-kernel, staff-writer, ec-publish
 ├── scripts/                   writing_checks.py, ec_verify.py, prepare_writer.py
 ├── examples/ec/_template/     synthetic minimal payload + guide
-├── reports/ec-cases/          EC cases; Chen Jining v2 rebuilt (human review pending)
+├── reports/ec-cases/          EC cases; Chen Jining v2 rebuilt (AI critic PASS)
 ├── reviews/ec/                EC critic reviews (pre-Lean reviews historical)
 ├── ec_tests/                  EC unittest suite + fixtures
 └── docs/ec/                   EC README, STATUS, AUTHORS, CHANGELOG, REBUILD, history bundle

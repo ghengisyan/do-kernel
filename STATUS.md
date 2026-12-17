@@ -11,7 +11,7 @@ The EC Kernel has a Lean 4 structural core under `kernel/ec/` (nested asynchrono
 and pin-mu selection) and a Python oracle under `ec_kernel/` (schema validation, evidence,
 gap register, the other keyword modules, brief/ledger). The remaining EC modules are not yet
 formalized in Lean; no "Lean complete" claim is made. The required essay order is
-**Lean → brief → fresh staff writer → writing gate → independent critic → human review**;
+**Lean → brief → fresh staff writer → writing gate → independent AI critic/fact-check**;
 see [`writers/README.md`](writers/README.md) and [`writers/sanity-checks.md`](writers/sanity-checks.md).
 The pre-Lean Chen Jining drafts are archived and must not be published.
 
@@ -21,9 +21,10 @@ under `reports/ec-cases/chen-jining/draft-superseded-v1/`. The v2 rebuild has a 
 (scope `nested_loop` + `pin_mu`), a clean Python oracle (0 hard, 0 soft, 81 gaps), a 30 KB
 one-thesis Lean/philosophy-derived brief, a fresh staff-writer `writer-note.md` /
 `essay.md` / `thread.md` (2,269 words), a passing writing gate, and an independent
-critic/fact-check `PASS` (confirmed by post-copyedit, post-style and post-publication-frame addenda). **Mandatory human
-legal/editorial review is outstanding; nothing has been published, scheduled, or pushed.** See
-[`reports/ec-cases/chen-jining/README.md`](reports/ec-cases/chen-jining/README.md).
+critic/fact-check `PASS` (confirmed by post-copyedit, post-style and post-publication-frame addenda). **Review model: the review's legal/editorial flags are sensitive-claims risk annotations from an
+AI critic, not a human legal opinion; there is no separate human legal/editorial reviewer.
+The repository is public and pushed to GitHub; the essay has not been posted to any publication
+channel or scheduled.** See [`reports/ec-cases/chen-jining/README.md`](reports/ec-cases/chen-jining/README.md).
 
 DO Kernel is a **research prototype**. The interfaces, report schemas, kernel-set composition,
 and distribution pipeline may change without notice. Nothing in this repository is a
@@ -38,12 +39,13 @@ What it does not do:
 - it does not prove the sources true, the institution legitimate, the accused guilty, or the
   policy just;
 - it does not assign a De score or a legitimacy score;
-- it does not replace an independent critic, a human editor, or legal/ethical review;
+- it does not replace an independent AI critic, sensitive-claims/legal-risk review, or legal advice;
 - it does not guarantee that a published report is right. **The record wins.**
 
 The `ec/` distribution pipeline is even earlier: it is an **alpha agent-in-the-loop** system.
-Distribution mechanics are tested; the research/critic/editorial layer remains human-supervised
-until the alpha gates in `ec/README.md` are met.
+Distribution mechanics are tested; the research/critic/editorial layer is AI-run with a
+writing gate and independent critic/fact-check. There is no separate human legal/editorial
+reviewer in this operation.
 
 **Beta exit criteria (informal, not a contract):**
 1. At least 20 published case reports with an independent critic sign-off and a corrections

@@ -75,8 +75,10 @@ The EC module outputs are the differential:
   framework/cases/writing pipeline are open source at
   https://github.com/ghengisyan/do-kernel for anyone to generate this kind of analysis.
 - The framework does not prove truth, guilt, motive, legitimacy or a De score. It shows the
-  structure of the declared map, the trace, and the gaps. The human remains in the f(7) loop:
-  legal/editorial review and publication approval.
+  structure of the declared map, the trace, and the gaps. The review layer is the writing gate
+  plus an independent AI critic/fact-check; its legal/editorial flags are sensitive-claims risk
+  annotations, not a human legal opinion. This is an AI-run operation with no separate human
+  legal/editorial reviewer. Publication to a channel is a separate action.
 - The Laozi book → ontology → kernel order remains the source order. The public essay does
   not cite the lineage as authority; it shows the lineage by making the structure visible.
 

@@ -87,7 +87,8 @@ comparison explicit while keeping the case's record, labels and limits intact.
 - It does not prove truth, motive, guilt or legitimacy, and it assigns no De or legitimacy
   score.
 - It does not publish. The essay is written by the staff writer from the approved brief and
-  the source packet; the human legal/editorial gate and publication approval remain.
+  the source packet; the independent AI critic/fact-check reviews it, and publication is a
+  separate action. There is no separate human legal/editorial reviewer in this operation.
 - It does not treat de as money. The sacred-ledger thesis is that money is a proxy or trace of
   de, not de itself; public prose quotes the financial analogy ("underwrite", "bill", "buyer
   of last resort", "currency", "account") and never turns de into a cash account.

@@ -21,13 +21,15 @@ EC Kernel essay never carries a Kairos Vale byline and EC Commentary is never it
 ```
 research packet -> payload -> Lean EC kernel passes -> approved brief
   -> writer-note (thesis, perspective, stakes) -> essay + thread
-  -> writing_checks.py -> independent critic + fact-check
-  -> human legal/editorial review -> publish only with user approval
+  -> writing_checks.py -> independent AI critic + fact-check
+  -> sensitive-claims/legal-risk flags recorded -> publish only on explicit instruction
 ```
 
 **No essay is drafted before the Lean EC kernel passes and the brief is approved.** The
 pre-Lean Chen Jining essay is archived under
 `reports/ec-cases/chen-jining/draft-pre-lean/` and must not be published.
+This is an AI-run operation: there is no separate human legal/editorial reviewer. The
+reviewer's legal/editorial flags are sensitive-claims risk annotations, not a lawyer's sign-off.
 
 **The brief is the argument; the writer is the translator.** A brief must be short and
 pointed: one thesis, one central finding, the Lean-verified structure and the philosophy
@@ -109,7 +111,7 @@ python scripts\writing_checks.py `
 ```
 
 Exit code `0` means no automatic gate failed; review flags still require the independent
-critic and the human editor. Exit code `1` means at least one automatic gate failed.
+critic/editor. Exit code `1` means at least one automatic gate failed.
 
 ## Provisional names
 

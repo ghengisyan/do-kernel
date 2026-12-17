@@ -61,7 +61,7 @@ contradiction and who pays.
 - Prefer concrete verbs and nouns: "the party centre," "the selectors," "the variation," "the
   local growth model," "the bill," "the loop," "the official story," "the centre's map of
   reality" (only after definition).
-- The gate checks the ban list and term count; a human editor judges whether the piece
+- The gate checks the ban list and term count; the independent critic/editor judges whether the piece
   actually explains rather than name-drops.
 
 Gate flags: `JARGON_BANNED`, `JARGON_TOO_MANY_TERMS`, `JARGON_UNEXPLAINED`.
@@ -144,7 +144,8 @@ Gate flags: `POINT_MISSING_NOTE`, `POINT_MISSING_THESIS`, `POINT_MISSING_SECTION
 - Every public claim maps to a source in the packet or is labelled Unknown. No
   context-window citations, no invented facts, quotes, numbers, or links.
 - No "the kernel proves"; no guilt or motive as fact; no private-person targeting; no minors,
-  death, or other protected content; Huang and Shuoyao passages require human legal review.
+  death, or other protected content; Huang and Shuoyao passages require sensitive-claims
+  review and recorded flags. The critic is an AI reviewer; this is not a human legal opinion.
 - No "the record shows" if the record does not. No "learning" claim when the cycle is open.
   No partial IPO window stated as fact.
 - Label verified / reported / alleged / Unknown the way the packet supports. Do not upgrade
@@ -202,8 +203,10 @@ disclaimers.
    evidence mapping, labels, plain-language reader test ("can a framework-naive reader retell
    the case?"), overclaim, fairness to the actor treated as legitimate, the Unknown, the
    falsifier, and the absence of context leakage. The critic is independent of the writer.
-2. **Human legal/editorial review**: especially Huang and Shuoyao passages; confirm legal
-   status at the cutoff; confirm no post-cutoff change in facts; approve or reject.
+2. **Sensitive-claims/legal-risk check (independent AI critic)**: especially Huang and
+   Shuoyao passages; confirm legal status at the cutoff; confirm no post-cutoff change in
+   facts; record flags. This is not a human legal opinion; there is no separate human
+   legal/editorial reviewer in this operation.
 3. **Publication**: only with the user's explicit approval, only through the approved publish
    path, no auto-post, no auto-schedule, no credentials in the repo.
 
@@ -223,4 +226,4 @@ python scripts\writing_checks.py `
 
 The script writes a JSON report with `passed`, `failures`, `reviewFlags`, and per-check
 details. Exit `0` = no automatic failure; exit `1` = at least one failure. Review flags are
-not passes: the critic and human editor still decide.
+not passes: the critic/editor still decides.

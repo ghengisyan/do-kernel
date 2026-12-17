@@ -53,8 +53,7 @@ the brief's thesis is unsupported, stop and tell the editor exactly why.
 2. **When the note is approved, write `essay.md` and `thread.md`** from scratch. Do not copy
    sentences from the brief, the payload, or any earlier essay.
 3. **Run the writing gate** (`python scripts/writing_checks.py ...`) and fix every automatic
-   failure. Treat review flags seriously; a human editor and an independent critic still read
-   the piece.
+   failure. Treat review flags seriously; an independent critic/editor still reads the piece.
 
 ## The essay
 
@@ -183,6 +182,8 @@ the brief's thesis is unsupported, stop and tell the editor exactly why.
 
 "Lin Suwen" is a pen name used for *The Plain Questions — EC Kernel Essays*. The name is
 fictional; the facts and sources are real and linked. The essay is an analysis of a public
-record, not a report of a criminal or disciplinary finding. A human editor owns the account,
-corrections, and legal review before publication. The EC Kernel checks the structure and
-evidence discipline of the argument; it does not certify truth, motive, guilt, or legitimacy.
+record, not a report of a criminal or disciplinary finding. The account owner controls
+publication; the independent AI critic/fact-check carries the editorial and sensitive-claims
+review, which is a risk annotation rather than a human legal opinion. The EC Kernel checks the
+structure and evidence discipline of the argument; it does not certify truth, motive, guilt,
+or legitimacy.

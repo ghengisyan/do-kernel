@@ -37,9 +37,10 @@ and the gap register.
 
 **Required order for an EC essay:** research packet → payload → **Lean EC kernel passes** →
 approved brief → fresh staff writer (`writer-note.md`, then `essay.md` + `thread.md`) →
-`scripts/writing_checks.py` → independent critic + fact-check → human legal/editorial review
-→ publish only with user approval. **No essay is drafted before the Lean kernel passes and
-the brief is approved.**
+`scripts/writing_checks.py` → independent AI critic + fact-check → sensitive-claims/legal-risk
+flags recorded → publish only on explicit instruction. This is an AI-run operation: there is
+no separate human legal/editorial reviewer. **No essay is drafted before the Lean kernel
+passes and the brief is approved.**
 
 **Staff writers are repository-resident.** [`writers/staff.json`](writers/staff.json) is the
 machine-readable roster; `writers/lin-suwen.md`, `writers/kairos-vale.md`, and
@@ -268,8 +269,9 @@ four-lens research (DeepSeek native search, Google AI Overview, QQ/元宝 + WeCh
 factual attention brief, a queue/watchlist, a CUA publishing adapter (native X/Threads,
 X threads, Substack draft), growth/low-broadcast dials, and a GitHub sync mechanism. See
 [ec/README.md](ec/README.md) and [ec/GROWTH.md](ec/GROWTH.md). Research, kernel briefs,
-criticism and the final publish decision remain human/DSH-agent supervised until the alpha
-gates are met; the repository status is **alpha**; see [STATUS.md](STATUS.md).
+and criticism are AI-run with independent-critic review; the current alpha adapters still
+leave the final publish action manual. The repository status is **alpha**; see
+[STATUS.md](STATUS.md).
 
 ## Requirements
 

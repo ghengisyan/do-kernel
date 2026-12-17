@@ -335,3 +335,9 @@ Re-read both writer files and the updated gate against `writers/sanity-checks.md
 **Gate.** Re-ran the updated `scripts/writing_checks.py` read-only. **Exit 0; passed true; 0 failures; 1 review flag, `FORMAT_THREAD_PLACEHOLDER` only.** No `FORMAT_BYLINE_MISSING`, no `FORMAT_DISCLOSURE_MISSING`, no style, jargon, evidence or context failures. `split_publication_frame` now puts the byline and footer outside the body: word count remains 2,269; thread posts remain 10; `essay_urls` remains 34 (body only). The required GitHub link lives only in the footer, which is publication furniture and is correctly excluded from the body URL allowlist and post limits. Earlier statements that no framework/process language or out-of-packet URL appears apply to the essay body and posts; the new user-required frame itself carries the disclosure and repo link and is excluded by the updated guide and gate. The stored gate report's content equals the fresh run and its hash is unchanged. The earlier non-blocking notes remain unchanged. Human legal/editorial review is still outstanding; the `[ESSAY]` placeholder remains to be replaced only after publication.
 
 **Post-publication-frame verdict: PASS; blocking count 0.**
+
+---
+
+## Process note (lead, 17 December 2026)
+
+References in this review to "human legal/editorial review" are legacy risk-gate wording. This is an AI-run operation: the section 9 flags remain as sensitive-claims/legal-risk annotations from an independent AI critic, not a lawyer's opinion or a mandatory human gate. There is no separate human legal/editorial reviewer. This note changes no factual finding or verdict above.

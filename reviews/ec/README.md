@@ -1,5 +1,11 @@
 # EC reviews
 
+- **Review model (current):** all reviewers are AI agents. The writing gate and independent
+  critic/fact-check are the verification layer. "Legal/editorial flags" in reviews are
+  sensitive-claims/legal-risk annotations, not a lawyer's sign-off, and there is no separate
+  human legal/editorial reviewer in this operation. Historical references to a "human legal
+  check" or human gate are superseded.
+
 - `critic-chen-jining.md` — independent critic review of EC Kernel 0.1.0 and the first EC
   case (r1). It was written before the Lean-first rebuild; it is a historical artifact and
   is **not** a publication clearance for any essay.
@@ -13,8 +19,9 @@
   as a summary with no point. It is historical and not clearance for the current case.
 - `critic-chen-jining-lean-r4.md` — **current** independent critic/fact-check for the v2
   rebuild. Verdict `PASS`, no blocking items, with post-copyedit, post-style and post-publication-frame addenda confirming
-  `PASS` after the non-blocking precision/copy edits. Mandatory human legal/editorial review
-  remains outstanding; the review does not authorize publication.
+  `PASS` after the non-blocking precision/copy edits. Its legal/editorial flags are
+  sensitive-claims risk annotations from an AI critic, not a human legal opinion. The review
+  does not itself publish.
 
 New reviews use `writers/prompts/ec-critic.md` and are written as `critic-<slug>.md`. A
 current critic review must name the exact files and hashes it reviewed, check the approved

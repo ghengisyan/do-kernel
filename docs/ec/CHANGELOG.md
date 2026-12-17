@@ -25,8 +25,10 @@ here. The template (`examples/ec/_template/payload.json`) and the fixtures
   and a summary with no point; it is archived under `draft-superseded-v1/`. The v2 brief is
   the 29,970-byte, one-thesis Lean/philosophy-derived reading; the fresh writer produced a
   2,269-word essay and a 10-post thread. The writing gate passed and the independent critic
-  (`reviews/ec/critic-chen-jining-lean-r4.md`) returned `PASS` with no blocking items. Human
-  legal/editorial review remains outstanding; nothing is published.
+  (`reviews/ec/critic-chen-jining-lean-r4.md`) returned `PASS` with no blocking items. The
+  review's legal/editorial flags are sensitive-claims risk annotations from an AI critic, not
+  a human legal opinion. The repository is public and pushed; the essay has not been posted to
+  any publication channel.
 - Recorded the two-framework lineage: the DO Kernel is the 1P contract compiler and the EC
   Kernel is the sibling coordination-cycle compiler. Added `docs/ec/FRAMEWORK.md`,
   `What to use EC Kernel for.md`, and the framework spine in the v2 brief.
@@ -44,6 +46,10 @@ here. The template (`examples/ec/_template/payload.json`) and the fixtures
   v2 essay/thread files carry the frame. Byline and footer are outside the body word count
   and thread post character limits.
 - No schema change: payload schema remains 0.2.
+- Process correction: removed the supposed "human legal/editorial review" gate from active
+  workflow/status docs. This is an AI-run operation; verification is the writing gate plus an
+  independent AI critic/fact-check. Sensitive-claims/legal-risk flags are annotations, not a
+  lawyer's or human editor's sign-off.
 
 ## [0.2.0] — 2026-12-17 — critic-response and positioning revision
 

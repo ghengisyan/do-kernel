@@ -87,8 +87,9 @@ for a pre-Lean draft, do not overwrite it; use a distinct name such as
   `wrong`, `Unknown-ok`).
 - **Reader test:** a one-paragraph retelling of the essay's argument in your own words and
   whether it matches the writer's thesis.
-- **Legal/editorial flags:** anything requiring the human legal/editorial gate before
-  publication.
+- **Legal/editorial flags:** sensitive-claims/legal-risk items to record before publication.
+  The critic is an AI reviewer; this is not a human legal opinion, and there is no separate
+  human legal/editorial gate.
 - **Argument test:** state the essay's thesis in one sentence, then list the three strongest
   middle-paragraph moves that advance it. If you cannot, that is a blocking finding.
 - **Gate result:** the exit code and summary of `writing_checks.py`.

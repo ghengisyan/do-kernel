@@ -18,7 +18,8 @@ Use when an approved EC brief is ready. The writer is selected by `writers/staff
 4. Stage 2: after approval, `essay.md` and `thread.md` from scratch.
 5. Run `scripts/writing_checks.py` and iterate until there are no automatic failures.
 6. An independent critic runs `writers/prompts/ec-critic.md`. Fix or reject each blocking
-   item. Then human legal/editorial review. No publication without user approval.
+   item, then record the critic's sensitive-claims/legal-risk flags (AI review, not a human
+   legal opinion). No publication without explicit instruction.
 
 Never give the writer the payload, `verify_result.json`, `notes.md`, `timeline.md`,
 `draft-pre-lean/`, or another case.

@@ -105,5 +105,5 @@ path.
 - Separate buyer of last resort, loss absorber, residual bearer, and funded underwriter.
 - Do not name minors; do not speculative-attribute motive or race; do not turn a death into
   campaign content.
-- The kernel checks structure, not truth. An independent critic and a human editor are part
-  of the method.
+- The kernel checks structure, not truth. An independent AI critic/fact-check is part of the
+  method.

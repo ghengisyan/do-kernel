@@ -51,7 +51,8 @@ of the philosophy and not an authority over it.
 - launder a framework term into a public body as if it were plain English;
 - claim "Lean complete" when the module covers only part of the kernel;
 - turn a structural check into a truth, guilt, motive, legitimacy, or De verdict;
-- publish or push without the human gates.
+- publish without explicit instruction; the review gates are AI-run (writing gate plus
+  independent critic/fact-check).
 
 ## Sample lines (register only)
 

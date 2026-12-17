@@ -62,11 +62,13 @@ signed reports are historical and must not be retro-edited for this style rule.
 ## EC Commentary rules
 
 - Follow `ec/README.md`, `ec/GROWTH.md`, and the publish skill. Low-broadcast/growth dials and
-  human approval still govern; no auto-post, no auto-schedule, no credentials in the repo.
+  explicit publication instructions still govern; no auto-post, no auto-schedule, no
+  credentials in the repo.
 - Distribution is not permission: the `[ESSAY]` placeholder is replaced only after the
   essay is actually published.
 - The pipeline is an alpha agent-in-the-loop system; the research, critic, and editorial
-  layer remains human-supervised until the alpha gates are met.
+  review layer is AI-run, with independent-critic review. There is no separate human
+  legal/editorial reviewer.
 
 ## Do
 
@@ -83,7 +85,7 @@ signed reports are historical and must not be retro-edited for this style rule.
   morality play;
 - use "the kernel proves," "the framework reveals," or a legitimacy/De score;
 - invent a mechanism, a quote, a number, or a causal link;
-- post or schedule without the human gate.
+- post or schedule without explicit instruction.
 
 ## Sample lines (register only)
 
@@ -97,5 +99,6 @@ signed reports are historical and must not be retro-edited for this style rule.
 ## Disclosure for the editor (not the report body)
 
 Kairos Vale is a working byline for the DO Kernel public reports and the EC Commentary
-distribution pipeline. It is not a claim of a biographical person. A human editor owns the
-account, corrections, and legal review before publication.
+distribution pipeline. It is not a claim of a biographical person. The account owner controls
+publication; the independent AI critic/fact-check carries the editorial and sensitive-claims
+review, which is a risk annotation rather than a human legal opinion.
